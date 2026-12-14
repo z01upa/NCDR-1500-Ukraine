@@ -1,0 +1,139 @@
+{
+  "status": "STATIC_RESOURCE_BASENAME_VERIFIED",
+  "scope": "Static derivation and independent original-media correspondence; not a live WinCE mount or loaded resource handle",
+  "kind": 2,
+  "selector": 0,
+  "resource_type_index": 32,
+  "type_table_value": 2,
+  "literals": {
+    "0x30bfd7c": "zone.cfg",
+    "0x30bfde4": "mp",
+    "0x30c7198": "\\CDROM\\db",
+    "0x30bd060": "\\",
+    "0x30c716c": "z",
+    "0x30c5370": ".",
+    "0x30bd100": "rb"
+  },
+  "bytes": {
+    "0x301ad02": "02e6",
+    "0x301ad04": "3ab0",
+    "0x300cf10": "5031",
+    "0x300cf36": "2074",
+    "0x301e560": "0b40",
+    "0x3016002": "9732",
+    "0x3016024": "202e",
+    "0x301602e": "0b40",
+    "0x3055102": "6475",
+    "0x305513c": "3c35",
+    "0x30549fe": "0042",
+    "0x3054a00": "9702",
+    "0x3054a22": "6479",
+    "0x3054a30": "ae00",
+    "0x3054a32": "0488",
+    "0x3054a3e": "0b40",
+    "0x3054a58": "0b40",
+    "0x301094c": "0b43",
+    "0x3054efc": "0b41",
+    "0x301e516": "0b42",
+    "0x30546ce": "57b1",
+    "0x305476e": "7db1"
+  },
+  "bsr": {
+    "0x301ad04": "0x301ad7c",
+    "0x3054690": "0x305483c",
+    "0x30546ce": "0x3054980",
+    "0x305476e": "0x3054a6c",
+    "0x3054f10": "0x3054f40",
+    "0x3054fd8": "0x30550a0",
+    "0x3055100": "0x305538c",
+    "0x305513a": "0x305538c"
+  },
+  "normalized_movl_literal_pointers": {
+    "0x301ad9c": "0x300cf04",
+    "0x301adbc": "0x301e4bc",
+    "0x301e55e": "0x305464c",
+    "0x3015e34": "0x30bfd7c",
+    "0x301600c": "0x30bfde4",
+    "0x3054ed0": "0x30c7198",
+    "0x3055120": "0x30c7198",
+    "0x30549fc": "0x3137540",
+    "0x3054a18": "0x30bd060",
+    "0x3054a2e": "0x30d89bc",
+    "0x3054a3c": "0x30c716c",
+    "0x3054a48": "0x30c5370",
+    "0x3054a4e": "0x3137460",
+    "0x3010946": "0x30d7008",
+    "0x3010948": "0x30bd100"
+  },
+  "controls": [
+    {
+      "zone_stem": "eu",
+      "original_path_token": "10.1/DB",
+      "config_tokens": [
+        "0123",
+        "18207190",
+        "44111111111111131111111111114442222222222222222222"
+      ],
+      "zone_cfg_sha256": "c6f9e80506cfcad15905ee69b66a47f3085be3810b01d08c7348fff39850ff12",
+      "constructed_oem_path": "\\CDROM\\db\\euz.mp0",
+      "original_basename": "EUZ.MP0",
+      "original_size": 30281958,
+      "original_mp0_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+      "header20_hex": "2b05f2ff7055370016172e003ba66f0000008c0b",
+      "header_bounds_i32": [
+        -916181,
+        3626352,
+        3020566,
+        7317051
+      ]
+    },
+    {
+      "zone_stem": "i",
+      "original_path_token": "10.1/DB",
+      "config_tokens": [
+        "0123",
+        "18207185",
+        "44111111111111131111111111114442222222222222222222"
+      ],
+      "zone_cfg_sha256": "c4fe1c1de8e76f0224c0fd7d7ef03062389975502bfa13478cbc40dcd7691a21",
+      "constructed_oem_path": "\\CDROM\\db\\iz.mp0",
+      "original_basename": "IZ.MP0",
+      "original_size": 165510023,
+      "original_mp0_sha256": "6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22",
+      "header20_hex": "2b05f2ffe17d320016172e00cc8f6e0000006b3a",
+      "header_bounds_i32": [
+        -916181,
+        3309025,
+        3020566,
+        7245772
+      ]
+    },
+    {
+      "zone_stem": "sc",
+      "original_path_token": "10.1/DB",
+      "config_tokens": [
+        "0123",
+        "18207186",
+        "44111111111111131111111111114442222222222222222222"
+      ],
+      "zone_cfg_sha256": "30f129b52aa5566c36fd45216d45466a35638c3be084f8d4e5d402998ffb8e4b",
+      "constructed_oem_path": "\\CDROM\\db\\scz.mp0",
+      "original_basename": "SCZ.MP0",
+      "original_size": 220863350,
+      "original_mp0_sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+      "header20_hex": "2b05f2ff4cf1360014303000d8566d0000002145",
+      "header_bounds_i32": [
+        -916181,
+        3600716,
+        3158036,
+        7165656
+      ]
+    }
+  ],
+  "caveats": [
+    "0x03054980 receives a zone index via resource selection; identities and ordering for multiple simultaneous zones not proven",
+    "Resource type is 32, distinct from the separate uint16 resource/session key",
+    "Cache/vtable state and actual executed opens are unverified",
+    "Adding a new zone is not proven; configuration parser gates, companion requirements and mount behavior remain open"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "key": "DNIPRO:OSM-220",
+  "bbox": [
+    3503826,
+    4846189,
+    3505132,
+    4846899
+  ],
+  "query": [
+    3504620,
+    4846470
+  ],
+  "units": "signed WGS84 longitude/latitude × 100000",
+  "source": "NCDR-220 pin; https://api.openstreetmap.org/api/0.6/map?bbox=35.044,48.463,35.048,48.466",
+  "sha256": "0be7903302d8a82037d446d928f781ad3bb39829f9e1764d940d11e76e17b61c",
+  "attribution": "© OpenStreetMap contributors · ODbL · https://www.openstreetmap.org/copyright",
+  "geometry_preflight": {
+    "input_graph": {
+      "valid": true,
+      "errors": [],
+      "node_count": 350,
+      "edge_count": 387,
+      "component_count": 3,
+      "largest_component": 333,
+      "source": "OSM",
+      "block_id": null,
+      "limitations": [
+        "Explicit oneway only; restrictions retained, not applied",
+        "Not an OEM map"
+      ]
+    },
+    "quantized_bbox": [
+      3503826,
+      4846189,
+      3505132,
+      4846899
+    ],
+    "direction_tag_counts": {
+      "unknown": 297,
+      "forward": 66,
+      "both": 24
+    },
+    "highway_counts": {
+      "residential": 39,
+      "primary": 56,
+      "footway": 160,
+      "service": 119,
+      "secondary": 6,
+      "pedestrian": 6,
+      "steps": 1
+    },
+    "relation_restrictions_retained": 3,
+    "restrictions_applied": false,
+    "quantization_collapsed_edge_ids": [
+      "1197730263:1"
+    ],
+    "quantized_coincident_distinct_nodes": [
+      {
+        "xy": [
+          3504801,
+          4846449
+        ],
+        "count": 2
+      }
+    ],
+    "max_incidence": 7,
+    "over7_incidence_nodes": 0
+  },
+  "semantics": "bounds of connected and disconnected source road/path nodes with valid edges; no merging or deletion; not a car routing graph"
+}

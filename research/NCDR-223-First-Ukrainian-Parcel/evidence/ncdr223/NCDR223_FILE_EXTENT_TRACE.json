@@ -1,0 +1,307 @@
+{
+  "donor": {
+    "index": 1770,
+    "entry_offset": 42594,
+    "offset": 28613989,
+    "packed_size": 15641,
+    "raw_size": 26370,
+    "packed_sha256": "a59cb77c2789569c21e4b21de578cb036359dd19a275f69a8a22f9417ea0df75",
+    "raw_sha256": "989a366dc1d53aeaeccfa50941ede1dcc0fe5368fb7dc83293867d8d0733d6dc",
+    "source": "EUZ.MP0",
+    "file_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+    "header_id": "EU44420940.82",
+    "catalog_sha256": "f071bd7f088716ef3d0baf1294dd96bea6af7b9a1e4740bc8d0ffc9892ed3c2f",
+    "bbox_1e5": [
+      2120959,
+      4856586,
+      2128647,
+      4871963
+    ],
+    "coordinate_1e5": [
+      2125023,
+      4871537
+    ],
+    "companion": {
+      "name": "ZONE.CFG",
+      "sha256": "c6f9e80506cfcad15905ee69b66a47f3085be3810b01d08c7348fff39850ff12",
+      "zone_token": "eu",
+      "disc_tag": "18207190"
+    },
+    "status": "INDEPENDENT_READER_VERIFIED"
+  },
+  "oem_isolated_extent": {
+    "result": {
+      "offset": 28613989,
+      "raw_size": 26370,
+      "packed_size": 15641
+    },
+    "trace": [
+      {
+        "kind": "READ",
+        "addr": 268449622,
+        "size": 2,
+        "value": 15641,
+        "pc": "0x0300DB48",
+        "next_pc": "0x0300DB4A",
+        "registers_before": {
+          "r0": 0,
+          "r1": 0,
+          "r2": 0,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 318767104,
+          "r7": 268435456,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "registers_after": {
+          "r0": 15641,
+          "r1": 0,
+          "r2": 0,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 318767104,
+          "r7": 268435456,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "provenance": [
+          "OEM_8_BYTE_EXTENTS"
+        ],
+        "instruction_bytes": "c385",
+        "disassembly": "mov.w @(0x6,r12),r0"
+      },
+      {
+        "kind": "READ",
+        "addr": 268449620,
+        "size": 2,
+        "value": 26370,
+        "pc": "0x0300DB4C",
+        "next_pc": "0x0300DB4E",
+        "registers_before": {
+          "r0": 15641,
+          "r1": 0,
+          "r2": 0,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 318767104,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "registers_after": {
+          "r0": 26370,
+          "r1": 0,
+          "r2": 0,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 318767104,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "provenance": [
+          "OEM_8_BYTE_EXTENTS"
+        ],
+        "instruction_bytes": "c285",
+        "disassembly": "mov.w @(0x4,r12),r0"
+      },
+      {
+        "kind": "WRITE",
+        "addr": 301994000,
+        "size": 4,
+        "value": 26370,
+        "before": 0,
+        "pc": "0x0300DB54",
+        "next_pc": "0x0300DB56",
+        "registers_before": {
+          "r0": 16900752,
+          "r1": 0,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "registers_after": {
+          "r0": 16900752,
+          "r1": 0,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "provenance": [
+          "OUTGOING_ARGUMENTS"
+        ],
+        "instruction_bytes": "241f",
+        "disassembly": "mov.l r2,@(0x10,r15)"
+      },
+      {
+        "kind": "READ",
+        "addr": 268449616,
+        "size": 4,
+        "value": 28613989,
+        "pc": "0x0300DB56",
+        "next_pc": "0x0300DB58",
+        "registers_before": {
+          "r0": 16900752,
+          "r1": 0,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "registers_after": {
+          "r0": 16900752,
+          "r1": 28613989,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "provenance": [
+          "OEM_8_BYTE_EXTENTS"
+        ],
+        "instruction_bytes": "c261",
+        "disassembly": "mov.l @r12,r1"
+      },
+      {
+        "kind": "WRITE",
+        "addr": 301994004,
+        "size": 4,
+        "value": 28613989,
+        "before": 0,
+        "pc": "0x0300DB58",
+        "next_pc": "0x0300DB5A",
+        "registers_before": {
+          "r0": 16900752,
+          "r1": 28613989,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "registers_after": {
+          "r0": 16900752,
+          "r1": 28613989,
+          "r2": 26370,
+          "r3": 0,
+          "r4": 0,
+          "r5": 318767104,
+          "r6": 285212672,
+          "r7": 15641,
+          "r8": 0,
+          "r9": 0,
+          "r10": 0,
+          "r11": 318767120,
+          "r12": 268449616,
+          "r15": 301993984,
+          "PR": 4294901760
+        },
+        "provenance": [
+          "OUTGOING_ARGUMENTS"
+        ],
+        "instruction_bytes": "151f",
+        "disassembly": "mov.l r1,@(0x14,r15)"
+      }
+    ],
+    "stop_before_call": "0x0300DB5A",
+    "callee": "0x0301E290",
+    "registers_before_call": {
+      "r0": 16900752,
+      "r1": 28613989,
+      "r2": 26370,
+      "r3": 0,
+      "r4": 0,
+      "r5": 318767104,
+      "r6": 285212672,
+      "r7": 15641,
+      "r8": 0,
+      "r9": 0,
+      "r10": 0,
+      "r11": 318767120,
+      "r12": 268449616,
+      "r15": 301993984,
+      "PR": 4294901760
+    },
+    "outgoing_delay_slot": "0x0300DB5C copies r13 to r5; no file identity asserted",
+    "resource_id": "unknown; zero placeholder in fixture, not a live handle",
+    "scope": "Authored RAM fixture populated with original disk extents; no I/O invoked"
+  },
+  "dnipro": {
+    "ordinal": 1769,
+    "status": "DNIPRO_EXTENT_NOT_AVAILABLE",
+    "extent": null,
+    "file_offset": null,
+    "not_executed": "0x03019970 onward for this fixture"
+  }
+}

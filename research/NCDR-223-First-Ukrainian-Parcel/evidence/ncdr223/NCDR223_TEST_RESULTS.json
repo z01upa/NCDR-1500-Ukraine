@@ -1,0 +1,85 @@
+{
+  "status": "OEM_SH4_DNIPRO_PARCEL_FOUND",
+  "oem_replays_passed": [
+    "EUZ.MP0 original (2125023, 4871537)",
+    "EUZ.MP0 built (2125023, 4871537)",
+    "EUZ.MP0 original (1006059, 5640859)",
+    "EUZ.MP0 built (1006059, 5640859)",
+    "candidate dnipro",
+    "candidate southwest",
+    "candidate northeast",
+    "candidate outside_west",
+    "candidate outside_east",
+    "candidate outside_south",
+    "candidate outside_north",
+    "candidate kosice",
+    "candidate other_original",
+    "root enlarged but parcel absent",
+    "IZ.MP0 original (2125023, 4871537)",
+    "IZ.MP0 built (2125023, 4871537)",
+    "IZ.MP0 original (1232884, 4512348)",
+    "IZ.MP0 built (1232884, 4512348)",
+    "SCZ.MP0 original (2125023, 4871537)",
+    "SCZ.MP0 built (2125023, 4871537)",
+    "SCZ.MP0 original (1634184, 5697506)",
+    "SCZ.MP0 built (1634184, 5697506)"
+  ],
+  "negative_checks": [
+    "root enlarged but no matching child",
+    "append without reordering",
+    "incorrect split order",
+    "new row uses donor extent",
+    "fractional grid",
+    "wrong offset expectation",
+    "wrong source resource",
+    "corrupt stream",
+    "valid stock zlib is not Dnipro geometry"
+  ],
+  "rom_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "oem_data_sets": {
+    "EUZ.MP0": {
+      "blocks": 2956,
+      "source_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+      "original_table_sha256": "f071bd7f088716ef3d0baf1294dd96bea6af7b9a1e4740bc8d0ffc9892ed3c2f",
+      "builder_table_roi_sha256": "ea070fb56fbeff79800e570e0de1852cc7023af63bef36da569d880360fb0c14",
+      "original_catalogue_no_prune_violations": true,
+      "reconstructed_no_prune_violations": true,
+      "moved_ordinal_count": 738
+    },
+    "IZ.MP0": {
+      "blocks": 14955,
+      "source_sha256": "6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22",
+      "original_table_sha256": "2653e858e4d621ac8a7a4cd2737362e96518f5ec70d14ab9ba5f5f8e342efb4d",
+      "builder_table_roi_sha256": "7c51b8fd7447b7101204cc8493d55c1c6e62e0b82a97a09ec08378feedca2bca",
+      "original_catalogue_no_prune_violations": true,
+      "reconstructed_no_prune_violations": true,
+      "moved_ordinal_count": 2809
+    },
+    "SCZ.MP0": {
+      "blocks": 17697,
+      "source_sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+      "original_table_sha256": "cc646eb6b5f2f18d4b67ec59dd7c81fad47c5ebdc19d18b3c258857689179b9b",
+      "builder_table_roi_sha256": "b5752a4e501f0b2d0c91e352ba9182fe436e17acc1e7c0f243fc30380618c32e",
+      "original_catalogue_no_prune_violations": true,
+      "reconstructed_no_prune_violations": true,
+      "moved_ordinal_count": 4154
+    }
+  },
+  "no_mp0_created": true,
+  "base_suite_rerun": {
+    "ok": true,
+    "tests": 49,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0
+  },
+  "additional_minimal_leaf_move_replays": 6,
+  "registry_status": "RESOURCE_REGISTRY_STATIC_VERIFIED; PARTIAL_NO_LIVE_BINDING",
+  "git_start": {
+    "PR": 3,
+    "draft": true,
+    "head": "1618c30bd8dc77e723c5db8822365427dd565489",
+    "main": "3e40996458c9efa01e1b4b0b66f3ddeca4347772",
+    "remote_written": false
+  }
+}

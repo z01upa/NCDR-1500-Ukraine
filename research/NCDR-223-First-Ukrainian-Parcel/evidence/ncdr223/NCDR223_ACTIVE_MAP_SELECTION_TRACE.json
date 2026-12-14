@@ -1,0 +1,66 @@
+{
+  "status": "STATIC_RESOURCE_BASENAME_VERIFIED",
+  "evidence_class": "STATIC",
+  "steps": [
+    {
+      "entry": "0x0301AC38",
+      "callsite": "0x0301AD04",
+      "target": "0x0301AD7C",
+      "effect": "Descriptor header, special resource kind 2 with selector 0"
+    },
+    {
+      "entry": "0x0301AD7C",
+      "callsite": "0x0301ADB0",
+      "target": "0x0300CF04",
+      "effect": "Kind 2 maps to resource type index 32 + selector"
+    },
+    {
+      "entry": "0x0301AD7C",
+      "callsite": "0x0301ADC4",
+      "target": "0x0301E4BC",
+      "effect": "Input key from LE16 descriptor; type index as separate scalar; count 20 and resource-relative offset 94"
+    },
+    {
+      "entry": "0x0301E4BC",
+      "callsite": "0x0301E560",
+      "target": "0x0305464C",
+      "effect": "Registry resolver with separate u16 key and type index"
+    },
+    {
+      "entry": "0x0305464C",
+      "callsite": "0x03054690",
+      "target": "0x0305483C",
+      "effect": "Looks up resource/cache slot before building a filename; no live slot confirmed"
+    },
+    {
+      "entry": "0x0305464C",
+      "callsite": "0x030546CE",
+      "target": "0x03054980",
+      "effect": "Path construction from type index and zone record under active mounted branch"
+    },
+    {
+      "entry": "0x0305464C",
+      "callsite": "0x0305476E",
+      "target": "0x03054A6C",
+      "effect": "Cache/reopen branch or fallback open for constructed path"
+    },
+    {
+      "entry": "0x03054A6C",
+      "callsite": "0x03054AA8",
+      "target": "0x030108DC",
+      "effect": "Fallback open when existing cached state is unusable"
+    },
+    {
+      "entry": "0x030108DC",
+      "callsite": "0x0301094C",
+      "target": "indirect: *0x030D7008",
+      "effect": "Passes constructed pathname and ROM rb; actual handle unobserved"
+    }
+  ],
+  "not_verified": [
+    "0x03054980 receives a zone index via resource selection; identities and ordering for multiple simultaneous zones not proven",
+    "Resource type is 32, distinct from the separate uint16 resource/session key",
+    "Cache/vtable state and actual executed opens are unverified",
+    "Adding a new zone is not proven; configuration parser gates, companion requirements and mount behavior remain open"
+  ]
+}
