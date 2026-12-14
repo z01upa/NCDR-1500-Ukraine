@@ -1,0 +1,125 @@
+{
+  "test_statuses": [
+    {
+      "id": "A",
+      "name": "Координата України",
+      "status": "HOST_PERTURBATION",
+      "scope": "Three Ukrainian sample points in memory; full region lookup not executed."
+    },
+    {
+      "id": "B",
+      "name": "Один сегмент",
+      "status": "BLOCKED",
+      "scope": "No geographic parcel acceptance or safe new-edge serialization."
+    },
+    {
+      "id": "C",
+      "name": "Квартал",
+      "status": "OSM_PREFLIGHT_ONLY",
+      "scope": "Real Dnipro XML parsed and quantized; no OEM block."
+    },
+    {
+      "id": "D",
+      "name": "Населений пункт",
+      "status": "NOT_EXECUTED",
+      "scope": "No OEM city or street lookup."
+    },
+    {
+      "id": "E",
+      "name": "Міжблоковий перехід",
+      "status": "NOT_EXECUTED",
+      "scope": "No two emitted blocks."
+    },
+    {
+      "id": "F",
+      "name": "Харків → Дніпро",
+      "status": "OSM_REFERENCE_ONLY",
+      "scope": "FS road-access and live traffic not verified."
+    },
+    {
+      "id": "G",
+      "name": "Дніпро → Кривий Ріг",
+      "status": "OSM_REFERENCE_ONLY",
+      "scope": "No OEM route."
+    },
+    {
+      "id": "H",
+      "name": "Повний маршрут",
+      "status": "OSM_REFERENCE_ONLY",
+      "scope": "Never a substitute for OEM_ROUTE_PASS."
+    }
+  ],
+  "baseline": {
+    "source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/36.2304,49.9935;35.0462,48.4647;33.3926,47.9105?alternatives=2&overview=full&geometries=geojson&steps=false",
+    "retrieved_utc": "2026-12-14T18:42:25.664930+00:00",
+    "data_version": null,
+    "requested_lon_lat": [
+      [
+        36.2304,
+        49.9935
+      ],
+      [
+        35.0462,
+        48.4647
+      ],
+      [
+        33.3926,
+        47.9105
+      ]
+    ],
+    "snapped_waypoints": [
+      {
+        "hint": "kMuGgP___38EAAAABQAAAAwAAAAWAAAASD6XQAvALj-XGFJBt17KQQQAAAAFAAAADAAAABYAAADgKgEAQ9UoAhXX-gIA1SgCHNf6AgQA3wsAAAAA",
+        "location": [
+          36.230467,
+          49.993493
+        ],
+        "name": "Римарська вулиця",
+        "distance": 4.868765012
+      },
+      {
+        "hint": "xAZtjP___388AAAARwAAAAAAAACDAAAACRqHQvPoNkEAAAAAIqMSQzwAAABHAAAAAAAAAIMAAADgKgEAU8MWAlKD4wI4wxYCPIPjAgAATxMAAAAA",
+        "location": [
+          35.046227,
+          48.464722
+        ],
+        "name": "проспект Дмитра Яворницького",
+        "distance": 3.157548864
+      },
+      {
+        "hint": "UPESgeF0ZIMBAAAADQAAAAAAAAAxAAAAp7zWP5xvVUEAAAAAPjJZQgEAAAANAAAAAAAAADEAAADgKgEAuof9AfEN2wLYh_0BZA7bAgAAPwYAAAAA",
+        "location": [
+          33.39257,
+          47.910385
+        ],
+        "name": "Університетський проспект",
+        "distance": 12.98178611
+      }
+    ],
+    "routes": [
+      {
+        "meters": 363363.1,
+        "seconds": 18094.3,
+        "points": 2848,
+        "leg_meters": [
+          217425.6,
+          145937.5
+        ]
+      }
+    ],
+    "sha256": "968cef66ed6e87ba84426d6c6684e76d95bb3994349a2bf3ee7e3d232dea3c91",
+    "attribution": "© OpenStreetMap contributors, ODbL; Routing via OSRM / FOSSGIS",
+    "limitations": "Reference only; road access, real-time closures and safety not verified. No OEM execution."
+  },
+  "EUZ_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+  "source_geometry_sha256": "968cef66ed6e87ba84426d6c6684e76d95bb3994349a2bf3ee7e3d232dea3c91",
+  "OEM_gates": {
+    "accept_dataset": false,
+    "real_coordinates_from_GPS": false,
+    "road_find": false,
+    "road_links": false,
+    "route": false,
+    "instructions": false,
+    "hardware": false
+  }
+}

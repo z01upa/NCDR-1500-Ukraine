@@ -1,0 +1,97 @@
+{
+  "coordinate_profile": "u16 count of following deltas precedes signed LE i32 lon/lat × 100000 at each S0 run origin; independent scale controls from NCDR map research",
+  "runtime_expected": "12-byte coordinate RAM entry and supplied zero tag; exact compare lon/lat/tag, not GPS input",
+  "points": {
+    "Kharkiv": [
+      3623040,
+      4999350
+    ],
+    "Dnipro": [
+      3504620,
+      4846470
+    ],
+    "Kryvyi Rih": [
+      3339260,
+      4791050
+    ]
+  },
+  "models": [
+    {
+      "name": "EUZ.MP0",
+      "sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+      "blocks": 2956,
+      "header_bbox_1e5": [
+        -916181,
+        3626352,
+        3020566,
+        7317051
+      ],
+      "bbox_envelope_matches_descriptors": true,
+      "point_hits": {
+        "Kharkiv": [],
+        "Dnipro": [],
+        "Kryvyi Rih": []
+      },
+      "route_vertex_hits": {
+        "0": 2848
+      },
+      "reserved_index_tail_bytes": 11824,
+      "reserved_index_tail_nonzero_bytes": 0,
+      "reserved_semantics": "UNKNOWN; cannot treat zero-filled as write permission",
+      "scope": "Physical descriptors only, not road coverage or an OEM parcel selection trace"
+    },
+    {
+      "name": "IZ.MP0",
+      "sha256": "6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22",
+      "blocks": 14955,
+      "header_bbox_1e5": [
+        -916181,
+        3309025,
+        3020566,
+        7245772
+      ],
+      "bbox_envelope_matches_descriptors": true,
+      "point_hits": {
+        "Kharkiv": [],
+        "Dnipro": [],
+        "Kryvyi Rih": []
+      },
+      "route_vertex_hits": {
+        "0": 2848
+      },
+      "reserved_index_tail_bytes": 59820,
+      "reserved_index_tail_nonzero_bytes": 0,
+      "reserved_semantics": "UNKNOWN; cannot treat zero-filled as write permission",
+      "scope": "Physical descriptors only, not road coverage or an OEM parcel selection trace"
+    },
+    {
+      "name": "SCZ.MP0",
+      "sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+      "blocks": 17697,
+      "header_bbox_1e5": [
+        -916181,
+        3600716,
+        3158036,
+        7165656
+      ],
+      "bbox_envelope_matches_descriptors": true,
+      "point_hits": {
+        "Kharkiv": [],
+        "Dnipro": [],
+        "Kryvyi Rih": []
+      },
+      "route_vertex_hits": {
+        "0": 2848
+      },
+      "reserved_index_tail_bytes": 70788,
+      "reserved_index_tail_nonzero_bytes": 0,
+      "reserved_semantics": "UNKNOWN; cannot treat zero-filled as write permission",
+      "scope": "Physical descriptors only, not road coverage or an OEM parcel selection trace"
+    }
+  ],
+  "OSM_route_vertex_count": 2848,
+  "OSM_source": "https://routing.openstreetmap.de/routed-car/route/v1/driving/36.2304,49.9935;35.0462,48.4647;33.3926,47.9105?alternatives=2&overview=full&geometries=geojson&steps=false",
+  "OSM_sha256": "968cef66ed6e87ba84426d6c6684e76d95bb3994349a2bf3ee7e3d232dea3c91",
+  "new_region_gate": "No original MP0 rectangle contains any benchmark corridor vertex; OEM dataset/parcel discovery not yet reproduced.",
+  "rights": "Map data © OpenStreetMap contributors, ODbL. No OEM proprietary bytes in report."
+}
