@@ -1,0 +1,86 @@
+{
+  "original_regression": {
+    "ok": true,
+    "tests": 49,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0
+  },
+  "original_regression_method": "./ncdr test with original EUZ for both integration variables, rerun on Mac",
+  "n221_checks": 15,
+  "n221": [
+    {
+      "test": "authenticated donor",
+      "result": "PASS"
+    },
+    {
+      "test": "index",
+      "result": "PASS",
+      "rejected_with": "wrong or ambiguous catalog block"
+    },
+    {
+      "test": "entry_offset",
+      "result": "PASS",
+      "rejected_with": "wrong entry_offset"
+    },
+    {
+      "test": "offset",
+      "result": "PASS",
+      "rejected_with": "wrong offset"
+    },
+    {
+      "test": "packed_size",
+      "result": "PASS",
+      "rejected_with": "wrong packed_size"
+    },
+    {
+      "test": "raw_size",
+      "result": "PASS",
+      "rejected_with": "wrong raw_size"
+    },
+    {
+      "test": "packed_sha256",
+      "result": "PASS",
+      "rejected_with": "wrong packed_sha256"
+    },
+    {
+      "test": "raw_sha256",
+      "result": "PASS",
+      "rejected_with": "wrong raw_sha256"
+    },
+    {
+      "test": "outside provisioned footprint",
+      "result": "PASS",
+      "rejected_with": "coordinate outside catalog coverage"
+    },
+    {
+      "test": "stream trailing byte",
+      "result": "PASS",
+      "rejected_with": "bad decoded length or stream boundary"
+    },
+    {
+      "test": "stream corrupted checksum",
+      "result": "PASS",
+      "rejected_with": "bad compressed payload"
+    },
+    {
+      "test": "missing companion",
+      "result": "PASS",
+      "rejected_with": "missing provenance companion ZONE.CFG"
+    },
+    {
+      "test": "wrong region companion",
+      "result": "PASS",
+      "rejected_with": "wrong donor region companion"
+    },
+    {
+      "test": "confused disk vs runtime tables",
+      "result": "PASS",
+      "rejected_with": "invalid catalog rectangle"
+    },
+    {
+      "test": "readback of actual SH4 regression evidence",
+      "result": "PASS"
+    }
+  ]
+}
