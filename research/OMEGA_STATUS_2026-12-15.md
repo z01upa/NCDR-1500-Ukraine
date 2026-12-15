@@ -24,3 +24,16 @@ NCDR-233 agent suite: 134 checks, no failures or skips. Independent local subset
 The current research branch is an archival branch; it is not a merge of the local agents' commits. The full local consolidated archive was generated from available NCDR-224, 225, 227, 232, 233 packages: 289 selected files, SHA-256 98ba3218b5457f4eda490ced6d93778a35c8ecb9d8e5938c4603c18bf5ee0072. The original OEM ROMs/maps, raw trace archives, and incremental Git bundles were excluded. The source archive is not claimed to be uploaded unless a corresponding repository file is present.
 
 Next: real one-way semantics on an interior edge, access/road class evidence, S5+10 physical units, verified semantic FILE_EXACT maps, destination selection, navigation resources and stationary hardware acceptance. Never use laboratory fixtures for driving. No firmware modifications.
+
+## ODYSSEY checkpoint (2026-12-15)
+
+**Release: NO_GO.** Local laboratory HEAD: `bfac3a45523360e4c48988b641a5abee66fda368`. Archive: NCDR-OMEGA-KHARKIV-ODYSSEY-Lab(1).zip, SHA-256 `70346d51bdf78e426700f3a01a2c4d56ed87ad1668e0286c999697d09b96620c`. All 535 listed archive hashes matched on inspection. The archived report records 157/157 regression checks; these were not independently rerun during this publication.
+
+- Native host-adapted routing: a coordinate-derived edge-key handoff produced a 26-segment route across four blocks; the reverse was rejected on that directional fixture. A second controlled graph returned 27 transitions. Exact start position is lost and replaced with the edge midpoint. Neither full native address routing nor universal access/turn semantics is established.
+- One isolated OSM turn restriction differential is recorded; it does not establish arbitrary turn encodings.
+- On the separate Bound3 edition, native guidance produced three 0x1C6 messages and the reverse run's C1 was accepted by Data Manager (58 bytes). Queue delivery was adapted. No CID/voice acceptance.
+- Expanded structural build: 1,221 segments, 16 names, 22 blocks. Experimental IOF/IL self-singletons differ from the three-stock-edition census (1,988,039 IL entries, no singletons or self-links).
+- Database provider registration, genuine DBVersion, precise DB CoLocation, native address-to-route chain, full FEA, transport semantics and optical/hardware acceptance remain open. No CD image exists.
+- Read-only optical directory/path-index validators and detached test source/log are preserved in research/omega-kharkiv-odyssey/media/. These checks are diagnostic, not proof of NCDR compatibility.
+
+Next: one revision, genuine registration and DBVersion, exact destination without edge-only adapter, transport-audited native route, guidance/display/voice, then lawful reference-media comparison and separately authorized stationary acceptance. No OEM originals, raw RAM traces, geospatial fixtures, or disc images included in this publication. Main and active Writer unchanged.
