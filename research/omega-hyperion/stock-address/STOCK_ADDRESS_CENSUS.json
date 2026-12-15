@@ -1,0 +1,91 @@
+{
+  "regions": {
+    "Italy": {
+      "CTY": {
+        "blocks": 3663,
+        "bytes": 1881994,
+        "count": 63206,
+        "exact_blackbox_stride178": true,
+        "logical_bytes": 11250762,
+        "sha256": "ac549e6a4292e18e99364088ed22f29741b95dbd50c8076112568430c42a122a"
+      },
+      "RD": {
+        "bytes": 74781874,
+        "count": 1246363,
+        "exact_blackbox_stride60": true,
+        "kind": 4,
+        "sha256": "5143aea4bd2042564440cf4bb982d53b651e8f32200ea74cbf1fb112df84684f"
+      },
+      "crosscheck": {
+        "cty_plus0_distinct": 63206,
+        "cty_plus0_equals_row_ordinal": 63206,
+        "only_rd_row_zero_has_city_zero": true,
+        "rd_disk_plus0_distinct": 62407,
+        "rd_disk_plus0_in_cty_ordinal_range": 1246363,
+        "rd_disk_plus0_matches_cty_plus0_word": 1246363,
+        "rd_disk_plus0_zero": 1,
+        "rd_disk_plus4_nonzero_matches_cty_plus0_word": 0
+      }
+    },
+    "SW": {
+      "CTY": {
+        "blocks": 1537,
+        "bytes": 770254,
+        "count": 26525,
+        "exact_blackbox_stride178": true,
+        "logical_bytes": 4721544,
+        "sha256": "c35ba56c33a9155148e2f9865d60a81ecd2e2cf7338c6c32c66474c70e125095"
+      },
+      "RD": {
+        "bytes": 9017674,
+        "count": 150293,
+        "exact_blackbox_stride60": true,
+        "kind": 4,
+        "sha256": "0fe2d13baa9576e3f87c285e4a5691c11d04217d538addabd112dad28c92b2b1"
+      },
+      "archived_SH4_control": {
+        "expected_native_output_plus4": 23064,
+        "rd_disk_plus0_u32": 23064,
+        "rd_ordinal": 116291
+      },
+      "crosscheck": {
+        "cty_plus0_distinct": 26525,
+        "cty_plus0_equals_row_ordinal": 26525,
+        "only_rd_row_zero_has_city_zero": true,
+        "rd_disk_plus0_distinct": 25993,
+        "rd_disk_plus0_in_cty_ordinal_range": 150293,
+        "rd_disk_plus0_matches_cty_plus0_word": 150293,
+        "rd_disk_plus0_zero": 1,
+        "rd_disk_plus4_nonzero_matches_cty_plus0_word": 0
+      }
+    },
+    "Scandinavia": {
+      "CTY": {
+        "blocks": 3013,
+        "bytes": 1493275,
+        "count": 51998,
+        "exact_blackbox_stride178": true,
+        "logical_bytes": 9255738,
+        "sha256": "3ea03c66c082a1a87e0aae68d860b1f5f08698b4e10f15d5036c68979d7bb75b"
+      },
+      "RD": {
+        "bytes": 68225914,
+        "count": 1137097,
+        "exact_blackbox_stride60": true,
+        "kind": 4,
+        "sha256": "ba7813d6f75ee4cb57f97394184287196010a1d4685dc5c214dbcd6abd70a4db"
+      },
+      "crosscheck": {
+        "cty_plus0_distinct": 51998,
+        "cty_plus0_equals_row_ordinal": 51998,
+        "only_rd_row_zero_has_city_zero": true,
+        "rd_disk_plus0_distinct": 49451,
+        "rd_disk_plus0_in_cty_ordinal_range": 1137097,
+        "rd_disk_plus0_matches_cty_plus0_word": 1137097,
+        "rd_disk_plus0_zero": 1,
+        "rd_disk_plus4_nonzero_matches_cty_plus0_word": 0
+      }
+    }
+  },
+  "scope": "STATIC_STOCK_FORMAT_CENSUS__NO_NATIVE_REGISTRATION"
+}
