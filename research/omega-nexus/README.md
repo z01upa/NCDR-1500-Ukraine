@@ -21,3 +21,17 @@ No OEM firmware, raw stock media, generation of a navigation ISO, or
 physical acceptance is included. Transliteration and stock voice remain
 the first-release policy. One-revision native registration, road position,
 route and final guidance are still required.
+
+## Native synchronization and registration dependency
+
+The unchanged media worker reached its genuine InitializeHandler event
+producer after four observed callback thread requests. Under isolated
+cooperative host scheduling the native callback consumed and reset the
+same event and reached its next wait. No signal was injected. This proves
+the producer/consumer linkage, not a registered DB or a returned DBVersion.
+
+Cold native implicit-address materialization reads Atlas RD, but cannot
+associate it with a registered region. The failed association must not be
+reported as an empty address list. An independent static trace identifies
+location opcode 3 as reverse geocoding and its post-call notification as a
+classification, not the transport of projected coordinates.
