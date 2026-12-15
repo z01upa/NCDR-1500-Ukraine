@@ -1,0 +1,8 @@
+# OMEGA Kharkiv ODYSSEY (laboratory, not for driving)
+
+- Two restricted, file-exact diagnostic maps returned 26- and 27-segment routes over four occupied parcels from different intersection approaches. On each, the tested directional profile preserved the forward result and rejected the reverse with native code 2, while the bidirectional control incorrectly returned a route with eight directions absent from the source model. Host inputs were node keys. This is a finite differential, not verification of car access, endpoint eligibility or all one-way streets.
+- A separately defined source turn restriction produced a two-hop result in the unmasked control and a native no-route result when just its verified local mask was added.
+- Still on the earlier Bound3 diagnostic edition, OEM produced three 0x1C6 packets from two native route runs. The reverse run emitted C1 and the native Data Manager query returned the same 58 stored bytes. This used host-adapted queue delivery. No CID or voice acceptance.
+- Endpoint mode 4 also loses the exact projection. Genuine isolated SH4 contracts quantify its coarse selector and distinguish its directional seed cost from the physical S5 length.
+- A broader geometry/metric build produces 1,221 segments and 16 names across 22 parcels. Its experimental IOF/IL self-singletons are not a confirmed OEM address format; a three-stock-edition Mac census found no such entries.
+- Native full database registration and the version provider remain unverified. A compliant original optical reference has not been established; no image or disc was produced. Proprietary firmware, OEM resources, raw traces, and geospatial fixtures are not included in this public note.
