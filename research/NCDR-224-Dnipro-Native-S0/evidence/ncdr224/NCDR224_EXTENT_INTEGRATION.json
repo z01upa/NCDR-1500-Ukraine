@@ -1,0 +1,52 @@
+{
+  "status": "DRY_RUN_ONLY",
+  "new_ordinal": 1739,
+  "new_extent": null,
+  "original_first_stream": 82882,
+  "packed_original_order_contiguous": true,
+  "original_eof": 30281958,
+  "old_stream_delta_if_original_physical_stream_order_retained": 28,
+  "future_new_offset_if_appended": 30281986,
+  "offset_is_conditional_not_written": true,
+  "remap": [
+    {
+      "old": 1739,
+      "new": 2832,
+      "extent": {
+        "index": 1739,
+        "entry_offset": 41850,
+        "offset": 24286480,
+        "packed_size": 11961,
+        "raw_size": 19574
+      },
+      "packed_sha256": "cf114f43bc20a621bd214ab37830b1ce57f1cc47d56eff69d0d2d59f7805ca4e",
+      "raw_sha256": "cf468c5ea6a7aa9d399c1c3d2da75a12022c1f6ac5046c6fca15793afb970e9e",
+      "geometry_sha256": "2b6afd9c2c80b42683f73a1e8ff794818049c076267a7875357e61c02315cce5",
+      "edges": 467,
+      "status": "ORIGINAL_INPUT_AND_MODEL_VERIFIED; NO_PHYSICAL_REWRITE",
+      "external_refs": "UNKNOWN"
+    },
+    {
+      "old": 2832,
+      "new": 2956,
+      "extent": {
+        "index": 2832,
+        "entry_offset": 68082,
+        "offset": 16326843,
+        "packed_size": 13480,
+        "raw_size": 22981
+      },
+      "packed_sha256": "00ab19c082eea15456046fabe70d2b81533cad95cc2435f11cb8b8631c8ba1cc",
+      "raw_sha256": "0e0c92618c04dfd62ea718c6281511cefd86a02c6d73bb2ac755aa2fd100eacc",
+      "geometry_sha256": "c5d6410ea790b43f6633dd8818eb53cd461471cf1aa16dd8d63307ede0b2591d",
+      "edges": 490,
+      "status": "ORIGINAL_INPUT_AND_MODEL_VERIFIED; NO_PHYSICAL_REWRITE",
+      "external_refs": "UNKNOWN"
+    }
+  ],
+  "section_or_companion_ordinal_rewrite": "UNKNOWN",
+  "gates": [
+    "a valid new compressed parcel",
+    "prove external ordinal dependencies"
+  ]
+}

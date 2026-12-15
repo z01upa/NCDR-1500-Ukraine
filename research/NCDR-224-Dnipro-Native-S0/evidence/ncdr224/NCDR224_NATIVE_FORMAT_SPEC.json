@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED_SERIALIZATION",
+  "format": "section index is eleven little-endian u16 offset/count pairs; LE16 at byte 44 gives final section byte length; section 0 starts at 46",
+  "sections": [
+    {"section":"S0", "fields":"run +0 u16 delta count; +2 i32 X, +6 i32 Y; following records +0 u16 dX, +2 i16 dY", "consumer":"0x0304D6F0", "confidence":"HOST_PERTURBATION_AND_STOCK_ROUNDTRIP", "serialization_rule":"X nondecreasing, explicit coordinate runs; split on overflow. Preserve duplicate identities at input, fail closed for candidate collisions."},
+    {"section":"S1", "fields":"+0 u16 S0 index; +2 u8 tag", "consumer":"0x0304D7E4", "confidence":"STRUCTURE_KNOWN; tag policy for new data unresolved"},
+    {"section":"S2", "fields":"run structure; signed i16 X/Y delta oracle on captured controls", "confidence":"STOCK_STRUCTURAL; independent secondary index domain; cross-block generation UNKNOWN"},
+    {"section":"S3", "fields":"3 bytes per row; +0 u16 index into S2, +2 opaque tag", "confidence":"STOCK_STRUCTURAL"},
+    {"section":"S4", "fields":"10-byte physical rows; degree low nibble at +0; active LE16 slots at +2 for degree <=4, +4 and continuation for degree 5–7", "consumer":"0x0304D848; 0x030688E8", "confidence":"ACTIVE_INCIDENCE_VERIFIED; high bits/inactive words remain opaque", "serialization_rule":"Stock semantic roundtrip keeps opaque fields; new rows blocked."},
+    {"section":"S5", "fields":"+0 LE16 packed flags, +2..5 opaque to writer, +6/+8 LE16 endpoint indexes, +10 LE32 word", "consumer":"0x0304D8A0; 0x0306886C; 0x03068B0E", "confidence":"PHYSICAL_FIELDS_AND_ENDPOINT_DOMAINS; direction, vehicle access and class encoding UNKNOWN", "serialization_rule":"Stock opaque-preserving roundtrip only."},
+    {"section":"S6", "fields":"+1 LE16 edge key, +3 LE16 carried auxiliary value", "consumer":"0x0304D994, 0x0304DD8E; 0x0300025C", "confidence":"EMPTY_SECTION_SUPPORTED_BY_DISPATCH; +3 semantics and new-edge omission safety downstream UNKNOWN"},
+    {"section":"S7", "fields":"no new serialization rule established", "confidence":"UNKNOWN"},
+    {"section":"S8", "fields":"+3 LE32 name association verified on original samples", "consumer":"0x0304DA98", "confidence":"EXISTING_LINK_ONLY; new names UNKNOWN"},
+    {"section":"S9", "fields":"no new serialization rule established", "confidence":"UNKNOWN"},
+    {"section":"S10", "fields":"final extent from header +44", "confidence":"BOUNDARIES_ONLY"}
+  ],
+  "new_binary_scope": "S0 only. Not a whole parcel, not a file extent."
+}

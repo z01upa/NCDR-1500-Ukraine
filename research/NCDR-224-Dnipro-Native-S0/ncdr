@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+cdpath=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+export PYTHONPATH="$cdpath"
+exec /usr/bin/python3 -B -m ncdr_mac "$@"
