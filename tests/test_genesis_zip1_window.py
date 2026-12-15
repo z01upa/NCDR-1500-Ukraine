@@ -4,7 +4,7 @@ import struct
 import unittest
 import zlib
 
-from src.readers.ncdx_container import NcdxContainerError, decode_bytes, decode_to_stream, read_index, read_window
+from src.readers.ncdx_container import NcdxContainerError, decode_bytes, iter_decoded_blocks, decode_to_stream, read_index, read_window
 
 def fixture(data, page=3072, opaque=1979):
     blocks = [zlib.compress(data[i:i+page]) for i in range(0, len(data), page)]
@@ -23,6 +23,21 @@ class Zip1(unittest.TestCase):
             with self.subTest(offset=offset,size=size):
                 self.assertEqual(read_window(stream,index,offset,size),self.DATA[offset:offset+size])
         self.assertEqual(index.opaque_header_u32_le,1979)
+    def test_stored_pages_require_explicit_native_profile(self):
+        raw=b"POI"+bytes(3069)
+        wrap=lambda body: struct.pack("<4sIII2I",b"zip\x01",3072,3072,0,24,24+len(body))+body
+        stream=io.BytesIO(wrap(raw)); idx=read_index(stream)
+        with self.assertRaises(NcdxContainerError):
+            read_window(stream,idx,0,3)
+        profile="native_equal_size_stored"
+        self.assertEqual(read_window(stream,idx,0,3,page_profile=profile),b"POI")
+        self.assertEqual(list(iter_decoded_blocks(stream,idx,page_profile=profile)),[(0,raw)])
+        broken=io.BytesIO(wrap(b"not a stream")); idx=read_index(broken)
+        with self.assertRaises(NcdxContainerError):
+            read_window(broken,idx,0,3,page_profile=profile)
+        with self.assertRaises(NcdxContainerError):
+            read_window(stream,read_index(stream),0,0,page_profile="guess")
+
     def test_window_limits(self):
         stream=io.BytesIO(fixture(self.DATA));index=read_index(stream)
         for pair in [(-1,2),(1,-1),(9000,1),(9001,0),(True,1)]:
