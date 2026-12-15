@@ -1,0 +1,35 @@
+{
+  "base_commit": "afba1aa",
+  "scope": "ACCEPTANCE_REQUIREMENTS_NOT_A_NATIVE_ABI_OR_VERIFICATION",
+  "gate": "BLOCKED",
+  "required_future_observations": [
+    {
+      "name": "source_identity",
+      "required": "Same FILE_EXACT resource SHA-256, region/zone context, decoded S5 physical parcel ordinal and record index, record orientation, route object identity, and source/consumer execution epoch.",
+      "reject": "Equal raw integer alone; S0/S5 confusion; same ID from changed map; host-selected road; unrelated previous execution."
+    },
+    {
+      "name": "position_payload",
+      "required": "OEM-selected projection for distinct same-edge samples; native tag preserved as opaque pending semantic proof; recoverable per-endpoint along-edge position at native route-boundary consumption with a proven encoding/quantization contract.",
+      "reject": "Key-only midpoint, stale copied XY, opaque tag coercion, or wider unproven tolerance that makes the controlled distinct samples alias."
+    },
+    {
+      "name": "write_then_read",
+      "required": "Trace producer executes and writes each position field; trace native consumer reads same values or a proven lossless-within-quantization transformation. Correlate actual memory locations, pointer allocation/generation, PCs, widths and host adapters.",
+      "reject": "Push a host-prepared expected road descriptor as proof; rely on outputs that carry only road identity; assume field semantics from a similar ABI."
+    },
+    {
+      "name": "role_and_traversal",
+      "required": "Trace first and last travel orientation with stable physical stored endpoint identity and branch roles. Fresh reversed requests and asymmetric-direction control; check same-edge case without expanding a fictitious full-edge traverse.",
+      "reject": "Post-hoc row reversal; confuse approach vertex, departure vertex, lateral sign, opaque tag and packed native direction."
+    },
+    {
+      "name": "downstream_output",
+      "required": "Independent match of final native route's first/last positions or a proven native geometry/progress reader's per-boundary clipped extent to the projections. Compare both boundaries even when rows/total agree.",
+      "reject": "Total length, row-key list, physical edge-ID equality or a single favorable case alone."
+    }
+  ],
+  "current_archived_counterexample": "Both native projections change on the same S5 IDs. Host mode-1 carrier publishes the same midpoint XY and 10 identical native rows, so it cannot satisfy position_payload.",
+  "native_route_correctness_proven": false,
+  "transport_and_media_admission": false
+}
