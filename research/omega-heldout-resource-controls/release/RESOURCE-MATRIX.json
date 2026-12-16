@@ -1,0 +1,209 @@
+{
+  "base": "fcb4312456a7123fdcc1ccba330f0e14cd64c5cc",
+  "original_strict": 3,
+  "structural_dev": 8,
+  "native": 0,
+  "address_to_road": false,
+  "release": "NO_GO",
+  "resources": {
+    "MP0": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "No emitted S8; civilian routing semantics and native registration not verified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "S8",
+        "IOF",
+        "IL"
+      ]
+    },
+    "CTY": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Lab city and geometry profile; not a native registered dataset.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CT",
+        "CL",
+        "RD",
+        "PDX"
+      ]
+    },
+    "ZONE.CFG": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Explicitly disabled; not an operational configuration.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "stock media registration"
+      ]
+    },
+    "CT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City prefix independently read, but stock media binding unverified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CTY",
+        "CL"
+      ]
+    },
+    "CL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City search and RT offset checked; no native provider qualification.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CT",
+        "CTY",
+        "RT"
+      ]
+    },
+    "RT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global prefix order checked; production registration and road linkage pending.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CL",
+        "RL"
+      ]
+    },
+    "RL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global ordinal ties to corrected RD, not to active road position.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RT",
+        "RD"
+      ]
+    },
+    "RD": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Corrected rectangle consumed by isolated original reader; no system dispatch or IOF/IL address selection.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "S8",
+        "MP0",
+        "RL",
+        "TYP",
+        "IOF"
+      ]
+    },
+    "IOF": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Implicit list generation rule unknown.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RD",
+        "S8",
+        "IL",
+        "MP0"
+      ],
+      "review_evidence": "Delft explicit IOF list names the same RD selected in the implicit control. Cold native context and reverse list not observed.",
+      "acceptance_test": "On original stock BeNeLux capture displayed intersections separately for OUDE DELFT and BAGIJNHOF; independently capture realized RD identities and positions if supported trace is available."
+    },
+    "IL": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Explicit inclusion, implicit list expansion, city TYP binding and S8-to-road linkage are not verified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RD",
+        "TYP",
+        "IOF",
+        "S8",
+        "MP0"
+      ],
+      "verified_subfield": "All 2667163 explicit labels on three stock originals: target RD stem + optional spaced TYP suffix, capped at 45 bytes",
+      "review_evidence": "RD rectangle invariant has no discrimination within tested local independent-arm candidate domain; CEZ/SCZ heldout in DISCRIMINATE.json.",
+      "acceptance_test": "Determine selection of exact IL head and membership across directions, including listed/unlisted matched cases, before creating a city writer."
+    },
+    "FEA": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Stock cell decoder verified; full level generation and real display unverified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "MP0",
+        "RD"
+      ],
+      "review_evidence": "Raw-or-shorter-zlib FEA writer verified directory and payload bytes across bounded original runs; type195 regression unaffected.",
+      "acceptance_test": "Independently build the complete spatial container for required city levels from source; verify indexing, retained geometry and stationary CID."
+    },
+    "PDX": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Library-only detached artifact; secondary selection and complete real stock header unproven.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CTY"
+      ],
+      "review_evidence": "Heldout grid matches retained spatial keys; omissions are within retained cells. Simple first-N/last-N primary order fails.",
+      "acceptance_test": "Recover within-cell selection independently; validate city header/category/query acceptance."
+    }
+  },
+  "verification_basis": {
+    "legacy_receipt": "61aa98d166bfbd8f2af3417f381f679dfafefd8213e8414ec63b632979110ee0",
+    "structural_receipt": "fabbaeb0f35fab015d4872b8e548f4d44fe1fc13ce0cd9f66333b165b271c388",
+    "stock_IL_label_receipt": "a1bfcf3074541a44af57cc240f9b55ffd1af6a3da31449df9f0d14bbf051c672",
+    "review_input_zip_sha256": "ee3880074a0e16d8c75095dc2a5e4bda18d268429bd741871ff1844425d01de2"
+  },
+  "review_input": "22fbf42535f66a4950010ee9ecc26c381c856624",
+  "build_proof": "Pinned staging replay with explicit dependencies; v2 E2E ZIP is not standalone. Full source build not verified.",
+  "cross_resource_proof": "Only independently checked lab address channel; no S8/IOF/IL linkage",
+  "hardware_baseline": "Pinned ISO and original name reader matched the explicit/implicit Delft control; no physical optical session, realized list or registration observed.",
+  "s8": "Unsigned-anchor order, with same-anchor slot pattern 218/218 on holdout; unknown address query selection",
+  "s8_follow_up": "Signed seam tendency replicated with 143 exact opposite controls; no emitter/runtime priority inferred."
+}
