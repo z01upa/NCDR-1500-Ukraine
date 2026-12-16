@@ -39,7 +39,8 @@ def verify(path,index,reference):
     require(path.name.endswith(SUFFIX) and not path.is_symlink() and {p.name for p in path.iterdir()}==KEYS,'wrong package')
     blobs={k:read(path/k) for k in KEYS-{'RECEIPT.json'}}
     r=report(blobs,index,reference)
-    require(json.loads(read(path/'RECEIPT.json'))==r,'package receipt mismatch')
+    canonical=(json.dumps(r,sort_keys=True,indent=2)+'\n').encode('utf-8')
+    require(read(path/'RECEIPT.json')==canonical,'noncanonical or mismatched package receipt')
     return r
 
 def stage(a,index,reference):
