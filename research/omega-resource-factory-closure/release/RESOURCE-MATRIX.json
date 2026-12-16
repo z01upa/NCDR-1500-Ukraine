@@ -1,0 +1,215 @@
+{
+  "base": "fcb4312456a7123fdcc1ccba330f0e14cd64c5cc",
+  "original_strict": 3,
+  "structural_dev": 8,
+  "native": 0,
+  "address_to_road": false,
+  "release": "NO_GO",
+  "resources": {
+    "MP0": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "No emitted S8; civilian routing semantics and native registration not verified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "S8",
+        "IOF",
+        "IL"
+      ]
+    },
+    "CTY": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Lab city and geometry profile; not a native registered dataset.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CT",
+        "CL",
+        "RD",
+        "PDX"
+      ]
+    },
+    "ZONE.CFG": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Explicitly disabled; not an operational configuration.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "stock media registration"
+      ]
+    },
+    "CT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City prefix independently read, but stock media binding unverified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CTY",
+        "CL"
+      ]
+    },
+    "CL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City search and RT offset checked; no native provider qualification.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CT",
+        "CTY",
+        "RT"
+      ]
+    },
+    "RT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global prefix order checked; production registration and road linkage pending.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CL",
+        "RL"
+      ]
+    },
+    "RL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global ordinal ties to corrected RD, not to active road position.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RT",
+        "RD"
+      ]
+    },
+    "RD": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Corrected rectangle consumed by isolated original reader; no system dispatch or IOF/IL address selection.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "S8",
+        "MP0",
+        "RL",
+        "TYP",
+        "IOF"
+      ]
+    },
+    "IOF": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Implicit list generation rule unknown.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RD",
+        "S8",
+        "IL",
+        "MP0"
+      ],
+      "review_evidence": "675 distinct incoming IL key counts exceed low15 in tested BNLZ and CEZ. This is not a count or limit on the implicit outgoing menu.",
+      "acceptance_test": "Record actual implicit intersection results in both directions and after reopen on the unmodified original. Compare several real outputs with original IOF and graph."
+    },
+    "IL": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Explicit inclusion, implicit list expansion, city TYP binding and S8-to-road linkage are not verified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "RD",
+        "TYP",
+        "IOF",
+        "S8",
+        "MP0"
+      ],
+      "verified_subfield": "All 2667163 explicit labels on three stock originals: target RD stem + optional spaced TYP suffix, capped at 45 bytes",
+      "review_evidence": "24 original explicit entries decoded individually by unchanged detached reader with host file services; native stride verified per row. No registered menu.",
+      "acceptance_test": "Check explicit and implicit actual menu rows against authentic provider and selection rules. No inferred symmetry."
+    },
+    "FEA": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Stock cell decoder verified; full level generation and real display unverified.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "MP0",
+        "RD"
+      ],
+      "review_evidence": "Independent internal rows and streams in 12 stock levels, 1,452,588 cells total. Deterministic synthetic FEA fixture with 4 levels/16 cells/15 records; exact independent decoded geometry and 5 designated corruptions rejected.",
+      "acceptance_test": "Recover and check complete header, real scale and feature rules; compile full city source and verify native CID, not just synthetic geometry."
+    },
+    "PDX": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Library-only detached artifact; secondary selection and complete real stock header unproven.",
+      "full_compile_verified": false,
+      "dependencies": [
+        "CTY"
+      ],
+      "review_evidence": "Logical big-endian field +150 equals independently delimited secondary row count in 3 refs (669786 rows), nine negative controls pass. Selection still unknown.",
+      "acceptance_test": "Verify retained alias selection and remaining header fields across independent categories and stock consumer."
+    }
+  },
+  "verification_basis": {
+    "legacy_receipt": "61aa98d166bfbd8f2af3417f381f679dfafefd8213e8414ec63b632979110ee0",
+    "structural_receipt": "fabbaeb0f35fab015d4872b8e548f4d44fe1fc13ce0cd9f66333b165b271c388",
+    "stock_IL_label_receipt": "a1bfcf3074541a44af57cc240f9b55ffd1af6a3da31449df9f0d14bbf051c672",
+    "review_input_zip_sha256": "ee3880074a0e16d8c75095dc2a5e4bda18d268429bd741871ff1844425d01de2",
+    "functional_input_zip_sha256": "215715c227b50faf21491ca6239b7141f825218f87f6cea5c4dcccaacf110722",
+    "writer_input_zip_sha256": "44a5c22c96f3e2971c6a2bc80141443b4c51edac1d38525deee9c5bc800e9eda",
+    "closure_input_zips": {
+      "WRITER": "10c29b291649c85aa8e5c293c8c1e11b11f526fbee8fd411a31223ba2b1826cd",
+      "VALIDATOR_V2": "ff2fa13b2e7bebb18568c7d73b083679c6b9e3a27e9e7bef17f0577f9df08917"
+    }
+  },
+  "review_input": "5832c9831f7d6aea737a9b967426b1f43389571f",
+  "build_proof": "V2 remains unchanged: repeatable staging for pinned city inputs. Separate deterministic source-to-FEA build is confined to a synthetic 15-feature control.",
+  "cross_resource_proof": "Only independently checked lab address channel; no S8/IOF/IL linkage",
+  "hardware_baseline": "Original BeNeLux stationary protocol and evidence completeness checker only. Carrier/open/reopen, DBVersion and menu outcomes not collected on stock unit.",
+  "s8": "Unsigned-anchor order, with same-anchor slot pattern 218/218 on holdout; unknown address query selection",
+  "s8_follow_up": "143 exact cases retained in writer-convergence. On new common endpoints, mirrored controls 5085/7484 exact numeric step and 43 reverse; no universal guard or house semantics inferred."
+}
