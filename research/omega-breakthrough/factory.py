@@ -1,5 +1,6 @@
 """Single-command structural build with mandatory independent readback before publication."""
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -27,6 +28,7 @@ def main():
     p.add_argument('--budget',type=int,default=2500)
     p.add_argument('--expect-scope')
     p.add_argument('--expect-mp0')
+    p.add_argument('--source-transport',action='store_true',help='bind strict and diagnostic source plans before publication; no native encoding')
     a=p.parse_args()
     out=a.out.absolute()
     require(out.name.endswith('.MAP_LAB_ONLY') and not out.is_symlink(),'unsafe target')
@@ -52,9 +54,21 @@ def main():
         s=run(here/'transport/obligations.py',a.source,stage)
         identity=lambda x:(x['scope'],x['mp0'],x['release'])
         require(identity(c)==identity(r)==identity(s) and c['release']=='NO_GO','candidate identity mismatch')
+        result=dict(release='NO_GO',compile=c,crossread=r,transport_obligations=s)
+        if a.source_transport:
+            sys.path.insert(0,str(ev/'omega-integration-lock/transport'))
+            sys.path.insert(0,str(here/'transport'))
+            from source_graph import compile_graph
+            modes={}
+            for key,flag in (('strict',False),('experimental_direction_only',True)):
+                q=compile_graph(a.source,stage,experimental=flag)
+                require(identity(q['pin'])==identity(c) and q['admission']=='NO_GO','transport plan identity mismatch')
+                content=json.dumps(q,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
+                modes[key]=dict(arc_count=len(q['arcs']),forbidden=len(q['forbidden']),quarantined=q['quarantined_arcs'],
+                                excluded=q['excluded'],sha256=hashlib.sha256(content).hexdigest())
+            result['source_transport']=dict(native_encoding=False,**modes)
         if a.mode=='build':
             publish(stage,out)
-        print(json.dumps(dict(release='NO_GO',compile=c,crossread=r,transport_obligations=s),
-                         ensure_ascii=False,sort_keys=True))
+        print(json.dumps(result,ensure_ascii=False,sort_keys=True))
 if __name__=='__main__':
     main()

@@ -21,6 +21,15 @@ def derive(source, candidate):
     receipt=json.loads((candidate/'NEXUS.json').read_bytes())
     bound=json.dumps(receipt['components'],ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n'
     need(sha(bound.encode())==receipt['scope'],'scope mismatch')
+    tx=json.loads((candidate/'Transaction.json').read_bytes())
+    token=tx.pop('transaction')
+    canonical=lambda obj:(json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode()
+    need(token==sha(canonical(tx))==receipt['components']['baseline'],'transaction identity mismatch')
+    for name in ('SOURCE_REPORT.json','REPORT.json'):
+        path=base/name
+        need(sha(path.read_bytes())==tx['files'][path.relative_to(candidate).as_posix()], 'unbound transport input '+name)
+    need(tx['release']==receipt['release']=='NO_GO' and receipt['native_acceptance'] is False
+         and report['traffic_rules_encoded'] is False,'unexpected transport acceptance declaration')
     meta=graph['source']
     need(sha(raw)==meta['source_sha256']==report['source_sha256']==receipt['components']['source'],'source mismatch')
     mp='Address.NON_DRIVABLE_FIXTURE.mp0lab'
