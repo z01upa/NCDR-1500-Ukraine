@@ -1,0 +1,11 @@
+# Original Delft explicit IOF result
+
+Replays the already documented native explicit-reader entry points on unmodified owner-local NavigationRem, reading original BNLZ IOF/IL from the baseline pinned by IOF_CONTROL.json. Host adaptation supplies byte reads and basic lock/string/memory services; no registration path is attempted or replaced. Code section SHA-256 and original resource hashes are checked. All 24 records lie in the same genuine decoded page. Both allocation-fill controls agree; the subject record itself needs no padded bytes, so neither fill control proves handling of absent bytes. The negative wrong-name control is enforced independently by the harness identity assertion, not by a claim of native rejection.
+
+Owner 357959 returns its explicit span at 9629560. The first native logical result is target 357935, label BAGIJN HOF, S4 key 22638725, followed by advancement of 22 bytes. The full list advances to the published end 9630153. The implicit IOF row's mode is read and pinned structurally but no supportable implicit result traversal is executed. A proven explicit-list consumer does not establish native creation of the list, handoff from registered address selection, or stock device acceptance.
+
+Use Python with pypcode 4.1.0 and the project root on PYTHONPATH. Run `python3 -B delft.py "$BNL_DB" "$OWNER_LOCAL_NAVIGATIONREM_TEXT" "$IOF_CONTROL_JSON"`. No OEM binaries or raw resources are included.
+
+The native accessor itself supplies explicit pointer and out16, compared separately with the host read of the count. The host loop is bounded by those 24 records. In each iteration, the original consumer returns the target, packed key and label bytes in its output, and the original stride helper gives the exact next offset. The host directly compares each of those outputs to original bytes; it does not demonstrate iteration by a higher-level registered caller.
+
+Separate implicit control: `python3 -B implicit_boundary.py "$BNL_DB/BNLZ.IOF" "$OWNER_LOCAL_NAVIGATIONREM_TEXT"`. At owner 357935, the original accessor performs one read at 2147704, returns zero pointer, and publishes raw out16 0x8002. Neither value reports a materialized intersection count. No implicit expansion or context state is injected, and the result shows only where the direct accessor stops.
