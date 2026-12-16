@@ -1,0 +1,3 @@
+Zero-based level 2 only, two advertised scale slots. Compare mask byte +16 against the hypothesis that 0b10 requires a type-195 point with mask 0b01 at the same first vertex anywhere on that level. SCZ disproves this for 10,483 points, 15 of them cell-leading. Nonpoint mask 2 occurs even in CEZ and BNLZ: do not require a low-contiguous mask, or infer display order. The scan checks all record types for nonzero two-bit fit; it does not infer native visibility, CID or selection. Counts named first and masks concern type 195 only. No records are exported.
+
+Run python3 -B mask.py CEZ.FEA SCZ.FEA BNLZ.FEA | diff - MASK.json with previous omega-compiler-completion/fea on PYTHONPATH or as the sibling project. Uses read-only licensed inputs.
