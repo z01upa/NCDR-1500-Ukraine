@@ -1,8 +1,14 @@
 """Audit RD/CTY/geometric linkage for the actual built laboratory directory."""
 from collections import Counter,defaultdict
-import hashlib,json,struct,sys
+import argparse,hashlib,json,struct,sys
 from pathlib import Path
-root,build=map(Path,sys.argv[1:])
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('root',type=Path)
+parser.add_argument('build',type=Path)
+parser.add_argument('--expect-scope')
+parser.add_argument('--expect-source')
+args=parser.parse_args()
+root,build=args.root,args.build
 sys.path[:0]=[str(root/'evidence/omega-phoenix/factory'),str(root/'dependencies/historical')]
 from fea_records import records
 from src.readers.ncdx_container import decode_bytes
@@ -82,5 +88,22 @@ for k in range(4):
             seen[sha(payload[a:b])]+=1
     need(seen==features,'four-level payload drift')
     counts.append(dict(level=k,cells=w*h,occupied=occupied,features=sum(seen.values())))
+# Keep semantic validation above independent of declaration and fingerprint checks.
+need(receipt.get('schema')=='NEXUS/1' and receipt.get('release')=='NO_GO'
+     and receipt.get('native_acceptance') is False,'unexpected lab acceptance declaration')
+components=receipt['components']
+scope=sha((json.dumps(components,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode())
+need(scope==receipt.get('scope'),'receipt scope mismatch')
+need(args.expect_scope is None or scope==args.expect_scope,'unexpected pinned scope')
+need(args.expect_source is None or components['source']==args.expect_source,'unexpected pinned source')
+detached={}
+for dirname in ('Map.ATLAS_LAB_ONLY/junction.DETACHED_ONLY','Grid.DETACHED_ONLY','FourLevels.DETACHED_ONLY'):
+    folder=build/dirname
+    need(folder.is_dir() and not folder.is_symlink(),'invalid detached directory')
+    for path in folder.rglob('*'):
+        need(not path.is_symlink() and (path.is_dir() or path.is_file()),'unexpected detached entry')
+        if path.is_file():
+            detached[path.relative_to(build).as_posix()]=sha(path.read_bytes())
+need(detached==components['detached'],'detached file mismatch')
 print(json.dumps(dict(scope=receipt['scope'],mp0=files[mp],roads=len(named),cities=len(cities),features=sum(features.values()),levels=counts,
   assurance='RD_CTY_AND_DETACHED_FEA_LINKAGE_NOT_NATIVE_REGISTRATION',release='NO_GO'),indent=2,sort_keys=True))
