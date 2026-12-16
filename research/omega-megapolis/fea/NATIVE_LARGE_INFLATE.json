@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "allocations": [
+        24,
+        64,
+        11520,
+        32768,
+        1220,
+        76,
+        1152,
+        28
+      ],
+      "case": "valid",
+      "exact_output": true,
+      "guard_bytes_unchanged": true,
+      "instructions": 560206,
+      "output_sha256": "02f9b6c063fa8189e9e334caf2313a66645491216d4f2710332ee9821f52f741",
+      "packed_bytes": 1042,
+      "returned_count": 49360
+    },
+    {
+      "allocations": [
+        24,
+        64,
+        11520,
+        32768,
+        1220,
+        76,
+        1152,
+        28
+      ],
+      "case": "bad_adler32",
+      "exact_output": true,
+      "guard_bytes_unchanged": true,
+      "instructions": 560083,
+      "output_sha256": "02f9b6c063fa8189e9e334caf2313a66645491216d4f2710332ee9821f52f741",
+      "packed_bytes": 1042,
+      "returned_count": 0
+    }
+  ],
+  "core_sha256": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+  "device_or_CID_proven": false,
+  "logical_bytes": 49360,
+  "logical_sha256": "02f9b6c063fa8189e9e334caf2313a66645491216d4f2710332ee9821f52f741",
+  "nav_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "release": "NO_GO",
+  "scope": "ORIGINAL_ISOLATED_INFLATER_GENERATED_INPUT_HOST_ALLOC_FREE_ONLY",
+  "stock_largest_cell_not_replayed": true
+}

@@ -1,0 +1,18 @@
+--- a/factory.sh
++++ b/factory.sh
+@@ -211,9 +211,14 @@
+       shift 2
+       exec "$py" -B "$base/evidence/omega-megapolis/integration/gate.py" "$@"
+     fi
++
++    if [[ "${2:-}" == "metric" ]] && (($# == 8)); then
++      shift 2
++      exec "$py" -B "$base/evidence/omega-megapolis/integration/metric/metric_gate.py" "$@"
++    fi
+     echo 'NO_GO: same-revision native registration, DBVersion, address route, transport, guidance and physical-media proof are missing.' >&2
+     if (($# > 1)); then
+-      echo "Usage: $0 release-preflight [geometry {70|98} SOURCE FIXTURE RECEIPT]" >&2
++      echo "Usage: $0 release-preflight [geometry {70|98} SOURCE FIXTURE RECEIPT | metric {70|98} SOURCE MP0 GEO_RECEIPT METRIC_MP0 METRIC_RECEIPT]" >&2
+     fi
+     exit 2 ;;
+   *) echo "Usage: $0 {lab-first-disc-verify|lab-breakthrough|lab-terminus-verify|lab-critical-path-verify|lab-nexus-factory|lab-nexus-verify|lab-convergence-final-verify|lab-convergence-factory|lab-final-verify|lab-absolute-verify|voice-polyglot|lab-polyglot-verify|voice-source|lab-voice-verify|lab-atlas-verify|lab-atlas-region|lab-odyssey-verify|lab-odyssey-region|lab-route-first|lab-phoenix-verify|lab-phoenix-restrictions|lab-kharkiv-address|lab-region|lab-osm|lab-build|lab-real|lab-city|verify|selftest|release-preflight} [args]" >&2; exit 1 ;;
