@@ -35,3 +35,10 @@ this update. No firmware changes, protection bypass, OEM files or media
 image. Next gate is one authentic NaviMain registration and exact
 address-to-road route on one candidate, then renderer and original-media
 comparison.
+
+Additional startup evidence: after original MemMgr attach, the unchanged
+NaviMain initializer wrote the expected process name. The first actual
+caller made the named mutex request and then reached the MetaInfo loader
+boundary under the scoped host wait model. In a separate parent control,
+the original TraceServer factory was entered up to TlsCall. Neither
+execution created a live registered media provider or established DBVersion.
