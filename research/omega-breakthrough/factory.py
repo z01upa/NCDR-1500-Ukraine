@@ -24,6 +24,7 @@ def main():
     p.add_argument('--source-sha256',required=True)
     p.add_argument('--city',required=True)
     p.add_argument('--profile',choices=['uk','ascii'],required=True)
+    p.add_argument('--overrides',type=Path,help='explicit reviewed source name to native search key mapping; bound by NEXUS')
     p.add_argument('--bbox',nargs=4,required=True)
     p.add_argument('--budget',type=int,default=2500)
     p.add_argument('--expect-scope')
@@ -45,6 +46,8 @@ def main():
         stage=Path(td)/'candidate.MAP_LAB_ONLY' if a.mode=='build' else out
         cmd=['--source',str(a.source),'--source-sha256',a.source_sha256,'--city',a.city,
              '--profile',a.profile,'--bbox',*a.bbox,'--budget',str(a.budget)]
+        if a.overrides:
+            cmd+=['--overrides',str(a.overrides)]
         if a.expect_scope:
             cmd+=['--expect-scope',a.expect_scope]
         c=run(ev/'omega-nexus/factory/nexus.py',root,a.mode,stage,*cmd)

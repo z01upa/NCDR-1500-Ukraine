@@ -6,6 +6,11 @@ from obligations import derive
 
 ACCESS=('motorcar','motor_vehicle','vehicle','access')
 def tags(e):return {t.get('k'):t.get('v') for t in e.findall('tag')}
+def node_review(t):
+    # Conservative quarantine, not a blanket legal denial. Do not infer passability
+    # from way-level permission when a point barrier or node restriction exists.
+    return any(k.split(':')[0] in ACCESS+('barrier','ford','maxweight','maxheight','maxwidth','maxlength','maxaxleload') for k in t)
+
 def directions(t, experimental=False):
     if any(k.split(':')[0] in ACCESS+('oneway',) and ':' in k for k in t):
         return (), 'unsupported_qualified_access_or_direction'
@@ -33,11 +38,15 @@ def compile_graph(source, candidate, experimental=False):
     meta=json.loads((base/'SOURCE_REPORT.json').read_text())['source']
     doc=ET.fromstring(source.read_bytes())
     way={int(w.get('id')):([int(n.get('ref')) for n in w.findall('nd')],tags(w)) for w in doc.findall('way')}
+    nodes={int(n.get("id")):node_review(tags(n)) for n in doc.findall("node")}
     arcs={}; access_status={}; blocked=[]; omitted=Counter()
     retained={w for w,*_ in meta['retained_way_segment_node_ids']}
     for w,i,*_ in meta['retained_way_segment_node_ids']:
         n,t=way[w]; ds,error=directions(t,experimental)
         if error:omitted[error]+=1;continue
+        if any(nodes.get(x,True) for x in (n[i],n[i+1])):
+            omitted["node_access_requires_review"]+=1
+            continue
         for d in ds:
             arcs[w,i,d]=(n[i], n[i+1])[::d]
             access_status[w,i,d]='SOURCE_EXPLICIT' if any(k in t for k in ACCESS) else 'UNKNOWN_NOT_ADMITTED'
