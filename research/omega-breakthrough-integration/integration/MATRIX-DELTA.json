@@ -1,0 +1,93 @@
+{
+  "baseline": {
+    "native": 0,
+    "pinned_lab": 3
+  },
+  "current": {
+    "missing_even_from_new_detached_package": [
+      "FEA",
+      "IL",
+      "IOF"
+    ],
+    "native": 0,
+    "pinned_lab": 3,
+    "types_with_detached_material": 9
+  },
+  "delta_nine": {
+    "CL": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Validate all CT references to CL and authoritative display names in the stock city selector.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-unification/address/multipage.py",
+      "structural_blocker": "Detached bounded emitter; no proof of citywide native name and lookup ordering.",
+      "supplemental_lab": "Eleven ZIP1 shards passed independent name readback; native cross-shard city dispatch unknown."
+    },
+    "CT": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Native city keys resolve exactly the same city ordinals as CTY, including boundary and cross-page queries.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-unification/address/multipage.py",
+      "structural_blocker": "Detached bounded emitter, no native citywide address table bound to 947b.",
+      "supplemental_lab": "Eleven ZIP1 shards passed independent lookup readback; native cross-shard city dispatch unknown."
+    },
+    "FEA": {
+      "changed": "UNCHANGED",
+      "closure": "Read back full same-revision city geometry, show CID at multiple scales and prove no gaps or duplicate rendering.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-genesis-final/graphics/fea_headers.py",
+      "structural_blocker": "Stock headers/pitches characterized; no complete 947b native writer/consumer proof.",
+      "supplemental_lab": null
+    },
+    "IL": {
+      "changed": "UNCHANGED",
+      "closure": "Verify complete native list traversal including final rows, boundary reads and duplicate/foreign edge rejection.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-single-revision/address/REBIND.json",
+      "structural_blocker": "No emitted 947b stock candidate list aligned to physical edge identity and IOF.",
+      "supplemental_lab": null
+    },
+    "IOF": {
+      "changed": "UNCHANGED",
+      "closure": "Verify every generated selector reaches intended legal physical S5 and associated IL records without inferred offsets.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-single-revision/address/REBIND.json",
+      "structural_blocker": "The physical rebinding output contains zero S8 entries; no native 947b IOF lookup linkage.",
+      "supplemental_lab": null
+    },
+    "PDX": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Rebuild consistent primary and spatial sections with valid category/city/offset dependencies and prove native POI query.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "visual/pdx_spatial_writer.py",
+      "structural_blocker": "Stock spatial section is reproducible but not a full compiled 947b regional resource.",
+      "supplemental_lab": "14 historical civilian library POIs round-trip in both indexes; category/city keys are laboratory only."
+    },
+    "RD": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Reader verifies globally unique road identities and every RD reference from the same CTY/IOF/IL/S8/MP0, across native pages.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-single-revision/address/REBIND.json",
+      "structural_blocker": "Sharded 947b laboratory tables have no stock city-scale road ordinal contract or S8 records.",
+      "supplemental_lab": "Eleven serialized tables rebuilt twice with identical bytes; no globally supported ordinal scheme."
+    },
+    "RL": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Validate stock city-to-street lists against RD/RT, overflow, ambiguity and empty/missing cases.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-unification/address/multipage.py",
+      "structural_blocker": "Bounded ordinal reader only; no exact 947b-wide native street-list transaction.",
+      "supplemental_lab": "Eleven street-list shards validated against host keys, not native S8."
+    },
+    "RT": {
+      "changed": "DETACHED_LAB_ONLY",
+      "closure": "Independently reconstruct the complete road-key trie and verify all RD links and multi-page native prefix queries.",
+      "native_acceptance": "NOT_EXECUTED",
+      "reference": "omega-unification/address/multipage.py",
+      "structural_blocker": "Detached verifier rejects above 1024 rows; this is not a native bound.",
+      "supplemental_lab": "Eleven prefix trie shards validated; no native cross-page citywide search."
+    }
+  },
+  "mp0_sha256": "947b2d1b1980a148ae22bebbc409b17eec6ec18dc5329720d171a8e58da2c3c2",
+  "native_gates_closed_this_cycle": 0,
+  "release": "NO_GO"
+}
