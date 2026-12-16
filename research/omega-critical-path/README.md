@@ -37,3 +37,18 @@ database or DBVersion is asserted.
 A separate native-guidance replay locates the event call on the stock
 table assertion diagnostic path, not on a normal guidance completion
 path. No event handle is injected.
+
+Two independent host-buffer separation controls on the fixed ODYSSEY
+guidance revision preserve the route message, eliminate the spurious
+bounds assertion, produce a byte-identical original 200-byte C1, and
+read the same 58-byte active record through the original Data Manager
+query. The subsequent query still reaches an unmodeled event boundary.
+This is not proof of CID or audio, nor of guidance on the other, larger
+Kharkiv map revision.
+
+The parent constructor subsequently reached a genuine unnamed event
+request; it reset the same scoped technical event and reached its
+original CreateThread request without a supplied thread handle. Three
+lawfully available owner regional configuration files passed the
+original parser in separate controls. These do not complete map
+registration or return DBVersion.
