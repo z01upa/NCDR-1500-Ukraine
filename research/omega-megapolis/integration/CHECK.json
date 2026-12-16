@@ -1,0 +1,43 @@
+{
+  "matched": [
+    {
+      "release": "NO_GO",
+      "status": "GEOMETRY_RECEIPT_MATCH",
+      "lane": "70",
+      "fixture_sha256": "7d2a8878ac115c152e6ff705b96bc4ff3b19e26e4a7188d4a88d5f07c1a53c7d",
+      "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52",
+      "blockers": [
+        "transport semantics",
+        "native media registration",
+        "DBVersion",
+        "exact DB CoLocation",
+        "native address route",
+        "CID and stock voice",
+        "optical reference and physical acceptance"
+      ]
+    },
+    {
+      "release": "NO_GO",
+      "status": "GEOMETRY_RECEIPT_MATCH",
+      "lane": "98",
+      "fixture_sha256": "f52d3022af6987b1d4acbfb5e3e8a4358249e26dd867fcaded61ed980bf9d7e3",
+      "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52",
+      "blockers": [
+        "transport semantics",
+        "native media registration",
+        "DBVersion",
+        "exact DB CoLocation",
+        "native address route",
+        "CID and stock voice",
+        "optical reference and physical acceptance"
+      ]
+    }
+  ],
+  "negative_controls": [
+    "fixture_mutation",
+    "fixture_swap",
+    "receipt_swap",
+    "missing_fixture"
+  ],
+  "all_rejected": true
+}
