@@ -1,0 +1,25 @@
+{
+  "base": "7afd697b7347b8adab0a5d89566bae6f078c06f2",
+  "strict": 3,
+  "offline": 9,
+  "native_accepted": 0,
+  "strict_promotions": [],
+  "native_promotions": [],
+  "status": "NO_GO",
+  "evidence_changes": {
+    "CT": "New cross-file control against CL and 947b city partition; no device registration.",
+    "CL": "Exact partition coverage for three original controls and the detached 947b single partition.",
+    "RT": "185010 original indexed spans collectively cover stock RL with no gaps or overlaps.",
+    "RL": "Stock cross-city and duplicate RD ordinals are valid observations, not reasons to reject on their own.",
+    "RD": "Original 60-byte RD reader consumed all five corrected global records via host ordinal relay; not native dispatch.",
+    "CTY": "Original CTY reader returned KHARKIV for all five host-relayed selections; acceptance remains unchanged.",
+    "MP0/S8": "Held-out signed-10 vs signed-8 differential supports wider field; does not establish address semantics.",
+    "IOF": "The low-15 implicit count does not equal visible incoming IL count in general.",
+    "IL": "Explicit direction and packed physical positions must be retained; reciprocal rows may have different coordinates or be absent.",
+    "FEA": "Stock owner boundaries are not universal clipping limits; 600 actual cross-cell spills.",
+    "PDX": "Stock library category ID 8231/mode 2 observed on three references; lab ID 1 remains unaccepted.",
+    "ZONE.CFG": "Unchanged disabled laboratory file."
+  },
+  "release_criteria": "release/GATES.json",
+  "iso_created": false
+}

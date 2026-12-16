@@ -1,0 +1,5 @@
+# 947b strict resource acceptance dossier
+
+`GATES.json` separates current artifacts from tests necessary to close each missing strict entry, plus physical and runtime prerequisites. This dossier does not promote any resource. Its evidence horizon is 7afd697b. It refers to the original catalog's detached components as offline, not stock-accepted. Even the staged CTY and disabled ZONE.CFG have no stock acceptance.
+
+`check_gates.py BASELINE.zip CRITICAL-PATH-DELTA.zip /path/to/factory.sh` replays the frozen strict preflight, confirms release returns NO_GO, and checks that detached RT/RL/PDX and a detached evidence receipt cannot be added to it. Use Python 3.12 from the validated laboratory tools environment. Run comparison to CHECK.json if using the same two archives. The historical release gate has only three provisioned resources; this is a regression of that boundary, not a general 12-resource compiler, substitute for independent builds, or proof that an unmodified head unit accepts this candidate.

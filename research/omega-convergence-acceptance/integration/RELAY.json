@@ -1,0 +1,514 @@
+{
+  "native_trace": "64c62b72235ae1172be186ec4162da96bd0e822ab7151f1cd392602219ca330d",
+  "nav_sha": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "rd_sha": "f39594bdcfb71378882372915374cc958f86d48c961fd965f87fb9a65a88b3cb",
+  "cty_sha": "99719c98ab982b13aa3bb7ebf1d12a5edde04413828303e33cd22193c88eda07",
+  "scope": "Host relays NaviDB selected ordinal to original RD/CTY readers. No native dispatch, registration, projection, S8 or driving.",
+  "results": [
+    {
+      "input": [
+        "K",
+        "ABRA"
+      ],
+      "road": "ABRAZUMIVSKA",
+      "rd": {
+        "input_key": 0,
+        "reads": [
+          {
+            "resource": 0,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "334af05ec8273d1344e4b3b57e760db921c267dd8750271ef92a986d87190ef0"
+          },
+          {
+            "resource": 0,
+            "pc": "0xffe578",
+            "offset": 94,
+            "size": 60,
+            "sha256": "9f0c7c0290a26a828c709d4c99efb65fc21d58a77efc5871ac70b22183a49aab"
+          }
+        ],
+        "pc": "0xffe7c2",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_u32": [
+          0,
+          0
+        ],
+        "tail": [
+          "0xffe862",
+          "0xffe864",
+          "0xffe866",
+          "0xffe868",
+          "0xffe7a6",
+          "0xffe7a8",
+          "0xffe7ac",
+          "0xffe7ae",
+          "0xffe7b0",
+          "0xffe7b2",
+          "0xffe7b4",
+          "0xffe7b6",
+          "0xffe7b8",
+          "0xffe7ba",
+          "0xffe7bc",
+          "0xffe7be",
+          "0xffe7c0",
+          "0xffe7c2"
+        ],
+        "PR": "0xffff0000"
+      },
+      "cty": {
+        "input_rd_plus4": 0,
+        "reads": [
+          {
+            "resource": 3,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "f1c1432fcf623e0f3c36886515d632b3ac94556cdaec1be76f64ae2d8d03173f"
+          },
+          {
+            "resource": 3,
+            "pc": "0x1012bc4",
+            "offset": 94,
+            "size": 178,
+            "sha256": "5c82e445a683c1f3662d5adeb3f254bc4c6e1dab38a991eee43a0ef83fd66665"
+          }
+        ],
+        "pc": "0xfff8cc",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_id": 0,
+        "label": "KHARKIV",
+        "tail": [
+          "0x1016dc4",
+          "0x1016dc6",
+          "0x1016dc8",
+          "0x1016dca",
+          "0x1016dcc",
+          "0x1016dce",
+          "0xfff8b4",
+          "0xfff8b6",
+          "0xfff8ba",
+          "0xfff8bc",
+          "0xfff8be",
+          "0xfff8c0",
+          "0xfff8c2",
+          "0xfff8c4",
+          "0xfff8c6",
+          "0xfff8c8",
+          "0xfff8ca",
+          "0xfff8cc"
+        ],
+        "PR": "0xffff0000"
+      }
+    },
+    {
+      "input": [
+        "K",
+        "KOSMI"
+      ],
+      "road": "KOSMICHNA",
+      "rd": {
+        "input_key": 809,
+        "reads": [
+          {
+            "resource": 0,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "334af05ec8273d1344e4b3b57e760db921c267dd8750271ef92a986d87190ef0"
+          },
+          {
+            "resource": 0,
+            "pc": "0xffe578",
+            "offset": 48634,
+            "size": 60,
+            "sha256": "8c6654a01d484fe584f7fb7015e4c5d1dd1fc00c49697fa948fbb9cd08c71281"
+          }
+        ],
+        "pc": "0xffe7c2",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_u32": [
+          809,
+          0
+        ],
+        "tail": [
+          "0xffe862",
+          "0xffe864",
+          "0xffe866",
+          "0xffe868",
+          "0xffe7a6",
+          "0xffe7a8",
+          "0xffe7ac",
+          "0xffe7ae",
+          "0xffe7b0",
+          "0xffe7b2",
+          "0xffe7b4",
+          "0xffe7b6",
+          "0xffe7b8",
+          "0xffe7ba",
+          "0xffe7bc",
+          "0xffe7be",
+          "0xffe7c0",
+          "0xffe7c2"
+        ],
+        "PR": "0xffff0000"
+      },
+      "cty": {
+        "input_rd_plus4": 0,
+        "reads": [
+          {
+            "resource": 3,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "f1c1432fcf623e0f3c36886515d632b3ac94556cdaec1be76f64ae2d8d03173f"
+          },
+          {
+            "resource": 3,
+            "pc": "0x1012bc4",
+            "offset": 94,
+            "size": 178,
+            "sha256": "5c82e445a683c1f3662d5adeb3f254bc4c6e1dab38a991eee43a0ef83fd66665"
+          }
+        ],
+        "pc": "0xfff8cc",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_id": 0,
+        "label": "KHARKIV",
+        "tail": [
+          "0x1016dc4",
+          "0x1016dc6",
+          "0x1016dc8",
+          "0x1016dca",
+          "0x1016dcc",
+          "0x1016dce",
+          "0xfff8b4",
+          "0xfff8b6",
+          "0xfff8ba",
+          "0xfff8bc",
+          "0xfff8be",
+          "0xfff8c0",
+          "0xfff8c2",
+          "0xfff8c4",
+          "0xfff8c6",
+          "0xfff8c8",
+          "0xfff8ca",
+          "0xfff8cc"
+        ],
+        "PR": "0xffff0000"
+      }
+    },
+    {
+      "input": [
+        "K",
+        "MAIDAN N"
+      ],
+      "road": "MAIDAN NATSIONALNOI HVARDII",
+      "rd": {
+        "input_key": 1023,
+        "reads": [
+          {
+            "resource": 0,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "334af05ec8273d1344e4b3b57e760db921c267dd8750271ef92a986d87190ef0"
+          },
+          {
+            "resource": 0,
+            "pc": "0xffe578",
+            "offset": 61474,
+            "size": 60,
+            "sha256": "bd8747fa2e57d9b5116a248a302bf3a2e559552444a53a7ec5499bc3e465ba64"
+          }
+        ],
+        "pc": "0xffe7c2",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_u32": [
+          1023,
+          0
+        ],
+        "tail": [
+          "0xffe862",
+          "0xffe864",
+          "0xffe866",
+          "0xffe868",
+          "0xffe7a6",
+          "0xffe7a8",
+          "0xffe7ac",
+          "0xffe7ae",
+          "0xffe7b0",
+          "0xffe7b2",
+          "0xffe7b4",
+          "0xffe7b6",
+          "0xffe7b8",
+          "0xffe7ba",
+          "0xffe7bc",
+          "0xffe7be",
+          "0xffe7c0",
+          "0xffe7c2"
+        ],
+        "PR": "0xffff0000"
+      },
+      "cty": {
+        "input_rd_plus4": 0,
+        "reads": [
+          {
+            "resource": 3,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "f1c1432fcf623e0f3c36886515d632b3ac94556cdaec1be76f64ae2d8d03173f"
+          },
+          {
+            "resource": 3,
+            "pc": "0x1012bc4",
+            "offset": 94,
+            "size": 178,
+            "sha256": "5c82e445a683c1f3662d5adeb3f254bc4c6e1dab38a991eee43a0ef83fd66665"
+          }
+        ],
+        "pc": "0xfff8cc",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_id": 0,
+        "label": "KHARKIV",
+        "tail": [
+          "0x1016dc4",
+          "0x1016dc6",
+          "0x1016dc8",
+          "0x1016dca",
+          "0x1016dcc",
+          "0x1016dce",
+          "0xfff8b4",
+          "0xfff8b6",
+          "0xfff8ba",
+          "0xfff8bc",
+          "0xfff8be",
+          "0xfff8c0",
+          "0xfff8c2",
+          "0xfff8c4",
+          "0xfff8c6",
+          "0xfff8c8",
+          "0xfff8ca",
+          "0xfff8cc"
+        ],
+        "PR": "0xffff0000"
+      }
+    },
+    {
+      "input": [
+        "K",
+        "MAIDAN O"
+      ],
+      "road": "MAIDAN OBORONNYI VAL",
+      "rd": {
+        "input_key": 1024,
+        "reads": [
+          {
+            "resource": 0,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "334af05ec8273d1344e4b3b57e760db921c267dd8750271ef92a986d87190ef0"
+          },
+          {
+            "resource": 0,
+            "pc": "0xffe578",
+            "offset": 61534,
+            "size": 60,
+            "sha256": "51162f4c4dc64d6d7396132f918155aebf2e431becea8196d04155a190eb573d"
+          }
+        ],
+        "pc": "0xffe7c2",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_u32": [
+          1024,
+          0
+        ],
+        "tail": [
+          "0xffe862",
+          "0xffe864",
+          "0xffe866",
+          "0xffe868",
+          "0xffe7a6",
+          "0xffe7a8",
+          "0xffe7ac",
+          "0xffe7ae",
+          "0xffe7b0",
+          "0xffe7b2",
+          "0xffe7b4",
+          "0xffe7b6",
+          "0xffe7b8",
+          "0xffe7ba",
+          "0xffe7bc",
+          "0xffe7be",
+          "0xffe7c0",
+          "0xffe7c2"
+        ],
+        "PR": "0xffff0000"
+      },
+      "cty": {
+        "input_rd_plus4": 0,
+        "reads": [
+          {
+            "resource": 3,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "f1c1432fcf623e0f3c36886515d632b3ac94556cdaec1be76f64ae2d8d03173f"
+          },
+          {
+            "resource": 3,
+            "pc": "0x1012bc4",
+            "offset": 94,
+            "size": 178,
+            "sha256": "5c82e445a683c1f3662d5adeb3f254bc4c6e1dab38a991eee43a0ef83fd66665"
+          }
+        ],
+        "pc": "0xfff8cc",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_id": 0,
+        "label": "KHARKIV",
+        "tail": [
+          "0x1016dc4",
+          "0x1016dc6",
+          "0x1016dc8",
+          "0x1016dca",
+          "0x1016dcc",
+          "0x1016dce",
+          "0xfff8b4",
+          "0xfff8b6",
+          "0xfff8ba",
+          "0xfff8bc",
+          "0xfff8be",
+          "0xfff8c0",
+          "0xfff8c2",
+          "0xfff8c4",
+          "0xfff8c6",
+          "0xfff8c8",
+          "0xfff8ca",
+          "0xfff8cc"
+        ],
+        "PR": "0xffff0000"
+      }
+    },
+    {
+      "input": [
+        "K",
+        "ZYMOVY"
+      ],
+      "road": "ZYMOVYI PROVULOK",
+      "rd": {
+        "input_key": 2547,
+        "reads": [
+          {
+            "resource": 0,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "334af05ec8273d1344e4b3b57e760db921c267dd8750271ef92a986d87190ef0"
+          },
+          {
+            "resource": 0,
+            "pc": "0xffe578",
+            "offset": 152914,
+            "size": 60,
+            "sha256": "b5b566edefd3ee8ea9032be4ea86c0ead8b39b1b4707600df095789e382fec81"
+          }
+        ],
+        "pc": "0xffe7c2",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_u32": [
+          2547,
+          0
+        ],
+        "tail": [
+          "0xffe862",
+          "0xffe864",
+          "0xffe866",
+          "0xffe868",
+          "0xffe7a6",
+          "0xffe7a8",
+          "0xffe7ac",
+          "0xffe7ae",
+          "0xffe7b0",
+          "0xffe7b2",
+          "0xffe7b4",
+          "0xffe7b6",
+          "0xffe7b8",
+          "0xffe7ba",
+          "0xffe7bc",
+          "0xffe7be",
+          "0xffe7c0",
+          "0xffe7c2"
+        ],
+        "PR": "0xffff0000"
+      },
+      "cty": {
+        "input_rd_plus4": 0,
+        "reads": [
+          {
+            "resource": 3,
+            "pc": "0x10125a2",
+            "offset": 0,
+            "size": 94,
+            "sha256": "f1c1432fcf623e0f3c36886515d632b3ac94556cdaec1be76f64ae2d8d03173f"
+          },
+          {
+            "resource": 3,
+            "pc": "0x1012bc4",
+            "offset": 94,
+            "size": 178,
+            "sha256": "5c82e445a683c1f3662d5adeb3f254bc4c6e1dab38a991eee43a0ef83fd66665"
+          }
+        ],
+        "pc": "0xfff8cc",
+        "boundary": null,
+        "result": 0,
+        "n": 1,
+        "output_id": 0,
+        "label": "KHARKIV",
+        "tail": [
+          "0x1016dc4",
+          "0x1016dc6",
+          "0x1016dc8",
+          "0x1016dca",
+          "0x1016dcc",
+          "0x1016dce",
+          "0xfff8b4",
+          "0xfff8b6",
+          "0xfff8ba",
+          "0xfff8bc",
+          "0xfff8be",
+          "0xfff8c0",
+          "0xfff8c2",
+          "0xfff8c4",
+          "0xfff8c6",
+          "0xfff8c8",
+          "0xfff8ca",
+          "0xfff8cc"
+        ],
+        "PR": "0xffff0000"
+      }
+    }
+  ]
+}
