@@ -12,6 +12,7 @@ if [ ! -s "$city" ]; then
     pbf=ukraine-261215.osm.pbf
     test "$(stat -c %s "$pbf")" -eq 887799242
     sha256sum -c ukraine-261215.sha256
+    if [ -s ukraine-261215.provider.md5 ]; then md5sum -c ukraine-261215.provider.md5; fi
     "$PYTHON" -B "$dir/boundary_polygon.py" > "$out/boundary.verify.geojson"
     cmp "$out/boundary.verify.geojson" boundary.geojson
     d=$(mktemp -d "$src/.city-extract.XXXXXX")
@@ -51,6 +52,11 @@ run(){
 run geometry ./factory.sh lab-region build "$out/Kharkiv.GEOMETRY_ONLY" --resume --source "$city" --source-sha256 "$sha" --bbox "${bbox[@]}" --budget 8000
 if [ "$(cat "$out/geometry.exit")" = 0 ]; then
   run geometry_verify ./factory.sh lab-region verify "$out/Kharkiv.GEOMETRY_ONLY" --source "$city" --source-sha256 "$sha" --bbox "${bbox[@]}" --budget 8000
+  run geometry_repeat ./factory.sh lab-region build "$out/Kharkiv-repeat.GEOMETRY_ONLY" --resume --source "$city" --source-sha256 "$sha" --bbox "${bbox[@]}" --budget 8000
+  if [ "$(cat "$out/geometry_repeat.exit")" = 0 ]; then
+    cmp "$out/geometry.json" "$out/geometry_repeat.json"
+    cmp "$out/Kharkiv.GEOMETRY_ONLY/Region.NON_DRIVABLE_FIXTURE.mp0lab" "$out/Kharkiv-repeat.GEOMETRY_ONLY/Region.NON_DRIVABLE_FIXTURE.mp0lab"
+  fi
 fi
 if [ ! -e "$out/Kharkiv.MAP_LAB_ONLY" ]; then
   run integrated ./factory.sh lab-breakthrough build "$out/Kharkiv.MAP_LAB_ONLY" --source "$city" --source-sha256 "$sha" --bbox "${bbox[@]}" --budget 8000 --city Харків --profile uk --source-transport
