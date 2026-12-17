@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 
-def audit(rd, typ, io, il, position, *, observe=None):
+def audit(rd, typ, io, il, position, *, observe=None, observe_bytes=None):
     if min(map(len, (rd, typ, io, il))) < 94:
         raise ValueError('short header')
     n, nt = (unpack_from('<I', buf, 86)[0] for buf in (rd, typ))
@@ -43,6 +43,8 @@ def audit(rd, typ, io, il, position, *, observe=None):
                 raise ValueError('IL label')
             if observe is not None:
                 observe(owner,target,key)
+            if observe_bytes is not None:
+                observe_bytes(owner,target,key,bytes(il[ptr+8:ptr+11]))
             ptr=end+1
             count+=1
     if ptr!=len(il):

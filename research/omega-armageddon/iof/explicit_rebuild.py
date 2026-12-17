@@ -66,3 +66,15 @@ def rebuild(old, new, old_bytes, new_bytes, typ, typ_digest, reviewed, position)
     if audit(rd, typ, bytes(94)+io, bytes(94)+il, position) != (n,n,sum(map(len,groups))):
         raise ValueError('independent read-back coverage')
     return io, il
+
+
+def rebuild_from_observed(old, new, old_bytes, new_bytes, old_pair,
+                          old_pins, old_position, new_typ, new_typ_digest,
+                          new_position, reviewed):
+    """Pinned explicit migration. Never derives an implicit owner's targets."""
+    from observed_il import verify_observed_il
+    old_typ, old_io, old_il = old_pair
+    verified = verify_observed_il(old, *old_bytes, old_typ, old_io,
+                                  old_il, old_pins, old_position, reviewed)
+    return rebuild(old, new, old_bytes, new_bytes, new_typ, new_typ_digest,
+                   verified, new_position)
