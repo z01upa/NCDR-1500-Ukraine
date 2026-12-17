@@ -9,6 +9,24 @@ OFFSETS = (29, 4, 21, 20, 1, 23, 22, 24, 25, 27)
 WINDOW = 77
 
 
+def parse_availability_mask(token: bytes) -> int:
+    """Conservative lab parser for the observed ASCII availability digits."""
+    if not token or any(not 48 <= ch <= 55 for ch in token):
+        raise ValueError("expected availability digits 0..7")
+    mask = 0
+    for ch in token:
+        mask |= 1 << (ch - 48)
+    return mask
+
+
+def regional_stage_count(mask: int) -> int:
+    """Model the observed NavigationRem reducer, not optical admission."""
+    counts = {1: 1, 3: 2, 7: 3, 15: 4, 31: 5}
+    if type(mask) is not int or mask not in counts:
+        raise ValueError("unsupported regional stage mask")
+    return counts[mask]
+
+
 def inspect_mode_window(data: bytes) -> dict:
     """Model the observed prefix scan, not admission of an entire config."""
     window = data[:WINDOW]
