@@ -21,9 +21,18 @@ def read_abc(data: bytes) -> bytes:
     return data[PREFIX:-1]
 
 
+def composer_charset_utf16le(data: bytes) -> bytes:
+    """Model the byte widening after a complete ABC read, not read success."""
+    payload = read_abc(data).partition(b"\0")[0]
+    wide = bytearray(2 * (len(payload) + 1))
+    wide[0:2 * len(payload):2] = payload
+    return bytes(wide)
+
+
 def inspect_abc(data: bytes) -> dict:
     """Report dimensions and hashes without exposing original payload bytes."""
     payload = read_abc(data)
+    wide = composer_charset_utf16le(data)
     body_bytes = len(data) - PREFIX
     word86 = int.from_bytes(data[86:90], "little")
     word90 = int.from_bytes(data[90:94], "little")
@@ -33,6 +42,8 @@ def inspect_abc(data: bytes) -> dict:
         "file_sha256": hashlib.sha256(data).hexdigest(),
         "payload_offset": PREFIX,
         "payload_bytes": len(payload),
+        "composer_units_before_nul": len(wide) // 2 - 1,
+        "composer_utf16le_sha256": hashlib.sha256(wide).hexdigest(),
         "payload_sha256": hashlib.sha256(payload).hexdigest(),
         "opaque_prefix_sha256": hashlib.sha256(data[:PREFIX]).hexdigest(),
         "opaque_suffix_sha256": hashlib.sha256(data[-1:]).hexdigest(),
