@@ -1,0 +1,78 @@
+{
+  "compile_count_each": 2,
+  "native_accepted": false,
+  "release": "NO_GO",
+  "same_city_revision": false,
+  "scope": "RETAINED_LAB_FEA_AND_EXACT_947B_CTY_PDX_SUBSET_SEPARATE_REVISIONS",
+  "source_metrics": {
+    "inputs": {
+      "crosswalk": "eef180b251405c36953c09eda139b93f07e1cecfbef6a63ad40b58e4da3646f1",
+      "mp0": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+      "source": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+    },
+    "local_rows_sha256": "0ab730ba7d57ba5fc3a998628b5447dc310a45f361166c32216898d271b0000a",
+    "maximum_mm": 966843,
+    "method": "WGS84_PROJ_KARNEY_MM",
+    "minimum_mm": 228,
+    "native_serialized": false,
+    "native_units_verified": false,
+    "physical_copies": 111105,
+    "release": "NO_GO",
+    "schema": "source-s5-length-ledger-v1",
+    "source_edges": 109820,
+    "total_logical_mm": 3736606691
+  },
+  "stages": {
+    "fea/city.py": {
+      "all_geographic_roads": false,
+      "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL 1.0",
+      "coincident_shape_repeats": 5,
+      "cross_cell_lines": 10101,
+      "display_or_scale_policy_confirmed": false,
+      "external_context": "as_supplied_by_pinned_source",
+      "fea_bytes": 1263012,
+      "fea_sha256": "58a7a47cd6f3e2755ed090078229cd5dfb7b1c2f29fcbb8846b2f0ad7e6bde2b",
+      "grid": [
+        3610422,
+        4987107,
+        512,
+        512,
+        76,
+        47
+      ],
+      "keyed_road_paths": 109820,
+      "level_records": [
+        109820,
+        0,
+        0,
+        0
+      ],
+      "mp0_sha256": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+      "native_accepted": false,
+      "scope": "RETAINED_ROADS_LAB_ONE_LEVEL",
+      "source_graph_sha256": "b3355b7ed8eb20bf62374f2f7048f7d2b4755a90e85cf7b0a7f6a96da821dee9",
+      "source_omissions": {
+        "zero_quantized_length": 61
+      },
+      "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+    },
+    "pdx/kharkiv_subset.py": {
+      "attribution": "\u00a9 OpenStreetMap contributors (ODbL)",
+      "boundary_sha256": "10125bd52bf074965229170f1cd999a1987aa02410cd3855bc1a43bf9887e2b8",
+      "bytes": 209,
+      "cty_sha256": "0c471382dc072d77b5381f2a3a0caeaf5997dc4b736f7ec7b23a0612702cfea5",
+      "distinct_ordinals": 1,
+      "native_accepted": false,
+      "pdx_sha256": "b7cee82783992031bc5e3b84c03354d9f5a51542ed87625893e76cab7dfcbb09",
+      "physical_cty_sha256": "99719c98ab982b13aa3bb7ebf1d12a5edde04413828303e33cd22193c88eda07",
+      "primary_rows": 2,
+      "profile": "947b-lab",
+      "release": "NO_GO",
+      "scope": "DETACHED_TWO_LIBRARY_POIS",
+      "secondary_policy": "EXPLICIT_TEST_SELECTION_ONLY",
+      "secondary_rows": 1,
+      "source_library_nodes": 29,
+      "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+    }
+  }
+}

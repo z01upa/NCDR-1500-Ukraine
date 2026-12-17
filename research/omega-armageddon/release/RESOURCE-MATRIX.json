@@ -20,7 +20,7 @@
         "IOF",
         "IL"
       ],
-      "review_evidence": "Portable author-only OSM geometry pipeline: independent reader confirmed a 4,561-edge Kharkiv extract and a 147-edge Dnipro extract. Not a rebuild of the 947b city profile; no physical distances, restrictions or traffic directions in output. Extended envelope scale: 147,306 geometric edges, 98 parcels, 1,551 cross-block pairs; 591 excluded segments. This is not the exact administrative polygon, transport or the 947b profile."
+      "review_evidence": "Portable author-only OSM geometry pipeline: independent reader confirmed a 4,561-edge Kharkiv extract and a 147-edge Dnipro extract. Not a rebuild of the 947b city profile; no physical distances, restrictions or traffic directions in output. Extended envelope scale: 147,306 geometric edges, 98 parcels, 1,551 cross-block pairs; 591 excluded segments. This is not the exact administrative polygon, transport or the 947b profile. Three stock references support foot-scale length in 77670 of 77671 complete-curve tests; same-coordinate controls were long loops, not sub-metre examples. Source metrics tie to 111105 physical copies without native serialization."
     },
     "CTY": {
       "old_strict": true,
@@ -176,7 +176,7 @@
         "MP0",
         "RD"
       ],
-      "review_evidence": "Prefix +92/+96 are plain/stored maxima on 3 stock files; new full synthetic fixture covers raw/packed/empty, negative coordinates, and 35-byte labels. Across three stock level-2 samples single high-bit masks occur. In SCZ 10,483 type-195 high-bit points have no same-vertex low-bit point; paired-point membership is not required. Scale subtable writer preserves inactive words from the prior row; byte matches 12/12 across three originals with one shared schedule. Synthetic builder now uses the validated scale-slot and geometry/cell writers with explicit level selection, owner and mask. Native selection remains unverified. Self-contained explicit lab GeoJSON compiler; paired 30,000-feature stress builds decode 116,250 level records. Independent synthetic reader now rejects both incorrect prefix cell buffer maxima; three original four-level files independently match these measured values.",
+      "review_evidence": "Prefix +92/+96 are plain/stored maxima on 3 stock files; new full synthetic fixture covers raw/packed/empty, negative coordinates, and 35-byte labels. Across three stock level-2 samples single high-bit masks occur. In SCZ 10,483 type-195 high-bit points have no same-vertex low-bit point; paired-point membership is not required. Scale subtable writer preserves inactive words from the prior row; byte matches 12/12 across three originals with one shared schedule. Synthetic builder now uses the validated scale-slot and geometry/cell writers with explicit level selection, owner and mask. Native selection remains unverified. Self-contained explicit lab GeoJSON compiler; paired 30,000-feature stress builds decode 116,250 level records. Independent synthetic reader now rejects both incorrect prefix cell buffer maxima; three original four-level files independently match these measured values. Real input compile of all 109820 retained roads, single resolution and detached baf288f7 profile; two equal builds and exact independent source readback. Native scale and CID not confirmed.",
       "acceptance_test": "Resolve remaining prefix/reserved fields, masks and feature selection, generate real-city levels and verify stock CID."
     },
     "PDX": {
@@ -191,7 +191,7 @@
       "dependencies": [
         "CTY"
       ],
-      "review_evidence": "174 category grids across three regions match ceiling division; 79 exact divisions discriminate against floor+1; selection unresolved. Category 8231: all 1,116 omitted city-alias rows have retained projected equivalents, accounting for multiplicity per city, at 980 coordinates. The winner remains unknown. At exact matched XY and candidate city sets, category 8231 choice transfers to 204/204 other-category comparisons at 156 locations, incl. seven non-minimum comparisons. No inference at unseen locations. Distinct XY and disjoint POI identities: nearest eligible and unanimous-set comparators each cover 183/980; all covered cases also agree with minimum city key. Compiler from explicit primary POI rows/grouping and secondary plan, independently decoded at 20,000/10,000 rows in a lab 8231-only test. Independent secondary reader now rejects repeated, negative or Boolean source ordinals even in writer fault-injection controls.",
+      "review_evidence": "174 category grids across three regions match ceiling division; 79 exact divisions discriminate against floor+1; selection unresolved. Category 8231: all 1,116 omitted city-alias rows have retained projected equivalents, accounting for multiplicity per city, at 980 coordinates. The winner remains unknown. At exact matched XY and candidate city sets, category 8231 choice transfers to 204/204 other-category comparisons at 156 locations, incl. seven non-minimum comparisons. No inference at unseen locations. Distinct XY and disjoint POI identities: nearest eligible and unanimous-set comparators each cover 183/980; all covered cases also agree with minimum city key. Compiler from explicit primary POI rows/grouping and secondary plan, independently decoded at 20,000/10,000 rows in a lab 8231-only test. Independent secondary reader now rejects repeated, negative or Boolean source ordinals even in writer fault-injection controls. Two reviewed real civil library points independently tied to canonical 947b CTY ordinal 0, with explicit test secondary selection; two byte-equal builds and readback. Not city POI product.",
       "acceptance_test": "Verify retained alias selection and remaining header fields across independent categories and stock consumer."
     }
   },
@@ -223,7 +223,8 @@
   "minimum_gate_reference": "release/GATES.uk.md",
   "payload_custody": "Offline exact-byte audit independently read 8 structural payloads, 3 legacy equivalents, both receipts, and validator v2 archive; rejected 14 one-bit swaps.",
   "workbench": "Portable isolated run compiles three independent laboratory outputs from OSM, explicit GeoJSON, and reviewed POI JSON. Not cross-resource bound, not a city release or full MAP FACTORY 1.0.",
-  "current_priority": "S8, IOF and IL; no new geometry experiments in this phase.",
+  "current_priority": "Detached FEA, PDX/CTY, physical MP0 metrics, transport qualification and capture analysis pending new stock observations.",
   "address_same_revision_gate": "Eight staged hashes, exact MP0/RD identity, and nonempty jointly read S8 and explicit IOF/IL evidence. Does not qualify source compilation, city completeness or native acceptance.",
-  "address_factory": "Reviewed lab composition is now executable; an opaque S8 donor must match literal physical parcels and RD/IOF domains. No city S8 generation or implicit IOF/IL expansion."
+  "address_factory": "Reviewed lab composition is now executable; an opaque S8 donor must match literal physical parcels and RD/IOF domains. No city S8 generation or implicit IOF/IL expansion.",
+  "city_lab_pipeline": "Available experimental FEA and PDX rebuild reproducibly from pinned input but use different map revisions; never mixed or promoted. Canonical custody independently checked."
 }
