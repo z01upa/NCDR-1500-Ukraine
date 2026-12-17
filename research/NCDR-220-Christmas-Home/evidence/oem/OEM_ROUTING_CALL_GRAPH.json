@@ -1,0 +1,83 @@
+{
+  "module": "NavigationRem.dll",
+  "section_base": "0x2fd1000",
+  "section_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "status": "STATIC_VERIFIED",
+  "edges": [
+    {
+      "source": "0x30ab4d0",
+      "pc": "0x30ab552",
+      "target": "0x30ac04c",
+      "raw": "7bb5",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30ac04c",
+      "pc": "0x30ac18e",
+      "target": "0x30ac72c",
+      "raw": "cdb2",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688c8",
+      "pc": "0x30688cc",
+      "target": "0x30688e8",
+      "raw": "0cb0",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688d8",
+      "pc": "0x30688dc",
+      "target": "0x30688e8",
+      "raw": "04b0",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688e8",
+      "pc": "0x3068b92",
+      "target": "0x30687a8",
+      "raw": "09be",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x301983c",
+      "pc": "0x3019990",
+      "target": "0x3019ce4",
+      "raw": "a8b1",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30718ac",
+      "pc": "0x3071960",
+      "target": "0x3098ae8",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x30719d8",
+      "literal_value": "0x1098ae8"
+    },
+    {
+      "source": "0x3098ae8",
+      "pc": "0x309904a",
+      "target": "0x30ab4d0",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x3099134",
+      "literal_value": "0x10ab4d0"
+    },
+    {
+      "source": "0x30ac04c",
+      "pc": "0x30ac10c",
+      "target": "0x30688c8",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x30ac240",
+      "literal_value": "0x10688c8"
+    }
+  ],
+  "unknown": [
+    "OEM entry from GPS coordinates to caller 0x30718AC",
+    "live connection from 0x30688E8 map-resource resolution to Ukrainian coordinates and MP0 on disk",
+    "executed route and maneuver generation"
+  ],
+  "standalone_e50": "Not linked to the OEM search/expand chain by this evidence"
+}

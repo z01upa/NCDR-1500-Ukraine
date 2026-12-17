@@ -1,0 +1,54 @@
+test_bad_captures (test_lifecycle.Test.test_bad_captures) ... ok
+test_isolated_version (test_lifecycle.Test.test_isolated_version) ... ok
+test_no_promotion (test_lifecycle.Test.test_no_promotion) ... ok
+test_reused_capture (test_lifecycle.Test.test_reused_capture) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+test_bounds (test_s8_fields.S8Tests.test_bounds) ... ok
+test_correlation_and_disruption (test_s8_fields.S8Tests.test_correlation_and_disruption) ... ok
+test_end_discriminator (test_s8_fields.S8Tests.test_end_discriminator) ... ok
+test_signed10 (test_s8_fields.S8Tests.test_signed10) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+test_duplicate_slot (test_binding.Test.test_duplicate_slot) ... ok
+test_flip (test_binding.Test.test_flip) ... ok
+test_missing_copy (test_binding.Test.test_missing_copy) ... ok
+test_same_position_distinct_id (test_binding.Test.test_same_position_distinct_id) ... ok
+test_unknown (test_binding.Test.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+test_reject_empty (test_pdx_buckets.Check.test_reject_empty) ... ok
+test_reject_missing_row (test_pdx_buckets.Check.test_reject_missing_row) ... ok
+test_reject_mode_one_mix (test_pdx_buckets.Check.test_reject_mode_one_mix) ... ok
+test_reject_split (test_pdx_buckets.Check.test_reject_split) ... ok
+test_two_modes (test_pdx_buckets.Check.test_two_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+test_competitor_empty_directory_is_not_replaced (test_gate.Tests.test_competitor_empty_directory_is_not_replaced) ... ok
+test_every_byte_source (test_gate.Tests.test_every_byte_source) ... ok
+test_extra (test_gate.Tests.test_extra) ... ok
+test_link (test_gate.Tests.test_link) ... ok
+test_no_overwrite (test_gate.Tests.test_no_overwrite) ... ok
+test_rehash_forgery (test_gate.Tests.test_rehash_forgery) ... ok
+test_repeat_and_block_release (test_gate.Tests.test_repeat_and_block_release) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.164s
+
+OK
+PASS real factory stage=0 verify=0 release=3
+PASS differential primary PDX writer on three originals
+PASS repeat road exceptions and BNLZ structured S8 receipt
+PASS repeat transport source binding

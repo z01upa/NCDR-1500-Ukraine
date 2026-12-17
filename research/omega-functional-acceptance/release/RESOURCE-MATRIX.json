@@ -1,0 +1,118 @@
+{
+  "base": "fcb4312456a7123fdcc1ccba330f0e14cd64c5cc",
+  "original_strict": 3,
+  "structural_dev": 8,
+  "native": 0,
+  "address_to_road": false,
+  "release": "NO_GO",
+  "resources": {
+    "MP0": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "No emitted S8; civilian routing semantics and native registration not verified."
+    },
+    "CTY": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Lab city and geometry profile; not a native registered dataset."
+    },
+    "ZONE.CFG": {
+      "old_strict": true,
+      "new_structural": true,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Explicitly disabled; not an operational configuration."
+    },
+    "CT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City prefix independently read, but stock media binding unverified."
+    },
+    "CL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "City search and RT offset checked; no native provider qualification."
+    },
+    "RT": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global prefix order checked; production registration and road linkage pending."
+    },
+    "RL": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Global ordinal ties to corrected RD, not to active road position."
+    },
+    "RD": {
+      "old_strict": false,
+      "new_structural": true,
+      "within_address_channel": true,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "two_equal_pinned_builds_not_source_recompile",
+      "native_accepted": false,
+      "remaining_blocker": "Corrected rectangle consumed by isolated original reader; no system dispatch or IOF/IL address selection."
+    },
+    "IOF": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Implicit list generation rule unknown."
+    },
+    "IL": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Explicit label suffix model incomplete; no independently verified candidate linked to 947b."
+    },
+    "FEA": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Stock cell decoder verified; full level generation and real display unverified."
+    },
+    "PDX": {
+      "old_strict": false,
+      "new_structural": false,
+      "within_address_channel": false,
+      "s8_iof_il_link_verified": false,
+      "staging_replay": "not_applicable",
+      "native_accepted": false,
+      "remaining_blocker": "Library-only detached artifact; secondary selection and complete real stock header unproven."
+    }
+  }
+}

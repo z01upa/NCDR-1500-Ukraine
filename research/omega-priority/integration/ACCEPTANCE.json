@@ -1,0 +1,106 @@
+{
+  "actual_lab_inventory": {
+    "CONFLUENCE_LAB_REVISION.json": {
+      "bytes": 3760,
+      "sha256": "782a76306b69be6e7553af6a4fe1e317e318b391be2fef2776eb5b35e34cd707"
+    },
+    "Region.confluence.NON_DRIVABLE_FIXTURE.mp0lab": {
+      "bytes": 1379408,
+      "sha256": "06662bc79627bccfbe8d4d844ea69f7d461d014b2dbff00d443fa1b415c97cc1"
+    }
+  },
+  "candidate_receipt_sha256": "782a76306b69be6e7553af6a4fe1e317e318b391be2fef2776eb5b35e34cd707",
+  "candidate_sha256": "06662bc79627bccfbe8d4d844ea69f7d461d014b2dbff00d443fa1b415c97cc1",
+  "gates": {
+    "complete_native_resources_and_addresses": {
+      "reason": "Only lab MP0 and its receipt are in this transaction",
+      "state": "BLOCKED"
+    },
+    "exact_colocation_and_automatic_route": {
+      "reason": "No native no-adapter route or verified car approach for Kosmichna 23",
+      "state": "BLOCKED"
+    },
+    "fea_cid_and_stock_guidance": {
+      "reason": "No native rendering or guidance for this revision",
+      "state": "BLOCKED"
+    },
+    "geographic_coverage": {
+      "reason": "437 source occurrences omitted on this lab build",
+      "state": "PARTIAL"
+    },
+    "independent_release_acceptance": {
+      "reason": "Structural replay of lab MP0 is not independent acceptance of the full resource set",
+      "state": "BLOCKED"
+    },
+    "media_compatibility_and_capacity": {
+      "reason": "Unknown full layout and blank profile; no authenticated optical reference",
+      "state": "BLOCKED"
+    },
+    "native_vehicle_policy": {
+      "reason": "No same-revision proof of turns, legal directions, access or native weights",
+      "state": "BLOCKED"
+    },
+    "provider_registration_and_dbversion": {
+      "reason": "No same-device original open/use/close/reopen or native candidate registration trace",
+      "state": "BLOCKED"
+    },
+    "stationary_device_check": {
+      "reason": "Requires software admission, a final image and separate owner approval",
+      "state": "DEFERRED"
+    },
+    "topology_and_physical_lengths": {
+      "reason": "Independent structural readback and experimental metric only",
+      "state": "PARTIAL"
+    }
+  },
+  "geometry_receipt_sha256": "be2bd1307df9413e154c5d3021f168ed50903332334d17eeeb1ee12b4133c3fc",
+  "lab_counts": {
+    "logical_edges": 109444,
+    "physical_S5": 110971,
+    "reciprocal_pairs": 1527
+  },
+  "native_resources_required": [
+    "MP0",
+    "RT",
+    "RD",
+    "CTY",
+    "CT",
+    "CL",
+    "RL",
+    "IOF",
+    "IL",
+    "FEA",
+    "PDX",
+    "ZONE.CFG"
+  ],
+  "physical_binding": {
+    "binding_sha256": "b8df5216ca216c914b380bab3fd226435374c69318550a3e950459cfd0d398f8",
+    "distinct_raw_labels": 2813,
+    "logical_millimetres": 3728000934,
+    "named_occurrences": 40974,
+    "nodes": 101299,
+    "occurrences": 109444,
+    "physical_words_checked": 110971,
+    "reciprocal_pairs": 1527,
+    "restriction_inventory": {
+      "BOTH_WAYS_PRESENT_AT_VIA": 1277,
+      "COMPLEX_MEMBER_SET_UNCHECKED": 3,
+      "MEMBER_ROLES_UNSUPPORTED_OR_ABSENT": 86,
+      "PARTIAL_AT_VIA": 50,
+      "VIA_NOT_ON_ELIGIBLE_SOURCE_EDGE": 19
+    },
+    "scope": "LAB_S5_ONLY_NOT_ADDRESS_IDENTITY_OR_ROUTING",
+    "two_hop_groups": 1
+  },
+  "release": "NO_GO",
+  "schema": "ncdr-confluence-city-acceptance-diagnostic-v1",
+  "sector_budget": {
+    "blank_usable_data_frames": null,
+    "fit": "UNVERIFIED",
+    "full_image_required_data_frames": null,
+    "hypothetical_mp0_payload_floor": 674,
+    "mp0_padding_bytes": 944,
+    "payload_bytes_per_sector": 2048
+  },
+  "verified_native_resources": []
+}

@@ -1,0 +1,145 @@
+{
+  "schema": "omega.full-city-media/2",
+  "status": "NO_GO",
+  "image_authorized": false,
+  "write_authorized": false,
+  "physical_test_authorized": false,
+  "policy": {
+    "same_revision_keys": [
+      "source_sha256",
+      "config_sha256",
+      "resource_manifest_sha256",
+      "mp0_sha256"
+    ],
+    "physical_bindings": [
+      "image_sha256",
+      "recorded_readback_sha256",
+      "receiver_identity",
+      "stationary_session"
+    ],
+    "reset_all_on_revision_change": true,
+    "repeat_physical_checks_on_image_change": true,
+    "unknown_or_missing_is_blocking": true,
+    "deny_payload": [
+      "firmware",
+      "updater",
+      "executable",
+      "voice",
+      "unknown",
+      "unmanifested"
+    ],
+    "require_positive_resource_allowlist_by_content_and_path": true,
+    "physical_write_and_test_require_separate_owner_approvals": true,
+    "stationary_only": true,
+    "abort_on_update_prompt": true,
+    "first_physical_candidate_scope": "full_Kharkiv",
+    "intermediate_stages_software_only": true,
+    "planned_candidate_burns": 1,
+    "alternate_physical_probes_allowed": false
+  },
+  "reference": {
+    "status": "MISSING",
+    "requires": [
+      "known_working_NCDR1500_provenance",
+      "independent_sector_reads_match",
+      "toc_tracks_logs_verified",
+      "filesystem_volume_and_region_layout_verified",
+      "required_map_resources_confirmed"
+    ],
+    "intake": "evidence/omega-final/media/intake.py",
+    "original_is_not_candidate_evidence": true
+  },
+  "before_any_image": [
+    "reference_accepted",
+    "original_open_sequence_understood",
+    "candidate_map_only_allowlist_verified",
+    "candidate_resources_read_back",
+    "revision_consistent",
+    "layout_and_capacity_checked",
+    "full_city_scope_and_coverage_verified"
+  ],
+  "before_any_write": [
+    "independent_image_readback",
+    "no_unapproved_payloads",
+    "owner_write_approval",
+    "full_city_scope_and_coverage_verified",
+    "all_software_stages_complete",
+    "target_blank_and_writer_capacity_verified",
+    "candidate_release_preflight_software_passed"
+  ],
+  "before_any_device_test": [
+    "recorded_readback_verified",
+    "owner_test_approval",
+    "stationary",
+    "original_restore_available"
+  ],
+  "stages": [
+    {
+      "name": "LAB 01: optical compatibility",
+      "status": "BLOCKED",
+      "inherits": null,
+      "requires": [
+        "reference_accepted",
+        "independent_image_readback",
+        "candidate_map_layout_valid",
+        "software_open_close_reopen_verified"
+      ],
+      "mode": "SOFTWARE_ONLY"
+    },
+    {
+      "name": "LAB 02: map and address",
+      "status": "BLOCKED",
+      "inherits": "LAB 01: optical compatibility",
+      "requires": [
+        "native_region_context",
+        "native_address_search",
+        "negative_address_rejected",
+        "native_cid_command_stream_in_supported_lab",
+        "viewport_zoom_verified_in_lab"
+      ],
+      "mode": "SOFTWARE_ONLY"
+    },
+    {
+      "name": "LAB 03: native route",
+      "status": "BLOCKED",
+      "inherits": "LAB 02: map and address",
+      "requires": [
+        "native_registration",
+        "native_DBVersion",
+        "exact_DB_CoLocation",
+        "native_route_no_key_adapter",
+        "control_route_transition_audit",
+        "native_maneuvers"
+      ],
+      "mode": "SOFTWARE_ONLY"
+    },
+    {
+      "name": "RELEASE CD",
+      "status": "NO_GO",
+      "inherits": "LAB 03: native route",
+      "requires": [
+        "full_transport_profile_verified",
+        "all_restrictions_encoded",
+        "no_unresolved_access",
+        "full_route_audit",
+        "Kosmichna_23_vehicle_arrival_verified",
+        "CID_route_and_progress",
+        "stock_voice",
+        "independent_media_acceptance",
+        "stationary_physical_acceptance",
+        "fresh_candidate_specific_map_open_not_cached",
+        "stationary_close_reopen_verified",
+        "original_restored_if_test_fails"
+      ],
+      "mode": "FULL_CITY_CANDIDATE_ONLY"
+    }
+  ],
+  "capacity": {
+    "account_in": "recordable_frames_per_target_blank_and_writer_report",
+    "physical_frame_bytes": 2352,
+    "user_bytes_per_verified_Mode1_or_XA_Form1_data_frame": 2048,
+    "charge_non_file_frames": "require_verified_session_layout_and_writer_accounting",
+    "do_not_infer_receiver_memory_or_supported_variant": true,
+    "target_blank_and_writer_capacity_verified": false
+  }
+}

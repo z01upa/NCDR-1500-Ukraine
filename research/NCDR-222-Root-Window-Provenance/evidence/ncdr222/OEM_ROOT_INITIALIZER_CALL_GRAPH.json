@@ -1,0 +1,397 @@
+{
+  "module": "NavigationRem.dll",
+  "section_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "status": "STATIC_VERIFIED",
+  "calls": [
+    {
+      "call": {
+        "pc": "0x02FFB66A",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x02FFB66C",
+        "bytes": "8364",
+        "disassembly": "mov r8,r4"
+      },
+      "target": "0x0301AA28",
+      "purpose": "init uses list length returned by 0x03017A20"
+    },
+    {
+      "call": {
+        "pc": "0x0301AA42",
+        "bytes": "f9b0",
+        "disassembly": "bsr 0x301ac38"
+      },
+      "delay_slot": {
+        "pc": "0x0301AA44",
+        "bytes": "9d64",
+        "disassembly": "extu.w r9,r4"
+      },
+      "target": "0x0301AC38",
+      "purpose": "enumerates configured resource indexes before coordinate queries"
+    },
+    {
+      "call": {
+        "pc": "0x0301AC4A",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301AC4C",
+        "bytes": "0900",
+        "disassembly": "nop"
+      },
+      "target": "0x03058598",
+      "purpose": "look up configured bitmask and derive resource count"
+    },
+    {
+      "call": {
+        "pc": "0x0301ACB4",
+        "bytes": "62b0",
+        "disassembly": "bsr 0x301ad7c"
+      },
+      "delay_slot": {
+        "pc": "0x0301ACB6",
+        "bytes": "8364",
+        "disassembly": "mov r8,r4"
+      },
+      "target": "0x0301AD7C",
+      "purpose": "load per-selector header except special slot zero"
+    },
+    {
+      "call": {
+        "pc": "0x0301AD04",
+        "bytes": "3ab0",
+        "disassembly": "bsr 0x301ad7c"
+      },
+      "delay_slot": {
+        "pc": "0x0301AD06",
+        "bytes": "b403",
+        "disassembly": "mov.b r11,@(r0,r3)"
+      },
+      "target": "0x0301AD7C",
+      "purpose": "load kind-index 2 header"
+    },
+    {
+      "call": {
+        "pc": "0x0301ADC4",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301ADC6",
+        "bytes": "141f",
+        "disassembly": "mov.l r1,@(0x10,r15)"
+      },
+      "target": "0x0301E4BC",
+      "purpose": "file service reads 20 bytes at resource-relative 94"
+    },
+    {
+      "call": {
+        "pc": "0x0301ADE6",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301ADE8",
+        "bytes": "c364",
+        "disassembly": "mov r12,r4"
+      },
+      "target": "0x0304D4E0",
+      "purpose": "parse 20-byte resource header tail into a 36-byte descriptor"
+    },
+    {
+      "call": {
+        "pc": "0x03019916",
+        "bytes": "17b1",
+        "disassembly": "bsr 0x3019b48"
+      },
+      "delay_slot": {
+        "pc": "0x03019918",
+        "bytes": "fc35",
+        "disassembly": "add r15,r5"
+      },
+      "target": "0x03019B48",
+      "purpose": "create root window for selected descriptor"
+    },
+    {
+      "call": {
+        "pc": "0x03019B6A",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019B6C",
+        "bytes": "fc34",
+        "disassembly": "add r15,r4"
+      },
+      "target": "0x0301A818",
+      "purpose": "obtain descriptor base and count"
+    },
+    {
+      "call": {
+        "pc": "0x0301992C",
+        "bytes": "4ab1",
+        "disassembly": "bsr 0x3019bc4"
+      },
+      "delay_slot": {
+        "pc": "0x0301992E",
+        "bytes": "251f",
+        "disassembly": "mov.l r2,@(0x14,r15)"
+      },
+      "target": "0x03019BC4",
+      "purpose": "pass pointer to generated root window to search"
+    },
+    {
+      "call": {
+        "pc": "0x03019BF0",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019BF2",
+        "bytes": "991f",
+        "disassembly": "mov.l r9,@(0x24,r15)"
+      },
+      "target": "0x030204E8",
+      "purpose": "run search with point and callbacks"
+    },
+    {
+      "call": {
+        "pc": "0x03020540",
+        "bytes": "3cbe",
+        "disassembly": "bsr 0x30201bc"
+      },
+      "delay_slot": {
+        "pc": "0x03020542",
+        "bytes": "00e6",
+        "disassembly": "mov #0x0,r6"
+      },
+      "target": "0x030201BC",
+      "purpose": "begin recursive spatial search"
+    },
+    {
+      "call": {
+        "pc": "0x03020308",
+        "bytes": "58bf",
+        "disassembly": "bsr 0x30201bc"
+      },
+      "delay_slot": {
+        "pc": "0x0302030A",
+        "bytes": "cc34",
+        "disassembly": "add r12,r4"
+      },
+      "target": "0x030201BC",
+      "purpose": "recurse using one split child"
+    },
+    {
+      "call": {
+        "pc": "0x03020314",
+        "bytes": "52bf",
+        "disassembly": "bsr 0x30201bc"
+      },
+      "delay_slot": {
+        "pc": "0x03020316",
+        "bytes": "c364",
+        "disassembly": "mov r12,r4"
+      },
+      "target": "0x030201BC",
+      "purpose": "recurse using the other split child"
+    },
+    {
+      "call": {
+        "pc": "0x03019970",
+        "bytes": "0b40",
+        "disassembly": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019972",
+        "bytes": "fc36",
+        "disassembly": "add r15,r6"
+      },
+      "target": "0x0300D19C",
+      "purpose": "lookup/cache path after physical ordinal is available"
+    }
+  ],
+  "data_flow": [
+    {
+      "field": "xmin",
+      "offset_in_resource": 94,
+      "descriptor_offset": 16,
+      "root_window_offset": 12,
+      "store_descriptor": {
+        "pc": "0x0304D500",
+        "bytes": "1414",
+        "disassembly": "mov.l r1,@(0x10,r4)"
+      },
+      "load_descriptor": {
+        "pc": "0x03019B8C",
+        "bytes": "3453",
+        "disassembly": "mov.l @(0x10,r3),r3"
+      },
+      "store_window": {
+        "pc": "0x03019B8E",
+        "bytes": "3319",
+        "disassembly": "mov.l r3,@(0xc,r9)"
+      }
+    },
+    {
+      "field": "ymin",
+      "offset_in_resource": 98,
+      "descriptor_offset": 20,
+      "root_window_offset": 28,
+      "store_descriptor": {
+        "pc": "0x0304D522",
+        "bytes": "3514",
+        "disassembly": "mov.l r3,@(0x14,r4)"
+      },
+      "load_descriptor": {
+        "pc": "0x03019B94",
+        "bytes": "1551",
+        "disassembly": "mov.l @(0x14,r1),r1"
+      },
+      "store_window": {
+        "pc": "0x03019B96",
+        "bytes": "1719",
+        "disassembly": "mov.l r1,@(0x1c,r9)"
+      }
+    },
+    {
+      "field": "xmax",
+      "offset_in_resource": 102,
+      "descriptor_offset": 24,
+      "root_window_offset": 0,
+      "store_descriptor": {
+        "pc": "0x0304D544",
+        "bytes": "2614",
+        "disassembly": "mov.l r2,@(0x18,r4)"
+      },
+      "load_descriptor": {
+        "pc": "0x03019B9C",
+        "bytes": "2652",
+        "disassembly": "mov.l @(0x18,r2),r2"
+      },
+      "store_window": {
+        "pc": "0x03019B9E",
+        "bytes": "2229",
+        "disassembly": "mov.l r2,@r9"
+      }
+    },
+    {
+      "field": "ymax",
+      "offset_in_resource": 106,
+      "descriptor_offset": 28,
+      "root_window_offset": 16,
+      "store_descriptor": {
+        "pc": "0x0304D566",
+        "bytes": "1714",
+        "disassembly": "mov.l r1,@(0x1c,r4)"
+      },
+      "load_descriptor": {
+        "pc": "0x03019BA4",
+        "bytes": "3753",
+        "disassembly": "mov.l @(0x1c,r3),r3"
+      },
+      "store_window": {
+        "pc": "0x03019BA6",
+        "bytes": "3419",
+        "disassembly": "mov.l r3,@(0x10,r9)"
+      }
+    }
+  ],
+  "branch_instructions": [
+    {
+      "pc": "0x0301ADBE",
+      "bytes": "5ee1",
+      "disassembly": "mov #0x5e,r1"
+    },
+    {
+      "pc": "0x0301ADC2",
+      "bytes": "14e7",
+      "disassembly": "mov #0x14,r7"
+    },
+    {
+      "pc": "0x0301ADC6",
+      "bytes": "141f",
+      "disassembly": "mov.l r1,@(0x10,r15)"
+    },
+    {
+      "pc": "0x0301AD44",
+      "bytes": "561a",
+      "disassembly": "mov.l r5,@(0x18,r10)"
+    },
+    {
+      "pc": "0x03019BAA",
+      "bytes": "1219",
+      "disassembly": "mov.l r1,@(0x8,r9)"
+    },
+    {
+      "pc": "0x030201E4",
+      "bytes": "6264",
+      "disassembly": "mov.l @r6,r4"
+    },
+    {
+      "pc": "0x030201E6",
+      "bytes": "4333",
+      "disassembly": "cmp/ge r4,r3"
+    },
+    {
+      "pc": "0x030201E8",
+      "bytes": "0189",
+      "disassembly": "bt 0x30201ee"
+    },
+    {
+      "pc": "0x030201EA",
+      "bytes": "a9a0",
+      "disassembly": "bra 0x3020340"
+    },
+    {
+      "pc": "0x030201F0",
+      "bytes": "2334",
+      "disassembly": "cmp/ge r2,r4"
+    },
+    {
+      "pc": "0x03020202",
+      "bytes": "0189",
+      "disassembly": "bt 0x3020208"
+    },
+    {
+      "pc": "0x0302020A",
+      "bytes": "1334",
+      "disassembly": "cmp/ge r1,r4"
+    },
+    {
+      "pc": "0x03019C6A",
+      "bytes": "0845",
+      "disassembly": "shll2 r5"
+    },
+    {
+      "pc": "0x03019C76",
+      "bytes": "7253",
+      "disassembly": "mov.l @(0x8,r7),r3"
+    },
+    {
+      "pc": "0x03019C78",
+      "bytes": "4333",
+      "disassembly": "cmp/ge r4,r3"
+    },
+    {
+      "pc": "0x03019C7A",
+      "bytes": "088b",
+      "disassembly": "bf 0x3019c8e"
+    },
+    {
+      "pc": "0x03019C8E",
+      "bytes": "00e0",
+      "disassembly": "mov #0x0,r0"
+    },
+    {
+      "pc": "0x03019C18",
+      "bytes": "5506",
+      "disassembly": "mov.w r5,@(r0,r6)"
+    }
+  ],
+  "input_provenance": "Selected resource via OEM file service, mapped to real MP0 byte slice independently in host replay",
+  "early_active_selection": "0x03017A20 reads configured count from linked 0x01137668; 0x03017A28 consults per-slot +0x110 bitmask"
+}

@@ -1,0 +1,37 @@
+{
+  "write_mp0": false,
+  "status": "PARTIAL_NO_LIVE_BINDING",
+  "proven": [
+    {
+      "object": "Selected MP0 resource header",
+      "byte_range": [
+        94,
+        113
+      ],
+      "role": "Little-endian (xmin,ymin,xmax,ymax), two subsequent LE16 fields; low byte at 110 goes to descriptor+0x20 and count at 112 to +0x04"
+    },
+    {
+      "object": "36-byte active map descriptor",
+      "role": "copy from selected resource header; no on-the-fly scan or union of block rectangles in verified initializer"
+    },
+    {
+      "object": "32-byte root search window",
+      "role": "stock initializer accepts range through 35.0462 E with read-only host input; source values at offsets 0,12,16,28 plus four constants"
+    },
+    {
+      "object": "Physical parcel directory",
+      "role": "must contain actual matching rectangle reachable in OEM traversal, in correct tree order; candidate emits its physical ordinal only on bbox match"
+    },
+    {
+      "object": "File extent table and payload",
+      "role": "same physical index must link to valid extent and compressed stream as proven for EUZ 1770 in NCDR-221"
+    }
+  ],
+  "not_proven": [
+    "A real Dnipro resource exists or has been registered",
+    "exact config resource ID to real filename binding and all required companion files",
+    "whether RT or FEA are needed elsewhere; they are not inputs consumed by this root initializer",
+    "authorization of new parcel tree serialization/order or full inter-block routing"
+  ],
+  "next": "Trace active-config record to actual resource file binding, or reproduce the directory-generation ordering independently using unchanged original catalogues. Only then model a genuine Dnipro block and matching extent/payload."
+}

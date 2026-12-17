@@ -1,0 +1,287 @@
+{
+  "nodes": [
+    {
+      "id": "gps",
+      "label": "Приймання GPS",
+      "status": "STATIC_LEAD",
+      "evidence_scope": "NavigationRem CNaviBase::GetGPSPosition / 0x02FDF01C; string xref, no live position",
+      "artifacts": []
+    },
+    {
+      "id": "projection",
+      "label": "GPS → внутрішні координати",
+      "status": "UNKNOWN",
+      "evidence_scope": "No live GPS conversion trace. Raw anchors only.",
+      "artifacts": []
+    },
+    {
+      "id": "region",
+      "label": "Вибір географічного регіону",
+      "status": "UNKNOWN",
+      "evidence_scope": "Three donor headers exclude all reference corridor vertices; no OEM registration for Ukraine.",
+      "artifacts": [
+        "UKRAINE_SPATIAL_ENCODING_SPEC.json"
+      ]
+    },
+    {
+      "id": "file",
+      "label": "Вибір картографічного файла",
+      "status": "UNKNOWN",
+      "evidence_scope": "Static NaviDB resource opens are not pinned to a runtime file and region.",
+      "artifacts": []
+    },
+    {
+      "id": "block",
+      "label": "Вибір блока MP0",
+      "status": "UNKNOWN",
+      "evidence_scope": "No live selector-to-file/offset/decompressed-block proof for new coverage.",
+      "artifacts": []
+    },
+    {
+      "id": "snap",
+      "label": "Найближча дорога",
+      "status": "NOT_EXECUTED",
+      "evidence_scope": "Exact point search is not snapping to roads.",
+      "artifacts": []
+    },
+    {
+      "id": "lookup",
+      "label": "Точний пошук вузла",
+      "status": "OEM_SPATIAL_SEARCH_VERIFIED",
+      "evidence_scope": "HOST_PERTURBATION of 0x0304D6F0 and 0x03019CE4 only; leading authentic control row; not OEM dataset selection.",
+      "artifacts": [
+        "UKRAINIAN_COORDINATE_OEM_HARNESS.json"
+      ]
+    },
+    {
+      "id": "topology",
+      "label": "Доступ до топології",
+      "status": "STATIC_VERIFIED",
+      "evidence_scope": "Verified route-search to expansion to S4 call targets; no full OEM execution.",
+      "artifacts": [
+        "oem/OEM_ROUTING_CALL_GRAPH.json"
+      ]
+    },
+    {
+      "id": "s4s5",
+      "label": "Доступ S4/S5",
+      "status": "OEM_EDGE_READ_VERIFIED",
+      "evidence_scope": "Existing OEM donor edges only, NCDR-219 direct ABI experiments; no writable S4[189]+4 guarantee.",
+      "artifacts": []
+    },
+    {
+      "id": "attrs",
+      "label": "Навігаційні атрибути",
+      "status": "UNKNOWN",
+      "evidence_scope": "Known S6 key is local S5 ordinal, other fields and new records not closed.",
+      "artifacts": []
+    },
+    {
+      "id": "cross",
+      "label": "Міжблоковий рух",
+      "status": "NOT_EXECUTED",
+      "evidence_scope": "No actual route crossing newly emitted blocks.",
+      "artifacts": []
+    },
+    {
+      "id": "cost",
+      "label": "Вартість ребра",
+      "status": "UNKNOWN",
+      "evidence_scope": "No independent cost model matched to OEM.",
+      "artifacts": []
+    },
+    {
+      "id": "rules",
+      "label": "Повороти та напрямки",
+      "status": "STATIC_VERIFIED",
+      "evidence_scope": "Expansion reads transition mask; bit semantics and branch coverage not closed.",
+      "artifacts": [
+        "oem/OEM_ROUTING_CALL_GRAPH.json"
+      ]
+    },
+    {
+      "id": "select",
+      "label": "Вибір наступного ребра",
+      "status": "UNKNOWN",
+      "evidence_scope": "No OEM trace linking controlled map input to next-edge decision.",
+      "artifacts": []
+    },
+    {
+      "id": "route",
+      "label": "Повний маршрут",
+      "status": "NOT_EXECUTED",
+      "evidence_scope": "External OSRM result is not OEM.",
+      "artifacts": []
+    },
+    {
+      "id": "turn",
+      "label": "Маневри",
+      "status": "NOT_EXECUTED",
+      "evidence_scope": "No accepted OEM route to verify.",
+      "artifacts": []
+    },
+    {
+      "id": "voice",
+      "label": "Екран і голос",
+      "status": "NOT_EXECUTED",
+      "evidence_scope": "Physical HUD, CID and voice not observed.",
+      "artifacts": []
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "gps",
+      "target": "projection",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "projection",
+      "target": "region",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "region",
+      "target": "file",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "file",
+      "target": "block",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "block",
+      "target": "snap",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "snap",
+      "target": "lookup",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "lookup",
+      "target": "topology",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "topology",
+      "target": "s4s5",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "s4s5",
+      "target": "attrs",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "attrs",
+      "target": "cross",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "cross",
+      "target": "cost",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "cost",
+      "target": "rules",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "rules",
+      "target": "select",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "select",
+      "target": "route",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "route",
+      "target": "turn",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    },
+    {
+      "source": "turn",
+      "target": "voice",
+      "kind": "RESEARCH_DEPENDENCY_NOT_ASSERTED_OEM_CALL"
+    }
+  ],
+  "exact_static_calls": [
+    {
+      "source": "0x30ab4d0",
+      "pc": "0x30ab552",
+      "target": "0x30ac04c",
+      "raw": "7bb5",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30ac04c",
+      "pc": "0x30ac18e",
+      "target": "0x30ac72c",
+      "raw": "cdb2",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688c8",
+      "pc": "0x30688cc",
+      "target": "0x30688e8",
+      "raw": "0cb0",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688d8",
+      "pc": "0x30688dc",
+      "target": "0x30688e8",
+      "raw": "04b0",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30688e8",
+      "pc": "0x3068b92",
+      "target": "0x30687a8",
+      "raw": "09be",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x301983c",
+      "pc": "0x3019990",
+      "target": "0x3019ce4",
+      "raw": "a8b1",
+      "kind": "BSR"
+    },
+    {
+      "source": "0x30718ac",
+      "pc": "0x3071960",
+      "target": "0x3098ae8",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x30719d8",
+      "literal_value": "0x1098ae8"
+    },
+    {
+      "source": "0x3098ae8",
+      "pc": "0x309904a",
+      "target": "0x30ab4d0",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x3099134",
+      "literal_value": "0x10ab4d0"
+    },
+    {
+      "source": "0x30ac04c",
+      "pc": "0x30ac10c",
+      "target": "0x30688c8",
+      "raw": "0b40",
+      "kind": "LITERAL_JSR",
+      "literal_pc": "0x30ac240",
+      "literal_value": "0x10688c8"
+    }
+  ],
+  "oem_route_pass": false,
+  "hardware_pass": false,
+  "bridge_unknown": "Input request/GPS → file resource and registered parcel → 0x030718AC execution"
+}

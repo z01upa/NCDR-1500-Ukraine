@@ -1,0 +1,12 @@
+--- a/factory.sh
++++ b/factory.sh
+@@ -111,6 +111,9 @@
+     if [[ "$dst" != /* ]]; then dst="$(pwd -P)/$dst"; fi
+     PROM_BASE="$base" PYTHON="$py" exec "$kh/address/run.sh" bridge.py "$2"         "$kh/source/Kharkiv.RESTRICTIONS.osm" "$kh/compiler/KHARKIV.json"         "$kh/compiler/Region.NON_DRIVABLE_FIXTURE.mp0lab" "$kh/address/KHARKIV.json"         "$kh/address/labels.json" "$kh/address/KHARKIV.native.json" "$dst"
+     ;;
++  lab-single-revision)
++    exec "$py" -B "$kh/integration/lab_single.py" "${@:2}"
++    ;;
+   lab-region)
+     shift
+     export PYTHONPATH="$kh/compiler:$base/evidence/omega-rd-cty/coverage:$base/evidence/omega-followup/ua-turns:$suite/real:$base"

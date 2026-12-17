@@ -1,0 +1,16 @@
+--- SPATIAL_PARTITIONER.py
++++ SPATIAL_PARTITIONER.py
+@@ -86,8 +86,11 @@
+                 rank = {i: k for k,i in enumerate(ordered)}
+                 # Count crossing physical segments, not their directed copies.
+                 changes = [0]*(len(ids)+1)
+-                for u,v in pairs.values():
+-                    if u in rank and v in rank:
++                for u in ids:
++                    for edge in inc[u]:
++                        first,v = pairs[edge]
++                        if first != u or v not in rank:
++                            continue
+                         a,b = sorted((rank[u],rank[v]))
+                         changes[a+1] += 1
+                         changes[b+1] -= 1

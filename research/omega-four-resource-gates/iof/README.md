@@ -1,0 +1,5 @@
+# Internal MP0 graph radius as a possible IL witness
+
+This stock-only audit independently materializes the two RD ordinals for each explicit IL record and locates its packed physical S4 head. It traverses internal S5 adjacencies from that head and asks whether each of the two RD ordinals appears on S8 labels of S5 edges incident to any head within radius 0, 1 or 2. Each radius includes smaller radii. The same probe at original ordinal+1 acts as a location-specific negative comparison, but this shifted ordinal can be a continuation or outside the physical head table. Graph traversal ignores direction, motorway access and maneuver restrictions and never guesses a foreign endpoint from coordinates. No output can set transport bits or activate an IL relationship.
+
+Run `PYTHONPATH=/path/to/project python3 -B neighborhood.py "$BNL_DB" "$CE_DB" "$SC_DB"`, then `PYTHONPATH=/path/to/project python3 -B -m unittest -v`. The reference inputs are original MP0, RD, IOF and IL, SHA-256 pinned in output. Neither the existence of nearby witnesses nor their absence determines explicit link selection; this is not a stock address-search result.

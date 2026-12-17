@@ -1,0 +1,170 @@
+{
+  "active_configuration": false,
+  "address_ready": false,
+  "blocked": {
+    "CL": "no fresh same-revision city index",
+    "CT": "no fresh same-revision city index",
+    "IL": "no complete reviewed same-revision intersection plan",
+    "IOF": "no complete reviewed same-revision intersection plan",
+    "RD": "no reviewed exact physical rebind",
+    "RL": "no fresh same-revision street index",
+    "RT": "no fresh same-revision street index",
+    "S8": "no verified house-number rows",
+    "ZONE.CFG": "not admitted or enabled"
+  },
+  "city_complete": false,
+  "crosswalk": {
+    "address_inference": false,
+    "logical_edges": 109820,
+    "mp0_sha256": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+    "physical_s5": 111105,
+    "reciprocal_pairs": 1285,
+    "records_sha256": "a7e92081cccca9fd5d9beda7cbcd5de4df51b12c43d3ee1e24cafe45c804cc89",
+    "release": "NO_GO",
+    "schema": "mp0-physical-crosswalk-v1",
+    "source_heads": 101478,
+    "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+  },
+  "cty": {
+    "boundary_sha256": "10125bd52bf074965229170f1cd999a1987aa02410cd3855bc1a43bf9887e2b8",
+    "city_search_accepted": false,
+    "cty_ordinal": 0,
+    "cty_record_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+    "cty_sha256": "82be58307fa5a3a3591344a8a76401c8e241cffad3d5a75945aa53328c95a195",
+    "graph_receipt_sha256": "31d327718c14c502179082fce7efb117602bd8dc0cc022490484b7230bb10903",
+    "label": "KHARKIV",
+    "mp0_sha256": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+    "native_accepted": false,
+    "release": "NO_GO",
+    "scope": "AUTHOR_LOGICAL_CTY_LABEL_ONLY",
+    "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52",
+    "unknown_fields": "ZEROS_FOR_LAB_LAYOUT_NOT_INTERPRETED"
+  },
+  "drivable": false,
+  "geometry": {
+    "all_geographic_roads": false,
+    "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL 1.0",
+    "coincident_shape_repeats": 5,
+    "cross_cell_lines": 10101,
+    "display_or_scale_policy_confirmed": false,
+    "external_context": "as_supplied_by_pinned_source",
+    "fea_bytes": 1694323,
+    "fea_sha256": "53bb0b33e7831c51dd5c62795bdb53f6ddca5b7e71c3d3031b0b53ab166c1054",
+    "grid": [
+      3610422,
+      4987107,
+      512,
+      512,
+      76,
+      47
+    ],
+    "keyed_road_paths": 109820,
+    "level_records": [
+      109820,
+      17534,
+      10440,
+      7395
+    ],
+    "level_selection": [
+      {
+        "selected": 109820
+      },
+      {
+        "excluded_by_reviewed_class": 92286,
+        "selected": 17534
+      },
+      {
+        "excluded_by_coarse_cell_spill": 1094,
+        "excluded_by_reviewed_class": 98286,
+        "selected": 10440
+      },
+      {
+        "excluded_by_coarse_cell_spill": 773,
+        "excluded_by_reviewed_class": 101652,
+        "selected": 7395
+      }
+    ],
+    "mp0_sha256": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+    "native_accepted": false,
+    "nonroad_records_emitted": 0,
+    "nonroad_source_tag_inventory": {
+      "node_amenity": 2098,
+      "node_building": 40,
+      "node_leisure": 104,
+      "node_natural": 2,
+      "way_amenity": 964,
+      "way_building": 66713,
+      "way_landuse": 92,
+      "way_leisure": 55,
+      "way_natural": 3
+    },
+    "scale_policy_sha256": "22a6a9d3b78a8bce5cf05e46c630a0eb6a67c3e0d610e059722ef546444a353a",
+    "scope": "RETAINED_ROADS_REVIEWED_LAB_SCALES",
+    "source_graph_sha256": "b3355b7ed8eb20bf62374f2f7048f7d2b4755a90e85cf7b0a7f6a96da821dee9",
+    "source_omissions": {
+      "zero_quantized_length": 61
+    },
+    "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+  },
+  "metrics": {
+    "inputs": {
+      "crosswalk": "eef180b251405c36953c09eda139b93f07e1cecfbef6a63ad40b58e4da3646f1",
+      "mp0": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+      "source": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+    },
+    "local_rows_sha256": "0ab730ba7d57ba5fc3a998628b5447dc310a45f361166c32216898d271b0000a",
+    "maximum_mm": 966843,
+    "method": "WGS84_PROJ_KARNEY_MM",
+    "minimum_mm": 228,
+    "native_serialized": false,
+    "native_units_verified": false,
+    "physical_copies": 111105,
+    "release": "NO_GO",
+    "schema": "source-s5-length-ledger-v1",
+    "source_edges": 109820,
+    "total_logical_mm": 3736606691
+  },
+  "native_accepted": false,
+  "outputs": {
+    "Place.NON_DRIVABLE.ctylogical": "82be58307fa5a3a3591344a8a76401c8e241cffad3d5a75945aa53328c95a195",
+    "Places.NON_DRIVABLE.pdxlab": "aa9129671c9294c23d96e3b17bf279d1d1633327dd34720270eef2d9f9590fe7",
+    "Roads.NON_DRIVABLE.fealab": "53bb0b33e7831c51dd5c62795bdb53f6ddca5b7e71c3d3031b0b53ab166c1054",
+    "Roads.NON_DRIVABLE.mp0lab": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688"
+  },
+  "pdx": {
+    "attribution": "\u00a9 OpenStreetMap contributors (ODbL)",
+    "boundary_sha256": "10125bd52bf074965229170f1cd999a1987aa02410cd3855bc1a43bf9887e2b8",
+    "bytes": 1486,
+    "counts": {
+      "admitted": 34,
+      "non_point_geometry": 136,
+      "restricted_or_military": 1,
+      "tagged_candidates": 266,
+      "unsupported_missing_or_long_name": 95
+    },
+    "cty_sha256": "82be58307fa5a3a3591344a8a76401c8e241cffad3d5a75945aa53328c95a195",
+    "distinct_ordinals": 1,
+    "groups": {
+      "5540": 21,
+      "8060": 2,
+      "8231": 2,
+      "8410": 9
+    },
+    "native_accepted": false,
+    "pdx_sha256": "aa9129671c9294c23d96e3b17bf279d1d1633327dd34720270eef2d9f9590fe7",
+    "primary_rows": 34,
+    "release": "NO_GO",
+    "secondary_policy": "ALL_PRIMARY_LAB_CONTROL",
+    "secondary_rows": 34,
+    "source_sha256": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+  },
+  "release": "NO_GO",
+  "same_revision_for_admitted_components_only": true,
+  "schema": "retained-road-city-lab-transaction-v2",
+  "source_pins": {
+    "boundary": "10125bd52bf074965229170f1cd999a1987aa02410cd3855bc1a43bf9887e2b8",
+    "graph_receipt": "31d327718c14c502179082fce7efb117602bd8dc0cc022490484b7230bb10903",
+    "mp0": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+    "source": "b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52"
+  }
+}

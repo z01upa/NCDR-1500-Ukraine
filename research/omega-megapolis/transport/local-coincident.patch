@@ -1,0 +1,48 @@
+--- a/tools/ncdr231_link/NATIVE_INTERPARCEL_LINKER.py
++++ b/tools/ncdr231_link/NATIVE_INTERPARCEL_LINKER.py
+@@ -3 +3 @@
+-from collections import defaultdict
++from collections import Counter, defaultdict
+@@ -12 +12 @@
+-from tools.NCDR224_NATIVE_PARCEL_WRITER import new_s0
++from tools.NCDR224_NATIVE_PARCEL_WRITER import encode_s0_runs, new_s0
+@@ -21 +21,35 @@
+-def parcel_bytes(local, external, edges):
++def _coincident_local_s0(local, external, edges):
++    """Opt-in parcel-local structural evidence. Never resolve S2 by duplicate XY."""
++    if not local or len(local) > 65535 or local != sorted(local):
++        raise ValueError("S0 requires sorted bounded local coordinates")
++    if any(type(x) is not int or type(y) is not int or
++           not (-18000000 <= x <= 18000000 and -9000000 <= y <= 9000000)
++           for x,y in local):
++        raise ValueError("invalid fixed-point position")
++    groups=Counter(local)
++    if len(external) != len(set(external)) or set(external) & set(groups):
++        raise ValueError("ambiguous external identity")
++    for edge in edges:
++        if len(edge)!=2: raise ValueError("invalid edge incidence")
++        coords=[]
++        for foreign,i in edge:
++            pool=external if foreign else local
++            if type(foreign) is not bool or type(i) is not int or not 0<=i<len(pool):
++                raise ValueError("invalid keyed endpoint")
++            coords.append(pool[i])
++        if coords[0]==coords[1]:
++            raise ValueError("coincident segment length has no verified encoding")
++        if any(foreign for foreign,_ in edge) and any(
++            not foreign and groups[local[i]]>1 for foreign,i in edge):
++            raise ValueError("coincident local key touches an unresolved interparcel edge")
++    runs=[]
++    for x,y in local:
++        if not runs or not (0<=x-runs[-1][-1][0]<=65535 and -32768<=y-runs[-1][-1][1]<=32767):
++            runs.append([])
++        runs[-1].append((x,y))
++    return encode_s0_runs(runs)
++
++def parcel_bytes(local, external, edges, *, lab_local_coincident=False):
++    # This opt-in affects detached parcel tests only. link()/container() still
++    # use the unchanged default, so existing map readers cannot conflate IDs.
++    s0=_coincident_local_s0(local,external,edges) if lab_local_coincident else new_s0(local)
+@@ -38 +72 @@
+-    secs = [new_s0(local), b"", encode_s2(external), b"", s4, s5] + [b""]*5
++    secs = [s0, b"", encode_s2(external), b"", s4, s5] + [b""]*5

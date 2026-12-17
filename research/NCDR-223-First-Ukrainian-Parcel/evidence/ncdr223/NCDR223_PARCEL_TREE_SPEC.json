@@ -1,0 +1,162 @@
+{
+  "status": "PARCEL_TREE_LAYOUT_VERIFIED",
+  "rom_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "landmarks": [
+    {
+      "pc": "0x030201D6",
+      "raw": "133c",
+      "instruction": "cmp/ge r1,r12",
+      "meaning": "stop when index >= populated rectangle count"
+    },
+    {
+      "pc": "0x0302022A",
+      "raw": "0b41",
+      "instruction": "jsr @r1",
+      "meaning": "call inclusive candidate rectangle predicate"
+    },
+    {
+      "pc": "0x03019C66",
+      "raw": "0845",
+      "instruction": "shll2 r5",
+      "meaning": "two shll2: multiply physical index by 16"
+    },
+    {
+      "pc": "0x03019C78",
+      "raw": "4333",
+      "instruction": "cmp/ge r4,r3",
+      "meaning": "reject point to east of candidate"
+    },
+    {
+      "pc": "0x03019C18",
+      "raw": "5506",
+      "instruction": "mov.w r5,@(r0,r6)",
+      "meaning": "write physical index as LE16 into result array"
+    },
+    {
+      "pc": "0x030202D0",
+      "raw": "4f1f",
+      "instruction": "mov.l r4,@(0x3c,r15)",
+      "meaning": "axis0: right subtree inherits lower X bound from pivot xmin"
+    },
+    {
+      "pc": "0x030202DA",
+      "raw": "460f",
+      "instruction": "mov.l r4,@(r0,r15)",
+      "meaning": "axis1: right subtree inherits lower Y bound from pivot ymin"
+    },
+    {
+      "pc": "0x030202E2",
+      "raw": "441f",
+      "instruction": "mov.l r4,@(0x10,r15)",
+      "meaning": "axis2: left subtree inherits upper X bound from pivot xmax"
+    },
+    {
+      "pc": "0x030202EA",
+      "raw": "481f",
+      "instruction": "mov.l r4,@(0x20,r15)",
+      "meaning": "axis3: left subtree inherits upper Y bound from pivot ymax"
+    },
+    {
+      "pc": "0x030202F0",
+      "raw": "a334",
+      "instruction": "cmp/ge r10,r4",
+      "meaning": "coordinate <= pivot split selects left-first"
+    },
+    {
+      "pc": "0x030202FA",
+      "raw": "03c9",
+      "instruction": "and #0x3,r0",
+      "meaning": "advance axis modulo 4"
+    },
+    {
+      "pc": "0x03020308",
+      "raw": "58bf",
+      "instruction": "bsr 0x30201bc",
+      "meaning": "first child 2*i+1 in left-first path"
+    },
+    {
+      "pc": "0x03020314",
+      "raw": "52bf",
+      "instruction": "bsr 0x30201bc",
+      "meaning": "second child 2*i+2 in left-first path"
+    },
+    {
+      "pc": "0x03020330",
+      "raw": "44bf",
+      "instruction": "bsr 0x30201bc",
+      "meaning": "first child 2*i+2 in right-first path"
+    },
+    {
+      "pc": "0x0302033C",
+      "raw": "3ebf",
+      "instruction": "bsr 0x30201bc",
+      "meaning": "second child 2*i+1 in right-first path"
+    },
+    {
+      "pc": "0x0301AF7E",
+      "raw": "7701",
+      "instruction": "mul.l r7,r1",
+      "meaning": "packed physical catalogue length = 24 * count"
+    },
+    {
+      "pc": "0x0301AF82",
+      "raw": "72eb",
+      "instruction": "mov #0x72,r11",
+      "meaning": "physical catalogue starts at 0x72"
+    }
+  ],
+  "layout": "complete implicit binary array; physical array ordinal, not an independent stored key",
+  "child_indexes": [
+    "2*i+1",
+    "2*i+2"
+  ],
+  "axis_cycle": [
+    "xmin",
+    "ymin",
+    "xmax",
+    "ymax"
+  ],
+  "size": "24 bytes on disk; 16-byte bbox and 8-byte extent entries in split RAM tables",
+  "proof": "Ancestor window clips only one subtree on any split. A subtree whose actual rectangle envelope respects every clip cannot hide any geometrically matching parcel.",
+  "builder": "Deterministic axis rank at each node; complete left subtree size; tie-break by rectangle and original source identity. Proves compatibility, not vendor author's unique historical ordering.",
+  "right_first_if": "query coordinate greater than active pivot value; else left-first",
+  "original_catalogues": {
+    "EUZ.MP0": {
+      "count": 2956,
+      "file_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e",
+      "table_sha256": "f071bd7f088716ef3d0baf1294dd96bea6af7b9a1e4740bc8d0ffc9892ed3c2f",
+      "oem_pruning_violations": [],
+      "strict_two_sided_violations_by_axis": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "IZ.MP0": {
+      "count": 14955,
+      "file_sha256": "6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22",
+      "table_sha256": "2653e858e4d621ac8a7a4cd2737362e96518f5ec70d14ab9ba5f5f8e342efb4d",
+      "oem_pruning_violations": [],
+      "strict_two_sided_violations_by_axis": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "SCZ.MP0": {
+      "count": 17697,
+      "file_sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+      "table_sha256": "cc646eb6b5f2f18d4b67ec59dd7c81fad47c5ebdc19d18b3c258857689179b9b",
+      "oem_pruning_violations": [],
+      "strict_two_sided_violations_by_axis": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "no_catalogue_permutation_of_oem_files": true
+}

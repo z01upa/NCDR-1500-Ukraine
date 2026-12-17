@@ -1,0 +1,27 @@
+{
+  "status": "PARTIAL_SPEC_BLOCKED_BEFORE_REGISTRATION",
+  "write_mp0": false,
+  "coordinate_test": {"name": "Dnipro", "lon_lat": [35.0462, 48.4647], "xy_1e5": [3504620, 4846470]},
+  "proven": {
+    "physical_catalogue": {"header_offset": 114, "disk_stride": 24, "bbox_runtime_stride": 16, "extent_runtime_stride": 8,
+      "field_order": ["xmin_i32_LE", "ymin_i32_LE", "xmax_i32_LE", "ymax_i32_LE", "offset_u32_LE", "raw_len_u16_LE", "packed_len_u16_LE"],
+      "evidence": ["0x0301AF4C", "0x0304D588", "0x0304D640"]},
+    "catalogue_tree": {"entry": "0x03019BC4", "point_recursor": "0x030201BC", "bbox_callback": "0x03019C64",
+      "evidence": "The original on-disk order succeeds unchanged after table transposition and with the MP0 envelope in the host ABI fixture. No arbitrary permutation/new topology has been proven."},
+    "ordinal_consumer": {"resource_request": "0x0300D19C", "packed_ordinal_bits": [12, 27], "selector_bits": [28, 31],
+      "context_input": "decoded buffer, 46-byte section table, destination context and mode; S0 prefix of 0x0304DBE8 executed"}
+  },
+  "not_proven": [
+    "Which authenticated zone/dataset resource actually initializes the candidate registry, and exactly how region IDs, descriptor precedence, file IDs and paths bind",
+    "Whether the header bounds at MP0 +94 initialize the search window at runtime; their equality with original catalogue extrema is structural, and the replay window is explicitly modeled",
+    "Whether a new region requires FEA/RT or other companions; ZONE.CFG is read by OEM but its coordinate role is not established",
+    "New catalogue order/split rules, any associated integrity checks, and all downstream OEM search and navigation gates"
+  ],
+  "dnipro_plan": [
+    "Capture the genuine donor registry row, 36-byte resource descriptor and native file-service resolution; reconcile with the static call graph and payload digest",
+    "Verify what creates registry bounds and whether the exact request for Dnipro reaches the regional fixture or rejects earlier",
+    "Only after a verified registration contract, construct a minimal in-memory Dnipro directory preserving only confirmed ordering/serialization; do not write MP0 yet",
+    "Retain original OSM node IDs and quarantine way 1197730263 segment 1, which collapses at 1e-5 degrees. Do not silently merge nodes, delete an edge, or invent a serialization rule. Map data © OpenStreetMap contributors, ODbL."
+  ],
+  "next": "Observe one authentic zero-write Košice coordinate request and collect registry row from 0x03019888, resolved backing file identity at 0x0301E290, and output hash on entry to 0x0304DBE8."
+}

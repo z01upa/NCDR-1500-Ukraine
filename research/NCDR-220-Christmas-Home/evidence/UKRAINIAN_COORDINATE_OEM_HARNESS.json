@@ -1,0 +1,132 @@
+{
+  "status": "HOST_PERTURBATION",
+  "scope": "OEM 0x0304D6F0 S0 decoder and 0x03019CE4 sorted coordinate binary search, direct ABI only",
+  "source_origin": "Authenticated OEM control with independently checked known node plus synthetic S0 input built from real public Ukrainian coordinates",
+  "native_GPS_projection": "NOT_EXECUTED",
+  "full_block_acceptance": "NOT_EXECUTED",
+  "OEM_region_selection": "NOT_EXECUTED",
+  "OEM_routing": "NOT_EXECUTED",
+  "OEM_address_search": "NOT_EXECUTED",
+  "control_node189_original": [
+    2125023,
+    4871537,
+    0
+  ],
+  "control_readback": {
+    "found": true,
+    "physical_index": 189,
+    "steps": 231
+  },
+  "control_decode": {
+    "scope": "HOST_PERTURBATION; only the OEM direct coordinate decoder, not downstream lookup",
+    "entry": "0x0304D6F0",
+    "positions": 515,
+    "steps": 11898,
+    "ram_sha256": "7f2fb99ecf8cae493dcaf6ea3a066df133008f82c26750793ecae1cb0286d24a"
+  },
+  "ukrainian_sample_decode": {
+    "scope": "HOST_PERTURBATION; only the OEM direct coordinate decoder, not downstream lookup",
+    "entry": "0x0304D6F0",
+    "positions": 4,
+    "steps": 238,
+    "ram_sha256": "c26e59f43992d847886c6f4f6ca106a034c6bc2b76647b917992b6d0b754996f"
+  },
+  "ukrainian_samples": {
+    "Kharkiv": {
+      "found": true,
+      "physical_index": 3,
+      "steps": 105,
+      "original_signed_xy": [
+        3623040,
+        4999350
+      ],
+      "independent_expected_index": 3
+    },
+    "Dnipro": {
+      "found": true,
+      "physical_index": 2,
+      "steps": 85,
+      "original_signed_xy": [
+        3504620,
+        4846470
+      ],
+      "independent_expected_index": 2
+    },
+    "Kryvyi Rih": {
+      "found": true,
+      "physical_index": 1,
+      "steps": 65,
+      "original_signed_xy": [
+        3339260,
+        4791050
+      ],
+      "independent_expected_index": 1
+    }
+  },
+  "one_unit_east_controls": {
+    "Kharkiv": {
+      "found": false,
+      "physical_index": null,
+      "steps": 86,
+      "query_one_raw_unit_east": [
+        3623041,
+        4999350,
+        0
+      ]
+    },
+    "Dnipro": {
+      "found": false,
+      "physical_index": null,
+      "steps": 88,
+      "query_one_raw_unit_east": [
+        3504621,
+        4846470,
+        0
+      ]
+    },
+    "Kryvyi Rih": {
+      "found": false,
+      "physical_index": null,
+      "steps": 68,
+      "query_one_raw_unit_east": [
+        3339261,
+        4791050,
+        0
+      ]
+    }
+  },
+  "synthetic_transient_fixture_sha256": "e199d105f9ec0920421471c8c32463330d4fcbad408123330fd519b5f9aa1265",
+  "synthetic_fixture_bytes": 40,
+  "independent_runs": [
+    {
+      "byte_offset": 0,
+      "first": 0,
+      "points": 1
+    },
+    {
+      "byte_offset": 10,
+      "first": 1,
+      "points": 1
+    },
+    {
+      "byte_offset": 20,
+      "first": 2,
+      "points": 1
+    },
+    {
+      "byte_offset": 30,
+      "first": 3,
+      "points": 1
+    }
+  ],
+  "leading_authentic_control_row": [
+    2125023,
+    4871537
+  ],
+  "first_row_predecessor_boundary": {
+    "instruction": "0x03019D5C",
+    "observation": "minimal host ABI fixture has no mapped predecessor of first row",
+    "scope": "not a claim about real OEM table allocation or a firmware defect"
+  },
+  "mp0_created": false
+}

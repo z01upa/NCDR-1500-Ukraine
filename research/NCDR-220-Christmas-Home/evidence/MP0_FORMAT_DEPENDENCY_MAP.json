@@ -1,0 +1,113 @@
+{
+  "scope": "Known profile, no serialization authorization",
+  "nodes": [
+    "MP0",
+    "PHYSICAL_INDEX",
+    "PARCEL_SELECTION",
+    "S0",
+    "S1",
+    "S2",
+    "S4",
+    "S5",
+    "S6",
+    "S7/S8",
+    "IOF",
+    "RL",
+    "IL",
+    "RT",
+    "FEA",
+    "ROUTE"
+  ],
+  "links": [
+    [
+      "MP0",
+      "PHYSICAL_INDEX",
+      "header count and 24-byte descriptors; bounded streams",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "PHYSICAL_INDEX",
+      "PARCEL_SELECTION",
+      "OEM regional lookup, index registration and resource identity not tied",
+      "UNKNOWN"
+    ],
+    [
+      "S0",
+      "S1",
+      "primary coordinate tags indexed explicitly",
+      "HOST_PERTURBATION"
+    ],
+    [
+      "S0",
+      "S4",
+      "physical ordinal ×10; long continuation records; NCDR-219 consumer",
+      "STATIC_VERIFIED"
+    ],
+    [
+      "S0",
+      "S5",
+      "primary index (u16 endpoints; selector flags)",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "S2",
+      "S5",
+      "independent secondary ordinal domain",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "S4",
+      "S5",
+      "existing degree loop, S4 IDs recognized on donor records; unknown field 291 outside tested paths",
+      "HOST_PERTURBATION"
+    ],
+    [
+      "S6",
+      "S5",
+      "existing first u16 key in NCDR-219; rest partially known",
+      "HOST_PERTURBATION"
+    ],
+    [
+      "S7/S8",
+      "S5",
+      "existing edge-key domain; no general new row writer",
+      "STATIC_VERIFIED"
+    ],
+    [
+      "S7/S8",
+      "IOF",
+      "known existing S8 row to name ID; no new search proof",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "IOF",
+      "RL",
+      "RL records refer to IOF; existing Žižkova link",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "IOF",
+      "IL",
+      "original index groups; new address insertion not verified",
+      "STRUCTURAL_VERIFIED"
+    ],
+    [
+      "RT",
+      "ROUTE",
+      "container verified, relation to regional routing unknown",
+      "UNKNOWN"
+    ],
+    [
+      "FEA",
+      "PARCEL_SELECTION",
+      "FEA grid verified on sampled cells but no S0 index linkage",
+      "UNKNOWN"
+    ],
+    [
+      "S5",
+      "ROUTE",
+      "static consumers only, no OEM route and no full costs",
+      "STATIC_VERIFIED"
+    ]
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "module": "NavigationRem.dll",
+  "code_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "edges": [
+    {
+      "caller": "0x03019A9C",
+      "target": "0x0301A818",
+      "call": {
+        "pc": "0x03019AAE",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019AB0",
+        "bytes": "fc34",
+        "instruction": "add r15,r4"
+      },
+      "role": "Obtain resource-descriptor array; copied as 36-byte rows into 28-byte registry rows",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x03019AA8",
+        "bytes": "66d0",
+        "instruction": "mov.l 0x3019c44,r0"
+      },
+      "literal_address": "0x03019C44",
+      "link_va": "0x0101A818"
+    },
+    {
+      "caller": "0x0301983C",
+      "target": "0x0301A894",
+      "call": {
+        "pc": "0x03019900",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019902",
+        "bytes": "a164",
+        "instruction": "mov.w @r10,r4"
+      },
+      "role": "Resolve a registry candidate's parcel catalogue",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x030198F4",
+        "bytes": "59d0",
+        "instruction": "mov.l 0x3019a5c,r0"
+      },
+      "literal_address": "0x03019A5C",
+      "link_va": "0x0101A894"
+    },
+    {
+      "caller": "0x0301A894",
+      "target": "0x0301AF4C",
+      "call": {
+        "pc": "0x0301A9A6",
+        "bytes": "d1b2",
+        "instruction": "bsr 0x301af4c"
+      },
+      "delay_slot": {
+        "pc": "0x0301A9A8",
+        "bytes": "8364",
+        "instruction": "mov r8,r4"
+      },
+      "role": "Kind-index 2 under guard: read interleaved parcel catalogue",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0301AF4C",
+      "target": "0x0301E4BC",
+      "call": {
+        "pc": "0x0301AFB4",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301AFB6",
+        "bytes": "b41f",
+        "instruction": "mov.l r11,@(0x10,r15)"
+      },
+      "role": "Read n*24 bytes in bounded chunks starting at resource+0x72",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0301AFAC",
+        "bytes": "43d0",
+        "instruction": "mov.l 0x301b0bc,r0"
+      },
+      "literal_address": "0x0301B0BC",
+      "link_va": "0x0101E4BC"
+    },
+    {
+      "caller": "0x0301AF4C",
+      "target": "0x0304D588",
+      "call": {
+        "pc": "0x0301AFEC",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301AFEE",
+        "bytes": "8364",
+        "instruction": "mov r8,r4"
+      },
+      "role": "Convert bbox16 half of interleaved row when requested",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0301AFE8",
+        "bytes": "35d0",
+        "instruction": "mov.l 0x301b0c0,r0"
+      },
+      "literal_address": "0x0301B0C0",
+      "link_va": "0x0104D588"
+    },
+    {
+      "caller": "0x0301AF4C",
+      "target": "0x0304D640",
+      "call": {
+        "pc": "0x0301B000",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301B002",
+        "bytes": "9364",
+        "instruction": "mov r9,r4"
+      },
+      "role": "Convert extent8 half of interleaved row when requested",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0301AFFC",
+        "bytes": "37d0",
+        "instruction": "mov.l 0x301b0dc,r0"
+      },
+      "literal_address": "0x0301B0DC",
+      "link_va": "0x0104D640"
+    },
+    {
+      "caller": "0x0301983C",
+      "target": "0x03019BC4",
+      "call": {
+        "pc": "0x0301992C",
+        "bytes": "4ab1",
+        "instruction": "bsr 0x3019bc4"
+      },
+      "delay_slot": {
+        "pc": "0x0301992E",
+        "bytes": "251f",
+        "instruction": "mov.l r2,@(0x14,r15)"
+      },
+      "role": "Query the candidate catalogue by coordinate",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x03019BC4",
+      "target": "0x030204E8",
+      "call": {
+        "pc": "0x03019BF0",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019BF2",
+        "bytes": "991f",
+        "instruction": "mov.l r9,@(0x24,r15)"
+      },
+      "role": "Initialize tree with input coordinate and three callbacks",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x03019BD8",
+        "bytes": "1dd0",
+        "instruction": "mov.l 0x3019c50,r0"
+      },
+      "literal_address": "0x03019C50",
+      "link_va": "0x010204E8"
+    },
+    {
+      "caller": "0x030204E8",
+      "target": "0x030201BC",
+      "call": {
+        "pc": "0x03020540",
+        "bytes": "3cbe",
+        "instruction": "bsr 0x30201bc"
+      },
+      "delay_slot": {
+        "pc": "0x03020542",
+        "bytes": "00e6",
+        "instruction": "mov #0x0,r6"
+      },
+      "role": "Enter point search",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0301983C",
+      "target": "0x0300D19C",
+      "call": {
+        "pc": "0x03019970",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03019972",
+        "bytes": "fc36",
+        "instruction": "add r15,r6"
+      },
+      "role": "Pack candidate ID at bits 28..31, ordinal at bits 12..27; pass kind and output pointer",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0301996C",
+        "bytes": "41d0",
+        "instruction": "mov.l 0x3019a74,r0"
+      },
+      "literal_address": "0x03019A74",
+      "link_va": "0x0100D19C"
+    },
+    {
+      "caller": "0x0300D19C",
+      "target": "0x0300DACC",
+      "call": {
+        "pc": "0x0300D2B4",
+        "bytes": "0ab4",
+        "instruction": "bsr 0x300dacc"
+      },
+      "delay_slot": {
+        "pc": "0x0300D2B6",
+        "bytes": "341f",
+        "instruction": "mov.l r3,@(0x10,r15)"
+      },
+      "role": "Cache-miss path after range and directory checks",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0300DACC",
+      "target": "0x0301E290",
+      "call": {
+        "pc": "0x0300DB5A",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0300DB5C",
+        "bytes": "d365",
+        "instruction": "mov r13,r5"
+      },
+      "role": "Mode-2 branch extent8 crosses into resource I/O; r4 resource code, r5 mapped selector, r6 buffer, r7 packed size; stack +0x10 raw size, +0x14 offset",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0300DB50",
+        "bytes": "61d0",
+        "instruction": "mov.l 0x300dcd8,r0"
+      },
+      "literal_address": "0x0300DCD8",
+      "link_va": "0x0101E290"
+    },
+    {
+      "caller": "0x0301E290",
+      "target": "0x0301E4BC",
+      "call": {
+        "pc": "0x0301E382",
+        "bytes": "9bb0",
+        "instruction": "bsr 0x301e4bc"
+      },
+      "delay_slot": {
+        "pc": "0x0301E384",
+        "bytes": "241f",
+        "instruction": "mov.l r2,@(0x10,r15)"
+      },
+      "role": "Read direct if sizes equal; alternate below",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0301E290",
+      "target": "0x0301E4BC",
+      "call": {
+        "pc": "0x0301E394",
+        "bytes": "92b0",
+        "instruction": "bsr 0x301e4bc"
+      },
+      "delay_slot": {
+        "pc": "0x0301E396",
+        "bytes": "241f",
+        "instruction": "mov.l r2,@(0x10,r15)"
+      },
+      "role": "Read packed bytes to intermediate buffer if sizes differ",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0301E290",
+      "target": "0x03053ED0",
+      "call": {
+        "pc": "0x0301E3A6",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0301E3A8",
+        "bytes": "e254",
+        "instruction": "mov.l @(0x8,r14),r4"
+      },
+      "role": "Packed branch: r4 final buffer, r5 expected destination length, r6 packed scratch, r7 source length",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0301E39E",
+        "bytes": "3fd0",
+        "instruction": "mov.l 0x301e49c,r0"
+      },
+      "literal_address": "0x0301E49C",
+      "link_va": "0x01053ED0"
+    },
+    {
+      "caller": "0x0300DACC",
+      "target": "0x0304D6B4",
+      "call": {
+        "pc": "0x0300DBC2",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0300DBC4",
+        "bytes": "c364",
+        "instruction": "mov r12,r4"
+      },
+      "role": "Copy 46-byte block directory out of caller buffer",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0300DBBE",
+        "bytes": "3dd0",
+        "instruction": "mov.l 0x300dcb4,r0"
+      },
+      "literal_address": "0x0300DCB4",
+      "link_va": "0x0104D6B4"
+    },
+    {
+      "caller": "0x0300DACC",
+      "target": "0x0304DBE8",
+      "call": {
+        "pc": "0x0300DC22",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0300DC24",
+        "bytes": "a41f",
+        "instruction": "mov.l r10,@(0x10,r15)"
+      },
+      "role": "Dispatch block sections from read buffer",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0300DC18",
+        "bytes": "27d0",
+        "instruction": "mov.l 0x300dcb8,r0"
+      },
+      "literal_address": "0x0300DCB8",
+      "link_va": "0x0104DBE8"
+    },
+    {
+      "caller": "0x0304DBE8",
+      "target": "0x0304D6F0",
+      "call": {
+        "pc": "0x0304DC8E",
+        "bytes": "2fbd",
+        "instruction": "bsr 0x304d6f0"
+      },
+      "delay_slot": {
+        "pc": "0x0304DC90",
+        "bytes": "da6d",
+        "instruction": "negc r13,r13"
+      },
+      "role": "Decode S0 from block base plus section offset",
+      "status": "STATIC_VERIFIED"
+    },
+    {
+      "caller": "0x0306D2B6",
+      "target": "0x030718AC",
+      "call": {
+        "pc": "0x0306D2C4",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x0306D2C6",
+        "bytes": "f754",
+        "instruction": "mov.l @(0x1c,r15),r4"
+      },
+      "role": "Route entry caller fragment; not region-selection link",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x0306D2B6",
+        "bytes": "71d0",
+        "instruction": "mov.l 0x306d47c,r0"
+      },
+      "literal_address": "0x0306D47C",
+      "link_va": "0x010718AC"
+    },
+    {
+      "caller": "0x030718AC",
+      "target": "0x03098AE8",
+      "call": {
+        "pc": "0x03071960",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03071962",
+        "bytes": "fc36",
+        "instruction": "add r15,r6"
+      },
+      "role": "Routing search call, not parcel I/O",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x03071958",
+        "bytes": "1fd0",
+        "instruction": "mov.l 0x30719d8,r0"
+      },
+      "literal_address": "0x030719D8",
+      "link_va": "0x01098AE8"
+    },
+    {
+      "caller": "0x03015E28",
+      "target": "0x03054EC0",
+      "call": {
+        "pc": "0x03015E52",
+        "bytes": "0b40",
+        "instruction": "jsr @r0"
+      },
+      "delay_slot": {
+        "pc": "0x03015E54",
+        "bytes": "fc34",
+        "instruction": "add r15,r4"
+      },
+      "role": "Pass literal zone.cfg pathname string to resource loader",
+      "status": "STATIC_VERIFIED",
+      "literal_load": {
+        "pc": "0x03015E50",
+        "bytes": "94d0",
+        "instruction": "mov.l 0x30160a4,r0"
+      },
+      "literal_address": "0x030160A4",
+      "link_va": "0x01054EC0"
+    }
+  ],
+  "instruction_landmarks": [
+    {
+      "pc": "0x03019898",
+      "bytes": "6c01",
+      "instruction": "mov.b @(r0,r6),r1"
+    },
+    {
+      "pc": "0x030198B4",
+      "bytes": "3334",
+      "instruction": "cmp/ge r3,r4"
+    },
+    {
+      "pc": "0x030198BC",
+      "bytes": "4332",
+      "instruction": "cmp/ge r4,r2"
+    },
+    {
+      "pc": "0x030198C4",
+      "bytes": "1334",
+      "instruction": "cmp/ge r1,r4"
+    },
+    {
+      "pc": "0x030198CA",
+      "bytes": "4333",
+      "instruction": "cmp/ge r4,r3"
+    },
+    {
+      "pc": "0x030198D4",
+      "bytes": "b285",
+      "instruction": "mov.w @(0x4,r11),r0"
+    },
+    {
+      "pc": "0x03019954",
+      "bytes": "a163",
+      "instruction": "mov.w @r10,r3"
+    },
+    {
+      "pc": "0x03019956",
+      "bytes": "1d43",
+      "instruction": "shld r1,r3"
+    },
+    {
+      "pc": "0x0301995C",
+      "bytes": "fd85",
+      "instruction": "mov.w @(0x1a,r15),r0"
+    },
+    {
+      "pc": "0x03019964",
+      "bytes": "1d40",
+      "instruction": "shld r1,r0"
+    },
+    {
+      "pc": "0x03019966",
+      "bytes": "0b24",
+      "instruction": "or r0,r4"
+    },
+    {
+      "pc": "0x03019B8C",
+      "bytes": "3453",
+      "instruction": "mov.l @(0x10,r3),r3"
+    },
+    {
+      "pc": "0x03019B94",
+      "bytes": "1551",
+      "instruction": "mov.l @(0x14,r1),r1"
+    },
+    {
+      "pc": "0x03019B9C",
+      "bytes": "2652",
+      "instruction": "mov.l @(0x18,r2),r2"
+    },
+    {
+      "pc": "0x03019BA4",
+      "bytes": "3753",
+      "instruction": "mov.l @(0x1c,r3),r3"
+    },
+    {
+      "pc": "0x03019C18",
+      "bytes": "5506",
+      "instruction": "mov.w r5,@(r0,r6)"
+    },
+    {
+      "pc": "0x030201E6",
+      "bytes": "4333",
+      "instruction": "cmp/ge r4,r3"
+    },
+    {
+      "pc": "0x030201EA",
+      "bytes": "a9a0",
+      "instruction": "bra 0x3020340"
+    },
+    {
+      "pc": "0x0301AF7E",
+      "bytes": "7701",
+      "instruction": "mul.l r7,r1"
+    },
+    {
+      "pc": "0x0301AF82",
+      "bytes": "72eb",
+      "instruction": "mov #0x72,r11"
+    },
+    {
+      "pc": "0x0301AFFA",
+      "bytes": "107d",
+      "instruction": "add #0x10,r13"
+    },
+    {
+      "pc": "0x0301B008",
+      "bytes": "087d",
+      "instruction": "add #0x8,r13"
+    },
+    {
+      "pc": "0x0300DB3E",
+      "bytes": "635c",
+      "instruction": "mov.l @(0xc,r6),r12"
+    },
+    {
+      "pc": "0x0300DB48",
+      "bytes": "c385",
+      "instruction": "mov.w @(0x6,r12),r0"
+    },
+    {
+      "pc": "0x0300DB4C",
+      "bytes": "c285",
+      "instruction": "mov.w @(0x4,r12),r0"
+    },
+    {
+      "pc": "0x0300DB56",
+      "bytes": "c261",
+      "instruction": "mov.l @r12,r1"
+    },
+    {
+      "pc": "0x0301E2CA",
+      "bytes": "0b42",
+      "instruction": "jsr @r2"
+    },
+    {
+      "pc": "0x0301E2E2",
+      "bytes": "0b42",
+      "instruction": "jsr @r2"
+    },
+    {
+      "pc": "0x0301E370",
+      "bytes": "e452",
+      "instruction": "mov.l @(0x10,r14),r2"
+    },
+    {
+      "pc": "0x0301E372",
+      "bytes": "203d",
+      "instruction": "cmp/eq r2,r13"
+    },
+    {
+      "pc": "0x0304DC8C",
+      "bytes": "7c36",
+      "instruction": "add r7,r6"
+    },
+    {
+      "pc": "0x03015E34",
+      "bytes": "a8d4",
+      "instruction": "mov.l 0x30160d8,r4"
+    }
+  ],
+  "limits": [
+    "static calls do not prove traversed branches",
+    "cached registry path vs directory lookup are distinct",
+    "exact GPS caller, initialized registry and resource resolver not reproduced",
+    "routine heading for 0x0306D2B6 is an observed caller fragment only"
+  ]
+}

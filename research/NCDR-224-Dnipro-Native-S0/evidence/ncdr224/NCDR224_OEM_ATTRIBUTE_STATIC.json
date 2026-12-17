@@ -1,0 +1,53 @@
+{
+  "status": "STATIC_VERIFIED",
+  "s5_provenance": {
+    "0x304dd1e": "4d18",
+    "0x304dd2e": "b7bd",
+    "0x304d8fa": "2228",
+    "0x304d90c": "2405",
+    "0x3068a24": "1d55",
+    "0x3068a30": "1cbf",
+    "0x306886c": "5261",
+    "0x3068870": "1114",
+    "0x3068874": "5584",
+    "0x306887c": "11c0",
+    "0x306887e": "5484",
+    "0x3068880": "10c0"
+  },
+  "s5_side_selector": {
+    "0x3068ab4": "2d46",
+    "0x3068ac8": "1d44",
+    "0x3068adc": "01c9",
+    "0x3068b0e": "3d44",
+    "0x3068b12": "1924",
+    "0x3068b24": "2d44",
+    "0x3068b26": "3924",
+    "0x3068b2c": "3f89",
+    "0x3068bd4": "122d",
+    "0x3068bd8": "1223"
+  },
+  "s5_lookup_cost_like": {
+    "0x3068c5c": "3154",
+    "0x3068c62": "0947",
+    "0x3068c64": "1927",
+    "0x3068c70": "07c8",
+    "0x3068cd6": "9e04",
+    "0x3068cdc": "9e05",
+    "0x3068cf4": "9501"
+  },
+  "s6_count_zero": {
+    "0x304dd8e": "9d85",
+    "0x304dd9a": "118d",
+    "0x304dd9c": "222c",
+    "0x304ddae": "f1bd"
+  },
+  "s6_aux_word": {
+    "0x304d9ea": "8281",
+    "0x300025c": "8285",
+    "0x3000268": "9281"
+  },
+  "scope": {
+    "s5": "Packed word at +0 carried into adjacency output +4; endpoint selector chooses bit 12 vs 13 and set branch writes -2 to endpoint references. This is graph representation behavior, not one-way encoding proven. Separate bits 3..6 and 0..2 govern lookup reaching stored u16 at 0x3068cf4; total travel cost and direction semantics unresolved.",
+    "s6": "Zero count accepted by loader branch and present in original edge-bearing blocks. Unknown +3 preserved into emitter; ultimate consumer and any navigation usability beyond loader remain unproven."
+  }
+}

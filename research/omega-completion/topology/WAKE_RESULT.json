@@ -1,0 +1,24 @@
+{
+  "release": "NO_GO",
+  "scope": "canonical reciprocal S5 byte/readback + projected Source-ID keys; not serialized",
+  "mp0_sha256": "06662bc79627bccfbe8d4d844ea69f7d461d014b2dbff00d443fa1b415c97cc1",
+  "ledger_sha256": "b8df5216ca216c914b380bab3fd226435374c69318550a3e950459cfd0d398f8",
+  "canonical_pairs_checked": 1527,
+  "affected_distinct_pairs": 527,
+  "affected_directed_witnesses": 573,
+  "stale_key_aliases": 573,
+  "stale_key_negative_rejected": 573,
+  "projected_nodes": 101407,
+  "new_edges_integrated": 0,
+  "private_witness_sha256": "9f36effdd5aa7b0b68d5f58e934238378792e39dd337bc11d188d98eb3ca32e6",
+  "isolated_existing_writer": {
+    "blocks_tested": 32,
+    "lexicographic_alternative": {
+      "coincident segment length has no verified encoding": 32
+    },
+    "new_parcels_written": 0,
+    "candidate_mp0_emitted": false
+  },
+  "address_evidence": "baseline S8 not present in resource stage; existing detached CT/CL/RT/RL cannot establish physical addresses on remapped candidate",
+  "next_contract": "existing parcel writer must support explicit positive physical lengths on distinct local Source-ID endpoints sharing XY, with strict independent foreign-owner and stale-key negatives; no change to canonical writer checks during run"
+}

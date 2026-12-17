@@ -1,0 +1,6 @@
+# FEA: original spatial ownership, not native rendering
+Run `python spatial_audit.py BNLZ.FEA CEZ.FEA SCZ.FEA` on local originals. The JSON emits only input SHA-256 and aggregate counts.
+
+Across 2,355,079 parsed original records, 2,354,479 fit the **closed** owner rectangle but only 1,524,237 fit the **half-open** rectangle. Exact rational strict-interior intersection confirmed 600 spills into a neighboring cell interior, and every one also crosses the owner interior. All are at levels 0–1, from record kinds 20–26. All 165,460 records of those seven kinds nevertheless have a header anchor in the half-open owner rectangle. The closed rectangle contains every record of the other observed kinds. All 608,403 kind-195 records fit wholly in the half-open rectangle.
+
+The full census rejects universal clipping and universal anchor ownership. An anchor rule constrained to kinds 20–26 is supported on these samples, but observed containment does not establish the writer's placement or scale filtering policy. In particular, the point buffer of a native decoder may differ from the lossless stored coordinates; this audit explicitly uses the latter. It does not infer rules for neighbor traversal, duplication, route overlays, display styles, or CID acceptance.

@@ -1,0 +1,65 @@
+{
+  "root enlarged but no matching child": {
+    "status": "PASS",
+    "ordinals": [],
+    "checked_count": 96
+  },
+  "append without reordering": {
+    "status": "PASS",
+    "violations": [
+      {
+        "parent": 91,
+        "child": 183,
+        "slot": 2,
+        "split": 683123,
+        "child_envelope": [
+          68006,
+          4846189,
+          3505132,
+          5840772
+        ]
+      },
+      {
+        "parent": 1,
+        "child": 4,
+        "slot": 1,
+        "split": 4887342,
+        "child_envelope": [
+          -916181,
+          4846189,
+          3505132,
+          7317051
+        ]
+      }
+    ]
+  },
+  "incorrect split order": {
+    "status": "PASS",
+    "reason": "invalid subtree split {'parent': 441, 'child': 884, 'slot': 0, 'split': 2036380, 'child_envelope': (990682, 4856586, 2128647, 5717749)}"
+  },
+  "new row uses donor extent": {
+    "status": "PASS",
+    "reason": "unverified new extent masquerades as payload"
+  },
+  "fractional grid": {
+    "status": "PASS",
+    "reason": "invalid fixed-point rectangle"
+  },
+  "wrong offset expectation": {
+    "status": "PASS",
+    "reason": "wrong offset"
+  },
+  "wrong source resource": {
+    "status": "PASS",
+    "reason": "wrong donor region or changed MP0"
+  },
+  "corrupt stream": {
+    "status": "PASS",
+    "reason": "bad compressed payload"
+  },
+  "valid stock zlib is not Dnipro geometry": {
+    "status": "PASS",
+    "decoded_sha256": "989a366dc1d53aeaeccfa50941ede1dcc0fe5368fb7dc83293867d8d0733d6dc",
+    "s0_nodes_in_Dnipro": 0
+  }
+}

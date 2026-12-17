@@ -1,0 +1,74 @@
+{
+  "status": "NO_GO",
+  "scope": "detached FILE_EXACT interior hop, host-supplied end keys, not canonical city, not address search or proof of all negative controls",
+  "forward_positive": [
+    {
+      "variant": "1.1.NON_DRIVABLE_FIXTURE.mp0lab",
+      "sha256": "64879d51a3ee0edbbd8e54c5098dc5f678d2e71b68616aecd112f69961e1bdf7",
+      "rows": 27,
+      "exact_local_hop": [
+        45096,
+        45095
+      ],
+      "same_xy": true,
+      "operand": 1,
+      "native_record_sha256": "185f0674e87f3e20192be6500eb2eb7a53826bc248ea5b29f181daaf13616f49"
+    },
+    {
+      "variant": "1.2.NON_DRIVABLE_FIXTURE.mp0lab",
+      "sha256": "622b7601c12ba1999ac7b861be0f762c17518886ddb1d0a67936d759b7da0128",
+      "rows": 27,
+      "exact_local_hop": [
+        45096,
+        45095
+      ],
+      "same_xy": true,
+      "operand": 2,
+      "native_record_sha256": "472b1bae3dd37300ede24444f6afe4a82220a56b2c0c096a2334c6dc81a76c0f"
+    },
+    {
+      "variant": "1.3.NON_DRIVABLE_FIXTURE.mp0lab",
+      "sha256": "6719254bd8890e39cce9c4c504c87c174c78c31e9c5a22878135e2b26fd98d87",
+      "rows": 27,
+      "exact_local_hop": [
+        45096,
+        45095
+      ],
+      "same_xy": true,
+      "operand": 3,
+      "native_record_sha256": "6740d9534477a8c1ff526546f75f062680dbc6233cb6f2ec70e170cd9a6d39b0"
+    },
+    {
+      "variant": "1.103.NON_DRIVABLE_FIXTURE.mp0lab",
+      "sha256": "024a48b97343b5575cde928cea5c599e1dbb99759367655810fa62e9dbb52b4e",
+      "rows": 27,
+      "exact_local_hop": [
+        45096,
+        45095
+      ],
+      "same_xy": true,
+      "operand": 103,
+      "native_record_sha256": "47240739d1ea033f48111bdd9af715b4d5cc8e214fed26546523903eba605ef4"
+    }
+  ],
+  "zero_length": "harness boundary in both same-XY and separate-XY variants; not stock rejection",
+  "no_physical_link_control": {
+    "same_xy": true,
+    "s5_edge_removed_s4_rebuilt": true,
+    "independent_container_read": true,
+    "status": 2,
+    "route_rows": 0,
+    "harness_boundary": false
+  },
+  "reverse_controls": {
+    "same_xy_lengths": [
+      1,
+      2,
+      3
+    ],
+    "all_status": 2,
+    "route_rows": 0,
+    "harness_boundary": false,
+    "interpretation": "separate-XY reverse comparison not established, not evidence about effect of shared XY"
+  }
+}

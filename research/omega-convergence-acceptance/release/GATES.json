@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "commit": "7afd697b7347b8adab0a5d89566bae6f078c06f2",
+  "mp0_sha256": "947b2d1b1980a148ae22bebbc409b17eec6ec18dc5329720d171a8e58da2c3c2",
+  "overall": "NO_GO",
+  "strict": ["MP0","CTY","ZONE.CFG"],
+  "offline": ["MP0","CTY","ZONE.CFG","RD","CT","CL","RT","RL","PDX"],
+  "native_accepted": [],
+  "scope": "Requirements dossier, not proof or a promotion mechanism. Strict means byte-pinned laboratory transaction, not proof of native loading. CTY staged; native identity still requires closure.",
+  "common_structural_requirements": ["Independent regeneration twice from the same pinned source, not copies", "Independent full parse with payload hash and same-revision dependency digest verification", "Negative fixtures reject wrong physical IDs, wrong revisions, truncation and swapped resources where applicable"],
+  "external": {
+    "E1": "Lawfully available unmodified supported Siemens/WinCE SH4 with a known accepted original regional control and traceable open/register/read/close/reopen.",
+    "E2": "Stationary stock head-unit candidate comparison after separate approval; no firmware/update payload or experimental driving. Device trace must bind the final self-made candidate (all resource digests).",
+    "E3": "Verified original optical reference with applicable physical track/session attributes and successful stock control; ISO filesystem structure alone does not prove compatibility."
+  },
+  "missing": {
+    "RD": {
+      "exists": "Detached update rebuilt 2,548 rectangles; independent geometry check binds 40,090 S5 records and 39,241 source segments. NaviDB name test did not consume corrected RD.",
+      "needs": "Regenerate the complete city RD from source and prove same-revision street ordinal, bounds and crosslinks, including active S8 and IOF references.",
+      "test": "Read every RD ordinal and rectangle independently, prove endpoint containment and same road identity; reject zero-size misplaced bounds and shifted ordinals. Native stock selects road identity from corrected RD, not supplied edge IDs.",
+      "depends": ["MP0","S8","IOF","CTY","RL"], "external": ["E1","E2"]
+    },
+    "CT": {
+      "exists": "Detached global index traversed by unchanged NaviDB in the lab; five successful names are not full city coverage.",
+      "needs": "Bind city/range ordinals to candidate CTY and CL under the actual city selection path.",
+      "test": "Exhaustively round-trip active city/prefix entries with matching CL and CTY; reject out-of-range and cross-revision IDs; verify city selection with stock-loaded resources.",
+      "depends": ["CTY","CL"], "external": ["E1","E2"]
+    },
+    "CL": {
+      "exists": "Detached trie traversed by unchanged NaviDB in the lab; short terminal and longer continuation both exercised.",
+      "needs": "Prove complete prefix/terminal ordering and city ID binding to CT, then RT; resolve or explicitly quarantine name collisions.",
+      "test": "Exhaustive positive lookup of every active key, negative/ambiguous prefix controls and swapped CT/RT artifact; repeat on stock-loaded candidate.",
+      "depends": ["CT","RT","CTY"], "external": ["E1","E2"]
+    },
+    "RT": {
+      "exists": "Global detached RT/RL replaced page-local tables; OEM lab selected ordinals 1023, 1024, 2547 and 809.",
+      "needs": "All active RT entries must traverse to the correct global RL and RD identity; bind stock headers and native resource origin.",
+      "test": "Round-trip all active names across former page boundaries and terminal/prefix cases with independent reader; corrupt next pointer and mismatch RL digest; prove live stock name search.",
+      "depends": ["CL","RL","RD"], "external": ["E1","E2"]
+    },
+    "RL": {
+      "exists": "Laboratory NaviDB return includes KOSMICHNA ordinal 809; does not prove road selection from this ordinal.",
+      "needs": "Finish global RL to RD/IOF selection binding; no fallback to manually supplied ordinal, or page-local reuse.",
+      "test": "Enumerate ready RL outcomes, resolve exact RD/IOF ordinal and reject off-by-one or cross-page identities; then select names via stock startup and prove selected RD/road.",
+      "depends": ["RT","RD","IOF"], "external": ["E1","E2"]
+    },
+    "IOF": {
+      "exists": "Stock explicit owner linkage can be inspected; remote boundary labels do not close unresolved explicit IL joins.",
+      "needs": "Define explicit/implicit owner rules and correct pointer/list bounds on same RD/S8 ordinals. City writer and binding not proven.",
+      "test": "Check every owner and span against IL, reject missing/out-of-bounds/aliased owners per proven rules; supported runtime resolves an implicit and an explicit address without injected keys.",
+      "depends": ["RD","IL","S8","MP0"], "external": ["E1","E2"]
+    },
+    "IL": {
+      "exists": "Explicit physical S4-head linkage is structurally supported; 1,708,511 remaining explicit records lack both local S8 witnesses even after reciprocal boundary supplementation.",
+      "needs": "Determine correct explicit membership and implicit generation/order, then produce candidate records with actual MP0/IOF linkage.",
+      "test": "Resolve each target and generation rule, including same coordinates but different physical IDs, boundary and implicit cases; stock resolves intended road, exact within-edge position and house where supported.",
+      "depends": ["IOF","RD","S8","MP0"], "external": ["E1","E2"]
+    },
+    "FEA": {
+      "exists": "Stock level-directory round trips and corrupt-directory rejections; no confirmed city FEA geometry writer/renderer.",
+      "needs": "Emit complete native city geometry and spatial/scale indexes; bind road line IDs to the same revision.",
+      "test": "Exhaustively read cell ranges and levels, validate spatial queries with seam negatives and wrong revision, and capture actual stock CID roads, labels and route line at multiple scales.",
+      "depends": ["MP0","RD","CTY"], "external": ["E1","E2"]
+    },
+    "PDX": {
+      "exists": "Stock sample resolves zero-based CTY keys; laboratory sample fixed key 1 to 0 and reads 14 rows per index. Stock structural writer round trip needs supplied bucket boundaries.",
+      "needs": "Confirm bucket derivation, header identity, approved civilian categories and index grouping on full same-revision city data. No uncertain categories enabled.",
+      "test": "Independently read/reconcile both indexes against source and CTY; reject wrong key and swapped index; stock city and spatial POI queries return expected identity without injected keys.",
+      "depends": ["CTY"], "external": ["E1","E2"]
+    }
+  },
+  "cross_cutting": {
+    "S8": "MP0 has no S8 on this candidate. Confirm address-side and house-range encoding on original controls, generate it from source, verify S5/RD/IOF referential closure, issue new MP0 SHA-256 if bytes change, rebuild every dependent resource with new provenance.",
+    "transport": "Confirm lengths, directional access, legal turns and route weights independently; unknown cannot be substituted by allowed or prohibited. Include parallel edges and exact road positions.",
+    "release": "Require one byte-bound complete revision, original-vs-candidate native lifecycle, exact address-to-route, transport, CID and stock guidance, and compatible optical media. Keep disabled ZONE.CFG and no physical-use image until gates pass."
+  }
+}
