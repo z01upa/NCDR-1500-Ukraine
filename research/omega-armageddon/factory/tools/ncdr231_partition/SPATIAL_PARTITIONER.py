@@ -49,7 +49,7 @@ def _graph(g):
     return nodes,coords,arcs,pair_by_segment,incidence
 
 
-def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50):
+def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50, *, lab_long_s4=False):
     if strategy not in ('min-cut','median','grid'):
         raise ValueError('unsupported strategy')
     if not 1 <= max_raw <= MAX_RAW or grid_size < 1:
@@ -60,8 +60,12 @@ def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50):
         # Reserve an S5-sized slot for each incident segment, including cuts.
         # S2 and unknown section bytes are deliberately NOT estimated.
         e = len(set().union(*(inc[i] for i in ids)))
-        n = len(ids)
-        raw = 46 + len(new_s0(sorted(coords[i] for i in ids))) + 10*n + 14*e if n <= MAX_RAW else MAX_RAW+1
+        continuations = sum(len(inc[i]) >= 5 for i in ids) if lab_long_s4 else 0
+        n = len(ids) + continuations
+        # Continuation repeats its preceding S0 point and therefore adds
+        # one four-byte zero delta, without introducing a separate run.
+        raw = (46 + len(new_s0(sorted(coords[i] for i in ids))) +
+               4*continuations + 10*n + 14*e) if n <= MAX_RAW else MAX_RAW+1
         return raw,e
 
     if strategy == 'grid':
@@ -155,13 +159,13 @@ def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50):
     degree = Counter(len(inc[i]) for i in nodes)
     pair_counts = Counter(pairs.values())
     result = dict(scope='DETACHED_GRAPH_PLAN_ONLY',strategy=strategy,
-          raw_projection_cap=max_raw, raw_projection_excludes=['S2','continuations','ancillary sections','compressed extent','runtime memory'],
+          raw_projection_cap=max_raw, raw_projection_excludes=['S2','ancillary sections','compressed extent','runtime memory'] + ([] if lab_long_s4 else ['continuations']),
           native_limits=dict(local_s5_keys=MAX_EDGES,native_unpacked_extent=MAX_RAW, existing_lab_parcel_count=MAX_PARCELS),
           attribution=g['attribution'],original_osm_sha256=g['source_sha256'],
           source_exclusions={k:sorted(g['excluded_'+k],key=canonical) for k in ('ways','segments')},
           parcels=parcels,cuts=cuts,restrictions=restrictions,
           blockers=dict(interparcel_encoding=bool(cuts),access=any(a['access_status']=='UNKNOWN_ACCESS' for a in arcs),
-              restriction_encoding=bool(restrictions),s4_profile_unsupported_degree=sum(v for k,v in degree.items() if not 1<=k<=4),
+              restriction_encoding=bool(restrictions),s4_profile_unsupported_degree=sum(v for k,v in degree.items() if not 1<=k<=(7 if lab_long_s4 else 4)),
               s5_profile_parallel_pairs=sum(v>1 for v in pair_counts.values())))
     verify(g,result)
     return result

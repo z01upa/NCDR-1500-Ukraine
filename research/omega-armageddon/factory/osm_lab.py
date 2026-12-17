@@ -9,7 +9,7 @@ from prometheus_geometry import need,sha,canon,link,container,plan,readback
 ROADS=set("motorway trunk primary secondary tertiary residential living_street unclassified service road motorway_link trunk_link primary_link secondary_link tertiary_link".split())
 SUFFIX=".NON_DRIVABLE_FIXTURE.mp0lab"
 
-def derive(raw,bbox=None):
+def derive(raw,bbox=None,*,lab_long_s4=False):
     need(b'<!DOCTYPE' not in raw.upper() and b'<!ENTITY' not in raw.upper(),'unsupported XML declaration')
     root=ET.fromstring(raw)
     need(root.tag=='osm' and root.find('remark') is None,'not complete OSM XML')
@@ -52,7 +52,7 @@ def derive(raw,bbox=None):
     for key,p in list(pairs.items()):
         if multiplicity[p]>1: reason='parallel'
         elif any(count[xy[u]]>1 for u in p): reason='ambiguous_quantization'
-        elif any(degree[u]>4 for u in p): reason='degree_above_4'
+        elif any(degree[u]>(7 if lab_long_s4 else 4) for u in p): reason='degree_above_7' if lab_long_s4 else 'degree_above_4'
         else: continue
         skip[key]=reason
         del pairs[key]
@@ -81,11 +81,11 @@ def derive(raw,bbox=None):
       retained_way_segment_node_ids=[[k,i,a,b] for (k,i),(a,b) in pairs.items()])
     return xy,pairs,graph,metadata
 
-def run(base,raw,bbox=None,verify_file=None,budget=2500):
-    xy,pairs,graph,summary=derive(raw,bbox)
+def run(base,raw,bbox=None,verify_file=None,budget=2500,*,lab_long_s4=False):
+    xy,pairs,graph,summary=derive(raw,bbox,lab_long_s4=lab_long_s4)
     need(256<=budget<=65535,'projected budget out of bounds')
     while True:
-        try: parcels=plan(graph,strategy='min-cut',max_raw=budget)['parcels']
+        try: parcels=plan(graph,strategy='min-cut',max_raw=budget,lab_long_s4=lab_long_s4)['parcels']
         except ValueError as exc:
             if 'permits at most' not in str(exc) or budget==65535: raise
             budget=min(65535,budget*2); continue
@@ -94,11 +94,11 @@ def run(base,raw,bbox=None,verify_file=None,budget=2500):
         budget=min(65535,budget*2)
     owners={r['id']:'lab-'+str(p['key'][0]) for p in parcels for r in p['nodes']}
     need(set(owners)==set(xy),'source partition mismatch')
-    if verify_file is None: blob,_=container(link(xy,list(pairs.values()),owners))
+    if verify_file is None: blob,_=container(link(xy,list(pairs.values()),owners,lab_long_s4=lab_long_s4))
     else: blob=verify_file.read_bytes()
     need(blob[13:86]==b"NO_GO"+bytes(68),"wrong laboratory header")
-    result=readback(blob,xy,pairs,owners)
+    result=readback(blob,xy,pairs,owners,lab_long_s4=lab_long_s4)
     result.pop('name')
-    return blob,dict(profile='LAB_GEOMETRY_ONLY',source=summary,artifact=result,partition_projected_budget=budget,
+    return blob,dict(profile='LAB_LONG_S4_GEOMETRY_ONLY' if lab_long_s4 else 'LAB_GEOMETRY_ONLY',source=summary,artifact=result,partition_projected_budget=budget,
         source_graph_sha256=sha(canon(graph)),release='NO_GO',drivable=False,native_execution=False,addresses_encoded=False,
         limitations='Undirected incidence only; no direction, access, turn, real length, native identity, search, or route support. Header uses laboratory scaffold.')

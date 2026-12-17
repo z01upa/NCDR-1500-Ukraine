@@ -11,17 +11,17 @@ import osm_lab
 NAME = 'Region.NON_DRIVABLE_FIXTURE.mp0lab'
 RECEIPT = 'LAB_REVISION.json'
 
-def run(source, folder, verify=False):
+def run(source, folder, verify=False, *, lab_long_s4=False):
     raw = source.read_bytes()
     path = folder / NAME
     if not verify:
-        blob, expected = osm_lab.run(None, raw, budget=8000)
+        blob, expected = osm_lab.run(None, raw, budget=8000, lab_long_s4=lab_long_s4)
         folder.mkdir()
         with path.open('xb') as out:
             out.write(blob)
     if folder.is_symlink() or path.is_symlink():
         raise ValueError('symlink output')
-    decoded, receipt = osm_lab.run(None, raw, verify_file=path, budget=8000)
+    decoded, receipt = osm_lab.run(None, raw, verify_file=path, budget=8000, lab_long_s4=lab_long_s4)
     if not verify and (blob != decoded or expected != receipt):
         raise ValueError('readback drift')
     receipt.update(not_emitted=['CT','CL','RD','CTY','RT','RL','IOF','IL','FEA','PDX','ZONE.CFG'],
@@ -41,9 +41,10 @@ if __name__ == '__main__':
     p.add_argument('folder', type=Path)
     p.add_argument('--verify', action='store_true')
     p.add_argument('--release', action='store_true')
+    p.add_argument('--lab-long-s4', action='store_true', help='opt in to 5–7 arms, geometry only')
     a = p.parse_args()
     try:
-        print(json.dumps(run(a.source, a.folder, a.verify or a.release), sort_keys=True))
+        print(json.dumps(run(a.source, a.folder, a.verify or a.release, lab_long_s4=a.lab_long_s4), sort_keys=True))
     except Exception as exc:
         print('BLOCKED:',exc,file=sys.stderr)
         sys.exit(2)

@@ -27,4 +27,25 @@ class Factory(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 run(s,a)
 
+    def test_long_s4_opt_in_keeps_all_source_arms(self):
+        import xml.etree.ElementTree as ET
+        doc=ET.Element('osm',version='0.6')
+        for n in range(1,10):
+            ET.SubElement(doc,'node',id=str(n),lat='1.0',lon=f'1.{n:05d}')
+        for i,(a,b) in enumerate([(1,j) for j in range(2,8)]+[(8,9)],100):
+            way=ET.SubElement(doc,'way',id=str(i))
+            for n in (a,b):
+                ET.SubElement(way,'nd',ref=str(n))
+            ET.SubElement(way,'tag',k='highway',v='residential')
+        with tempfile.TemporaryDirectory() as root:
+            root=Path(root)
+            src=root/'source.osm'
+            src.write_bytes(ET.tostring(doc))
+            old,new=root/'old',root/'new'
+            self.assertEqual(run(src,old)['independent_logical_edges'],1)
+            self.assertEqual(run(src,new,lab_long_s4=True)['independent_logical_edges'],7)
+            self.assertEqual(run(src,new,True,lab_long_s4=True)['independent_nodes'],9)
+            with self.assertRaises(ValueError):
+                run(src,new,True)
+
 if __name__=='__main__': unittest.main()

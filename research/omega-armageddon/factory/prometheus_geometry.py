@@ -21,8 +21,8 @@ def need(q,text):
     if not q: raise ValueError(text)
 def sha(b): return hashlib.sha256(b).hexdigest()
 def canon(obj): return json.dumps(obj,ensure_ascii=True,sort_keys=True,separators=(",",":")).encode()
-def readback(blob,nodes,picked,owners):
-    v=verify(blob)
+def readback(blob,nodes,picked,owners,*,lab_long_s4=False):
+    v=verify(blob,lab_long_s4=lab_long_s4)
     known_nodes=set(nodes.values())
     edges={tuple(sorted((nodes[a],nodes[b]))) for a,b in picked.values()}
     cut={tuple(sorted((nodes[a],nodes[b]))) for a,b in picked.values() if owners[a]!=owners[b]}

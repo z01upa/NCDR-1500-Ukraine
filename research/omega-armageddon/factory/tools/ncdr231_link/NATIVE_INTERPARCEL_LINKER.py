@@ -42,6 +42,10 @@ def _coincident_local_s0(local, external, edges):
         if any(foreign for foreign,_ in edge) and any(
             not foreign and groups[local[i]]>1 for foreign,i in edge):
             raise ValueError("coincident local key touches an unresolved interparcel edge")
+    return _encode_sorted_s0(local)
+
+
+def _encode_sorted_s0(local):
     runs=[]
     for x,y in local:
         if not runs or not (0<=x-runs[-1][-1][0]<=65535 and -32768<=y-runs[-1][-1][1]<=32767):
@@ -49,10 +53,27 @@ def _coincident_local_s0(local, external, edges):
         runs[-1].append((x,y))
     return encode_s0_runs(runs)
 
-def parcel_bytes(local, external, edges, *, lab_local_coincident=False):
-    # This opt-in affects detached parcel tests only. link()/container() still
-    # use the unchanged default, so existing map readers cannot conflate IDs.
-    s0=_coincident_local_s0(local,external,edges) if lab_local_coincident else new_s0(local)
+def parcel_bytes(local, external, edges, *, lab_local_coincident=False, lab_long_s4=False):
+    if lab_long_s4 and lab_local_coincident:
+        raise ValueError("cannot combine long S4 with ambiguous logical coordinates")
+    if lab_long_s4:
+        # Validate logical S0 before expanding each degree 5–7 head to two
+        # physical slots. Duplicate XY here denotes a continuation, not a node.
+        new_s0(local)
+        degree = Counter(idx for edge in edges for foreign, idx in edge if not foreign)
+        expanded, physical = [], []
+        for idx, point in enumerate(local):
+            physical.append(len(expanded))
+            expanded.append(point)
+            if 5 <= degree[idx] <= 7:
+                expanded.append(point)
+        s0 = _encode_sorted_s0(expanded)
+    else:
+        physical = range(len(local))
+    # Coincident logical nodes are restricted to detached parcel tests. link() still
+    # requires unique coordinates for logical nodes and external matches.
+    if not lab_long_s4:
+        s0=_coincident_local_s0(local,external,edges) if lab_local_coincident else new_s0(local)
     inc = [[] for _ in local]
     s5 = bytearray()
     for eid, ends in enumerate(edges):
@@ -62,15 +83,24 @@ def parcel_bytes(local, external, edges, *, lab_local_coincident=False):
                 flags |= 1 << (12 + side)
             else:
                 inc[idx].append((eid, side))
-        s5.extend(struct.pack("<HHBBHHI", flags, 0, 255, 255, ends[0][1], ends[1][1], 1))
+        mapped = [idx if foreign else physical[idx] for foreign,idx in ends]
+        s5.extend(struct.pack("<HHBBHHI", flags, 0, 255, 255, *mapped, 1))
     s4 = bytearray()
     for refs in inc:
+        if lab_long_s4 and 5 <= len(refs) <= 7:
+            n = len(refs)
+            mask = sum(side << i for i, (_,side) in enumerate(refs))
+            s4.extend(struct.pack("<4B" + "H"*n, n, mask, 0, 0,
+                                  *(eid for eid,_ in refs)))
+            s4.extend(bytes(16-2*n))
+            continue
         if not 1 <= len(refs) <= 4:
             raise ValueError("lab degree must be 1..4")
         head = len(refs) | sum(side << (4+i) for i, (_, side) in enumerate(refs))
         s4.extend(struct.pack("<BB4H", head, 0, *([eid for eid, _ in refs]+[0]*(4-len(refs)))))
     secs = [s0, b"", encode_s2(external), b"", s4, s5] + [b""]*5
-    counts = [len(local), 0, len(external), 0, len(local), len(edges)] + [0]*5
+    slots = len(expanded) if lab_long_s4 else len(local)
+    counts = [slots, 0, len(external), 0, slots, len(edges)] + [0]*5
     if len(edges) > 4096 or 46 + sum(map(len, secs)) > 65535:
         raise ValueError("lab edge or payload size")
     directory, offset = bytearray(), 46
@@ -80,7 +110,7 @@ def parcel_bytes(local, external, edges, *, lab_local_coincident=False):
     return bytes(directory)+bytes(2)+b"".join(secs)
 
 
-def link(nodes, edges, owners):
+def link(nodes, edges, owners, *, lab_long_s4=False):
     if nodes.keys() != owners.keys() or len(set(nodes.values())) != len(nodes):
         raise ValueError("assignment must cover distinct quantized nodes")
     ids = defaultdict(list)
@@ -110,7 +140,7 @@ def link(nodes, edges, owners):
         box = (min(x),min(y),max(x),max(y))
         packed_edges = [tuple((False, local[p][key]) if key in local[p] else (True,extern[key])
                               for key in edge) for edge in es[p]]
-        results[p] = (box, parcel_bytes(coord,[nodes[key] for key in ext],packed_edges))
+        results[p] = (box, parcel_bytes(coord,[nodes[key] for key in ext],packed_edges, lab_long_s4=lab_long_s4))
     return results
 
 

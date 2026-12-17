@@ -10,7 +10,7 @@ def digest(b):
     return sha256(b).hexdigest()
 
 
-def verify(data, *, serialized_lab=False):
+def verify(data, *, serialized_lab=False, lab_long_s4=False):
     def n(a,b,signed=False):
         return int.from_bytes(data[a:a+b],"little",signed=signed)
     if len(data)<114 or data[:13]!=b"(*$SIEMENS&^)":
@@ -41,7 +41,11 @@ def verify(data, *, serialized_lab=False):
         if any(g["sections"][k] or g["index"][k][1] for k in (1,3,6,7,8,9,10)):
             raise ValueError("unsupported sections")
         xy,s2=g["coordinates"],g["secondary"]
-        if (not xy or len(set(xy))!=len(xy) or len(set(s2))!=len(s2)
+        heads=g["nodes"]
+        logical_xy=[xy[idx] for idx in heads] if lab_long_s4 else xy
+        if lab_long_s4 and any(xy[idx+1]!=xy[idx] for idx,node in heads.items() if len(node["prefix"])==4):
+            raise ValueError("continuation coordinate mismatch")
+        if (not xy or len(set(logical_xy))!=len(logical_xy) or len(set(s2))!=len(s2)
                 or any(not (-18000000<=x<=18000000 and -9000000<=y<=9000000) for x,y in xy+s2)):
             raise ValueError("unsupported coordinates")
         x,y=zip(*xy)
@@ -51,7 +55,8 @@ def verify(data, *, serialized_lab=False):
             if max(b[0],box[0])<=min(b[2],box[2]) and max(b[1],box[1])<=min(b[3],box[3]):
                 raise ValueError("overlapping boxes")
         boxes.append(box)
-        for idx,p in enumerate(xy):
+        for idx in (heads if lab_long_s4 else range(len(xy))):
+            p=xy[idx]
             if p in seen_nodes:
                 raise ValueError("duplicate logical coordinate")
             seen_nodes[p]=(i,idx)
@@ -73,7 +78,12 @@ def verify(data, *, serialized_lab=False):
                 endpoints.append(xy[idx])
                 refs=g["nodes"][idx]["refs"]
                 prefix=g["nodes"][idx]["prefix"]
-                if len(prefix)!=2 or prefix[1] or any(g["nodes"][idx]["suffix"]) or prefix[0]>>(4+refs.index(eid))&1 != side:
+                lane=refs.index(eid)
+                if lab_long_s4 and len(prefix)==4:
+                    invalid=prefix[0]!=len(refs) or bool(prefix[1]>>len(refs)) or any(prefix[2:]) or ((prefix[1]>>lane)&1)!=side
+                else:
+                    invalid=len(prefix)!=2 or prefix[1] or ((prefix[0]>>(4+lane))&1)!=side
+                if invalid or any(g["nodes"][idx]["suffix"]):
                     raise ValueError("wrong local side")
             if endpoints[0]==endpoints[1]:
                 raise ValueError("collapsed edge")
@@ -83,6 +93,8 @@ def verify(data, *, serialized_lab=False):
         rows.append(dict(ordinal=i,bbox=box,file_offset=off,packed_size=size,unpacked_size=unpacked,
                          packed_sha256=digest(packed),payload_sha256=digest(raw),s0_count=len(xy),s2_count=len(s2),
                          s2_xyz=s2,s5_count=len(g["edges"])))
+        if lab_long_s4:
+            rows[-1]["s4_logical_head_count"]=len(heads)
         cursor+=size
     root=tuple(n(j,4,True) for j in (94,98,102,106))
     if cursor!=len(data) or envelope(boxes)!=root or geometric(boxes,root):
@@ -98,6 +110,8 @@ def verify(data, *, serialized_lab=False):
             if any(foreign==(seen_nodes[p][0]==i) for p,(foreign,_) in points):
                 raise ValueError("wrong endpoint domain")
         if len(owners)==2:
+            if lab_long_s4 and [p for p,_ in rep[0][2]] != [p for p,_ in rep[1][2]]:
+                raise ValueError("reciprocal endpoint orientation mismatch")
             links.append(dict(coordinates=coords,records=[dict(ordinal=i,edge=e,ordered_endpoints=pts)
                                                        for i,e,pts in rep]))
     return dict(file_sha256=digest(data),size=len(data),logical_edges=sorted(seen_edges),
