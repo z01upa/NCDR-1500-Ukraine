@@ -22,7 +22,7 @@ def content(path):
     return h.hexdigest(),size
 
 
-def check(directory,pinned_manifest):
+def check(directory,pinned_manifest,*,observation=None):
     if not digest(pinned_manifest) or not directory.is_dir() or directory.is_symlink():
         raise ValueError('external pin and capture directory required')
     entries={p.name:p for p in directory.iterdir()}
@@ -73,8 +73,11 @@ def check(directory,pinned_manifest):
             raise ValueError('capture bytes mismatch')
     if set(p.name for p in directory.iterdir())!=set(entries) or entries['manifest.json'].read_bytes()!=manifest:
         raise ValueError('capture inventory changed during verification')
-    return dict(manifest_sha256=pinned_manifest,bound_file_count=len(by_name),
+    result=dict(manifest_sha256=pinned_manifest,bound_file_count=len(by_name),
                 scope='FILE_BINDING_ONLY',analysis=summary,release='NO_GO')
+    if observation is not None:
+        result['intersection_observation']=observation(data)
+    return result
 
 
 if __name__=='__main__':
