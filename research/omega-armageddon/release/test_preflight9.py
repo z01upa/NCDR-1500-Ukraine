@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
 import sys
 from unittest import TestCase
 
@@ -39,3 +41,44 @@ class Preflight9(TestCase):
             raw=json.dumps(bad).encode()
             with self.assertRaises(ValueError):
                 review(s,m,digest(m),proposed=p,joint_manifest=raw,joint_pin=digest(raw))
+
+    def test_cli_detached_review_and_fail_closed(self):
+        s,m,p,j=self.case()
+        with TemporaryDirectory() as temp:
+            d=Path(temp)
+            base=d/'base'
+            candidate=d/'candidate'
+            base.mkdir()
+            candidate.mkdir()
+            def write(folder,files):
+                for k,v in files.items():
+                    (folder/k).write_bytes(v)
+            write(base,{**{NAMES[k]:v for k,v in s.items()},'CITY-TRANSACTION.json':m})
+            write(candidate,p)
+            raw=json.dumps(j).encode()
+            manifest=d/'joint.json'
+            manifest.write_bytes(raw)
+            command=[sys.executable,'-I','-S','-B',str(ROOT/'release'/'preflight9.py'),
+                     str(base),digest(m)]
+            flags=['--proposed-dir',str(candidate),'--joint-manifest',str(manifest),
+                   '--joint-pin',digest(raw)]
+            def run(args=()):
+                return subprocess.run([*command,*args],capture_output=True,text=True)
+            before=run()
+            self.assertEqual(before.returncode,0,before.stderr)
+            self.assertEqual(json.loads(before.stdout),review(s,m,digest(m)))
+            detached=run(flags)
+            self.assertEqual(detached.returncode,0,detached.stderr)
+            self.assertEqual(json.loads(detached.stdout),
+                             review(s,m,digest(m),proposed=p,joint_manifest=raw,joint_pin=digest(raw)))
+            for args in (flags[:2],[*flags[:-1],'0'*64]):
+                rejected=run(args)
+                self.assertEqual((rejected.returncode,rejected.stdout),(2,''))
+            extra=candidate/'extra'
+            extra.touch()
+            self.assertEqual(run(flags).returncode,2)
+            extra.unlink()
+            (candidate/'RD').unlink()
+            (candidate/'RD').symlink_to(base/NAMES['RD'])
+            self.assertEqual(run(flags).returncode,2)
+            self.assertEqual(run().stdout,before.stdout)

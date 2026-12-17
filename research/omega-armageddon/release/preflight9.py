@@ -80,16 +80,42 @@ def review(staged,base_manifest,base_pin,*,proposed=None,joint_manifest=None,joi
     return dict(report,structural_candidate=True,detached_joint=receipt)
 
 
-if __name__=='__main__':
+def main(argv=None):
     import argparse
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('baseline',type=Path)
     p.add_argument('reviewed_receipt_sha256')
-    a=p.parse_args()
-    if (a.baseline.is_symlink() or not a.baseline.is_dir() or
-            set(x.name for x in a.baseline.iterdir())!=set(NAMES.values())|{'CITY-TRANSACTION.json'} or
-            any(x.is_symlink() or not x.is_file() for x in a.baseline.iterdir())):
-        p.error('exact regular baseline files required')
-    staged={k:(a.baseline/v).read_bytes() for k,v in NAMES.items()}
-    print(json.dumps(review(staged,(a.baseline/'CITY-TRANSACTION.json').read_bytes(),
-                     a.reviewed_receipt_sha256),sort_keys=True,indent=2))
+    p.add_argument('--proposed-dir',type=Path,help='directory with exactly MP0, RD, TYP, IOF, IL')
+    p.add_argument('--joint-manifest',type=Path,help='detached independently reviewed plan')
+    p.add_argument('--joint-pin',help='independently obtained SHA-256 of the reviewed plan')
+    a=p.parse_args(argv)
+
+    def read_exact(directory,names):
+        if directory.is_symlink() or not directory.is_dir():
+            raise ValueError('exact regular files required')
+        entries={x.name:x for x in directory.iterdir()}
+        if set(entries)!=set(names) or any(x.is_symlink() or not x.is_file() for x in entries.values()):
+            raise ValueError('exact regular files required')
+        return {name:entries[name].read_bytes() for name in names}
+
+    flags=(a.proposed_dir,a.joint_manifest,a.joint_pin)
+    if any(x is not None for x in flags) and not all(x is not None for x in flags):
+        p.error('--proposed-dir, --joint-manifest and --joint-pin must be supplied together')
+    try:
+        base=read_exact(a.baseline,[*NAMES.values(),'CITY-TRANSACTION.json'])
+        staged={k:base[v] for k,v in NAMES.items()}
+        kwargs={}
+        if a.proposed_dir is not None:
+            if (a.joint_manifest.is_symlink() or not a.joint_manifest.is_file()
+                    or a.joint_manifest.resolve().is_relative_to(a.proposed_dir.resolve())):
+                raise ValueError('detached regular joint manifest required')
+            kwargs=dict(proposed=read_exact(a.proposed_dir,TYPES),
+                        joint_manifest=a.joint_manifest.read_bytes(),joint_pin=a.joint_pin)
+        result=review(staged,base['CITY-TRANSACTION.json'],a.reviewed_receipt_sha256,**kwargs)
+    except (OSError,ValueError) as exc:
+        p.error(str(exc))
+    print(json.dumps(result,sort_keys=True,indent=2))
+
+
+if __name__=='__main__':
+    main()
