@@ -22,7 +22,31 @@ def _logical_fields(data, expected_type):
     return rows, size
 
 
-def inspect_pair(asc: bytes, stt: bytes) -> dict:
+def _match_city_names(names: bytes, count: int, cty: bytes) -> int:
+    rows, total = _logical_fields(cty, 3)
+    if rows != count or total != len(cty) or len(cty) != HEADER + 178 * rows:
+        raise ValueError("CTY count or row extent does not match ASC")
+    previous = b""
+    start = 0
+    compressed = 0
+    for i in range(rows):
+        stop = names.index(0, start)
+        word = names[start:stop]
+        code = word[0]
+        if code < 32:
+            if code > len(previous):
+                raise ValueError("ASC prefix exceeds preceding decoded name")
+            word = previous[:code] + word[1:]
+            compressed += 1
+        p = HEADER + 178 * i
+        cty_name, nul, _ = cty[p + 34:p + 110].partition(b"\0")
+        if not nul or cty_name != word:
+            raise ValueError("ASC decoded name differs from CTY ordinal")
+        previous, start = word, stop + 1
+    return compressed
+
+
+def inspect_pair(asc: bytes, stt: bytes, cty: bytes | None = None) -> dict:
     """Compare uncompressed logical resources, without returning stock names."""
     name_rows, name_bytes = _logical_fields(asc, 18)
     states, stt_bytes = _logical_fields(stt, 13)
@@ -52,6 +76,7 @@ def inspect_pair(asc: bytes, stt: bytes) -> dict:
     if (not names or names[-1] != 0 or names.count(0) != name_rows
             or names.startswith(b"\0") or b"\0\0" in names):
         raise ValueError("ASC name count or termination does not match tag rows")
+    compressed = None if cty is None else _match_city_names(names, name_rows, cty)
     return {
         "scope": "OBSERVED_ORIGINAL_LAYOUT_LAB_ONLY_NO_GO",
         "asc_name_rows": name_rows,
@@ -59,6 +84,8 @@ def inspect_pair(asc: bytes, stt: bytes) -> dict:
         "stt_rows": states,
         "tag_wraps": (states - 1) // 256,
         "directory_semantics": "UNESTABLISHED",
+        "cty_names_checked": cty is not None,
+        "asc_prefix_encoded_rows": compressed,
     }
 
 
@@ -66,12 +93,14 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("asc_logical", type=Path)
     parser.add_argument("stt_logical", type=Path)
+    parser.add_argument("--cty-logical", type=Path)
     args = parser.parse_args(argv)
     try:
         def bounded(path):
             with path.open("rb") as src:
                 return src.read(MAX_LOGICAL + 1)
-        r = inspect_pair(bounded(args.asc_logical), bounded(args.stt_logical))
+        r = inspect_pair(bounded(args.asc_logical), bounded(args.stt_logical),
+                         None if args.cty_logical is None else bounded(args.cty_logical))
     except (ValueError, OSError) as exc:
         parser.exit(2, f"ASC/STT probe: {exc}\n")
     print(json.dumps(r, sort_keys=True))
