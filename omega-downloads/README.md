@@ -27,3 +27,5 @@
 - [OMEGA-TOTAL-UNIFICATION-9-LAB-DELTA.zip](OMEGA-TOTAL-UNIFICATION-9-LAB-DELTA.zip) — двічі скомпільована єдина 9/12 лабораторна транзакція, 149 тестів, квитанції та Git bundle (PR №3: `835a1f62`). NO_GO.
 
 - [OMEGA-ABSOLUTE-FUNCTIONAL-LAB-DELTA.zip](OMEGA-ABSOLUTE-FUNCTIONAL-LAB-DELTA.zip) — незалежні контроли Aalbeke / Delft, звірка ZONE, 162 тести та Git bundle (PR №3: `f7af0918`). NO_GO.
+
+- [OMEGA-EVIDENCE-ACQUISITION-LAB-DELTA.zip](OMEGA-EVIDENCE-ACQUISITION-LAB-DELTA.zip) — історичні контроли Delft, незалежна зворотна звірка FEA, первинні посилання та Git bundle (PR №3: `de4c3824`). NO_GO.
