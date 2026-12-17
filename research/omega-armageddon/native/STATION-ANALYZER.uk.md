@@ -36,3 +36,18 @@ python3 -I -S -B research/omega-armageddon/native/station.py PRIVATE-RECORD.json
 
 Код 3 означає: формат проаналізовано, **NO_GO** зберігається.
 Код 2 означає, що вхідні дані відхилено.
+
+Для передачі файлів у перевірку: створи локальний каталог з
+`manifest.json`, `station.json` і точними файлами двох сесій та
+кадрів. Manifest: `{"schema":"stock-station-captures-1","files":[…]}`;
+кожний рядок має `name`, `sha256`, `bytes` і `role` (`transcript`,
+`recording` або `frame`). Передай незалежно зафіксований хеш маніфесту:
+
+```sh
+python3 -I -S -B research/omega-armageddon/native/capture_review.py \
+  LOCAL_CAPTURE_DIR PINNED_MANIFEST_SHA256
+```
+
+Не включати необов’язкові зайві файли; ті самі байти кадру не можуть
+підтверджувати дві сесії. Хеш підтверджує цілісність, а не факт
+зйомки на справжньому пристрої.

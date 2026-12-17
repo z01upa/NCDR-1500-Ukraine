@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-def transitions(members,ways,retained):
+def transitions(members,ways,retained, *, observe=None):
     groups={k:[(t,r) for t,r,z in members if z==k] for k in ('from','via','to')}
     f,v,t=(groups[k] for k in ('from','via','to'))
     if not(f and v and t):return 'missing_role',0,0
@@ -45,6 +45,8 @@ def transitions(members,ways,retained):
         if attempts>100000:return 'unresolved_enumeration_bound',0,0
     if not source:return 'no_source_role_chain',0,0
     kept={r for r in source if all(i in retained.get(w,()) for w,i in r[1])}
+    if observe is not None:
+        observe(frozenset(source),frozenset(kept))
     state=('zero_retained_chains' if not kept else
            'one_retained_chain' if len(kept)==1 else 'multiple_retained_chains')
     return state,len(source),len(kept)
