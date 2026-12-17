@@ -201,11 +201,20 @@ def decode_entry(entry):
         raise ValueError('file does not match declared type')
     return raw
 
-def make_pack(profile,path,*,preview=False):
+def verified_author_terms(terms,script_sha256):
+    if terms is None and script_sha256 is None:
+        return catalog()
+    if (type(terms) is not dict or set(terms)!=set(catalog()) or
+            any(type(v) is not str or not v or len(v)>180 for v in terms.values()) or
+            type(script_sha256) is not str or not re.fullmatch('[0-9a-f]{64}',script_sha256)):
+        raise ValueError('exact author catalogue and detached script pin required')
+    return terms
+
+def make_pack(profile,path,*,preview=False,author_terms=None,script_sha256=None):
     validate_profile(profile)
     if path.suffix!='.zip' or path.exists():
         raise ValueError('a new laboratory .zip path is required')
-    terms=catalog()
+    terms=verified_author_terms(author_terms,script_sha256)
     missing=sorted(set(terms)-set(profile['clips']))
     if not profile['clips'] or (missing and not preview):
         raise ValueError(f'missing {len(missing)} phrases; --preview only for an incomplete lab export')
@@ -219,21 +228,22 @@ def make_pack(profile,path,*,preview=False):
                        source=entry['source'],rights_ref=entry['rights'],**inspect_audio(out),**norm)
     manifest=dict(scope=SCOPE,native_accepted=False,name=profile['name'],version=profile['version'],
                   missing=missing,complete_author_dictionary=not missing,clips=rows)
+    if script_sha256 is not None:manifest['author_script_sha256']=script_sha256
     def put(z,n,b):
         z.writestr(ZipInfo(n),b,compress_type=ZIP_DEFLATED,compresslevel=9)
     with ZipFile(path,'x') as z:
         put(z,'manifest.json',json.dumps(manifest,sort_keys=True,ensure_ascii=False,indent=2).encode())
         for k,b in files.items():put(z,k+'.wav',b)
-    return verify_pack(path)
+    return verify_pack(path,author_terms=author_terms,script_sha256=script_sha256)
 
-def verify_pack(path):
+def verify_pack(path,*,author_terms=None,script_sha256=None):
     with ZipFile(path) as z:
         names=z.namelist()
         if (len(names)!=len(set(names)) or any(i.file_size>LIMIT for i in z.infolist())
                 or sum(i.file_size for i in z.infolist())>50_000_000):
             raise ValueError('unsafe archive size or duplicate member')
-        man=load_json(z.read('manifest.json')); clips=man['clips']; terms=catalog()
-        if (man.get('scope')!=SCOPE or man.get('native_accepted') is not False
+        man=load_json(z.read('manifest.json')); clips=man['clips']; terms=verified_author_terms(author_terms,script_sha256)
+        if (man.get('author_script_sha256')!=script_sha256 or man.get('scope')!=SCOPE or man.get('native_accepted') is not False
                 or not 0<len(clips)<=len(terms) or not set(clips)<=set(terms)
                 or set(names)!={'manifest.json'}|{k+'.wav' for k in clips}
                 or man['missing']!=sorted(set(terms)-set(clips))
