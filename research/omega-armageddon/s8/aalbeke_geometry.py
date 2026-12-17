@@ -20,7 +20,7 @@ RD_PIN='b29a7781ce0989b3beab49c2801010f83ba0b61b210937b9d911cc57556cc828'
 Q=(68906,163173)  # Lambert72, visually interpreted 2008-12-29 ortho, not a survey.
 
 
-def project_shapes(shapes):
+def project_shapes(shapes, *, target=b'EPSG:31370', origin=Q):
     lib=C.CDLL('libproj.so.25')
     P,D=C.c_void_p,C.c_double
     class Coord(C.Union):
@@ -33,7 +33,7 @@ def project_shapes(shapes):
     lib.proj_trans.restype=Coord
     lib.proj_destroy.argtypes=[P]
     lib.proj_destroy.restype=P
-    original=lib.proj_create_crs_to_crs(None,b'EPSG:4326',b'EPSG:31370',None)
+    original=lib.proj_create_crs_to_crs(None,b'EPSG:4326',target,None)
     if not original:
         raise ValueError('missing EPSG transformation')
     obj=lib.proj_normalize_for_visualization(None,original)
@@ -46,7 +46,7 @@ def project_shapes(shapes):
         q=lib.proj_trans(obj,1,tmp).v
         if not isfinite(q[0]) or not isfinite(q[1]):
             raise ValueError('coordinate projection failed')
-        return q[0]-Q[0],q[1]-Q[1]
+        return q[0]-origin[0],q[1]-origin[1]
     try:
         return [list(map(xy,shape)) for shape in shapes]
     finally:
