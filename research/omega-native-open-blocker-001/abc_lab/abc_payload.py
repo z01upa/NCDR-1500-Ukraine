@@ -24,6 +24,9 @@ def read_abc(data: bytes) -> bytes:
 def inspect_abc(data: bytes) -> dict:
     """Report dimensions and hashes without exposing original payload bytes."""
     payload = read_abc(data)
+    body_bytes = len(data) - PREFIX
+    word86 = int.from_bytes(data[86:90], "little")
+    word90 = int.from_bytes(data[90:94], "little")
     return {
         "status": "LAB_ONLY_NO_GO",
         "file_bytes": len(data),
@@ -33,6 +36,15 @@ def inspect_abc(data: bytes) -> dict:
         "payload_sha256": hashlib.sha256(payload).hexdigest(),
         "opaque_prefix_sha256": hashlib.sha256(data[:PREFIX]).hexdigest(),
         "opaque_suffix_sha256": hashlib.sha256(data[-1:]).hexdigest(),
+        "envelope_observations": {
+            "word_84_u16le": int.from_bytes(data[84:86], "little"),
+            "word_86_u32le": word86,
+            "word_90_u32le": word90,
+            "bytes_after_prefix_including_suffix": body_bytes,
+            "word_86_matches_body_bytes": word86 == body_bytes,
+            "word_90_matches_body_bytes": word90 == body_bytes,
+            "suffix_is_ascii_colon": data[-1] == 0x3A,
+        },
         "nul_entries": payload.count(0),
         "distinct_entries": len(set(payload)),
         "high_bit_entries": sum(b >= 128 for b in payload),
