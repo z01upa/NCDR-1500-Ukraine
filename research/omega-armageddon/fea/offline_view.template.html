@@ -10,13 +10,22 @@ nav{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap} button,select{col
 :focus-visible{outline:2px solid #f9bc77;outline-offset:2px} #status{font-variant-numeric:tabular-nums;color:#cbe1ee;margin-left:.2rem}
 main{position:relative;overflow:hidden} canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab} canvas:active{cursor:grabbing}canvas[hidden]{display:none}
 .north{position:absolute;top:12px;right:16px;color:#f9bc77;font-weight:700;pointer-events:none} footer{font-size:.78rem;color:#bed0de;line-height:1.4} .bad{color:#ffb669;font-weight:650} #error{padding:.5rem;color:#ffb669}
+#tools{margin-top:.5rem} input{font:inherit}
+#query{min-width:9rem;max-width:11rem;padding:.38rem;border-radius:.35rem;border:1px solid #68849c}
+#matches{max-width:min(48vw,19rem)} #legend{display:block;padding-top:.25rem;color:#cbe1ee}
+[hidden]{display:none!important}
 a{color:#afd9ff}
 </style>
 <header><h1>Харків · офлайн-переглядач доріг</h1>
 <nav aria-label="Керування картою"><label for="level">Шар FEA</label><select id="level"></select>
 <button id="minus" type="button" aria-label="Зменшити">−</button>
 <button id="plus" type="button" aria-label="Збільшити">+</button>
-<button id="fit" type="button">Уся карта</button><output id="status" aria-live="polite"></output></nav></header>
+<button id="fit" type="button">Уся карта</button><output id="status" aria-live="polite"></output></nav><nav id="tools" aria-label="Індекси лабораторного міста" hidden>
+<label for="mode">Показ</label><select id="mode"><option value="fea">FEA</option><option value="mp">MP0</option><option value="diff">Порівняти MP0/FEA</option></select>
+<label for="query">Вулиця (латиницею)</label><input id="query" type="search" placeholder="KOSMICHNA" autocomplete="off">
+<select id="matches" aria-label="Підтверджені назви з RD"></select>
+<label><input type="checkbox" id="poi" checked> POI</label></nav>
+<div id="legend" aria-live="polite" hidden></div></header>
 <main><canvas id="map" tabindex="0" aria-label="Лабораторна карта. Стрілки пересувають карту, плюс та мінус змінюють масштаб, Home повертає огляд."></canvas>
 <div class="north">↑ Пн</div><div id="error" hidden></div></main>
 <footer><span class="bad">NO_GO · не для навігації</span> · Тільки дороги з лабораторного FEA; без маршрутів, дорожніх дозволів і штатної графіки Siemens. © OpenStreetMap contributors, ODbL. <span id="pin"></span></footer>
@@ -25,26 +34,39 @@ a{color:#afd9ff}
 'use strict';
 try {
   const el=id=>document.getElementById(id), d=JSON.parse(el('source').textContent);
-  if(d.schema!=='omega-offline-road-preview-1'||d.levels.length!==4) throw Error('Невідомий формат шару.');
+  const city=d.schema==='omega-offline-city-preview-2';
+  if((!city&&d.schema!=='omega-offline-road-preview-1')||d.levels.length!==4) throw Error('Невідомий формат шару.');
   const cv=el('map'), ctx=cv.getContext('2d'), select=el('level');
   if(!ctx) throw Error('Браузер не надав Canvas.');
   let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
-  for(const layer of d.levels) for(const a of layer) for(let i=0;i<a.length;i+=2){
+  for(const layer of (city?[...d.levels,d.mp]:d.levels)) for(const a of layer) for(let i=0;i<a.length;i+=2){
     const x=a[i],y=a[i+1]; xmin=Math.min(xmin,x); xmax=Math.max(xmax,x); ymin=Math.min(ymin,y); ymax=Math.max(ymax,y);
   }
   if(!(xmax>xmin&&ymax>ymin)) throw Error('Порожня або пошкоджена геометрія.');
   const cx=(xmin+xmax)/2,cy=(ymin+ymax)/2,aspect=Math.cos(cy*Math.PI/18000000);
   if(!(aspect>0&&aspect<=1)) throw Error('Непридатний діапазон широт.');
-  const paths=d.levels.map((layer,l)=>{
-    if(layer.length!==d.counts[l]) throw Error('Не збігається кількість ліній.');
+  function makePath(lines){
     const p=new Path2D();
-    for(const a of layer){
+    for(const a of lines){
       p.moveTo((a[0]-cx)*aspect,cy-a[1]);
       for(let i=2;i<a.length;i+=2)p.lineTo((a[i]-cx)*aspect,cy-a[i+1]);
     }
-    const o=new Option('Рівень '+l+(l===0?' · найдетальніший':''),String(l)); select.add(o);
     return p;
+  }
+  const paths=d.levels.map((layer,l)=>{
+    if(layer.length!==d.counts[l]) throw Error('Не збігається кількість ліній.');
+    select.add(new Option('Рівень '+l+(l===0?' · найдетальніший':''),String(l)));
+    return makePath(layer);
   });
+  const audited=new Map(), mpPath=city?makePath(d.mp):null;
+  let chosen=null;
+  function differences(l){
+    if(!audited.has(l)){
+      const a=d.comparison[l];
+      audited.set(l,[makePath(a.mpOnly.map(i=>d.mp[i])),makePath(a.feaOnly.map(i=>d.levels[l][i]))]);
+    }
+    return audited.get(l);
+  }
   el('pin').textContent='FEA SHA-256 '+d.sha256.slice(0,12)+'…';
   let w=0,h=0,k=1,zoom=1,dx=0,dy=0,dirty=false,pointer=null;
   const nf=new Intl.NumberFormat('uk-UA');
@@ -54,10 +76,45 @@ try {
     ctx.fillStyle='#101820';ctx.fillRect(0,0,w,h);
     const z=k*zoom;
     ctx.setTransform(ratio*z,0,0,ratio*z,(w/2+dx)*ratio,(h/2+dy)*ratio);
+    const l=+select.value,mode=city?el('mode').value:'fea';
     ctx.strokeStyle='#aed6eb'; ctx.lineWidth=(zoom>4?1.25:.85)/z;
-    ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke(paths[+select.value]);
-    el('status').textContent=nf.format(d.counts[+select.value])+' ліній · '+Math.round(zoom*100)+'%';
-    cv.dataset.level=select.value; cv.dataset.zoom=String(zoom);
+    ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke(mode==='mp'?mpPath:paths[l]);
+    if(city&&mode==='diff'){
+      const a=d.comparison[l], p=differences(l);
+      ctx.lineWidth=1.15/z;
+      if(a.mpOnly.length){ctx.strokeStyle='#c89578';ctx.stroke(p[0]);}
+      if(a.feaOnly.length){ctx.strokeStyle='#e9a4ed';ctx.stroke(p[1]);}
+      el('legend').textContent='L'+l+' · збіг: '+nf.format(a.shared)+' · лише MP0 (помаранчевим): '+nf.format(a.mpOnly.length)+
+        ' · лише FEA (фіолетовим): '+nf.format(a.feaOnly.length)+(l?' · грубі рівні навмисно не показують усі лінії.':'.');
+    }else if(city){
+      el('legend').textContent=d.city+' · '+nf.format(d.streets.length)+' назв RD · '+d.pois.length+
+        ' POI · підпис вибраної вулиці ставиться в межах RD, не на ребрі.';
+    }
+    ctx.setTransform(ratio,0,0,ratio,0,0);
+    const X=x=>w/2+dx+(x-cx)*aspect*z,Y=y=>h/2+dy+(cy-y)*z;
+    ctx.font='12px system-ui,sans-serif';
+    function caption(name,x,y,color){
+      const tw=ctx.measureText(name).width;
+      const px=Math.max(2,Math.min(w-tw-8,x)),py=Math.max(2,Math.min(h-20,y));
+      ctx.fillStyle='#101820';ctx.fillRect(px-3,py,tw+7,18);
+      ctx.fillStyle=color;ctx.fillText(name,px,py+13);
+    }
+    if(city&&el('poi').checked)for(const [name,lon,lat] of d.pois){
+      const x=X(lon),y=Y(lat);
+      if(x<0||y<0||x>w||y>h)continue;
+      ctx.beginPath();ctx.arc(x,y,zoom>=4?4:2.7,0,2*Math.PI);
+      ctx.fillStyle='#7fe1b4';ctx.fill();
+      if(zoom>=4)caption(name,x+7,y+5,'#a4efcb');
+    }
+    if(chosen){
+      const [n,name,x,y,ww,hh]=chosen;
+      const x1=X(x), y1=Y(y+hh), ww1=X(x+ww)-x1,hh1=Y(y)-y1;
+      ctx.strokeStyle='#ffe284';ctx.lineWidth=2;
+      ctx.strokeRect(x1,y1,Math.max(2,ww1),Math.max(2,hh1));
+      if(x1+ww1>=0&&y1+hh1>=0&&x1<=w&&y1<=h)caption(name,x1+5,y1-20,'#ffe284');
+    }
+    el('status').textContent=nf.format(mode==='mp'?d.mp.length:d.counts[l])+' ліній · '+Math.round(zoom*100)+'%';
+    cv.dataset.level=select.value; cv.dataset.mode=mode; cv.dataset.zoom=String(zoom);
   }
   function paint(){if(!dirty){dirty=true;requestAnimationFrame(draw);}}
   function size(){
@@ -66,10 +123,40 @@ try {
     cv.width=Math.round(w*ratio); cv.height=Math.round(h*ratio);
     k=.92*Math.min(w/((xmax-xmin)*aspect),h/(ymax-ymin));paint();
   }
-  function fit(){dx=dy=0;zoom=1;paint();}
+  function fit(){dx=dy=0;zoom=1;chosen=null;paint();}
   function magnify(f,x=w/2,y=h/2){
     const next=Math.max(.4,Math.min(70,zoom*f)),q=next/zoom;
     dx=x-w/2-(x-w/2-dx)*q;dy=y-h/2-(y-h/2-dy)*q;zoom=next;paint();
+  }
+  if(city){
+    el('tools').hidden=false;el('legend').hidden=false;
+    el('mode').onchange=paint;el('poi').onchange=paint;
+    const q=el('query'), matches=el('matches');
+    function search(){
+      const t=q.value.trim().toUpperCase();
+      matches.replaceChildren(new Option(t?'Вибери назву':'Введи назву',''));
+      if(!t)return;
+      const ranked=d.streets.filter(r=>r[1].includes(t)).sort((a,b)=>{
+        const rank=x=>x===t?0:x.startsWith(t)?1:2;
+        return rank(a[1])-rank(b[1])||a[1].localeCompare(b[1]);
+      }).slice(0,40);
+      for(const r of ranked)matches.add(new Option(r[1],String(r[0])));
+      if(!ranked.length)matches.replaceChildren(new Option('Не знайдено у RD',''));
+    }
+    function highlight(){
+      if(matches.value==='')return;
+      const r=d.streets[Number(matches.value)];
+      if(!r||String(r[0])!==matches.value)return;
+      chosen=r;
+      const [, ,x,y,ww,hh]=r;
+      zoom=Math.max(1,Math.min(55,.64*Math.min(w/(Math.max(ww,10)*aspect),h/Math.max(hh,10))/k));
+      dx=-(x+ww/2-cx)*aspect*k*zoom;dy=-(cy-y-hh/2)*k*zoom;paint();
+    }
+    q.oninput=search;matches.onchange=highlight;
+    q.addEventListener('keydown',e=>{
+      if(e.key==='Enter'&&matches.options.length>1){e.preventDefault();matches.selectedIndex=1;highlight();}
+    });
+    search();
   }
   select.onchange=paint;el('fit').onclick=fit;el('plus').onclick=()=>magnify(1.4);el('minus').onclick=()=>magnify(1/1.4);
   cv.addEventListener('wheel',e=>{
