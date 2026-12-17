@@ -1,0 +1,17 @@
+# OMEGA ARMAGEDDON: лабораторні архіви
+
+**NO_GO. Це не навігаційний диск і не реліз для Siemens NCDR 1500.** Тут лише авторські інструменти, тести, агреговані результати й інкрементальні Git bundle. Навігаційних ISO, оригінальних ресурсів та приватних індексів немає.
+
+| Етап | Завантаження |
+|---|---|
+| Вихідний код ARMAGEDDON | [MAP-FACTORY-ARMAGEDDON-LAB-SOURCE.zip](./MAP-FACTORY-ARMAGEDDON-LAB-SOURCE.zip) |
+| Інструменти ARMAGEDDON та автономний валідатор v2 | [MAP-FACTORY-ARMAGEDDON-LAB-TOOLS.zip](./MAP-FACTORY-ARMAGEDDON-LAB-TOOLS.zip) |
+| Збірка за адміністративною межею | [MAP-FACTORY-DEC17-LAB-DELTA.zip](./MAP-FACTORY-DEC17-LAB-DELTA.zip) |
+| Підтримка складних вузлів S4 | [OMEGA-LONG-S4-LAB-DELTA.zip](./OMEGA-LONG-S4-LAB-DELTA.zip) |
+| Вузли з однаковими координатами | [OMEGA-COINCIDENT-LAB-DELTA.zip](./OMEGA-COINCIDENT-LAB-DELTA.zip) |
+| Спільна перевірка S8, IOF і IL | [OMEGA-S8-IOF-IL-LAB-DELTA.zip](./OMEGA-S8-IOF-IL-LAB-DELTA.zip) |
+| Аудит залишкових ребер і транспортні контроли | [OMEGA-RESIDUAL-CONTROLS-LAB-DELTA.zip](./OMEGA-RESIDUAL-CONTROLS-LAB-DELTA.zip) |
+
+На сторінці ZIP натисніть **Download raw file**. [Контрольні суми SHA-256](./SHA256SUMS).
+
+Кожний інкрементальний bundle потребує базового коміту зі свого заголовка; перевірте його командою `git bundle verify` у наявному checkout. Робочі зміни проєкту інтегруються через [PR №3](https://github.com/z01upa/NCDR-1500-Ukraine/pull/3), не через гілку завантажень.
