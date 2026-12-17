@@ -1,7 +1,7 @@
 """Fixed public lake controls of nearby stock FEA lines; never assign an area code."""
 from hashlib import sha256
 import json
-from math import hypot
+from math import ceil, cos, hypot, radians
 from pathlib import Path
 from struct import unpack_from
 import sys
@@ -31,7 +31,47 @@ def distance(px,py,ax,ay,bx,by):
     return hypot(x-a*t,y-b*t)
 
 
-def check(stock,public):
+def reverse_line_control(stock,poly,bounds,x,y,dx,dy,nx,ny):
+    west,south,east,north=(bounds[0]-5000,bounds[1]-5000,bounds[2]+5000,bounds[3]+5000)
+    refs=tuple(zip(poly,poly[1:]))
+    lines=set()
+    for cy in range(max(0,(south-y)//dy-1),min(ny,(north-y)//dy+2)):
+        for cx in range(max(0,(west-x)//dx-1),min(nx,(east-x)//dx+2)):
+            raw,n,*_=cell(stock,2,nx*cy+cx)
+            for _,_,row in records(raw,n):
+                if row.kind==190:
+                    lines.update(tuple(sorted((a,b))) for a,b in zip(row.points,row.points[1:]) if a!=b)
+    q=cos(radians((north+south)/200000))
+
+    def distance_squared(p,a,b):
+        x,y=(p[0]-a[0])*q,p[1]-a[1]
+        u,v=(b[0]-a[0])*q,b[1]-a[1]
+        f=max(0,min(1,(x*u+y*v)/(u*u+v*v))) if u or v else 0
+        return (x-f*u)**2+(y-f*v)**2
+
+    samples,hits=0,0
+    total,near=0.,0.
+    for a,b in sorted(lines):
+        length=hypot((a[0]-b[0])*q,a[1]-b[1])
+        parts=ceil(length/150)
+        for i in range(parts):
+            f=(i+.5)/parts
+            p=(a[0]+f*(b[0]-a[0]),a[1]+f*(b[1]-a[1]))
+            if not (west<=p[0]<=east and south<=p[1]<=north):
+                continue
+            samples+=1
+            total+=length/parts
+            if any(distance_squared(p,u,v)<=540**2 for u,v in refs):
+                hits+=1
+                near+=length/parts
+    if not total:
+        raise ValueError('no kind 190 line lengths in reviewed control box')
+    return dict(kind=190,sample_pieces=samples,near_reference_pieces=hits,
+                weighted_fraction_near_reference=round(near/total,5),
+                padding_coordinate_units=5000,max_piece_coordinate_units=150)
+
+
+def check(stock,public,*,reverse=False):
     if tuple(sha256(v).hexdigest() for v in (stock,public))!=PINS:
         raise ValueError('source SHA-256')
     out={}
@@ -58,14 +98,20 @@ def check(stock,public):
                         if q[0]-2000<=px<=q[2]+2000 and q[1]-2000<=py<=q[3]+2000:
                             ds[j]=min(ds[j],min(distance(px,py,*p,*z) for p,z in segments))
         out[name]={'sample_vertices':len(tests),'hits_by_kind':{k:sum(v<=540 for v in vs) for k,vs in sorted(cases.items())}}
+        if reverse:
+            out[name]['reverse']=reverse_line_control(stock,poly,bounds,x,y,dx,dy,nx,ny)
     if set(out)!=set(NAMES):
         raise ValueError('missing pinned lake controls')
     return dict(samples=out,source_sha256=PINS[1],stock_sha256=PINS[0],level=2,
-                tolerance_coordinate_units=540,scope='FORWARD_PROXIMITY_ONLY',
+                tolerance_coordinate_units=540,scope='BIDIRECTIONAL_BOUNDED_PROXIMITY' if reverse else 'FORWARD_PROXIMITY_ONLY',
                 area_codes_resolved=False,native_accepted=False,release='NO_GO')
 
 
 if __name__=='__main__':
-    if len(sys.argv)!=3:
-        raise SystemExit('STOCK_FEA NATURAL_EARTH_GEOJSON')
-    print(json.dumps(check(*(Path(x).read_bytes() for x in sys.argv[1:])),sort_keys=True,indent=2))
+    import argparse
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('stock',type=Path)
+    p.add_argument('public',type=Path)
+    p.add_argument('--reverse',action='store_true')
+    a=p.parse_args()
+    print(json.dumps(check(a.stock.read_bytes(),a.public.read_bytes(),reverse=a.reverse),sort_keys=True,indent=2))

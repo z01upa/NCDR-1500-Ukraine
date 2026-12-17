@@ -4,7 +4,8 @@ from hashlib import sha256
 import ctypes as C
 import json
 import sys
-from math import isfinite
+from math import cos, isfinite, radians
+import re
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT.parent/'geometry_breakthrough'),str(ROOT/'transport_source'),str(ROOT/'s8')]
@@ -52,41 +53,53 @@ def project_shapes(shapes):
         lib.proj_destroy(obj)
 
 
-def compare(mp_path,rd_path,project=project_shapes):
+def stock_shapes(mp_path,rd_path,owners):
+    """Decode selected independent RD owners without returning opaque words in reports."""
     mp,rd=mp_path.read_bytes(),rd_path.read_bytes()
     if (sha256(mp).hexdigest(),sha256(rd).hexdigest())!=(MP_PIN,RD_PIN):
         raise ValueError('known BNL stock pins required')
     n,rem=divmod(len(rd)-94,60)
-    owners=[i for i in range(n) if rd[118+60*i:154+60*i].split(b'\0')[0]==b'DOOMAN']
-    if rem or len(owners)!=1:
+    if rem or not owners or any(not 0<=i<n or
+            rd[118+60*i:154+60*i].split(b'\0')[0]!=label for i,label in owners.items()):
         raise ValueError('unexpected named RD identity')
     nb=int.from_bytes(mp[86:90],'little')
     selected={}
     for block in range(nb):
         parcel=parcel_bytes(mp,block,nb)
-        rows=[r for r in read(parcel,n,n) if r.rd==owners[0]]
+        rows=[r for r in read(parcel,n,n) if r.rd in owners]
         if rows:
             selected[block]=parcel,rows
-    if len(selected)!=1:
-        raise ValueError('unexpected S8 owner distribution')
-    shapes,words,indices=[],{},[]
+    results={i:[] for i in owners}
     for block,_,_,first in independent_blocks(mp_path):
         if block not in selected:
             continue
         parcel,rows=selected.pop(block)
         other=decode_mp0_polylines(parcel)
-        if len(rows)!=9 or len(first)!=len(other):
-            raise ValueError('reader or S8 count mismatch')
-        indices=sorted({row.edge for row in rows})
-        for edge in indices:
-            if first[edge]['points']!=other[edge]['coordinates_integer']:
+        if len(first)!=len(other):
+            raise ValueError('reader shape count mismatch')
+        for row in rows:
+            edge=row.edge
+            shape=first[edge]['points']
+            if shape!=other[edge]['coordinates_integer']:
                 raise ValueError('shape mismatch')
-            shapes.append(first[edge]['points'])
-        for r in rows:
-            words.setdefault(r.word,set()).add(r.edge)
-        break
-    if selected or len(shapes)!=6:
+            results[row.rd].append(((block,edge),shape,row.word))
+        if not selected:
+            break
+    if selected or any(not v for v in results.values()):
         raise ValueError('incomplete candidate shapes')
+    return results
+
+
+def compare(mp_path,rd_path,project=project_shapes):
+    rows=next(iter(stock_shapes(mp_path,rd_path,{141945:b'DOOMAN'}).values()))
+    shapes_by_slot={slot:shape for slot,shape,_ in rows}
+    indices=sorted(shapes_by_slot)
+    if len(rows)!=9 or len(indices)!=6 or len({p for p,_ in indices})!=1:
+        raise ValueError('unexpected S8 owner distribution')
+    shapes=[shapes_by_slot[i] for i in indices]
+    words={}
+    for slot,_,word in rows:
+        words.setdefault(word,set()).add(slot)
     lines=project(shapes)
     full=[separation((0,0),line) for line in lines]
     nearest=min(range(len(full)),key=full.__getitem__)
@@ -100,6 +113,57 @@ def compare(mp_path,rd_path,project=project_shapes):
                 equal_word_curve_distances_m=sorted(round(full[i],2) for i,e in enumerate(indices) if e in duplicates))
 
 
+# Exact public address identities; centroid snapshots are modern context only.
+DELFT={
+    '60':(357935,'Bagijnhof','0503200000039816'),
+    '84':(357935,'Bagijnhof','0503200000041963'),
+    '95':(357959,'Oude Delft','0503200000109243'),
+    '194':(357959,'Oude Delft','0503200000039972'),
+    '210':(357959,'Oude Delft','0503200000039983'),
+}
+
+
+def delft_screen(mp_path,rd_path,directory):
+    data=stock_shapes(mp_path,rd_path,{357935:b'BAGIJN',357959:b'OUDE DELFT'})
+    stats={}
+    winners={}
+    sources={}
+    for number,(owner,street,identity) in DELFT.items():
+        raw=(directory/(number+'.json')).read_bytes()
+        matches=[row for row in json.loads(raw)['response']['docs'] if
+                 row.get('type')=='adres' and row.get('straatnaam')==street
+                 and row.get('woonplaatsnaam')=='Delft' and row.get('huis_nlt')==number
+                 and row.get('nummeraanduiding_id')==identity]
+        if len(matches)!=1:
+            raise ValueError('public centroid identity missing or ambiguous')
+        match=re.fullmatch(r'POINT\((-?[0-9.]+) (-?[0-9.]+)\)',matches[0]['centroide_ll'])
+        if match is None:
+            raise ValueError('wrong public centroid form')
+        x,y=map(float,match.groups())
+        if not(4<x<5 and 51<y<53):
+            raise ValueError('centroid outside Delft control envelope')
+        sx=111320*cos(radians(y))
+        sy=111220
+        shapes={slot:shape for slot,shape,_ in data[owner]}
+        ranked=sorted((separation((0,0),[((lon/100000-x)*sx,(lat/100000-y)*sy) for lon,lat in shape]),slot)
+                      for slot,shape in shapes.items())
+        if len(ranked)<2:
+            raise ValueError('not a discriminating control')
+        winners[number]=ranked[0][1]
+        stats[street+' '+number]=dict(stock_s8_rows=len(data[owner]),physical_curves=len(shapes),
+             nearest_m=round(ranked[0][0],2),next_m=round(ranked[1][0],2))
+        sources[street+' '+number]=dict(public_address_id=identity,pdok_response_sha256=sha256(raw).hexdigest())
+    return dict(scope='CURRENT_CIVIC_CENTROID_GEOMETRY_SCREEN_NOT_STOCK_OBSERVATION',
+                results=stats,sources=sources,oude_delft_194_and_210_same_nearest_curve=winners['194']==winners['210'],
+                historical_approach_confirmed=False,native_s8_evidence=False,release='NO_GO')
+
+
 if __name__=='__main__':
-    _,mp,rd=sys.argv
-    print(json.dumps(compare(Path(mp),Path(rd)),sort_keys=True,indent=2))
+    import argparse
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('mp0',type=Path)
+    cli.add_argument('rd',type=Path)
+    cli.add_argument('--delft-pdok',type=Path)
+    a=cli.parse_args()
+    result=delft_screen(a.mp0,a.rd,a.delft_pdok) if a.delft_pdok else compare(a.mp0,a.rd)
+    print(json.dumps(result,sort_keys=True,indent=2))
