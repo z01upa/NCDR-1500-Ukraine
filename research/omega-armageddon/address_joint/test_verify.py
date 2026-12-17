@@ -3,6 +3,7 @@ from struct import pack, pack_into, unpack_from
 from unittest import TestCase
 from verify import blocks, verify
 from iof.explicit import Entry, bodies
+from iof.header_pair import assemble_lab
 from s8.writer import transplant_same_edge_domain
 from tools.ncdr231_link.NATIVE_INTERPARCEL_LINKER import container, parcel_bytes
 
@@ -29,9 +30,9 @@ def fixture():
 
 
 class Joined(TestCase):
-    def check(self, tables, *, pins=None, rows=((0,0,0,65536),), links=((0,1,0),(0,2,3))):
+    def check(self, tables, *, pins=None, rows=((0,0,0,65536),), links=((0,1,0),(0,2,3)), headers=False):
         pins=pins or {k:sha256(v).hexdigest() for k,v in tables.items()}
-        return verify(tables,pins=pins,reviewed_s8=rows,reviewed_il=links)
+        return verify(tables,pins=pins,reviewed_s8=rows,reviewed_il=links,check_logical_headers=headers)
     def test_joint_structure_only(self):
         r=self.check(fixture())
         self.assertEqual((r['s8_rows'],r['explicit_owners'],r['il_rows']),(1,1,2))
@@ -54,11 +55,13 @@ class Joined(TestCase):
                                   lambda owner,key:key in (0,3))
         # The owner 0 RD stem is X; other owners refer to it during readback.
         rd[118:119]=b'X';tables['RD']=bytes(rd)
-        tables['IOF']=bytes(94)+bodies_io;tables['IL']=bytes(94)+bodies_il
+        tables['IOF'],tables['IL']=assemble_lab(tables['RD'],tables['TYP'],bodies_io,bodies_il,6,
+                    lambda i,j:{(0,0):(10,10),(0,3):(20,20)}.get((i,j)))
         revision=(tables['RD'],tables['IOF'])
         rebuilt=transplant_same_edge_domain(logical,empty,3,3,source_revision=revision,target_revision=revision)
         tables['MP0']=container({'lab-0':((10,10,20,20),rebuilt)})[0]
-        r=self.check(tables,links=tuple((i,x.target,x.s4) for i,v in enumerate(plan) for x in v))
+        r=self.check(tables,links=tuple((i,x.target,x.s4) for i,v in enumerate(plan) for x in v), headers=True)
+        self.assertTrue(r["logical_headers_checked"])
         self.assertEqual((r['s8_rows'],r['explicit_owners'],r['il_rows']),(1,3,6))
     def test_distinct_head_same_xy_not_substitutable(self):
         tables=fixture()
