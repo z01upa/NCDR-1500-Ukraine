@@ -17,3 +17,5 @@
 Кожний інкрементальний bundle потребує базового коміту зі свого заголовка; перевірте його командою `git bundle verify` у наявному checkout. Робочі зміни проєкту інтегруються через [PR №3](https://github.com/z01upa/NCDR-1500-Ukraine/pull/3), не через гілку завантажень.
 
 - [OMEGA-ADDRESS-CRITICAL-LAB-DELTA.zip](OMEGA-ADDRESS-CRITICAL-LAB-DELTA.zip) — перевірки S8 / IOF / IL, код, тести та інкрементальний Git bundle (PR №3: `f9f59465`). NO_GO.
+
+- [OMEGA-ADDRESS-BREAKTHROUGH-LAB-DELTA.zip](OMEGA-ADDRESS-BREAKTHROUGH-LAB-DELTA.zip) — Address Factory, явний IOF/IL, історичні контрольні випадки, 103 тести та інкрементальний Git bundle (PR №3: `9f49a63e`). NO_GO.
