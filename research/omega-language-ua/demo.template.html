@@ -1,0 +1,110 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OMEGA CID · Українська лабораторна версія</title>
+<style>
+*{box-sizing:border-box}body{max-width:850px;margin:auto;padding:1rem;background:#10171c;color:#edf5f6;font:16px system-ui,sans-serif}
+h1{margin:.1rem 0}h2{font-size:1.1rem}p{line-height:1.45}.warn{color:#ffbe7d;font-weight:bold}
+.toolbar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}select,input,button{font:inherit;color:inherit;background:#203039;border:1px solid #6c8998;padding:.35rem .5rem;border-radius:.35rem}
+#screen{container-type:inline-size;width:min(100%,640px);aspect-ratio:320/234;border:4px solid #475a62;border-radius:.7rem;
+  background:#0b2827;color:#d6fff1;position:relative;overflow:auto;padding:5%;box-shadow:0 1rem 2rem #02080880}
+#screen.night{background:#2c170e;color:#ffd6a5}#screen.boot{text-align:center;display:grid;place-items:center}
+#screen.boot h2{font-size:10cqw;letter-spacing:.18em}#screen:not(.boot) h2{font-size:7.8cqw;margin:0 0 4cqw}
+#screen ul{list-style:none;padding:0;margin:0;font-size:4.7cqw;line-height:1.25}#screen li{padding:1.8cqw 0;border-bottom:1px solid currentColor}
+#glyphs{display:grid;grid-template-columns:repeat(auto-fill,minmax(73px,1fr));gap:.42rem}
+.glyph{padding:.4rem;text-align:center;border:1px solid #435762;border-radius:.25rem;background:#18262e}
+.glyph svg{display:block;width:30px;height:54px;margin:auto;color:#c5fcde;shape-rendering:crispEdges}
+.glyph code{font-size:.7rem;color:#bbd6dd}#sample{display:block;width:min(100%,640px);border:1px solid #54737c;background:#18262e;margin:.5rem 0;image-rendering:pixelated}
+#sampleText{width:min(100%,400px)}.small{font-size:.86rem;color:#c2d1d8}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid #435762;padding:.35rem;text-align:left;overflow-wrap:anywhere}
+:focus-visible{outline:2px solid #ffbe7d;outline-offset:2px}
+</style>
+<h1>OMEGA CID Україна</h1><p class="warn">Демонстратор. Не прошивка, не меню з автомобіля.</p>
+<div class="toolbar"><label>Екран <select id="page"><option value="CID">Бортовий комп’ютер</option><option value="CC">Попередження</option><option value="NCDR">Навігація</option><option value="VOICE">Сценарій голосу</option><option value="BOOT">Заставка OMEGA</option></select></label>
+<label>Тема <select id="theme"><option value="day">День</option><option value="night">Ніч</option></select></label>
+<label>Мова <select id="lang"><option value="uk">Українська</option><option value="en">English</option></select></label></div>
+<section id="screen" aria-label="Попередній показ меню"><div><h2 id="heading"></h2><ul id="entries"></ul></div></section>
+<p class="small">Референс 320×234 з документації Sharp LQ5AW126. Модель панелі твого CID і фактичну геометрію меню ще не підтверджено. Кольори і заставка авторські.</p>
+<h2>Переглядач 1-бітних гліфів</h2>
+<p>Стандартний набір: 66 українських літер, цифри й розділові знаки. Імпортує лише відкритий JSON <code>omega-cid-1bit-v1</code>, не файли пам’яті CID.</p>
+<div class="toolbar"><label>Зразок <input id="sampleText" maxlength="64" value="І Ї Є Ґ і ї є ґ 0123"></label></div>
+<canvas id="sample" width="320" height="40" aria-label="Відрисований тест гліфів"></canvas>
+<div class="toolbar"><input id="import" type="file" accept=".json,application/json" aria-label="Відкрити JSON гліфів"><button id="restore" type="button">Відновити авторський набір</button></div>
+<p id="status" role="status"></p><div id="glyphs"></div>
+<h2>Робочий словник</h2><p class="small">Англійська база для порівняння не змінюється. Назви з фізичного меню позначені як повідомлені власником; інше — авторські чернетки. Голосові фрази не є звуковим пакетом.</p>
+<table><thead><tr><th>Підсистема</th><th>English</th><th>Українська</th><th>Стан</th></tr></thead><tbody id="terms"></tbody></table>
+<script id="data" type="application/json"><!--OMEGA_CID_DATA--></script>
+<script>
+'use strict';
+const id=s=>document.getElementById(s), demo=JSON.parse(id('data').textContent);
+let font=demo.font;
+const title={CID:['Бортовий комп’ютер','Board computer'],CC:['Попередження','Check Control'],NCDR:['Навігація','Navigation'],VOICE:['Текст підказок','Voice script'],BOOT:['OMEGA','OMEGA']};
+const stages={ui_label_reported:'Повідомлено з екрана',draft:'Чернетка',script_only:'Лише текст'};
+function menu(){
+  const p=id('page').value, lang=id('lang').value;
+  id('screen').classList.toggle('night',id('theme').value==='night');
+  id('screen').classList.toggle('boot',p==='BOOT');
+  id('heading').textContent=title[p][lang==='en'?1:0];
+  const keys={CID:['range','avg_consumption','avg_speed','settings'],
+              CC:['oil_level','headlamp_level','washer'],
+              NCDR:['street','corner','atlas','map_display'],
+              VOICE:['right','straight','arrived'],BOOT:[]};
+  const rows=keys[p].map(k=>demo.terms.find(t=>t.key===k));
+  id('entries').replaceChildren(...rows.map(r=>{const li=document.createElement('li');li.textContent=r[lang];return li}));
+}
+function check(v){
+  if(!v||v.schema!=='omega-cid-1bit-v1'||v.width!==5||v.height!==9||!v.glyphs||Array.isArray(v.glyphs)) throw Error('Очікується JSON omega-cid-1bit-v1 з розміром 5×9.');
+  const lines=Object.entries(v.glyphs);
+  if(lines.length<1||lines.length>512)throw Error('Очікується 1–512 гліфів.');
+  for(const [k,r] of lines){
+    if(Array.from(k).length!==1||/^[\p{Cc}\p{Cf}\p{Cs}]$/u.test(k)||!Array.isArray(r)||r.length!==9||r.some(x=>!Number.isInteger(x)||x<0||x>31))
+      throw Error('Помилка символу або бітової маски.');
+  }
+  return Object.assign(Object.create(null),Object.fromEntries(lines));
+}
+function bits(rows,point){
+  for(let y=0;y<9;y++)for(let x=0;x<5;x++)if(rows[y]&(16>>x))point(x,y);
+}
+function sample(b){
+  const chars=Array.from(id('sampleText').value.normalize('NFC')).slice(0,64);
+  const c=id('sample'), x=c.getContext('2d'), zoom=chars.length>32?1:chars.length>16?2:3;
+  c.width=Math.max(320,chars.length*6*zoom+12);
+  x.fillStyle='#18262e';x.fillRect(0,0,c.width,c.height);x.fillStyle='#c5fcde';
+  let unknown=[];
+  chars.forEach((letter,i)=>{
+    const a=b[letter],left=6+i*6*zoom;
+    if(a)bits(a,(u,v)=>x.fillRect(left+u*zoom,5+v*zoom,zoom,zoom));
+    else if(letter!==' '){x.strokeStyle='#ffad69';x.strokeRect(left,5,5*zoom,9*zoom);unknown.push(letter);}
+  });
+  id('status').textContent=Object.keys(b).length+' гліфів'+(unknown.length?' · у наборі немає: '+[...new Set(unknown)].join(' '):'');
+}
+function glyphPanel(){
+  const b=check(font), ns='http://www.w3.org/2000/svg',fragment=document.createDocumentFragment();
+  for(const [k,r] of Object.entries(b)){
+    const tile=document.createElement('div');tile.className='glyph';
+    const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 5 9');
+    const path=document.createElementNS(ns,'path');let d='';
+    bits(r,(x,y)=>d+='M'+x+' '+y+'h1v1h-1z');path.setAttribute('d',d);path.setAttribute('fill','currentColor');svg.append(path);
+    const cap=document.createElement('code');cap.textContent=k+' U+'+k.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');
+    tile.append(svg,cap);fragment.append(tile);
+  }
+  id('glyphs').replaceChildren(fragment);sample(b);
+}
+let readSequence=0;
+id('import').onchange=async e=>{
+  const n=++readSequence, f=e.target.files[0]; if(!f)return;
+  try{
+    if(f.size>131072)throw Error('JSON-файл завеликий.');
+    const v=JSON.parse(await f.text());if(n!==readSequence)return;
+    check(v);font=v;glyphPanel();
+  }catch(err){if(n===readSequence)id('status').textContent='Не відкрито: '+err.message;}
+};
+id('restore').onclick=()=>{readSequence++;font=demo.font;id('import').value='';glyphPanel();};
+id('sampleText').oninput=()=>sample(check(font));
+for(const k of ['page','theme','lang'])id(k).onchange=menu;
+for(const a of demo.terms){
+  const tr=document.createElement('tr');
+  for(const v of [a.area,a.en,a.uk,stages[a.status]]){const td=document.createElement('td');td.textContent=v;tr.append(td);}
+  id('terms').append(tr);
+}
+menu();glyphPanel();
+</script></html>
