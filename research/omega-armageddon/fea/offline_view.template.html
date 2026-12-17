@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uk"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Харків — лабораторний переглядач OMEGA</title>
+<style>
+*{box-sizing:border-box} body{margin:0;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;color:#edf5fa;background:#101820;font:15px system-ui,sans-serif}
+header,footer{padding:.65rem 1rem;background:#172633} header{border-bottom:1px solid #375267} h1{font-size:1.25rem;margin:0 0 .4rem}
+nav{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap} button,select{color:inherit;background:#294054;border:1px solid #68849c;border-radius:.35rem;padding:.38rem .58rem;font:inherit} button:hover{background:#375673}
+:focus-visible{outline:2px solid #f9bc77;outline-offset:2px} #status{font-variant-numeric:tabular-nums;color:#cbe1ee;margin-left:.2rem}
+main{position:relative;overflow:hidden} canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab} canvas:active{cursor:grabbing}canvas[hidden]{display:none}
+.north{position:absolute;top:12px;right:16px;color:#f9bc77;font-weight:700;pointer-events:none} footer{font-size:.78rem;color:#bed0de;line-height:1.4} .bad{color:#ffb669;font-weight:650} #error{padding:.5rem;color:#ffb669}
+a{color:#afd9ff}
+</style>
+<header><h1>Харків · офлайн-переглядач доріг</h1>
+<nav aria-label="Керування картою"><label for="level">Шар FEA</label><select id="level"></select>
+<button id="minus" type="button" aria-label="Зменшити">−</button>
+<button id="plus" type="button" aria-label="Збільшити">+</button>
+<button id="fit" type="button">Уся карта</button><output id="status" aria-live="polite"></output></nav></header>
+<main><canvas id="map" tabindex="0" aria-label="Лабораторна карта. Стрілки пересувають карту, плюс та мінус змінюють масштаб, Home повертає огляд."></canvas>
+<div class="north">↑ Пн</div><div id="error" hidden></div></main>
+<footer><span class="bad">NO_GO · не для навігації</span> · Тільки дороги з лабораторного FEA; без маршрутів, дорожніх дозволів і штатної графіки Siemens. © OpenStreetMap contributors, ODbL. <span id="pin"></span></footer>
+<script id="source" type="application/json"><!--OMEGA_DATA--></script>
+<script>
+'use strict';
+try {
+  const el=id=>document.getElementById(id), d=JSON.parse(el('source').textContent);
+  if(d.schema!=='omega-offline-road-preview-1'||d.levels.length!==4) throw Error('Невідомий формат шару.');
+  const cv=el('map'), ctx=cv.getContext('2d'), select=el('level');
+  if(!ctx) throw Error('Браузер не надав Canvas.');
+  let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+  for(const layer of d.levels) for(const a of layer) for(let i=0;i<a.length;i+=2){
+    const x=a[i],y=a[i+1]; xmin=Math.min(xmin,x); xmax=Math.max(xmax,x); ymin=Math.min(ymin,y); ymax=Math.max(ymax,y);
+  }
+  if(!(xmax>xmin&&ymax>ymin)) throw Error('Порожня або пошкоджена геометрія.');
+  const cx=(xmin+xmax)/2,cy=(ymin+ymax)/2,aspect=Math.cos(cy*Math.PI/18000000);
+  if(!(aspect>0&&aspect<=1)) throw Error('Непридатний діапазон широт.');
+  const paths=d.levels.map((layer,l)=>{
+    if(layer.length!==d.counts[l]) throw Error('Не збігається кількість ліній.');
+    const p=new Path2D();
+    for(const a of layer){
+      p.moveTo((a[0]-cx)*aspect,cy-a[1]);
+      for(let i=2;i<a.length;i+=2)p.lineTo((a[i]-cx)*aspect,cy-a[i+1]);
+    }
+    const o=new Option('Рівень '+l+(l===0?' · найдетальніший':''),String(l)); select.add(o);
+    return p;
+  });
+  el('pin').textContent='FEA SHA-256 '+d.sha256.slice(0,12)+'…';
+  let w=0,h=0,k=1,zoom=1,dx=0,dy=0,dirty=false,pointer=null;
+  const nf=new Intl.NumberFormat('uk-UA');
+  function draw(){
+    dirty=false; const ratio=Math.min(window.devicePixelRatio||1,3);
+    ctx.setTransform(ratio,0,0,ratio,0,0);
+    ctx.fillStyle='#101820';ctx.fillRect(0,0,w,h);
+    const z=k*zoom;
+    ctx.setTransform(ratio*z,0,0,ratio*z,(w/2+dx)*ratio,(h/2+dy)*ratio);
+    ctx.strokeStyle='#aed6eb'; ctx.lineWidth=(zoom>4?1.25:.85)/z;
+    ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke(paths[+select.value]);
+    el('status').textContent=nf.format(d.counts[+select.value])+' ліній · '+Math.round(zoom*100)+'%';
+    cv.dataset.level=select.value; cv.dataset.zoom=String(zoom);
+  }
+  function paint(){if(!dirty){dirty=true;requestAnimationFrame(draw);}}
+  function size(){
+    const b=cv.getBoundingClientRect();w=Math.max(1,b.width);h=Math.max(1,b.height);
+    const ratio=Math.min(window.devicePixelRatio||1,3);
+    cv.width=Math.round(w*ratio); cv.height=Math.round(h*ratio);
+    k=.92*Math.min(w/((xmax-xmin)*aspect),h/(ymax-ymin));paint();
+  }
+  function fit(){dx=dy=0;zoom=1;paint();}
+  function magnify(f,x=w/2,y=h/2){
+    const next=Math.max(.4,Math.min(70,zoom*f)),q=next/zoom;
+    dx=x-w/2-(x-w/2-dx)*q;dy=y-h/2-(y-h/2-dy)*q;zoom=next;paint();
+  }
+  select.onchange=paint;el('fit').onclick=fit;el('plus').onclick=()=>magnify(1.4);el('minus').onclick=()=>magnify(1/1.4);
+  cv.addEventListener('wheel',e=>{
+    e.preventDefault();const b=cv.getBoundingClientRect(),unit=e.deltaMode===1?16:e.deltaMode===2?h:1;
+    magnify(Math.exp(-Math.max(-600,Math.min(600,e.deltaY*unit))*.0015),e.clientX-b.left,e.clientY-b.top);
+  },{passive:false});
+  cv.addEventListener('pointerdown',e=>{
+    if(pointer||e.button!==0)return;
+    cv.focus();cv.setPointerCapture(e.pointerId);pointer=[e.pointerId,e.clientX,e.clientY];
+  });
+  cv.addEventListener('pointermove',e=>{
+    if(!pointer||pointer[0]!==e.pointerId)return;
+    dx+=e.clientX-pointer[1];dy+=e.clientY-pointer[2];pointer=[e.pointerId,e.clientX,e.clientY];paint();
+  });
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])cv.addEventListener(event,e=>{
+    if(pointer&&pointer[0]===e.pointerId)pointer=null;
+  });
+  cv.addEventListener('keydown',e=>{
+    switch(e.key){
+    case 'ArrowLeft':dx+=50;break;case 'ArrowRight':dx-=50;break;
+    case 'ArrowUp':dy+=50;break;case 'ArrowDown':dy-=50;break;
+    case '+':case '=':magnify(1.4);break;case '-':magnify(1/1.4);break;
+    case 'Home':fit();break;default:return;
+    }e.preventDefault();paint();
+  });
+  new ResizeObserver(size).observe(cv);size();
+} catch(e) {
+  const err=document.getElementById('error');err.hidden=false;
+  err.textContent='Перегляд недоступний: '+e.message;
+  document.getElementById('map').hidden=true;
+}
+</script>
+</html>
