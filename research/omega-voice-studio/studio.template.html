@@ -1,0 +1,176 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OMEGA STUDIO · Голоси</title>
+<style>
+*{box-sizing:border-box}body{max-width:900px;margin:auto;background:#101920;color:#ebf5f5;font:16px system-ui,sans-serif;padding:1rem}
+h1{margin:.15rem 0}h2{font-size:1.1rem;margin:.4rem 0}.tag{color:#ffc58e;font-weight:bold}.group{background:#172830;border:1px solid #38545b;padding:.8rem;margin:.8rem 0;border-radius:.6rem}
+.bar{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.35rem 0}
+button,select,input{font:inherit;color:inherit;background:#233a44;border:1px solid #6f9097;border-radius:.35rem;padding:.35rem .55rem;max-width:100%}
+button:not([disabled]){cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #ffbb7a}
+#phrase{width:min(100%,36rem)}#status{min-height:1.35em;color:#c5ebdf}audio{width:min(100%,520px);margin:.4rem 0}.hint{color:#b9cfd4;font-size:.88rem;line-height:1.5}
+label{display:inline-flex;align-items:center;gap:.35rem}input[type=file]{max-width:min(100%,24rem)}
+</style>
+<h1>OMEGA STUDIO · Голоси</h1>
+<div class="tag">Лабораторія · не для встановлення в Siemens</div>
+<div class="group"><h2>Персональні профілі</h2>
+<div class="bar"><label>Профіль <select id="profiles"></select></label><button id="add" type="button">Створити</button>
+<input id="name" maxlength="80" placeholder="Назва нового профілю" aria-label="Назва нового профілю"></div>
+<div class="bar"><button id="save" type="button">Зберегти в цьому браузері</button><button id="download" type="button">Завантажити резервну JSON</button>
+<label>Відкрити JSON <input id="restore" type="file" accept=".json,application/json"></label></div>
+<div class="hint">Збереження залежить від браузера. Резервна JSON містить самі голосові записи: не публікуйте її без окремого дозволу.</div></div>
+<div class="group"><h2>Фрази та прослуховування</h2>
+<div class="bar"><label>Фраза <select id="phrase"></select></label></div><p id="text"></p>
+<div class="bar"><label>Джерело <select id="kind">
+<option value="self_recording">Мій запис</option><option value="authorized_recording">Запис із дозволом</option>
+<option value="authorized_model">Авторизована модель</option><option value="licensed_voice">Ліцензований голос</option>
+<option value="synthetic">Синтетичний голос</option></select></label>
+<label>Посилання на дозвіл (локальна мітка) <input id="rights" maxlength="80" placeholder="напр. MY-VOICE-2026"></label></div>
+<div class="bar"><label><input id="consent" type="checkbox"> Маю право використати цей запис</label>
+<label>Замінити WAV або MP3 <input id="clip" type="file" accept=".wav,.mp3,audio/wav,audio/mpeg"></label></div>
+<audio id="audio" controls preload="metadata"></audio>
+<div class="bar"><button id="sample" type="button">Записана демопослідовність</button><button id="stop" type="button">Зупинити</button></div>
+<p id="coverage" class="hint"></p></div>
+<div class="group"><h2>Завдання для синтезу</h2>
+<div class="bar"><label>Провайдер <select id="provider"><option value="local">Локальна модель</option><option value="elevenlabs">ElevenLabs</option><option value="other">Інший</option></select></label>
+<button id="jobs" type="button">Завантажити завдання JSON</button></div>
+<p class="hint">Жодної мережі, API-ключів чи списань. Завдання містить лише українські тексти. Відрендерені фрази імпортуються назад. Нормалізований лабораторний ZIP створюється локально через studio.py; штатного експорту Siemens немає.</p></div>
+<p id="status" role="status"></p>
+<script id="data" type="application/json"><!--OMEGA_VOICE_DATA--></script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), data=JSON.parse(by('data').textContent);
+const PROFILE='omega-voice-studio-profile-1', LIMIT=4_000_000, TOTAL=24_000_000;
+const kinds=new Set(['self_recording','authorized_model','licensed_voice','authorized_recording','synthetic']);
+const profilesById=new Map(), defaults='local';
+let selected=defaults, currentURL=null, queue=[], token=0;
+const audio=by('audio'), note=s=>{by('status').textContent=s;};
+function good(s){return typeof s==='string'&&s.trim().length>0&&s.length<=80&&!/[\x00-\x1f]/.test(s);}
+function sniff(v){
+  if(v.length>=44&&String.fromCharCode(...v.slice(0,4))==='RIFF'&&String.fromCharCode(...v.slice(8,12))==='WAVE'){
+    const n=new DataView(v.buffer,v.byteOffset,v.byteLength).getUint32(4,true);
+    if(n+8===v.length)return 'wav';throw Error('Пошкоджений WAV.');
+  }
+  if(v.length>16&&((v[0]===73&&v[1]===68&&v[2]===51)||(v[0]===255&&(v[1]&224)===224)))return 'mp3';
+  throw Error('Потрібен WAV або MP3, не DAT.');
+}
+function bytes(s){
+  const a=atob(s);return Uint8Array.from(a,x=>x.charCodeAt(0));
+}
+function encode(a){
+  let s='';for(let i=0;i<a.length;i+=8192)s+=String.fromCharCode(...a.subarray(i,i+8192));
+  return btoa(s);
+}
+function fresh(name){return {schema:PROFILE,name,version:1,clips:{}};}
+function check(p){
+  if(!p||p.schema!==PROFILE||!good(p.name)||!Number.isSafeInteger(p.version)||p.version<1||p.version>100000||!p.clips||Array.isArray(p.clips))throw Error('Невірний голосовий профіль.');
+  let total=0;
+  for(const [k,c] of Object.entries(p.clips)){
+    if(!Object.hasOwn(data.catalog,k)||!c||!kinds.has(c.source)||!good(c.rights)||
+       !['wav','mp3'].includes(c.format)||typeof c.base64!=='string'||c.base64.length>4*Math.ceil(LIMIT/3))
+      throw Error('Невідома фраза або немає мітки дозволу.');
+    const b=bytes(c.base64);total+=b.length;
+    if(b.length>LIMIT||total>TOTAL||sniff(b)!==c.format)throw Error('Невідповідний формат або перевищено розмір.');
+  }
+  return p;
+}
+function setPlayer(c){
+  audio.pause();
+  if(currentURL){URL.revokeObjectURL(currentURL);currentURL=null;}
+  audio.removeAttribute('src');audio.load();
+  if(c){
+    currentURL=URL.createObjectURL(new Blob([bytes(c.base64)],{type:c.format==='wav'?'audio/wav':'audio/mpeg'}));
+    audio.src=currentURL;
+  }
+}
+function stop(){
+  token++;queue=[];audio.pause();
+}
+function update(){
+  const p=profilesById.get(selected);
+  by('text').textContent=data.catalog[by('phrase').value]||'';
+  by('coverage').textContent=Object.keys(p.clips).length+' / '+Object.keys(data.catalog).length+
+    ' фраз у профілі · версія '+p.version+' · заводські ID невідомі';
+  setPlayer(p.clips[by('phrase').value]);
+}
+function redraw(){
+  by('profiles').replaceChildren(...Array.from(profilesById,([key,p])=>new Option(p.name,key)));
+  by('profiles').value=selected;update();
+}
+function add(p){
+  if(profilesById.size>=12)throw Error('У цій студії максимум 12 профілів.');
+  const k='voice-'+Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");profilesById.set(k,p);selected=k;stop();redraw();
+}
+function safeData(payload){
+  const s=JSON.stringify(payload,null,2);return new Blob([s],{type:'application/json'});
+}
+function download(payload,name){
+  const u=URL.createObjectURL(safeData(payload)), a=document.createElement('a');
+  a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+}
+function database(){
+  return new Promise((resolve,reject)=>{
+    const q=indexedDB.open('omega-voice-studio-1',1);
+    q.onupgradeneeded=()=>q.result.createObjectStore('profiles');
+    q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error);q.onblocked=()=>reject(Error('locked'));
+  });
+}
+async function store(write){
+  const db=await database();
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('profiles',write?'readwrite':'readonly'), os=tx.objectStore('profiles');
+    const q=write?os.put([...profilesById],'voices'):os.get('voices');
+    tx.oncomplete=()=>{db.close();resolve(q.result);};tx.onerror=()=>{db.close();reject(tx.error);};
+  });
+}
+by('add').onclick=()=>{try{
+  const n=by('name').value.trim();if(!good(n))throw Error('Введи назву.');
+  add(fresh(n));note('Створено локальний профіль.');
+}catch(e){note(e.message);}};
+by('profiles').onchange=()=>{selected=by('profiles').value;stop();update();};
+by('phrase').onchange=()=>{stop();update();};
+by('clip').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  const captured=selected,p=profilesById.get(captured), key=by('phrase').value;
+  const rights=by('rights').value.trim(),source=by('kind').value,version=p.version;
+  try{
+    if(!by('consent').checked||!good(rights))throw Error('Спочатку підтвердь право й введи локальну мітку дозволу.');
+    if(f.size>LIMIT)throw Error('Одна фраза — до 4 МБ.');
+    const b=new Uint8Array(await f.arrayBuffer());
+    if(captured!==selected||p!==profilesById.get(captured)||p.version!==version)throw Error('Профіль змінився під час імпорту. Повтори.');
+    const changed={...p,version:p.version+1,clips:{...p.clips,[key]:{format:sniff(b),source,rights,base64:encode(b)}}};
+    check(changed);profilesById.set(captured,changed);stop();update();note('Локальну фразу замінено.');
+  }catch(err){note(err.message);}finally{e.target.value='';by('consent').checked=false;}
+};
+by('download').onclick=()=>download(profilesById.get(selected),'OMEGA-VOICE-PROFILE-v'+profilesById.get(selected).version+'.json');
+by('restore').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    if(f.size>32_000_000)throw Error('Резервний файл завеликий.');
+    add(check(JSON.parse(await f.text())));note('Копію відкрито як окремий профіль.');
+  }catch(err){note(err.message);}finally{e.target.value='';}
+};
+by('save').onclick=async()=>{try{await store(true);note('Збережено в цьому браузері. Для переносу збережи JSON.');}
+  catch{note('Браузер не дозволив локальне сховище. Завантаж резервну JSON.');}};
+by('jobs').onclick=()=>download({scope:'TEXT_ONLY_NOT_SENT',provider:by('provider').value,locale:'uk',
+  voice_id:null,native_ids:null,tasks:Object.entries(data.catalog).map(([key,text])=>({key,text}))},'OMEGA-TTS-JOBS.json');
+function next(t){
+  if(t!==token||!queue.length)return;
+  const [k,c]=queue.shift();setPlayer(c);by('text').textContent=data.catalog[k];
+  audio.play().catch(()=>{if(t===token){stop();note('Не вдалося відтворити аудіо в браузері.');}});
+}
+audio.onended=()=>{if(queue.length)next(token);};
+by('sample').onclick=()=>{
+  stop();queue=data.order.map(k=>[k,data.demo[k]]).filter(([,c])=>c);
+  if(!queue.length){note('Немає доступного записаного демо.');return;}
+  note('Синтетична демонстрація, не сигнали пристрою.');next(token);
+};
+by('stop').onclick=()=>{stop();update();};
+for(const [k,v] of Object.entries(data.catalog))by('phrase').add(new Option(v,k));
+profilesById.set(defaults,fresh('Мій голос'));redraw();
+store(false).then(found=>{
+  if(!Array.isArray(found)||found.length>12||profilesById.size!==1||profilesById.get(defaults).version!==1)return;
+  const candidate=new Map();
+  for(const [id,p] of found){if(!good(id)||candidate.has(id))throw Error('identity');candidate.set(id,check(p));}
+  if(candidate.size){profilesById.clear();for(const [key,p] of candidate)profilesById.set(key,p);selected=candidate.keys().next().value;redraw();}
+}).catch(()=>{});
+</script></html>
