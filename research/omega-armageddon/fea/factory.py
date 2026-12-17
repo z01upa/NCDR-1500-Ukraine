@@ -28,7 +28,7 @@ def demo(n):
     return dict(type='FeatureCollection',features=rows,grid=[-512,-512,64,64,16,16],
                 scales=[[1,2,3,4],[5,6,7],[8,9],[10,11,12,13]])
 
-def compile_data(doc):
+def source_plan(doc):
     need(doc['type']=='FeatureCollection' and doc['features'])
     grid=doc['grid']
     x,y,dx,dy,nx,ny=grid
@@ -55,17 +55,40 @@ def compile_data(doc):
             if m is None:continue
             f=Feature(kind,7 if poi else 0,0,anchor,m,p['label'].encode('ascii'),pts)
             rows[level].append((key,v*nx+u,f))
-    data=build([grid]*4,scales,rows)
+    return grid,scales,rows
+
+def verify_plan(data, plan):
+    grid,scales,rows=plan
     levels=audit(data,True)
+    need(not any(data[:88]) and struct.unpack_from('>I',data,88)==(4,))
+    carry=[0]*4
     for l,report in enumerate(levels):
+        x,y,dx,dy,nx,ny=grid
+        need(struct.unpack_from('>8i',data,100+76*l)==(x,y,x+nx*dx-1,y+ny*dy-1,dx,dy,nx,ny))
         grouped={}
         for _,owner,f in rows[l]:
             grouped.setdefault(owner,[]).append([f.kind,f.flags,f.subtype,list(f.anchor),f.mask,f.label.hex(),list(f.points)])
         need(report['geometry']==[[k,grouped[k]] for k in sorted(grouped)])
         offset=136+76*l
         n=len(scales[l])
-        need(struct.unpack_from('>'+str(n+1)+'I',data,offset)==(n,*scales[l]))
-    return data, [l['records'] for l in levels]
+        need(not any(data[offset-4:offset]) and not any(data[offset+20:offset+36]))
+        carry[:n]=scales[l]
+        need(struct.unpack_from('>5I',data,offset)==(n,*carry))
+    return [l['records'] for l in levels]
+
+def compile_data(doc):
+    plan=source_plan(doc)
+    grid,scales,rows=plan
+    data=build([grid]*4,scales,rows)
+    return data,verify_plan(data,plan)
+
+def source_json(path):
+    def unique(pairs):
+        d=dict(pairs)
+        if len(d)!=len(pairs):
+            raise ValueError("duplicate JSON key")
+        return d
+    return json.loads(path.read_bytes(),object_pairs_hook=unique)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
@@ -76,9 +99,16 @@ if __name__=='__main__':
     b=subs.add_parser('build')
     b.add_argument('source',type=Path)
     b.add_argument('output',type=Path)
+    v=subs.add_parser('verify')
+    v.add_argument('source',type=Path)
+    v.add_argument('output',type=Path)
     a=p.parse_args()
     t=time.monotonic()
-    raw,counts=compile_data(demo(a.count) if a.mode=='demo' else json.loads(a.source.read_bytes()))
-    with a.output.open('xb') as f: f.write(raw)
-    need(a.output.read_bytes()==raw)
+    if a.mode=='verify':
+        raw=a.output.read_bytes()
+        counts=verify_plan(raw,source_plan(source_json(a.source)))
+    else:
+        raw,counts=compile_data(demo(a.count) if a.mode=='demo' else source_json(a.source))
+        with a.output.open('xb') as f: f.write(raw)
+        need(a.output.read_bytes()==raw)
     print('SYNTHETIC_NO_GO',counts,len(raw),hashlib.sha256(raw).hexdigest(),round(time.monotonic()-t,3))

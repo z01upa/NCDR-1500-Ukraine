@@ -83,6 +83,35 @@ def compile_labs(root, osm, graphics, pois, out):
             stream.write("\n")
     return receipt
 
+def inventory(root):
+    if root.is_symlink() or not root.is_dir():
+        raise ValueError("invalid workbench output directory")
+    files = {}
+    directories = set()
+    for item in sorted(root.rglob("*")):
+        name = item.relative_to(root).as_posix()
+        if item.is_symlink():
+            raise ValueError("symlink in workbench output: " + name)
+        if item.is_dir():
+            directories.add(name)
+        elif item.is_file():
+            files[name] = checksum(item)
+        else:
+            raise ValueError("nonregular workbench output: " + name)
+    return files, directories
+
+def verify_build(root, osm, graphics, pois, out):
+    """Verify an existing artifact by clean source recompilation, not receipt trust."""
+    observed = inventory(out)
+    if "WORKBENCH.json" not in observed[0]:
+        raise ValueError("missing workbench receipt")
+    with TemporaryDirectory() as temp:
+        rebuilt = Path(temp)/"rebuilt"
+        expected = compile_labs(root, osm, graphics, pois, rebuilt)
+        if observed != inventory(rebuilt) or observed != inventory(out):
+            raise ValueError("workbench receipt or output differs from source rebuild")
+    return expected
+
 def sample(root):
     with TemporaryDirectory() as tmp:
         outputs = [Path(tmp) / str(i) for i in range(2)]
@@ -94,11 +123,11 @@ def sample(root):
 
 if __name__ == "__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command", choices=["verify","test","sample","build","release"])
+    p.add_argument("command", choices=["verify","test","sample","build","verify-build","release"])
     p.add_argument("inputs", nargs="*", type=Path)
     a=p.parse_args()
-    if len(a.inputs) != (4 if a.command == "build" else 0):
-        p.error("build requires SOURCE.osm GRAPHICS.geojson POI.json OUTPUT_DIRECTORY")
+    if len(a.inputs) != (4 if a.command in ("build","verify-build") else 0):
+        p.error("build and verify-build require SOURCE.osm GRAPHICS.geojson POI.json OUTPUT_DIRECTORY")
     if a.command=="release":
         print("NO_GO: software laboratory tools cannot grant native or road acceptance")
         sys.exit(3)
@@ -114,4 +143,7 @@ if __name__ == "__main__":
         sample(ROOT)
     if a.command=="build":
         compile_labs(ROOT, *(p.absolute() for p in a.inputs))
+    if a.command=="verify-build":
+        verify_build(ROOT, *(p.absolute() for p in a.inputs))
+        print("Existing workbench output matches clean source rebuild")
     print("Laboratory scope only; NO_GO")

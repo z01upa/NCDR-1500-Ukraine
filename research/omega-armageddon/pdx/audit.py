@@ -33,10 +33,14 @@ def verify(raw,bounds,step,points,counts,selection):
     need(h[:8]==(*bounds,width,height,1,158) and h[8:11]==(len(counts),211,len(points)))
     need(h[12]==len(expected) and h[14]==len(selection) and data[158:170]==b'LAB LIBRARY\0')
     need(unpack_from('>10IB',data,170)==(8231,len(points),len(counts),0,dx,dy,1+(width-1)//dx,stride,len(expected),0,2))
-    groups=[];i=0
+    groups=[];i=0;previous_high=-1
     for count in counts:
+        need(type(count) is int and 0<count<=len(points)-i)
         bucket=points[i:i+count];i+=count
-        groups.append((min(r.city_key for r in bucket),bucket))
+        low=min(r.city_key for r in bucket)
+        need(low>previous_high)
+        previous_high=max(r.city_key for r in bucket)
+        groups.append((low,bucket))
     need(i==len(points))
     def string(pos):
         end=data.index(0,pos)

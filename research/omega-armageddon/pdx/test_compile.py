@@ -1,4 +1,6 @@
 import unittest
+from unittest.mock import patch
+from pdx_buckets import encode
 from compiler import Point,compile_lab
 from audit import verify
 import zlib,struct
@@ -16,6 +18,18 @@ class Tests(unittest.TestCase):
             err=bytearray(raw);err[i]^=1
             with self.assertRaises((ValueError,zlib.error,struct.error)):verify(err,*args)
         with self.assertRaises(ValueError):verify(raw,*args[:-1],list(range(1,200,2)))
+    def test_rejects_overlapping_city_key_intervals(self):
+        bounds,step,rows,part,sel=source(20)
+        rows[0]=rows[0]._replace(city_key=1)
+        args=(bounds,step,rows,part,sel)
+        # Fault injection: a writer disregards overlapping bucket key intervals,
+        # but keeps every source record, directory minimum, offset and checksum.
+        bodies=[b''.join(map(encode,rows[i:i+10])) for i in (0,10)]
+        directory=struct.pack('>6I',0,10,0,1,10,len(bodies[0]))
+        with patch('compiler.build', return_value=(directory,b''.join(bodies),[])):
+            malformed=compile_lab(*args)
+        with self.assertRaises(ValueError):
+            verify(malformed,*args)
     def test_reject(self):
         bounds,step,rows,part,sel=source(20)
         for which in [dict(name=b'A'*36),dict(x=100),dict(city_key=True),dict(phone=b'\0')]:

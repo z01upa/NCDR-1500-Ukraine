@@ -4,7 +4,7 @@ import tempfile
 from subprocess import CalledProcessError
 import unittest
 
-from workbench import ROOT, compile_labs, verify_manifest
+from workbench import ROOT, compile_labs, verify_manifest, verify_build, checksum
 
 class TestWorkbench(unittest.TestCase):
     def test_manifest(self):
@@ -33,3 +33,27 @@ class TestWorkbench(unittest.TestCase):
             with self.assertRaises(CalledProcessError):
                 compile_labs(ROOT,ROOT/"factory"/"smoke.osm",ROOT/"fea"/"sample.geojson",primary,p/"no-output")
             self.assertFalse((p/"no-output").exists())
+
+    def test_verify_build_rejects_forged_receipt_and_inventory(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)/"output"
+            args = (ROOT, ROOT/"factory"/"smoke.osm", ROOT/"fea"/"sample.geojson",
+                    ROOT/"pdx"/"sample.json", p)
+            receipt = compile_labs(*args)
+            self.assertEqual(verify_build(*args), receipt)
+            (p/"unlisted").mkdir()
+            with self.assertRaisesRegex(ValueError, "differs"):
+                verify_build(*args)
+            (p/"unlisted").rmdir()
+            (p/"dangling").symlink_to("missing")
+            with self.assertRaisesRegex(ValueError, "symlink"):
+                verify_build(*args)
+            (p/"dangling").unlink()
+            self.assertEqual(verify_build(*args), receipt)
+            target = p/"Geometry.NON_DRIVABLE.fealab"
+            target.write_bytes(target.read_bytes()+b"extra")
+            receipt["output_sha256"][target.name] = checksum(target)
+            (p/"WORKBENCH.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n")
+            with self.assertRaisesRegex(ValueError, "differs"):
+                verify_build(*args)
