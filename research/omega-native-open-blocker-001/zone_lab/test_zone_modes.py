@@ -6,7 +6,8 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from zone_modes import SELECTORS, encode_mode_fragment, inspect_mode_window, main
+from zone_modes import (SELECTORS, encode_mode_fragment, inspect_mode_window,
+                        main, parse_availability_mask, regional_stage_count)
 
 
 class ModeFragmentTests(unittest.TestCase):
@@ -25,6 +26,24 @@ class ModeFragmentTests(unittest.TestCase):
                     sample[25 + position] = ord(str(selected[title]))
                 self.assertEqual(inspect_mode_window(bytes(sample))["observed_modes"],
                                  selected)
+
+    def test_availability_stage_count_uses_contiguous_masks(self):
+        for token, count in ((b"0", 1), (b"01", 2), (b"012", 3), (b"3210", 4),
+                             (b"01234", 5), (b"0123", 4)):
+            with self.subTest(token=token):
+                self.assertEqual(regional_stage_count(parse_availability_mask(token)),
+                                 count)
+
+    def test_valid_syntax_does_not_imply_stage_support(self):
+        for token, mask in ((b"013", 11), (b"0133", 11), (b"012345", 63)):
+            with self.subTest(token=token), self.assertRaisesRegex(ValueError, "unsupported"):
+                self.assertEqual(parse_availability_mask(token), mask)
+                regional_stage_count(mask)
+        for bad in (b"", b"8", b"01x", b"\xff"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                parse_availability_mask(bad)
+        with self.assertRaises(ValueError):
+            regional_stage_count(True)
 
     def test_exact_bound_and_cap(self):
         full = b"a!" + b"." * 45 + b" " + b"1" * 29
