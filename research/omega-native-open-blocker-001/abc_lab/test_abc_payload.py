@@ -2,6 +2,7 @@ import contextlib
 import hashlib
 import io
 from pathlib import Path
+import struct
 import tempfile
 import unittest
 
@@ -26,6 +27,24 @@ class ABCLabTest(unittest.TestCase):
         self.assertEqual(report["nul_entries"], 1)
         self.assertEqual(report["distinct_entries"], 2)
         self.assertEqual(report["status"], "LAB_ONLY_NO_GO")
+
+    def test_envelope_is_observed_but_not_enforced(self):
+        prefix = bytearray(94)
+        struct.pack_into("<HII", prefix, 84, 28, 3, 3)
+        original = bytes(prefix) + b"A\xc0:"
+        first = inspect_abc(original)["envelope_observations"]
+        self.assertEqual(first["word_84_u16le"], 28)
+        self.assertTrue(first["word_86_matches_body_bytes"])
+        self.assertTrue(first["word_90_matches_body_bytes"])
+        self.assertTrue(first["suffix_is_ascii_colon"])
+        prefix[86] = 2
+        variant = bytes(prefix) + b"A\xc0!"
+        view = inspect_abc(variant)["envelope_observations"]
+        self.assertEqual(view["bytes_after_prefix_including_suffix"], 3)
+        self.assertFalse(view["word_86_matches_body_bytes"])
+        self.assertTrue(view["word_90_matches_body_bytes"])
+        self.assertFalse(view["suffix_is_ascii_colon"])
+        self.assertEqual(read_abc(variant), read_abc(original))
 
     def test_writer_profiles(self):
         for entries in (None, (), [], [0], [1, 1], [True], [256], [-1],
