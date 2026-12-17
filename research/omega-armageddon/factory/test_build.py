@@ -48,4 +48,29 @@ class Factory(unittest.TestCase):
             with self.assertRaises(ValueError):
                 run(src,new,True)
 
+    def test_coincident_keys_keep_two_unrelated_edges(self):
+        import xml.etree.ElementTree as ET
+        doc=ET.Element('osm',version='0.6')
+        xs=['1.000001','1.000002','1.000101','1.000102','1.0004','1.0005']
+        for n,x in enumerate(xs,1):
+            ET.SubElement(doc,'node',id=str(n),lat='1.0',lon=x)
+        for i,(a,b) in enumerate(((1,3),(2,4),(5,6),(1,2)),100):
+            way=ET.SubElement(doc,'way',id=str(i))
+            for n in (a,b):
+                ET.SubElement(way,'nd',ref=str(n))
+            ET.SubElement(way,'tag',k='highway',v='residential')
+        with tempfile.TemporaryDirectory() as root:
+            root=Path(root)
+            src=root/'source.osm'
+            src.write_bytes(ET.tostring(doc))
+            old,new=root/'old',root/'new'
+            self.assertEqual(run(src,old,lab_long_s4=True)['independent_logical_edges'],1)
+            opts=dict(lab_long_s4=True,lab_coincident_s0=True)
+            r=run(src,new,**opts)
+            self.assertEqual((r['independent_logical_edges'],r['independent_nodes']),(3,6))
+            self.assertEqual(run(src,new,True,**opts),r)
+            import json
+            self.assertEqual(json.loads((new/RECEIPT).read_text())['source']['exclusions'],
+                             {'zero_quantized_length':1})
+
 if __name__=='__main__': unittest.main()

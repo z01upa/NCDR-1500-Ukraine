@@ -10,7 +10,7 @@ def digest(b):
     return sha256(b).hexdigest()
 
 
-def verify(data, *, serialized_lab=False, lab_long_s4=False):
+def verify(data, *, serialized_lab=False, lab_long_s4=False, lab_coincident_s0=False):
     def n(a,b,signed=False):
         return int.from_bytes(data[a:a+b],"little",signed=signed)
     if len(data)<114 or data[:13]!=b"(*$SIEMENS&^)":
@@ -23,6 +23,7 @@ def verify(data, *, serialized_lab=False, lab_long_s4=False):
     cursor=114+28*count
     boxes,rows=[],[]
     seen_nodes, seen_edges = {}, defaultdict(list)
+    coord_heads, keyed_pending, local_coords = defaultdict(list), [], {}
     for i in range(count):
         j=114+24*i
         box=tuple(n(j+k,4,True) for k in (0,4,8,12))
@@ -45,7 +46,7 @@ def verify(data, *, serialized_lab=False, lab_long_s4=False):
         logical_xy=[xy[idx] for idx in heads] if lab_long_s4 else xy
         if lab_long_s4 and any(xy[idx+1]!=xy[idx] for idx,node in heads.items() if len(node["prefix"])==4):
             raise ValueError("continuation coordinate mismatch")
-        if (not xy or len(set(logical_xy))!=len(logical_xy) or len(set(s2))!=len(s2)
+        if (not xy or (not lab_coincident_s0 and len(set(logical_xy))!=len(logical_xy)) or len(set(s2))!=len(s2)
                 or any(not (-18000000<=x<=18000000 and -9000000<=y<=9000000) for x,y in xy+s2)):
             raise ValueError("unsupported coordinates")
         x,y=zip(*xy)
@@ -57,6 +58,12 @@ def verify(data, *, serialized_lab=False, lab_long_s4=False):
         boxes.append(box)
         for idx in (heads if lab_long_s4 else range(len(xy))):
             p=xy[idx]
+            if lab_coincident_s0:
+                if coord_heads[p] and coord_heads[p][0][0]!=i:
+                    raise ValueError("coincident group split across parcels")
+                coord_heads[p].append((i,idx))
+                local_coords[i,idx]=p
+                continue
             if p in seen_nodes:
                 raise ValueError("duplicate logical coordinate")
             seen_nodes[p]=(i,idx)
@@ -87,7 +94,11 @@ def verify(data, *, serialized_lab=False, lab_long_s4=False):
                     raise ValueError("wrong local side")
             if endpoints[0]==endpoints[1]:
                 raise ValueError("collapsed edge")
-            seen_edges[tuple(sorted(endpoints))].append((i,eid,list(zip(endpoints,e["ends"]))))
+            details=(i,eid,list(zip(endpoints,e["ends"])))
+            if lab_coincident_s0:
+                keyed_pending.append(details)
+            else:
+                seen_edges[tuple(sorted(endpoints))].append(details)
         if used!=set(range(len(s2))):
             raise ValueError("unused external slot")
         rows.append(dict(ordinal=i,bbox=box,file_offset=off,packed_size=size,unpacked_size=unpacked,
@@ -99,6 +110,36 @@ def verify(data, *, serialized_lab=False, lab_long_s4=False):
     root=tuple(n(j,4,True) for j in (94,98,102,106))
     if cursor!=len(data) or envelope(boxes)!=root or geometric(boxes,root):
         raise ValueError("container root, placement, or EOF")
+    if lab_coincident_s0:
+        keyed=defaultdict(list)
+        for i,eid,points in keyed_pending:
+            identities=[]
+            cross=any(foreign for _,(foreign,_) in points)
+            for xy,(foreign,idx) in points:
+                candidates=coord_heads.get(xy, [])
+                if cross and len(candidates)!=1:
+                    raise ValueError("cross edge touches absent or ambiguous XY")
+                head=candidates[0] if foreign else (i,idx)
+                if (head[0]!=i)!=foreign or local_coords.get(head)!=xy:
+                    raise ValueError("wrong endpoint domain")
+                identities.append(head)
+            keyed[tuple(sorted(identities))].append((i,eid,points,identities))
+        links=[]
+        logical=[]
+        for keys,reps in sorted(keyed.items()):
+            owners={i for i,_ in keys}
+            if len(reps)!=len(owners) or {r[0] for r in reps}!=owners:
+                raise ValueError("missing reciprocal or duplicate keyed edge")
+            coords=tuple(sorted(local_coords[k] for k in keys))
+            logical.append(coords)
+            if len(owners)==2:
+                if reps[0][3]!=reps[1][3]:
+                    raise ValueError("reciprocal endpoint orientation mismatch")
+                links.append(dict(coordinates=coords,records=[dict(ordinal=i,edge=e,ordered_endpoints=pts)
+                                                             for i,e,pts,_ in reps]))
+        return dict(file_sha256=digest(data),size=len(data),logical_edges=sorted(logical),
+                    logical_keyed_edges=sorted(keyed),logical_keyed_nodes=sorted(local_coords.items()),
+                    logical_edge_count=len(keyed),parcels=rows,links=links)
     links=[]
     for coords,rep in sorted(seen_edges.items()):
         if any(p not in seen_nodes for p in coords):

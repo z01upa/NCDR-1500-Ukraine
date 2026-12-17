@@ -17,7 +17,7 @@ MAX_EDGES = 4096
 MAX_PARCELS = 256
 
 
-def _graph(g):
+def _graph(g, *, lab_coincident_s0=False):
     if g['schema'] != 'ncdr224-osm-readonly-v1':
         raise ValueError('unsupported detached graph schema')
     if len(g['restriction_records']) != len({r['id'] for r in g['restriction_records']}) or set(g['restriction_relations']) != {r['id'] for r in g['restriction_records']}:
@@ -28,7 +28,7 @@ def _graph(g):
     coords = {i: tuple(n['quantized_xy']) for i, n in nodes.items()}
     if any(len(p) != 2 or any(type(x) is not int for x in p) or not (-18000000 <= p[0] <= 18000000 and -9000000 <= p[1] <= 9000000) for p in coords.values()):
         raise ValueError('invalid fixed-point coordinates')
-    if len(set(coords.values())) != len(coords):
+    if not lab_coincident_s0 and len(set(coords.values())) != len(coords):
         raise ValueError('coordinate collision; no proven topology rule')
     arcs = sorted(g['arcs'], key=lambda a: (a['segment'], a['from'], a['to'], a['direction']))
     pair_by_segment = {}
@@ -49,12 +49,18 @@ def _graph(g):
     return nodes,coords,arcs,pair_by_segment,incidence
 
 
-def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50, *, lab_long_s4=False):
+def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50, *, lab_long_s4=False, lab_coincident_s0=False):
     if strategy not in ('min-cut','median','grid'):
         raise ValueError('unsupported strategy')
     if not 1 <= max_raw <= MAX_RAW or grid_size < 1:
         raise ValueError('invalid research budget')
-    nodes,coords,arcs,pairs,inc = _graph(g)
+    nodes,coords,arcs,pairs,inc = _graph(g,lab_coincident_s0=lab_coincident_s0)
+
+    counts = Counter(coords.values())
+    pinned_edges = [pair for pair in pairs.values()
+                    if any(counts[coords[n]]>1 for n in pair)] if lab_coincident_s0 else []
+    if pinned_edges and strategy=='grid':
+        raise ValueError("grid has no coincident-group isolation rule")
 
     def footprint(ids):
         # Reserve an S5-sized slot for each incident segment, including cuts.
@@ -64,8 +70,10 @@ def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50, *, lab_long_s4=Fa
         n = len(ids) + continuations
         # Continuation repeats its preceding S0 point and therefore adds
         # one four-byte zero delta, without introducing a separate run.
-        raw = (46 + len(new_s0(sorted(coords[i] for i in ids))) +
-               4*continuations + 10*n + 14*e) if n <= MAX_RAW else MAX_RAW+1
+        points = sorted({coords[i] for i in ids})
+        repeat_deltas = len(ids)-len(points)
+        raw = (46 + len(new_s0(points)) +
+               4*(continuations+repeat_deltas) + 10*n + 14*e) if n <= MAX_RAW else MAX_RAW+1
         return raw,e
 
     if strategy == 'grid':
@@ -95,9 +103,18 @@ def plan(g, strategy='min-cut', max_raw=MAX_RAW, grid_size=50, *, lab_long_s4=Fa
                         a,b = sorted((rank[u],rank[v]))
                         changes[a+1] += 1
                         changes[b+1] -= 1
-                cuts = 0
+                blocked = [0]*(len(ids)+1)
+                for u,v in pinned_edges:
+                    if u in rank and v in rank:
+                        a,b=sorted((rank[u],rank[v]))
+                        blocked[a+1]+=1
+                        blocked[b+1]-=1
+                cuts = forbidden = 0
                 for k in range(1,len(ids)):
                     cuts += changes[k]
+                    forbidden += blocked[k]
+                    if forbidden:
+                        continue
                     if coords[ordered[k-1]][axis] == coords[ordered[k]][axis]:
                         continue
                     # Bound skew so the project does not create singleton

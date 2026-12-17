@@ -54,12 +54,10 @@ def _encode_sorted_s0(local):
     return encode_s0_runs(runs)
 
 def parcel_bytes(local, external, edges, *, lab_local_coincident=False, lab_long_s4=False):
-    if lab_long_s4 and lab_local_coincident:
-        raise ValueError("cannot combine long S4 with ambiguous logical coordinates")
     if lab_long_s4:
         # Validate logical S0 before expanding each degree 5–7 head to two
         # physical slots. Duplicate XY here denotes a continuation, not a node.
-        new_s0(local)
+        _coincident_local_s0(local,external,edges) if lab_local_coincident else new_s0(local)
         degree = Counter(idx for edge in edges for foreign, idx in edge if not foreign)
         expanded, physical = [], []
         for idx, point in enumerate(local):
@@ -110,15 +108,22 @@ def parcel_bytes(local, external, edges, *, lab_local_coincident=False, lab_long
     return bytes(directory)+bytes(2)+b"".join(secs)
 
 
-def link(nodes, edges, owners, *, lab_long_s4=False):
-    if nodes.keys() != owners.keys() or len(set(nodes.values())) != len(nodes):
+def link(nodes, edges, owners, *, lab_long_s4=False, lab_coincident_s0=False):
+    coordinate_counts = Counter(nodes.values())
+    if nodes.keys() != owners.keys() or (not lab_coincident_s0 and len(coordinate_counts) != len(nodes)):
         raise ValueError("assignment must cover distinct quantized nodes")
     ids = defaultdict(list)
     for node in nodes:
         ids[owners[node]].append(node)
     for p in ids:
-        ids[p].sort(key=nodes.__getitem__)
+        ids[p].sort(key=lambda n:(nodes[n],n))
     local = {p: {node:i for i,node in enumerate(ls)} for p,ls in ids.items()}
+    if lab_coincident_s0:
+        coordinate_owners = defaultdict(set)
+        for key, point in nodes.items():
+            coordinate_owners[point].add(owners[key])
+        if any(len(ps)>1 for ps in coordinate_owners.values()):
+            raise ValueError("coincident logical nodes split across parcels")
     ext_ids, es = defaultdict(set), defaultdict(list)
     if len(edges) != len(set(map(frozenset,edges))):
         raise ValueError("ambiguous parallel or repeated coordinate edge")
@@ -127,7 +132,11 @@ def link(nodes, edges, owners, *, lab_long_s4=False):
             raise ValueError("invalid logical edge")
         a,b = owners[u],owners[v]
         es[a].append((u,v))
+        if nodes[u]==nodes[v]:
+            raise ValueError("zero-length quantized edge")
         if a != b:
+            if lab_coincident_s0 and (coordinate_counts[nodes[u]]>1 or coordinate_counts[nodes[v]]>1):
+                raise ValueError("coincident logical node with interparcel incidence")
             es[b].append((u,v))
             ext_ids[a].add(v)
             ext_ids[b].add(u)
@@ -140,7 +149,7 @@ def link(nodes, edges, owners, *, lab_long_s4=False):
         box = (min(x),min(y),max(x),max(y))
         packed_edges = [tuple((False, local[p][key]) if key in local[p] else (True,extern[key])
                               for key in edge) for edge in es[p]]
-        results[p] = (box, parcel_bytes(coord,[nodes[key] for key in ext],packed_edges, lab_long_s4=lab_long_s4))
+        results[p] = (box, parcel_bytes(coord,[nodes[key] for key in ext],packed_edges, lab_long_s4=lab_long_s4,lab_local_coincident=lab_coincident_s0))
     return results
 
 

@@ -136,7 +136,7 @@ if __name__ == "__main__":
     elif a.command=="verify":
         p.error("run verify from the extracted TOOLS archive")
     if a.command=="test":
-        for name in ("fea","pdx","s8","iof","native","factory","release"):
+        for name in ("fea","pdx","s8","iof","native","factory","release","coincident","transport_source"):
             if any((ROOT/name).glob("test_*.py")):
                 test_dir(ROOT/name)
     if a.command=="sample":
