@@ -19,3 +19,5 @@
 - [OMEGA-ADDRESS-CRITICAL-LAB-DELTA.zip](OMEGA-ADDRESS-CRITICAL-LAB-DELTA.zip) — перевірки S8 / IOF / IL, код, тести та інкрементальний Git bundle (PR №3: `f9f59465`). NO_GO.
 
 - [OMEGA-ADDRESS-BREAKTHROUGH-LAB-DELTA.zip](OMEGA-ADDRESS-BREAKTHROUGH-LAB-DELTA.zip) — Address Factory, явний IOF/IL, історичні контрольні випадки, 103 тести та інкрементальний Git bundle (PR №3: `9f49a63e`). NO_GO.
+
+- [OMEGA-FINAL-INTEGRATION-LAB-DELTA.zip](OMEGA-FINAL-INTEGRATION-LAB-DELTA.zip) — міська лабораторна FEA, CTY/PDX, метричні й транспортні перевірки, аналізатор стаціонарних записів, 121 тест і Git bundle (PR №3: `a9c97056`). NO_GO.
