@@ -69,6 +69,7 @@ def synthetic_records(body,count,level,box):
 def audit(data,geometry=False):
     if len(data)<404:raise ValueError('no four-level directory')
     start=404; out=[]
+    max_plain=max_stored=0
     for lvl in range(4):
         h=100+76*lvl
         x,y,_,_,dx,dy,nx,ny=unpack_from('>8i',data,h)
@@ -93,6 +94,8 @@ def audit(data,geometry=False):
                 continue
             if not c or b==a:raise ValueError('occupied cell mismatch')
             raw=bounded_plain(data,a,b,n)
+            max_plain=max(max_plain,n)
+            max_stored=max(max_stored,b-a)
             counts['raw' if b-a==n else 'packed']+=1
             counts['records']+=c; counts['decoded_bytes']+=n
             if geometry:
@@ -101,6 +104,8 @@ def audit(data,geometry=False):
         out.append({'level':lvl,**counts,**({'geometry':geom} if geometry else {})})
         start=end
     if start!=len(data):raise ValueError('trailing container bytes')
+    if geometry and unpack_from('>II',data,92)!=(max_plain,max_stored):
+        raise ValueError('synthetic cell buffer maxima')
     return out
 
 if __name__=='__main__':

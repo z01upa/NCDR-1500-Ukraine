@@ -7,9 +7,14 @@ from an independently confirmed destination container; this does not emit one.
 from hashlib import sha256
 from struct import unpack_from
 
-from audit import audit
-from explicit import Entry, bodies, verify
-from rebind import Row, domain
+if __package__:
+    from .audit import audit
+    from .explicit import Entry, bodies, verify
+    from .rebind import Row, domain
+else:
+    from audit import audit
+    from explicit import Entry, bodies, verify
+    from rebind import Row, domain
 
 
 def rebuild(old, new, old_bytes, new_bytes, typ, typ_digest, reviewed, position):
@@ -72,7 +77,10 @@ def rebuild_from_observed(old, new, old_bytes, new_bytes, old_pair,
                           old_pins, old_position, new_typ, new_typ_digest,
                           new_position, reviewed):
     """Pinned explicit migration. Never derives an implicit owner's targets."""
-    from observed_il import verify_observed_il
+    if __package__:
+        from .observed_il import verify_observed_il
+    else:
+        from observed_il import verify_observed_il
     old_typ, old_io, old_il = old_pair
     verified = verify_observed_il(old, *old_bytes, old_typ, old_io,
                                   old_il, old_pins, old_position, reviewed)

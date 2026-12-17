@@ -27,7 +27,11 @@ def verify(raw,bounds,step,points,counts,selection):
     dx,dy=step
     expected=defaultdict(list)
     stride=1+(height-1)//dy
+    need(bool(selection))
+    seen=set()
     for i in selection:
+        need(type(i) is int and 0<=i<len(points) and i not in seen)
+        seen.add(i)
         p=points[i]
         expected[(p.x-left)//dx*stride+(p.y-bottom)//dy].append(p)
     need(h[:8]==(*bounds,width,height,1,158) and h[8:11]==(len(counts),211,len(points)))

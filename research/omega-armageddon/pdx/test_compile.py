@@ -36,6 +36,17 @@ class Tests(unittest.TestCase):
             with self.assertRaises(ValueError):compile_lab(bounds,step,[rows[0]._replace(**which)]+rows[1:],part,sel)
         for bad in [[],[0,0],[20],[-1]]:
             with self.assertRaises(ValueError):compile_lab(bounds,step,rows,part,bad)
+    def test_fault_injected_secondary_selectors(self):
+        bounds,step,rows,counts,_=source(20)
+        for supplied, actual in [([0,0],[0,0]),([-1],[19]),([False],[0])]:
+            items=[rows[i] for i in actual]
+            cell=items[0].x//step[0]*40+items[0].y//step[1]
+            forged=(struct.pack('>III',cell,len(items),0),b''.join(map(encode,items)),[])
+            with self.subTest(selection=supplied):
+                with patch('compiler.spatial',return_value=forged):
+                    raw=compile_lab(bounds,step,rows,counts,supplied)
+                with self.assertRaisesRegex(ValueError,'POI readback mismatch'):
+                    verify(raw,bounds,step,rows,counts,supplied)
 if __name__=='__main__':
     args=source(20000)
     raw=compile_lab(*args); verify(raw,*args)

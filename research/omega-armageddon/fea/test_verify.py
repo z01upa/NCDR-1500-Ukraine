@@ -16,8 +16,11 @@ class Verify(unittest.TestCase):
         grid[111]^=1
         reserved=bytearray(raw)
         reserved[0]=1
+        maxima = [bytearray(raw) for _ in range(4)]
+        for changed, offset in zip(maxima, (92,95,96,99)):
+            changed[offset] ^= 1
         with patch("factory.build",side_effect=AssertionError("must not rebuild")):
             self.assertEqual(verify_plan(raw,src),counts)
-            for corrupted in (wrong,grid,reserved,raw+b"\0"):
+            for corrupted in (wrong,grid,reserved,*maxima,raw+b"\0"):
                 with self.assertRaises(ValueError):
                     verify_plan(corrupted,src)
