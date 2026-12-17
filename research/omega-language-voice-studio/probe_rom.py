@@ -14,7 +14,7 @@ sys.path[:0]=[str(DECODE),str(GEOM/'module_recovery_v13')]
 from decode_nk import decode_packet
 from recover_modules import ce_blocks
 
-def run(inp):
+def run(inp, local_dictionary_dir=None):
     raw=inp.read_bytes()
     report=json.loads((DECODE/'decoded/decode_report.json').read_bytes())
     mapping=json.loads((DECODE/'decoded/address_map.json').read_bytes())
@@ -65,7 +65,21 @@ def run(inp):
     summary=inspect(selected,error)
     if not summary['known_lk841_hash_match'] or summary['read_cd_screen_literal_count']!=2:
         raise ValueError('dictionary signature not reviewed')
+    if local_dictionary_dir is not None:
+        # Explicit local, isolated copy from the owner’s already lawfully obtained bytes.
+        # Do not extract firmware images, all ROM files or voice media in this mode.
+        local_dictionary_dir=Path(local_dictionary_dir)
+        local_dictionary_dir.mkdir(mode=0o700)
+        for n in ('dict_index.xml','dict_en-gb.xml'):
+            with (local_dictionary_dir/n).open('xb') as file:
+                file.write(selected[n])
+        summary['local_dictionary_copies']=2
     return dict(summary,rom_file_records=len(names),selected_resources_in_memory=8,nk_sha256=digest(raw),
                 output_oem_payload=False)
 if __name__=='__main__':
-    print(json.dumps(run(Path(sys.argv[1])),sort_keys=True,indent=2))
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('nk_bin',type=Path)
+    parser.add_argument('--local-dictionary-dir',type=Path)
+    args=parser.parse_args()
+    print(json.dumps(run(args.nk_bin,args.local_dictionary_dir),sort_keys=True,indent=2))

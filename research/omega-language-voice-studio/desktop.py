@@ -12,13 +12,16 @@ from cid_assets import (author_font,set_pixel,export_bdf,dumps,loads,palette_def
 from workbench import font,play
 from voice_tools import base,validate,edit,render,stock_structure,normalize,ffdecode
 from studio import kind
+from dictionary_tab import DictionaryTab,save_new
+from cid_font_coverage import bilingual_font
+from studio_profile import pack,unpack
 
 class Studio(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title('OMEGA Language & Voice Studio · LAB NO_GO')
-        self.geometry('720x680')
-        self.font_doc=author_font()
+        self.title('OMEGA Studio 3.0 · LAB NO_GO')
+        self.geometry('1040x730')
+        self.font_doc=bilingual_font()
         self.pal=palette_default()
         self.script=base()
         self.events=queue.Queue()
@@ -27,7 +30,15 @@ class Studio(tk.Tk):
         tabs=ttk.Notebook(self);tabs.pack(fill='both',expand=True,padx=12,pady=12)
         f=ttk.Frame(tabs,padding=12);t=ttk.Frame(tabs,padding=12);v=ttk.Frame(tabs,padding=12)
         tabs.add(f,text='Шрифт');tabs.add(t,text='Теми й заставка');tabs.add(v,text='Голос')
+        d=ttk.Frame(tabs,padding=12);tabs.insert(0,d,text='Словник LK841')
+        self.dictionary=DictionaryTab(self,d)
         self.font_tab(f);self.palette_tab(t);self.voice_tab(v)
+        tabs.select(d)
+        m=tk.Menu(self);p=tk.Menu(m,tearoff=False);m.add_cascade(label='Проєкт',menu=p)
+        p.add_command(label='Зберегти резервну копію…',command=lambda:self.safe(self.save_project))
+        p.add_command(label='Відкрити резервну копію…',command=lambda:self.safe(self.open_project))
+        self.config(menu=m)
+        self.protocol('WM_DELETE_WINDOW',lambda:self.destroy() if self.dictionary.can_replace() else None)
         ttk.Label(self,textvariable=self.status,wraplength=680).pack(fill='x',padx=12,pady=8)
         self.after(80,self.poll)
     def poll(self):
@@ -75,7 +86,9 @@ class Studio(tk.Tk):
         self.paint_glyph()
     def load_font(self):
         p=fd.askopenfilename(filetypes=[('Лабораторний JSON або BDF','*.json *.bdf')])
-        if p:self.font_doc=font(p);self.paint_glyph()
+        if p:
+            from cid_assets import validate_font
+            self.font_doc=validate_font(font(p),full=True);self.paint_glyph()
     def save_font(self):
         p=fd.asksaveasfilename(defaultextension='.json')
         if p:write(p,dumps(self.font_doc),'.json')
@@ -132,7 +145,9 @@ class Studio(tk.Tk):
         ttk.Entry(f,textvariable=self.phrase).pack(fill='x',pady=8)
         r=self.row(f)
         self.button(r,'Зберегти нову версію сценарію',self.save_script)
-        self.button(r,'Синтезувати вибрану фразу',self.render_one)
+        self.button(r,'Відкрити сценарій',self.open_script)
+        self.button(r,'Синтезувати фразу',self.render_one)
+        self.button(r,'Синтезувати всі 84',lambda:self.render_one(True))
         ttk.Label(f,text='Лише локальний eSpeak NG, якщо встановлено. Повний набір: workbench.py voice-render.\nСирі DAT не відтворюються: встановлено межі слотів, а не кодек.').pack()
     def load_audio(self):
         p=fd.askopenfilename(filetypes=[('WAV або MP3','*.wav *.mp3')])
@@ -158,7 +173,11 @@ class Studio(tk.Tk):
         amended=edit(self.script,self.key.get(),self.phrase.get())
         p=fd.asksaveasfilename(defaultextension='.json')
         if p:write(p,dumps(amended),'.json');self.script=amended
-    def render_one(self):
+    def open_script(self):
+        p=fd.askopenfilename(filetypes=[('Сценарій OMEGA','*.json')])
+        if p:
+            doc=loads(read(p,131072));phrases=validate(doc);self.script=doc;self.phrase.set(phrases[self.key.get()])
+    def render_one(self,all_phrases=False):
         chosen=self.key.get()
         amended=edit(self.script,chosen,self.phrase.get())
         p=fd.asksaveasfilename(defaultextension='.zip')
@@ -169,9 +188,35 @@ class Studio(tk.Tk):
         def action():
             with TemporaryDirectory() as d:
                 tmp=Path(d)/'author.json';tmp.write_bytes(dumps(amended))
-                render(tmp,Path(p),[chosen]);write(script,tmp.read_bytes(),'.json')
-            return 'Фразу згенеровано, SHA сценарію зафіксовано. Лише LAB.'
+                render(tmp,Path(p),None if all_phrases else [chosen]);write(script,tmp.read_bytes(),'.json')
+            return ('84 фрази' if all_phrases else 'Фраза')+' · SHA сценарію зафіксовано. Лише LAB.'
         self.run_io(action)
+
+    def save_project(self):
+        p=fd.asksaveasfilename(defaultextension='.zip',filetypes=[('Проєкт OMEGA','*.zip')])
+        if not p:return
+        script=edit(self.script,self.key.get(),self.phrase.get())
+        save_new(p,pack(self.font_doc,self.pal,script,self.dictionary.profile,self.logo))
+        self.status.set('Профіль OMEGA збережено. OEM XML до ZIP не входить.')
+
+    def open_project(self):
+        if not self.dictionary.can_replace():return
+        p=fd.askopenfilename(filetypes=[('Проєкт OMEGA','*.zip')])
+        if not p:return
+        d=self.dictionary
+        f,pal,script,translation,logo=unpack(read(p,6_000_000),d.data,d.index,d.source)
+        self.font_doc,self.pal,self.script,self.logo=f,pal,script,logo
+        self.paint_glyph();self.paint_theme();self.phrase.set(validate(script)[self.key.get()])
+        if translation is not None:d.install(translation)
+        elif d.data is not None:
+            from dictionary_tab import new_profile
+            d.install(new_profile(d.index,d.source))
+        if logo is not None:
+            import base64
+            self.image=tk.PhotoImage(data=base64.b64encode(logo))
+            self.logo_view.configure(image=self.image,text='')
+        else:self.logo_view.configure(image='',text='Заставку не вибрано')
+        self.status.set('Резервну копію перевірено й відкрито.')
 
 if __name__=='__main__':
     Studio().mainloop()
