@@ -1,7 +1,10 @@
 """Author-only S8 byte-preserving relocation. Not a house-number encoder."""
 import struct
 
-from contract import read
+if __package__:
+    from .contract import read
+else:
+    from contract import read
 
 
 def transplant_same_edge_domain(source, target, rd_count, iof_count, *, source_revision, target_revision):
