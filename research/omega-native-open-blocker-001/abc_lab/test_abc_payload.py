@@ -6,7 +6,7 @@ import struct
 import tempfile
 import unittest
 
-from abc_payload import inspect_abc, main, read_abc, write_lab_payload
+from abc_payload import composer_charset_utf16le, inspect_abc, main, read_abc, write_lab_payload
 
 
 class ABCLabTest(unittest.TestCase):
@@ -45,6 +45,20 @@ class ABCLabTest(unittest.TestCase):
         self.assertTrue(view["word_90_matches_body_bytes"])
         self.assertFalse(view["suffix_is_ascii_colon"])
         self.assertEqual(read_abc(variant), read_abc(original))
+
+    def test_composer_widens_high_bytes_and_excludes_trailer(self):
+        prefix = bytes(94)
+        self.assertEqual(composer_charset_utf16le(prefix + b"\xc0AZ`"),
+                         b"\xc0\0A\0Z\0\0\0")
+        self.assertEqual(composer_charset_utf16le(prefix + b"\xff" * 254 + b"!"),
+                         b"\xff\0" * 254 + b"\0\0")
+
+    def test_composer_stops_at_first_nul(self):
+        prefix = bytes(94)
+        for src, expected in ((b"A\0Z:", b"A\0\0\0"), (b"\0Z:", b"\0\0"),
+                              (b"X", b"\0\0")):
+            with self.subTest(src=src):
+                self.assertEqual(composer_charset_utf16le(prefix + src), expected)
 
     def test_writer_profiles(self):
         for entries in (None, (), [], [0], [1, 1], [True], [256], [-1],
