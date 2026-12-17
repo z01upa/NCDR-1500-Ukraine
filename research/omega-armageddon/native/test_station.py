@@ -49,3 +49,32 @@ class Station(unittest.TestCase):
         d=draft(); d['sessions'][1]['recording_sha256']=d['sessions'][0]['recording_sha256']
         with self.assertRaises(ValueError):
             review(d)
+
+    def test_fresh_oude_delft_has_separate_numberless_stages(self):
+        d=draft()
+        d['sessions'][0]['numberless_street']=dict(
+            city='DELFT',street='OUDE DELFT',fresh_address_input=True,number_was_blank=True,
+            digits_entered=False,read_error=False,route_started=False,listed=True,street_selected=True)
+        d['sessions'][0]['houses']['DELFT/OUDE DELFT/125']=dict(
+            requested='125',selected='125',result='accepted')
+        r=review(d)
+        result=r['sessions'][0]['numberless_street']
+        self.assertEqual(result,dict(listed='OBSERVED',street_selected='OBSERVED',
+                                     map_preview='UNKNOWN',destination_offered='UNKNOWN'))
+        self.assertEqual(r['sessions'][0]['houses']['DELFT/OUDE DELFT/125'],'EXACT')
+        self.assertIn('NO_GO',r['native_claim'])
+
+    def test_numberless_read_error_or_prefill_never_yields_positive(self):
+        d=draft()
+        fields=dict(city='DELFT',street='OUDE DELFT',fresh_address_input=True,number_was_blank=True,
+                    digits_entered=False,read_error=False,route_started=False,listed=True)
+        for bad in (dict(number_was_blank=False),dict(read_error=True),dict(digits_entered=True),
+                    dict(fresh_address_input=False),dict(route_started=True),
+                    dict(listed=False,street_selected=True),dict(street_selected=1)):
+            with self.subTest(bad=bad):
+                d['sessions'][0]['numberless_street']=dict(fields,**bad)
+                r=review(d)['sessions'][0]['numberless_street']
+                self.assertEqual(set(r.values()),{'UNKNOWN'})
+        d['sessions'][0]['numberless_street']=fields
+        d['sessions'][0]['cd_read_error']=True
+        self.assertEqual(set(review(d)['sessions'][0]['numberless_street'].values()),{'UNKNOWN'})
