@@ -103,7 +103,7 @@ def check_city_label(pins, proof, raw):
     return got
 
 
-def compile_once(inputs, out):
+def compile_once(inputs, out, *, rebuild_graph=None, extend=None):
     out.mkdir()
     with TemporaryDirectory(prefix="ncdr-private-city-") as tmp:
         tmp = Path(tmp)
@@ -117,6 +117,10 @@ def compile_once(inputs, out):
                 raise ValueError("not the reviewed detached city revision: "+key)
             snapshot[key] = path
         source, boundary, mp0, receipt = (snapshot[k] for k in ("source","boundary","mp0","graph_receipt"))
+        if rebuild_graph is not None:
+            mp0, receipt = rebuild_graph(source, mp0, receipt, tmp)
+            if digest(mp0) != PINS["mp0"] or digest(receipt) != PINS["graph_receipt"]:
+                raise ValueError("primary graph rebuild does not match reviewed revision")
         ledger = tmp/"PRIVATE-CROSSWALK.json"
         cross = proven("mp0_crosswalk/mp0_crosswalk.py",source,mp0,receipt,"--local-ledger",ledger)
         ledger_sha = digest(ledger)
@@ -155,6 +159,8 @@ def compile_once(inputs, out):
             city_complete=False, address_ready=False, native_accepted=False,
             active_configuration=False, drivable=False, blocked=BLOCKED,
             crosswalk=cross, geometry=fea, metrics=metric, cty=cty, pdx=pdx)
+        if extend is not None:
+            extend(source, mp0, ledger, tmp, out, result)
         (out/RECEIPT).write_text(json.dumps(result,sort_keys=True,indent=2)+"\n")
     return result
 

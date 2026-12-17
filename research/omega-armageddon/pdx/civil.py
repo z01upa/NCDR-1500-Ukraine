@@ -22,6 +22,20 @@ CATEGORIES={('amenity','fuel'):(5540,'LAB FUEL'),('amenity','parking'):(7520,'LA
             ('amenity','hospital'):(8060,'LAB HOSPITAL'),('amenity','library'):(8231,'LAB LIBRARY'),
             ('tourism','museum'):(8410,'LAB MUSEUM')}
 PITCH=127
+UA_FALLBACK='AUDITED_UA_FALLBACK_LAB'
+
+
+def civil_name(tags,ua):
+    plain=next((tags[k] for k in ('name:en','name:uk','name') if k in tags
+                and 0<len(tags[k])<=35 and all(32<=ord(c)<127 for c in tags[k])),None)
+    if plain is not None:
+        return plain,'prior_ascii_kept'
+    if ua is None:
+        return None,'not_enabled'
+    try:
+        return ua(tags),'existing_ua_fallback'
+    except ValueError as exc:
+        return None,str(exc)
 
 
 def digest(data):
@@ -29,7 +43,7 @@ def digest(data):
 
 
 def source_plan(osm,boundary,cty,*,osm_pin,boundary_pin,cty_pin,cty_candidate,
-                city_claim,secondary_policy,profile):
+                city_claim,secondary_policy,profile,name_policy=None):
     if secondary_policy!='ALL_PRIMARY_LAB_CONTROL':
         raise ValueError('explicit lab secondary opt-in required')
     if (digest(osm),digest(boundary))!=(osm_pin,boundary_pin):
@@ -41,6 +55,14 @@ def source_plan(osm,boundary,cty,*,osm_pin,boundary_pin,cty_pin,cty_candidate,
     outer,*holes=doc['features'][0]['geometry']['coordinates']
     if any(len(r)<4 or r[0]!=r[-1] for r in (outer,*holes)):
         raise ValueError('open ring')
+    ua=None
+    names=Counter()
+    if name_policy is not None:
+        if name_policy!=UA_FALLBACK:
+            raise ValueError('unsupported name policy')
+        sys.path[:0]=[str(ROOT/'research/omega-critical-hypothesis/pdx'),
+                      str(ROOT/'research/omega-metropolis/overlay/evidence/omega-atlas/factory')]
+        from poi_names_ua import choose as ua
     totals, groups, seen=Counter(),{},set()
     it=iter(ET.iterparse(BytesIO(osm),events=('start','end')))
     _,root=next(it)
@@ -69,15 +91,16 @@ def source_plan(osm,boundary,cty,*,osm_pin,boundary_pin,cty_pin,cty_candidate,
             x,y=(Decimal(e.attrib[k]) for k in ('lon','lat'))
             outer_state=ring_contains(x,y,outer)
             hole_states=[ring_contains(x,y,r) for r in holes]
-            name=next((tags[k] for k in ('name:en','name:uk','name') if k in tags
-                       and 0<len(tags[k])<=35 and all(32<=ord(c)<127 for c in tags[k])),None)
             if outer_state is None or None in hole_states:
                 reason='on_boundary_not_inferred'
             elif not outer_state or any(hole_states):
                 reason='outside_or_in_hole'
-            elif name is None:
+            elif (chosen:=civil_name(tags,ua))[0] is None:
+                names[chosen[1]]+=1
                 reason='unsupported_missing_or_long_name'
             else:
+                name,codec=chosen
+                names[codec]+=1
                 oid=int(e.attrib['id'])
                 if oid in seen:
                     raise ValueError('duplicate admitted source identity')
@@ -101,6 +124,8 @@ def source_plan(osm,boundary,cty,*,osm_pin,boundary_pin,cty_pin,cty_candidate,
     proof=dict(verified,source_sha256=osm_pin,boundary_sha256=boundary_pin,counts=dict(totals),
                groups={g['id']:len(g['points']) for g in categories},secondary_policy=secondary_policy,
                secondary_rows=len(points),release='NO_GO',attribution='© OpenStreetMap contributors (ODbL)')
+    if name_policy is not None:
+        proof.update(name_policy=name_policy,name_counts=dict(names))
     return plan,proof
 
 
@@ -145,10 +170,10 @@ def verify_civil(raw,plan):
 
 
 def build_civil(osm,boundary,cty,*,osm_pin,boundary_pin,cty_pin,cty_candidate,
-                city_claim,secondary_policy,profile='stock-shaped',raw=None):
+                city_claim,secondary_policy,profile='stock-shaped',raw=None,name_policy=None):
     plan,proof=source_plan(osm,boundary,cty,osm_pin=osm_pin,boundary_pin=boundary_pin,
                           cty_pin=cty_pin,cty_candidate=cty_candidate,city_claim=city_claim,
-                          secondary_policy=secondary_policy,profile=profile)
+                          secondary_policy=secondary_policy,profile=profile,name_policy=name_policy)
     if raw is None:
         raw=emit(plan)
     verify_civil(raw,plan)
@@ -160,6 +185,7 @@ if __name__=='__main__':
     for k in ('source','boundary','cty','reviewed_pins','output'):
         p.add_argument(k,type=Path)
     p.add_argument('--verify',action='store_true')
+    p.add_argument('--ua-fallback-lab',action='store_true')
     a=p.parse_args()
     if not a.output.name.endswith('.NON_DRIVABLE.pdxlab'):
         p.error('output must have .NON_DRIVABLE.pdxlab suffix')
@@ -169,7 +195,8 @@ if __name__=='__main__':
                          osm_pin=pins['source_sha256'],boundary_pin=pins['boundary_sha256'],
                          cty_pin=pins['cty_sha256'],cty_candidate=pins['cty_sha256'],city_claim=city,
                          secondary_policy='ALL_PRIMARY_LAB_CONTROL',
-                         raw=a.output.read_bytes() if a.verify else None)
+                         raw=a.output.read_bytes() if a.verify else None,
+                         name_policy=UA_FALLBACK if a.ua_fallback_lab else None)
     if not a.verify:
         with a.output.open('xb') as f:
             f.write(raw)
