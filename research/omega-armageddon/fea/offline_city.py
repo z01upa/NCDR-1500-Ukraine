@@ -112,7 +112,7 @@ def compare(mp,fea):
     b=Counter(map(key,fea))
     return {'shared':sum((a&b).values()),'mpOnly':unmatched(mp,b),'feaOnly':unmatched(fea,a)}
 
-def export(source,out):
+def export(source,out,*,enrich=None):
     raw=get_files(source)
     d=extract(raw['fea'])
     mp=verify(raw['mp0'],lab_long_s4=True,lab_coincident_s0=True)
@@ -123,6 +123,7 @@ def export(source,out):
     pois=read_poi(raw['pdx'],city)
     checks=[compare(lines,layer) for layer in d['levels']]
     d.update(schema='omega-offline-city-preview-2',mp=lines,city=city,streets=streets,pois=pois,comparison=checks)
+    extra={} if enrich is None else enrich(raw,streets,d)
     text=(HERE/'offline_view.template.html').read_text(encoding='utf-8')
     if text.count(MARKER)!=1 or out.suffix.lower()!='.html':
         raise ValueError('expected a new HTML output')
@@ -133,7 +134,7 @@ def export(source,out):
             'logical_mp0_edges':len(lines),'geometry':[
                 {'level':i,'shared':x['shared'],'mp0_only':len(x['mpOnly']),'fea_only':len(x['feaOnly'])}
                 for i,x in enumerate(checks)],'receipt_sha256':PIN,
-            'resource_sha256':{k:digest(v) for k,v in raw.items()}}
+            'resource_sha256':{k:digest(v) for k,v in raw.items()},**extra}
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)

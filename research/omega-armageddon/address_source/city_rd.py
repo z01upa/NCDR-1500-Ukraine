@@ -21,7 +21,7 @@ def unique(pairs):
 def need(yes,message):
     if not yes: raise ValueError(message)
 
-def plan(source,mp0,cty,index,crosswalk,pins):
+def plan(source,mp0,cty,index,crosswalk,pins,*,on_geometry=None):
     inputs=dict(source=source,mp0=mp0,cty=cty,index=index,crosswalk=crosswalk)
     need({k:digest(v) for k,v in inputs.items()}==pins,'wrong independent RD input pins')
     need(len(cty)==272 and cty[:8]==b'SIEMENS\0' and not any(cty[8:84])
@@ -104,6 +104,8 @@ def plan(source,mp0,cty,index,crosswalk,pins):
             need(tuple(targets)==heads,'physical head identity differs')
             claimed_s5.add((p,j))
         holdings[ordinal].update(oriented)
+        if on_geometry is not None:
+            on_geometry(ordinal,literal,oriented)
     result=[]
     for key,xy in zip(sorted(reviewed),holdings,strict=True):
         need(len(xy)>=2,'street bounds lack distinct endpoints')
