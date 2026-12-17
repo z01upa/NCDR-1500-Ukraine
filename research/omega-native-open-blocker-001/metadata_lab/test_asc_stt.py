@@ -45,6 +45,22 @@ class AscSttTest(unittest.TestCase):
             with self.subTest(broken=broken), self.assertRaises(ValueError):
                 inspect_pair(broken, stt)
 
+    def test_city_names_use_preceding_decoded_prefix(self):
+        _, stt = fixture(2)
+        labels = [b"ABCD", b"ABEF", b"ABEG"]
+        ascii_rows = b"ABCD\0\x02EF\0\x03G\0"
+        # The compressed second row crosses an STT boundary.
+        asc = frame(18, 3, len(ascii_rows), bytes(104) + b"\0\1\1" + ascii_rows)
+        city = b"".join(bytes(34) + label.ljust(144, b"\0") for label in labels)
+        cty = frame(3, 3, len(city) + 94, city)
+        self.assertEqual(inspect_pair(asc, stt, cty)["asc_prefix_encoded_rows"], 2)
+        bad = asc.replace(b"\x03G", b"\x07G")
+        with self.assertRaisesRegex(ValueError, "prefix exceeds"):
+            inspect_pair(bad, stt, cty)
+        swapped = frame(3, 3, len(city) + 94, city[178:356] + city[:178] + city[356:])
+        with self.assertRaisesRegex(ValueError, "differs from CTY ordinal"):
+            inspect_pair(asc, stt, swapped)
+
     def test_same_region_is_not_proved_by_structure(self):
         # This intentionally does not compare a token or opaque directory.
         asc, stt = fixture(3)
