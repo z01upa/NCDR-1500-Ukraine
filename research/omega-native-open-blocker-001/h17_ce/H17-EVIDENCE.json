@@ -1,0 +1,181 @@
+{
+  "display": {
+    "ddi_toc_index": 147,
+    "probes": [
+      {
+        "entry": "0x968368",
+        "halt": "external control transfer fffffdf1",
+        "name": "load_ddstub",
+        "steps": 46,
+        "stop_pc": "0x1fa8d76"
+      },
+      {
+        "entry": "0x9698f8",
+        "halt": "unmapped operand 00005808/4 at 01fa9a04",
+        "name": "HALInit",
+        "steps": 68,
+        "stop_pc": "0x1fa9a04"
+      }
+    ],
+    "scope": "original_slices_no_system_results_substituted"
+  },
+  "entry": {
+    "probes": [
+      {
+        "alias_mapped": false,
+        "pc": "0x8c1f3d4a",
+        "steps": 10,
+        "stop": "external control transfer ac1f3d54",
+        "trace": [
+          "0x8c1f0000",
+          "0x8c1f0002",
+          "0x8c1f0004",
+          "0x8c1f0006",
+          "0x8c1f0008",
+          "0x8c1f3d44",
+          "0x8c1f3d46",
+          "0x8c1f3d48",
+          "0x8c1f3d4a"
+        ]
+      },
+      {
+        "alias_mapped": true,
+        "pc": "0xac1f3d5e",
+        "steps": 15,
+        "stop": "mmio_store_stopped_0xffc0000c_2B_00a5",
+        "trace": [
+          "0x8c1f0000",
+          "0x8c1f0002",
+          "0x8c1f0004",
+          "0x8c1f0006",
+          "0x8c1f0008",
+          "0x8c1f3d44",
+          "0x8c1f3d46",
+          "0x8c1f3d48",
+          "0x8c1f3d4a",
+          "0xac1f3d54",
+          "0xac1f3d56",
+          "0xac1f3d58",
+          "0xac1f3d5a",
+          "0xac1f3d5c",
+          "0xac1f3d5e"
+        ]
+      }
+    ],
+    "scope": "rom_entry_not_hardware_reset_or_kernel_boot"
+  },
+  "registry": {
+    "init": [
+      {
+        "id": 10,
+        "program": "shell.exe",
+        "requires": []
+      },
+      {
+        "id": 20,
+        "program": "device.exe",
+        "requires": []
+      },
+      {
+        "id": 30,
+        "program": "gwes.exe",
+        "requires": [
+          20
+        ]
+      },
+      {
+        "id": 50,
+        "program": "lk1_logo.exe",
+        "requires": [
+          20,
+          30
+        ]
+      },
+      {
+        "id": 55,
+        "program": "flashclean.exe",
+        "requires": [
+          50
+        ]
+      },
+      {
+        "id": 60,
+        "program": "comp.exe",
+        "requires": [
+          50
+        ]
+      }
+    ],
+    "scope": "default_fdf_static_not_live_registry"
+  },
+  "timer": {
+    "anchors": {
+      "0x331fe": "mov.w r0,@(0xc,r2)",
+      "0x33206": "mov.l r1,@r2",
+      "0x3320c": "mov.l r3,@(0x4,r2)",
+      "0x33226": "mov.l r2,@(r0,r1)",
+      "0x33232": "mov.b r0,@r3",
+      "0x3329c": "mov.l 0x332d0,r5",
+      "0x34e14": "mov.w @(0x10,r1),r0",
+      "0x34e24": "mov.l @r2,r3",
+      "0x34e26": "mov.l @(0x4,r2),r0",
+      "0x34e28": "add #0xa,r3",
+      "0x34e2a": "add #0xa,r0",
+      "0x34e2c": "mov.l r3,@r2",
+      "0x34e2e": "mov.l r0,@(0x4,r2)"
+    },
+    "api_set_create_slot": 2,
+    "scope": "static_unchanged_kernel_no_exception_dispatch_or_interrupt_executed",
+    "tick_entry": "0x3329c",
+    "tick_slot": 13,
+    "tick_token": "0xfffffde7",
+    "timer_irq_handler": "0x34e10"
+  },
+  "viewport": {
+    "author_version_hex": "00000000000000000000000000000000",
+    "bbox": [
+      3620959,
+      5001736,
+      3623551,
+      5002854
+    ],
+    "control_key": "0x00028012",
+    "controls": [
+      {
+        "control": "exact",
+        "result": -1,
+        "steps": 70,
+        "view": [
+          3620959,
+          5001736,
+          3623551,
+          5002854
+        ]
+      },
+      {
+        "control": "corner",
+        "result": -1,
+        "steps": 68,
+        "view": [
+          3623551,
+          5002854,
+          3623552,
+          5002855
+        ]
+      },
+      {
+        "control": "disjoint",
+        "result": 0,
+        "steps": 60,
+        "view": [
+          3623552,
+          5002855,
+          3623553,
+          5002856
+        ]
+      }
+    ],
+    "live_provider": false,
+    "parcel": 40
+  }
+}
