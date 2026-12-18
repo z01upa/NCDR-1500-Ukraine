@@ -1,0 +1,67 @@
+{
+  "associated_keys_and_numeric_states_unchanged": true,
+  "candidate_orders": [
+    {
+      "candidate_order": [
+        40961,
+        40962
+      ],
+      "candidate_sha256": "b7b8ee2b8a910f04615be4d67dd3b76cb9e62ebc3ac70c8c3676c08e57611aea"
+    },
+    {
+      "candidate_order": [
+        40962,
+        40961
+      ],
+      "candidate_sha256": "e59c883206a3d8cdb60aa33a297df18782972fa4a7710e8e055fab8e9a707d9e"
+    }
+  ],
+  "cases": {
+    "1012": {
+      "S8_then_S8": 40961,
+      "S8_then_S9": 40961,
+      "chooser_steps": [
+        62,
+        160
+      ]
+    },
+    "1040": {
+      "S8_then_S8": 40961,
+      "S8_then_S9": 40962,
+      "chooser_steps": [
+        62,
+        62
+      ]
+    },
+    "1056": {
+      "S8_then_S8": 40962,
+      "S8_then_S9": 40962,
+      "chooser_steps": [
+        163,
+        62
+      ]
+    }
+  },
+  "release": "NO_GO",
+  "scope": "synthetic associations; native collectors carried actual buffer; caller orders S8 before S9",
+  "stock_stages": [
+    {
+      "collector_steps": 393,
+      "normalizer_steps": 107,
+      "returned": 2,
+      "section": 8
+    },
+    {
+      "collector_steps": 206,
+      "normalizer_steps": 64,
+      "returned": 1,
+      "section": 8
+    },
+    {
+      "collector_steps": 229,
+      "normalizer_steps": 71,
+      "returned": 1,
+      "section": 9
+    }
+  ]
+}

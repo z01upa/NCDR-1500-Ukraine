@@ -1,0 +1,94 @@
+{
+  "native_accepted": false,
+  "release": "NO_GO",
+  "results": {
+    "19->40": {
+      "all_h23_rd": {
+        "bytes_sha256": "ef191e60cf68627020aebeb55bedb444c27e0bdfd2eda58e47186d75059bd998",
+        "collector_steps": [
+          6729,
+          5453
+        ],
+        "matched_rows": [
+          34,
+          14
+        ],
+        "source_rows": [
+          586,
+          574
+        ]
+      },
+      "candidate_bytes": 2496,
+      "choice_both_scopes": {
+        "found": true,
+        "lower": 0,
+        "query": 0,
+        "selected_key": "0x00013013",
+        "steps": 18,
+        "upper": 999999
+      },
+      "native_candidate_buffers_byte_equal": true,
+      "street_only": {
+        "bytes_sha256": "ef191e60cf68627020aebeb55bedb444c27e0bdfd2eda58e47186d75059bd998",
+        "collector_steps": [
+          2313,
+          973
+        ],
+        "matched_rows": [
+          34,
+          14
+        ],
+        "source_rows": [
+          34,
+          14
+        ]
+      }
+    },
+    "40->19": {
+      "all_h23_rd": {
+        "bytes_sha256": "1e76f9329f009ccd8ed0680b5e9f8bffd5c96c6ddf6f26d01326ea4326ae542d",
+        "collector_steps": [
+          5453,
+          6729
+        ],
+        "matched_rows": [
+          14,
+          34
+        ],
+        "source_rows": [
+          574,
+          586
+        ]
+      },
+      "candidate_bytes": 2496,
+      "choice_both_scopes": {
+        "found": true,
+        "lower": 0,
+        "query": 0,
+        "selected_key": "0x00028015",
+        "steps": 18,
+        "upper": 999999
+      },
+      "native_candidate_buffers_byte_equal": true,
+      "street_only": {
+        "bytes_sha256": "1e76f9329f009ccd8ed0680b5e9f8bffd5c96c6ddf6f26d01326ea4326ae542d",
+        "collector_steps": [
+          973,
+          2313
+        ],
+        "matched_rows": [
+          14,
+          34
+        ],
+        "source_rows": [
+          14,
+          34
+        ]
+      }
+    }
+  },
+  "schema": "h25-native-transaction-contrast-v1",
+  "scope": "unfiltered real S7 parcel buffers, unchanged Siemens native leaves, caller-ordered parcels",
+  "stock_destination_executed": false,
+  "stock_media_registration_executed": false
+}
