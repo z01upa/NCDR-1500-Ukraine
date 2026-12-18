@@ -1,0 +1,41 @@
+{
+  "actual_inputs_negative": [
+    "wrong supplied ledger SHA rejected",
+    "single-city H6 ZIP substitution rejected",
+    "alternate ledger under canonical source rejected with valid independent alternate hash",
+    "alternate source without explicit selection rejected"
+  ],
+  "exact_logical_bytes_all_four_builds": [
+    {
+      "bytes": 182,
+      "resource": "CL",
+      "sha256": "e72d4dde0e651eb85d0fe6b5f6408468c043a7a1a91ded3f4f461d94a6773622"
+    },
+    {
+      "bytes": 136,
+      "resource": "CT",
+      "sha256": "9e2cc79b964b608e3beb01e0a0a81c21a42c835e24a5df952d4512f6d60e3e01"
+    },
+    {
+      "bytes": 178654,
+      "resource": "RD",
+      "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+    },
+    {
+      "bytes": 181630,
+      "resource": "RL",
+      "sha256": "8e4b99e86bafbb0685edcf6b1b6eefc270ee9cae8277873a93900dbf899b9bd7"
+    },
+    {
+      "bytes": 106070,
+      "resource": "RT",
+      "sha256": "c3741dbf8be867e484c1f8b7434a89332248816a54fcb503409f57cc36f45c3e"
+    }
+  ],
+  "native_accepted": false,
+  "release": "NO_GO",
+  "reproduction": {
+    "alternate": "two fresh output directories, all outputs including receipts match",
+    "canonical": "two fresh output directories, all outputs including receipts match"
+  }
+}
