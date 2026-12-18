@@ -1,0 +1,241 @@
+{
+  "cases": {
+    "extended_anchor_18_bit": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 2,
+          "steps": 26
+        },
+        {
+          "result": "exact",
+          "selector": 2,
+          "steps": 26
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 2,
+          "steps": 25
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 2,
+          "steps": 28
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        83
+      ],
+      "parcel": 6604,
+      "row": 462,
+      "wire_sha256": "35bc66d00d9e079709e4376d27e41155885d40677c6c55ae87b5f06aeeafb445"
+    },
+    "negative_delta": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 0,
+          "steps": 25
+        },
+        {
+          "result": "skip_parity",
+          "selector": 0,
+          "steps": 17
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 0,
+          "steps": 24
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 0,
+          "steps": 27
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        88
+      ],
+      "parcel": 0,
+      "row": 0,
+      "wire_sha256": "1a6356b267c99287f47dc66c8ce66406ce15949165d85aa5dcf7b0209fe5b8e9"
+    },
+    "parity_adjustment": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 1,
+          "steps": 29
+        },
+        {
+          "result": "skip_parity",
+          "selector": 1,
+          "steps": 21
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 1,
+          "steps": 28
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 1,
+          "steps": 31
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        89
+      ],
+      "parcel": 1,
+      "row": 101,
+      "wire_sha256": "7b978cb1e8ab2e8a83609ee06e58c56f228d9bf9841a8ffa88aca981b23f955a"
+    },
+    "selector_0": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 0,
+          "steps": 25
+        },
+        {
+          "result": "skip_parity",
+          "selector": 0,
+          "steps": 17
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 0,
+          "steps": 24
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 0,
+          "steps": 27
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        88
+      ],
+      "parcel": 0,
+      "row": 0,
+      "wire_sha256": "1a6356b267c99287f47dc66c8ce66406ce15949165d85aa5dcf7b0209fe5b8e9"
+    },
+    "selector_1": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 1,
+          "steps": 29
+        },
+        {
+          "result": "skip_parity",
+          "selector": 1,
+          "steps": 21
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 1,
+          "steps": 28
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 1,
+          "steps": 31
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        85
+      ],
+      "parcel": 0,
+      "row": 14,
+      "wire_sha256": "c1f8b12a6f3d8d016486baf9ac97afb4a8883ac367470cca8f199ea7882740a6"
+    },
+    "selector_2": {
+      "decision": [
+        {
+          "result": "exact",
+          "selector": 2,
+          "steps": 26
+        },
+        {
+          "result": "exact",
+          "selector": 2,
+          "steps": 26
+        },
+        {
+          "result": "higher_boundary",
+          "selector": 2,
+          "steps": 25
+        },
+        {
+          "result": "lower_boundary",
+          "selector": 2,
+          "steps": 28
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        82
+      ],
+      "parcel": 0,
+      "row": 1,
+      "wire_sha256": "051f5d5a66508bdab82510b3d32061236325898a3483f625529bcb7460b307f6"
+    },
+    "selector_3_skip": {
+      "decision": [
+        {
+          "result": "skip_selector3",
+          "selector": 3,
+          "steps": 22
+        }
+      ],
+      "normalize_decode_steps": [
+        64,
+        88
+      ],
+      "parcel": 0,
+      "row": 0,
+      "wire_sha256": "1a6356b267c99287f47dc66c8ce66406ce15949165d85aa5dcf7b0209fe5b8e9"
+    }
+  },
+  "delft_125_two_eligible_rows": [
+    {
+      "S5": 335,
+      "leaf": {
+        "result": "exact",
+        "selector": 1,
+        "steps": 29
+      },
+      "parcel": 5527,
+      "row": 307,
+      "steps": [
+        64,
+        85
+      ],
+      "wire_sha256": "53aaea8b672e6bf02eb0db92fd0c982b35d00eb74a2e770729a5cc0593abc0a6"
+    },
+    {
+      "S5": 345,
+      "leaf": {
+        "result": "exact",
+        "selector": 2,
+        "steps": 24
+      },
+      "parcel": 5527,
+      "row": 315,
+      "steps": [
+        64,
+        85
+      ],
+      "wire_sha256": "e745eeb7cb70ea68877b02a71f7791ad1013bac7cbdae1920ea125523feb4d12"
+    }
+  ],
+  "mp0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "native_accepted": false,
+  "scope": "three isolated stock leaves, not address search or registration"
+}
