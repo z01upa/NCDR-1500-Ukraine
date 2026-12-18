@@ -1,0 +1,142 @@
+{
+  "archive_sha256": "fb7cf48803bdf46e1b896495904842e889693e57408d590c742b90b4c0e2ac1d",
+  "controls": [
+    {
+      "blocks": [
+        {
+          "alphabet_read_steps": 594,
+          "counts": [
+            268,
+            30,
+            16
+          ],
+          "decode_steps": 1209428,
+          "end_bit": 160872,
+          "final": true,
+          "first_stock_stop": "0x0109c14e before stock zalloc",
+          "header_bit": 0,
+          "header_steps": 133,
+          "length_read_steps": 10024,
+          "output_extent": 50000,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 491,
+          "table_sizes": [
+            64,
+            532,
+            80
+          ],
+          "tree_build_steps": [
+            2790,
+            37035,
+            5138
+          ],
+          "type": 2,
+          "widths": [
+            6,
+            9,
+            6
+          ],
+          "window_write_offset": 17232
+        }
+      ],
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "native_deflate_bytes": 20109,
+      "offset": 689856,
+      "output_sha256": "bd7e2fdab3e88233c7d8615748d1b05ad3a0e6a6ddb75ee847f6cdd070362c1d",
+      "output_size": 50000,
+      "packed_sha256": "9fc03daa401a84e543323a841292e50ab1f5ef4b507269a1075e266fe0b160c6",
+      "packed_size": 20115,
+      "parcel": 40,
+      "resource": "MP0",
+      "stock_wrapper_completed": false
+    },
+    {
+      "blocks": [
+        {
+          "decode_steps": 1749,
+          "end_bit": 172,
+          "final": true,
+          "header_bit": 0,
+          "header_steps": 64,
+          "output_extent": 30,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 3,
+          "type": 1,
+          "window_write_offset": 30
+        }
+      ],
+      "cell": 103,
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "level": 0,
+      "native_deflate_bytes": 22,
+      "offset": 36730,
+      "output_sha256": "e23762fdc2fd77a8a79f8400a92b7ce117b76495945d58256008b856f976e49d",
+      "output_size": 30,
+      "packed_sha256": "d58eafd03c929c430460cddbe13e616171801d63717d5f3c36e9dac7efc2c384",
+      "packed_size": 28,
+      "record_count": 1,
+      "resource": "FEA",
+      "stock_wrapper_completed": false
+    },
+    {
+      "block": 0,
+      "blocks": [
+        {
+          "decode_steps": 5130,
+          "end_bit": 244,
+          "final": true,
+          "header_bit": 0,
+          "header_steps": 64,
+          "output_extent": 272,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 3,
+          "type": 1,
+          "window_write_offset": 272
+        }
+      ],
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "native_deflate_bytes": 31,
+      "offset": 24,
+      "output_sha256": "82be58307fa5a3a3591344a8a76401c8e241cffad3d5a75945aa53328c95a195",
+      "output_size": 272,
+      "packed_sha256": "10157e27129253bd4b306040f18b70d396fdcca0eeeffc81cff54f5fbde26627",
+      "packed_size": 37,
+      "resource": "ZIP1 CTY",
+      "stock_wrapper_completed": false
+    }
+  ],
+  "profile": "kharkiv",
+  "resource_sha256": {
+    "CTY": "55db89bc4426a1ddf291d2dee4bbe570884732ccabc087035d0ed354e8b62a93",
+    "FEA": "53bb0b33e7831c51dd5c62795bdb53f6ddca5b7e71c3d3031b0b53ab166c1054",
+    "MP0": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688"
+  },
+  "scope": "compiler_payloads_stock_decoding_leaves_not_CE_reader"
+}
