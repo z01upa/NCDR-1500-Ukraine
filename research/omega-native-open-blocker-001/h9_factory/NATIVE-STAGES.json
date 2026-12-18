@@ -1,0 +1,45 @@
+{
+  "status": "NO_GO",
+  "subject": "Siemens NCDR 1500 unmodified stock runtime",
+  "proof_scope": "observed static paths only; no fresh optical runtime session",
+  "stt_plus_60": {
+    "wire": "LE16 at offset 60",
+    "observed_stock_projection": "extended state result offset 62 of 116 bytes",
+    "compact_projection": "omits the tail",
+    "functional_downstream_consumer": "UNKNOWN",
+    "required_for_first_open": "UNKNOWN",
+    "safe_to_omit_for_first_open": "UNKNOWN"
+  },
+  "stages": [
+    {
+      "stage": "first_open",
+      "confirmed": ["observed configuration and CT/CL open paths are distinct from the lower file slot initialization"],
+      "unknown": ["whether STT or its first tail word participates in actual optical first-open", "whole session success"]
+    },
+    {
+      "stage": "search_initialization",
+      "confirmed": ["ASC reader establishes name pointers on its demonstrated path", "STT query path can load its own header lazily"],
+      "unknown": ["live trigger order and resources needed before the first query"]
+    },
+    {
+      "stage": "city_lookup",
+      "confirmed": ["separate CTY read and STT cached/fresh read paths", "original CTY to CNY to STT ordinal linkage"],
+      "unknown": ["live call order and operational impact of STT upper group"]
+    },
+    {
+      "stage": "homonym_disambiguation",
+      "confirmed": ["same display name does not uniquely identify a record"],
+      "unknown": ["whether the stock candidate filter or selection uses STT+60, full lower/upper IDs, stored scope, or another key"]
+    },
+    {
+      "stage": "administrative_display",
+      "confirmed": ["extended state result can carry a group word independently of its label"],
+      "unknown": ["rendering client and effect of that word on displayed geography"]
+    },
+    {
+      "stage": "later_navigation",
+      "confirmed": [],
+      "unknown": ["functional effect on subsequent stock operations"]
+    }
+  ]
+}
