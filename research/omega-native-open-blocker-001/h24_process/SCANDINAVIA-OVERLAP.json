@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "city": "HELSINKI",
+      "forward_manual_concat": {
+        "exact": true,
+        "parcel": 208,
+        "s5": 132,
+        "steps": 1261
+      },
+      "host_buffer_sizes": [
+        21,
+        36
+      ],
+      "matching_same_city_stem_wrong_rd": 955077,
+      "native_buffer_sha256": [
+        "822d6937deedccdd15454123eee051e21015159bbc0446cd9b143f0cbeb479e2",
+        "cf3ffba00189c0fe63d231aa56efeeb5c1f1aafff79d45ae9defff470116e0b4"
+      ],
+      "per_parcel": [
+        {
+          "exact": true,
+          "parcel": 208,
+          "s5": 132,
+          "steps": 1261
+        },
+        {
+          "exact": true,
+          "parcel": 13399,
+          "s5": 81,
+          "steps": 769
+        }
+      ],
+      "query": 95,
+      "rd": 954510,
+      "reverse_manual_concat": {
+        "exact": true,
+        "parcel": 13399,
+        "s5": 81,
+        "steps": 769
+      },
+      "stem": "MANNERHEIM",
+      "wrong_rd_results": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "city": "HELSINKI",
+      "forward_manual_concat": {
+        "exact": true,
+        "parcel": 208,
+        "s5": 132,
+        "steps": 1261
+      },
+      "host_buffer_sizes": [
+        21,
+        36
+      ],
+      "matching_same_city_stem_wrong_rd": 955078,
+      "native_buffer_sha256": [
+        "f2a3eaf05c5746785b763d0d7d369351964a922a5d913d06e2dbbdfc19b31753",
+        "55e34efb0927bcb14963968464761d8094dca00b3bc7fd15e4c607f6a77871d5"
+      ],
+      "per_parcel": [
+        {
+          "exact": true,
+          "parcel": 208,
+          "s5": 132,
+          "steps": 1261
+        },
+        {
+          "exact": true,
+          "parcel": 13399,
+          "s5": 81,
+          "steps": 769
+        }
+      ],
+      "query": 95,
+      "rd": 954511,
+      "reverse_manual_concat": {
+        "exact": true,
+        "parcel": 13399,
+        "s5": 81,
+        "steps": 769
+      },
+      "stem": "MANNERHEIMIN",
+      "wrong_rd_results": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "native_destination": false,
+  "native_provider_executed": false,
+  "pins": {
+    "SC.RD": "ba7813d6f75ee4cb57f97394184287196010a1d4685dc5c214dbcd6abd70a4db",
+    "SCZ.CTY": "3ea03c66c082a1a87e0aae68d860b1f5f08698b4e10f15d5036c68979d7bb75b",
+    "SCZ.MP0": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a"
+  },
+  "release": "NO_GO",
+  "scope": "SCZ authentic S7/S8 parcel collectors; manual caller order A/B only, not live provider parcel order or device decision",
+  "source_parcels": [
+    208,
+    13399
+  ],
+  "tested_distinct_all_local_edges": [
+    132,
+    81
+  ]
+}
