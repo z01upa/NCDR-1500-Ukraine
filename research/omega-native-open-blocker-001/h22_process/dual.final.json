@@ -1,0 +1,177 @@
+{
+  "archive_sha256": "b1acf45d4e04e9dc44ccbd62a81aeec403db69972fe87614363fa3ab56c8555c",
+  "controls": [
+    {
+      "blocks": [
+        {
+          "alphabet_read_steps": 559,
+          "counts": [
+            268,
+            30,
+            14
+          ],
+          "decode_steps": 1261087,
+          "end_bit": 170555,
+          "final": false,
+          "first_stock_stop": "0x0109c14e before stock zalloc",
+          "header_bit": 0,
+          "header_steps": 133,
+          "length_read_steps": 10308,
+          "output_extent": 49282,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 517,
+          "table_sizes": [
+            128,
+            538,
+            82
+          ],
+          "tree_build_steps": [
+            3852,
+            37383,
+            5135
+          ],
+          "type": 2,
+          "widths": [
+            7,
+            9,
+            6
+          ],
+          "window_write_offset": 16514
+        },
+        {
+          "alphabet_read_steps": 629,
+          "counts": [
+            268,
+            30,
+            18
+          ],
+          "decode_steps": 212519,
+          "end_bit": 192170,
+          "final": true,
+          "first_stock_stop": "0x0109c14e before stock zalloc",
+          "header_bit": 170555,
+          "header_steps": 120,
+          "length_read_steps": 14498,
+          "output_extent": 10354,
+          "previous_block_read_bytes": 2277,
+          "symbol_bit": 171322,
+          "table_sizes": [
+            128,
+            616,
+            74
+          ],
+          "tree_build_steps": [
+            4131,
+            41114,
+            4623
+          ],
+          "type": 2,
+          "widths": [
+            7,
+            9,
+            6
+          ],
+          "window_write_offset": 26868
+        }
+      ],
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "native_deflate_bytes": 24022,
+      "offset": 309878,
+      "output_sha256": "5c96840d6ac487eccaaaeccd75c42593cbb3b823e0fcdcd9608e6f1d4fd7ebf9",
+      "output_size": 59636,
+      "packed_sha256": "6e6a081ba7cffea504252f8c34e44914ccc87f4dee89bed57cb409f84c42e35b",
+      "packed_size": 24028,
+      "parcel": 19,
+      "resource": "MP0",
+      "stock_wrapper_completed": false
+    },
+    {
+      "blocks": [
+        {
+          "decode_steps": 1686,
+          "end_bit": 169,
+          "final": true,
+          "header_bit": 0,
+          "header_steps": 64,
+          "output_extent": 30,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 3,
+          "type": 1,
+          "window_write_offset": 30
+        }
+      ],
+      "cell": 126,
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "level": 0,
+      "native_deflate_bytes": 22,
+      "offset": 40008,
+      "output_sha256": "11e94085857e547fd2e23638a61e1f3dfe100d321eb5cdc21af0a9677b863400",
+      "output_size": 30,
+      "packed_sha256": "b172d4a2ea4ce9bba5bc6756074b41e042769af805c38fdfc8df1dd8ca1d9763",
+      "packed_size": 28,
+      "record_count": 1,
+      "resource": "FEA",
+      "stock_wrapper_completed": false
+    },
+    {
+      "block": 0,
+      "blocks": [
+        {
+          "decode_steps": 6461,
+          "end_bit": 353,
+          "final": true,
+          "header_bit": 0,
+          "header_steps": 64,
+          "output_extent": 450,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 3,
+          "type": 1,
+          "window_write_offset": 450
+        }
+      ],
+      "cold_common_wrapper": {
+        "entry": "0x01053ed0",
+        "input_reads": 0,
+        "last_native_pc": "0x01fa8da6",
+        "output_writes": 0,
+        "service": "GetTickCount",
+        "steps": 94,
+        "target": "0xfffffde7"
+      },
+      "direct_abi_calls": true,
+      "native_deflate_bytes": 45,
+      "offset": 24,
+      "output_sha256": "4705928cf468a44073f344da8a5ac8ddecc243183f3d4a0c0f5becd1fa7a40b3",
+      "output_size": 450,
+      "packed_sha256": "7fa654d988766d4486b5cbddd89553180fcb83d149195aa1120a2ec126c68d1f",
+      "packed_size": 51,
+      "resource": "ZIP1 CTY",
+      "stock_wrapper_completed": false
+    }
+  ],
+  "profile": "kharkiv-pisochyn",
+  "resource_sha256": {
+    "CTY": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836",
+    "FEA": "941b99c321d788caa78709790bb93cd1deef668b7cf322aec6d77648d072940d",
+    "MP0": "87c596e4690b1cbb1a922623670af3bc8cf8ad735078de79a137a233077990b0"
+  },
+  "scope": "compiler_payloads_stock_decoding_leaves_not_CE_reader"
+}
