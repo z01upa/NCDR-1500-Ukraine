@@ -1,0 +1,57 @@
+{
+  "attribution": "Contains map-derived data © OpenStreetMap contributors, ODbL 1.0.",
+  "greater": {
+    "cities": 2,
+    "city_prefixes": 15,
+    "ct_sha256": "9e2cc79b964b608e3beb01e0a0a81c21a42c835e24a5df952d4512f6d60e3e01",
+    "road_domains": null,
+    "source_cty_sha256": "4705928cf468a44073f344da8a5ac8ddecc243183f3d4a0c0f5becd1fa7a40b3",
+    "source_h6_archive_sha256": "b1acf45d4e04e9dc44ccbd62a81aeec403db69972fe87614363fa3ab56c8555c",
+    "unresolved_rt_city_ordinals": [
+      0,
+      1
+    ],
+    "withheld_members": [
+      "CL",
+      "RD",
+      "RL",
+      "RT"
+    ]
+  },
+  "kharkiv": {
+    "cities": 1,
+    "city_prefixes": 7,
+    "logical_sha256": {
+      "CL": "51fbd39c7c6b9370c5522bd12e1fb723076178d1118a151cc38682cf0f4d29af",
+      "CT": "84c284183033bb9e630fa269657cf4466d30fd95ec65b0dfdefd7243525306aa",
+      "RL": "35f5ab551643db7d41f939274978c53eddd12b725a9463ae96713884131ccb01",
+      "RT": "8f0ae97c37224171f6c93196b4e760aea65cbb8b008bda363cf7d6d43a0e0b6c"
+    },
+    "recompiled_exact": [
+      "CL",
+      "CT",
+      "RL",
+      "RT"
+    ],
+    "repeated_keys_in_distinct_cities": 0,
+    "road_domains": {
+      "KHARKIV": {
+        "prefixes": 24639,
+        "rl_first": 0,
+        "rl_last": 2547,
+        "roads": 2548,
+        "rt_offset": 0
+      }
+    },
+    "source_cty_sha256": "82be58307fa5a3a3591344a8a76401c8e241cffad3d5a75945aa53328c95a195",
+    "source_h6_archive_sha256": "fb7cf48803bdf46e1b896495904842e889693e57408d590c742b90b4c0e2ac1d",
+    "source_rd_sha256": "926bb6a3aac8ab5d4732bd0d860b74923b59f1f4dc0945f9ce1ab5058de41297"
+  },
+  "not_a_native_acceptance_test": true,
+  "rejected": [
+    "kharkiv road inventory under greater CTY",
+    "kharkiv search bytes checked under greater CTY",
+    "greater CT checked under kharkiv CTY"
+  ],
+  "release": "NO_GO"
+}
