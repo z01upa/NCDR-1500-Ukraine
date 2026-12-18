@@ -49,10 +49,33 @@ for label,(p,i) in rowspec.items():
     d=1 if s==2 else 2
     probes=[17] if s==3 else [q,q+1,q-4-((q-lo)//2)*2,q+((hi-q)//d+1)*d]
     result[label]=dict(parcel=p,row=i,wire_sha256=sha(w),normalize_decode_steps=trace,decision=[select(out,j,q) for q in probes])
+navpath=Path(sys.argv[1]); cpath=navpath.parent.parent/'coredll.dll'/'section_0.bin'
+extra=((0x10d7000,(navpath.parent/'section_2.bin').read_bytes(),'f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3'),
+       (0x1fa1000,cpath.read_bytes(),'9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f'))
+for _,b,p in extra:assert sha(b)==p
+class InterpVM(VM):
+    def read(self,a,n):
+        for base,b,_ in extra:
+            if base<=a<=base+len(b)-n:return b[a-base:a-base+n]
+        return super().read(a,n)
+def interp(start,stop,q):
+    assert stop!=start and min(start,stop)<=q<=max(start,stop)
+    v=InterpVM(nav);v.base=0xfd1000
+    v.run(b'',entry=0x101ec84,stop_at=0x101ecea,allowed=(0x101ec84,0x101ece8),
+          allowed_extra=((0x10b3bcc,0x10b3bd2),(0x1fbd98c,0x1fbdcec)),
+          abi=dict(r8=stop-start,r9=start,r11=q,r12=OUT),budget=300,output_size=4)
+    k=struct.unpack('<I',v.read(OUT,4))[0]
+    assert k==int(6*(q-start)/(stop-start)+.5)+1
+    return dict(value=k,steps=v.steps)
+
 delft=[]
 for i in (307,315):
     w=wire(5527,i); ed,tag,rd,_=struct.unpack('<HBII',w)
     assert rd==357959 and ed in (335,345) and tag==0
     out,trace=decode(w);[j]=[s for s in (0,1) if out[s]!=3];got=select(out,j,125);assert got['result']=='exact'
-    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace))
-print(json.dumps(dict(scope='three isolated stock leaves, not address search or registration',mp0_sha256=sha(mp),cases=result,delft_125_two_eligible_rows=delft,native_accepted=False),indent=2,sort_keys=True))
+    start,stop=struct.unpack_from('<2i',out,4+8*j)
+    classes={key:interp(start,stop,q) for key,q in (('start',start),('mid',(start+stop)//2),('125',125),('end',stop))}
+    assert [classes[key]['value'] for key in ('start','mid','end')]==[1,4,7]
+    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace,interpolation=classes))
+assert [r['interpolation']['125']['value'] for r in delft]==[5,4]
+print(json.dumps(dict(scope='isolated stock leaves, not address search or registration',mp0_sha256=sha(mp),cases=result,delft_125_two_eligible_rows=delft,native_accepted=False),indent=2,sort_keys=True))
