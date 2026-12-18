@@ -1,0 +1,317 @@
+{
+  "boundaries": {
+    "inner": {
+      "alloc_returned": false,
+      "entry": "0x10ace64",
+      "mapped": [
+        "NavigationRem.dll",
+        "coredll.dll"
+      ],
+      "size": 28,
+      "steps": 52,
+      "stop": "external control transfer fffffde7"
+    },
+    "memmgr_attach": {
+      "entry": "0x1264348",
+      "mapped": [
+        "RM_Handler.dll",
+        "MemMgr.dll",
+        "MTL.dll",
+        "mfcce212.dll",
+        "Traceable.dll",
+        "coredll.dll",
+        "ole32.dll",
+        "FACT.dll"
+      ],
+      "steps": 111,
+      "stop": "external control transfer fffffd65"
+    },
+    "outer": {
+      "alloc_called": false,
+      "entry": "0x10841c0",
+      "mapped": [
+        "NavigationRem.dll",
+        "coredll.dll"
+      ],
+      "negative": [
+        {
+          "args": {
+            "r4": 0
+          },
+          "result": -2,
+          "steps": 26
+        },
+        {
+          "args": {
+            "r7": 55
+          },
+          "result": -6,
+          "steps": 24
+        },
+        {
+          "args": {
+            "r6": 369099008
+          },
+          "result": -6,
+          "steps": 21
+        }
+      ],
+      "size": 24,
+      "steps": 37,
+      "stop": "0x1084210"
+    },
+    "raw_file": {
+      "entry": "0x101e4bc",
+      "file_bytes_read": false,
+      "logical": 21209,
+      "mapped": [
+        "NavigationRem.dll",
+        "coredll.dll"
+      ],
+      "offset": 56310895,
+      "parcel": 0,
+      "requested": 12599,
+      "steps": 32,
+      "stop": "unmapped operand 00005808/4 at 00ffc68a"
+    },
+    "rm_attach": {
+      "entry": "0xe15e00",
+      "mapped": [
+        "RM_Handler.dll",
+        "MemMgr.dll",
+        "MTL.dll",
+        "mfcce212.dll",
+        "Traceable.dll",
+        "coredll.dll",
+        "ole32.dll",
+        "FACT.dll"
+      ],
+      "steps": 85,
+      "stop": "external control transfer fffffde3"
+    },
+    "scope": "isolated_original_slices_cold_not_live_services"
+  },
+  "editions": {
+    "mixed_rejected": [
+      "toc",
+      "zone",
+      "abc",
+      "mp0"
+    ],
+    "originals": [
+      {
+        "area": "BNL",
+        "edition_projection": "BNL44423940.82",
+        "same_field": {
+          "32": false,
+          "48": false,
+          "64": false
+        },
+        "same_projection": {
+          "32": true,
+          "48": true,
+          "64": true
+        },
+        "zone_stem": "bnl"
+      },
+      {
+        "area": "CE",
+        "edition_projection": "CE44424940.82",
+        "same_field": {
+          "32": false,
+          "48": false,
+          "64": false
+        },
+        "same_projection": {
+          "32": true,
+          "48": true,
+          "64": true
+        },
+        "zone_stem": "ce"
+      },
+      {
+        "area": "SC",
+        "edition_projection": "SC44442940.82",
+        "same_field": {
+          "32": false,
+          "48": false,
+          "64": false
+        },
+        "same_projection": {
+          "32": true,
+          "48": true,
+          "64": true
+        },
+        "zone_stem": "sc"
+      }
+    ],
+    "scope": "read_only_semantic_projection_not_author_rule"
+  },
+  "header": {
+    "findings": [
+      {
+        "case": "original_buffer",
+        "object": [
+          80,
+          84,
+          88,
+          92
+        ],
+        "source": "author",
+        "steps": 62,
+        "values": [
+          0,
+          0,
+          70,
+          0
+        ],
+        "wire": [
+          80,
+          84,
+          86,
+          90
+        ]
+      },
+      {
+        "case": "original_buffer",
+        "object": [
+          80,
+          84,
+          88,
+          92
+        ],
+        "source": "BeNeLux",
+        "steps": 62,
+        "values": [
+          0,
+          7,
+          7766,
+          86787782
+        ],
+        "wire": [
+          80,
+          84,
+          86,
+          90
+        ]
+      },
+      {
+        "case": "caller_only_control",
+        "object": [
+          80,
+          84,
+          88,
+          92
+        ],
+        "source": "BeNeLux",
+        "steps": 62,
+        "values": [
+          0,
+          6,
+          7766,
+          0
+        ],
+        "wire": [
+          80,
+          84,
+          86,
+          90
+        ]
+      }
+    ],
+    "scope": "isolated_header_buffer_decode_after_read_no_IO_proof"
+  },
+  "leaves": {
+    "drains": [
+      {
+        "capacity": 5,
+        "copy": "ABCDE",
+        "read": 0,
+        "status": 0,
+        "steps": 80,
+        "write": 5
+      },
+      {
+        "capacity": 5,
+        "copy": "GHABC",
+        "read": 6,
+        "status": 0,
+        "steps": 137,
+        "write": 3
+      },
+      {
+        "capacity": 3,
+        "copy": "GHA",
+        "read": 6,
+        "status": 0,
+        "steps": 130,
+        "write": 3
+      },
+      {
+        "capacity": 0,
+        "copy": "",
+        "read": 6,
+        "status": -5,
+        "steps": 63,
+        "write": 3
+      }
+    ],
+    "scope": "native_preseek_and_output_transfer_host_file_read_only",
+    "sector": [
+      {
+        "crop": 1135,
+        "host_sha256": "df6356f4ef9e4137aaa22eee3ad6dcb0137f4b2c540fe75b106f0b1cd1ee7b95",
+        "parcel": 0,
+        "seek": 56309760,
+        "span": 14336,
+        "steps": 31,
+        "type": "original"
+      },
+      {
+        "crop": 0,
+        "host_sha256": "c653a44203a48338b12a6527d09fc4ed1b437757970dca91d55c7a96b2dcf1ab",
+        "parcel": 0,
+        "seek": 56311808,
+        "span": 4096,
+        "steps": 20,
+        "type": "aligned_control"
+      },
+      {
+        "crop": 994,
+        "host_sha256": "b8ced136256c26fdf5bbb63186b0fb8285bd574d692112ac1a25609c32694224",
+        "parcel": 1705,
+        "seek": 8779776,
+        "span": 14336,
+        "steps": 31,
+        "type": "original"
+      },
+      {
+        "crop": 0,
+        "host_sha256": "76f33fd045392011560ff036762f95158d1452c22333773472ac8bf63c7db7c2",
+        "parcel": 1705,
+        "seek": 8781824,
+        "span": 4096,
+        "steps": 20,
+        "type": "aligned_control"
+      },
+      {
+        "crop": 161,
+        "host_sha256": "b642c6255141a1ba4ceaff379e8fef0fdd0c598bdc71d586967331db950fc965",
+        "parcel": 1706,
+        "seek": 8925184,
+        "span": 14336,
+        "steps": 31,
+        "type": "original"
+      },
+      {
+        "crop": 0,
+        "host_sha256": "79ba48441a658c6b35d7163a95706bd5755b44061c88464d48778d1867985904",
+        "parcel": 1706,
+        "seek": 8927232,
+        "span": 4096,
+        "steps": 20,
+        "type": "aligned_control"
+      }
+    ]
+  }
+}
