@@ -1,0 +1,189 @@
+{
+  "cold_controls": {
+    "activation_wrapper": {
+      "completed_return": false,
+      "counter_after": 1,
+      "counter_before": 0,
+      "counter_writes": [
+        {
+          "pc": "0x00FFB5AA",
+          "value": 1
+        }
+      ],
+      "entry": "0xffb564",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "steps": 22,
+      "stopped_pc": "0xffc68a"
+    },
+    "actual_zone_fopen": {
+      "entry": "0x1054ec0",
+      "fopen": "0x1fc09e0",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "mode": "rb",
+      "pre_call_pc": "0x1054efc",
+      "pre_call_steps": 439,
+      "returned_FILE": false,
+      "steps": 531,
+      "stock_path": "\\CDROM\\db\\zone.cfg",
+      "stopped_pc": "0x1fa9a04"
+    },
+    "actual_zone_initializer": {
+      "entry": "0x1015e28",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "steps": 3112,
+      "stopped_pc": "0xffc68a"
+    },
+    "legacy_dbfm_stub": {
+      "entry": "0x1016248",
+      "live_resource_read": false,
+      "result": 0,
+      "steps": 2,
+      "stock_literal": "dbfm.cfg"
+    },
+    "region_zero_header_getter": {
+      "completed_return": false,
+      "counter_after": 0,
+      "counter_before": 0,
+      "counter_writes": [],
+      "entry": "0xffb304",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "steps": 19,
+      "stopped_pc": "0xffc68a"
+    }
+  },
+  "no_hook": true,
+  "release": "NO_GO",
+  "schema": "omega-genesis-registration-cut-v1",
+  "static": {
+    "branch_edges": {
+      "cache_hit_leaves_without_read": {
+        "instruction": "0xffb326",
+        "target": "0xffb372"
+      },
+      "cache_not_valid_go_read": {
+        "instruction": "0xffb318",
+        "target": "0xffb32a"
+      },
+      "caller_reads_catalogue": {
+        "instruction": "0x101a9a6",
+        "target": "0x101af4c"
+      },
+      "compare_error_checked": {
+        "instruction": "0xffb6bc",
+        "target": "0xffb6c2"
+      },
+      "first_reference_selects_cold_start_after_increment": {
+        "instruction": "0xffb5aa",
+        "target": "0xffb5b2"
+      },
+      "header_read_error_branch": {
+        "instruction": "0x10125a8",
+        "target": "0x10125b4"
+      },
+      "nonfirst_reference_returns_without_setup": {
+        "instruction": "0xffb5ae",
+        "target": "0xffb6fa"
+      },
+      "only_region_zero_cache": {
+        "instruction": "0xffb31c",
+        "target": "0xffb32a"
+      },
+      "reject_zero_comparison": {
+        "instruction": "0xffb6c6",
+        "target": "0xffb6cc"
+      }
+    },
+    "catalogue_offset": 114,
+    "cold_header_bytes": 94,
+    "header_getter_can_return_cached_success_without_io": true,
+    "refcount_store_delay_slot": "0xffb5ac",
+    "reference_counter_may_increment_before_activation": true,
+    "reference_literals": {
+      "actual_zone_initializer": {
+        "instruction": "0x101211c",
+        "target": "0x1015e28"
+      },
+      "actual_zone_literal": {
+        "instruction": "0x1015e34",
+        "target": "0x10bfd7c"
+      },
+      "actual_zone_path_open": {
+        "instruction": "0x1015e50",
+        "target": "0x1054ec0"
+      },
+      "candidate_header_cache_data": {
+        "instruction": "0xffb320",
+        "target": "0x11505e0"
+      },
+      "candidate_header_cache_flag": {
+        "instruction": "0xffb312",
+        "target": "0x10d8134"
+      },
+      "cold_directory_init": {
+        "instruction": "0xffb668",
+        "target": "0x101aa28"
+      },
+      "cold_region_header_decode": {
+        "instruction": "0xffb330",
+        "target": "0x1012570"
+      },
+      "compatibility_comparator": {
+        "instruction": "0xffb6a8",
+        "target": "0x101796c"
+      },
+      "descriptor_placement_caller": {
+        "instruction": "0x100d27c",
+        "target": "0x101a894"
+      },
+      "first_version_header": {
+        "instruction": "0xffb694",
+        "target": "0x10162cc"
+      },
+      "legacy_dbfm_literal": {
+        "instruction": "0xffb5bc",
+        "target": "0x10bd688"
+      },
+      "legacy_dbfm_stub": {
+        "instruction": "0xffb5be",
+        "target": "0x1016248"
+      },
+      "main_initializer_selects_activation": {
+        "instruction": "0xffa1cc",
+        "target": "0xffb564"
+      },
+      "outer_selects_zone_initializer": {
+        "instruction": "0xffa1a0",
+        "target": "0x100fda4"
+      },
+      "read_catalogue_through_rm": {
+        "instruction": "0x101afac",
+        "target": "0x101e4bc"
+      },
+      "read_header_through_rm": {
+        "instruction": "0x1012594",
+        "target": "0x101e4bc"
+      },
+      "reference_count": {
+        "instruction": "0xffb570",
+        "target": "0x1138ef4"
+      },
+      "stock_caller_reset_count": {
+        "instruction": "0xffb29a",
+        "target": "0x1138ef4"
+      },
+      "subsequent_header_or_cache": {
+        "instruction": "0xffb6cc",
+        "target": "0xffb304"
+      },
+      "zone_initializer_wrapper": {
+        "instruction": "0x100fda8",
+        "target": "0x10120b0"
+      }
+    }
+  },
+  "stock_registration_completed": false
+}

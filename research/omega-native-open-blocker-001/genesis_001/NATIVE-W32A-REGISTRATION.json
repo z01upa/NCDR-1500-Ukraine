@@ -1,0 +1,63 @@
+{
+  "api_registered": false,
+  "interpreter_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+  "live_context_created": false,
+  "media_mounted": false,
+  "no_hooks_or_fabricated_responses": true,
+  "observations": [
+    {
+      "api_set_handle_written": false,
+      "continuation_if_returned": "0x000137a2",
+      "dispatch_target": "0xfffffdfd",
+      "entry": "0x0001378c",
+      "kernel_call_returned": false,
+      "last_stock_pc": "0x01fa8e8e",
+      "method_count": 63,
+      "method_table_sha256": "eb65eb89d15eb50391cac3c3145d4423e9635ee9cb0c697f5b21e89d79d8d5ae",
+      "observed_create_api_tag": "W32A",
+      "signature_table_sha256": "db1298a2c0738a6087a4c1711b03daa017cb769c045446739b0a3bcd314473cb",
+      "signatures_pointer": "0x00011118",
+      "steps": 16,
+      "table_pointer": "0x0001101c"
+    },
+    {
+      "api_set_handle_written": false,
+      "continuation_if_returned": "0x000137a2",
+      "dispatch_target": "0xfffffdfd",
+      "entry": "0x00013794",
+      "kernel_call_returned": false,
+      "last_stock_pc": "0x01fa8e8e",
+      "method_count": 63,
+      "method_table_sha256": "eb65eb89d15eb50391cac3c3145d4423e9635ee9cb0c697f5b21e89d79d8d5ae",
+      "observed_create_api_tag": "W32A",
+      "signature_table_sha256": "db1298a2c0738a6087a4c1711b03daa017cb769c045446739b0a3bcd314473cb",
+      "signatures_pointer": "0x00011118",
+      "steps": 12,
+      "table_pointer": "0x0001101c"
+    }
+  ],
+  "recovery_module_sha256": "90f0d80ea6a2f686863de1e908ca66c0f44992645e00e99c90c489750ef7ce2b",
+  "release": "NO_GO",
+  "scope": "isolated FILESYS registration prefix / unexecuted CE dispatch",
+  "static_after_create": {
+    "open_method_entry": "0x000124e8",
+    "open_method_slot": 9,
+    "register_api_index": 20,
+    "register_dispatch_token": "0xfffff1fd",
+    "register_invoke_site": "0x000137b0"
+  },
+  "static_nk_table": {
+    "both_backends_runtime_state_literal_p1": "0x8d4f1800",
+    "caller_process_backend_p1": "0x8c1fc518",
+    "caller_process_slot": 68,
+    "create_api_backend_p1": "0x8c1f92d4",
+    "create_api_slot": 2,
+    "create_first_helper_p1": "0x8c20e250",
+    "kernel_backend_executed": false,
+    "table_p1": "0x8c1f15dc",
+    "text_sha256": "ff5d38464459792fda08ea3a7dc128316758823a90412abe13a7dcb0ddfefcf1",
+    "timer_known_backend_p1": "0x8c21329c",
+    "timer_known_slot": 13
+  },
+  "stock_rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906"
+}

@@ -1,0 +1,85 @@
+{
+  "descriptor": {
+    "arithmetic_steps": 19,
+    "byte_count": 24,
+    "copy_steps": 412,
+    "file_offset": 2034,
+    "first_sector_byte": 2034,
+    "lba": 68685,
+    "sector_count": 2,
+    "sha256": "4fb7a5c9ac924614d7e23fdf45b5b85704682a6368f1ac398f89f50b22ce54d0"
+  },
+  "native_deflate": {
+    "blocks": [
+      {
+        "alphabet_read_steps": 559,
+        "counts": [
+          266,
+          29,
+          14
+        ],
+        "decode_steps": 736653,
+        "end_bit": 101872,
+        "final": true,
+        "first_stock_stop": "0x0109c14e before stock zalloc",
+        "header_bit": 0,
+        "header_steps": 133,
+        "length_read_steps": 13415,
+        "output_extent": 21578,
+        "previous_block_read_bytes": null,
+        "symbol_bit": 701,
+        "table_sizes": [
+          64,
+          612,
+          80
+        ],
+        "tree_build_steps": [
+          2790,
+          41491,
+          4912
+        ],
+        "type": 2,
+        "widths": [
+          6,
+          9,
+          6
+        ],
+        "window_write_offset": 21578
+      }
+    ],
+    "direct_abi_calls": true,
+    "native_deflate_bytes": 12734,
+    "output_sha256": "d0d078360f124fd9d583db7b7ba3eb70e6c6822e5781032130757cd564c053c9",
+    "output_size": 21578,
+    "packed_sha256": "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c",
+    "packed_size": 12740,
+    "stock_wrapper_completed": false
+  },
+  "native_inflate_wrapper": false,
+  "ordinal": 80,
+  "provider_read": false,
+  "registration": false,
+  "release": "NO_GO",
+  "scope": "isolated authentic CDFS leaves -> host handoff -> authentic DEFLATE leaves",
+  "stored_payload": {
+    "arithmetic_steps": 19,
+    "byte_count": 12740,
+    "copy_steps": 216584,
+    "file_offset": 18686688,
+    "first_sector_byte": 736,
+    "lba": 77809,
+    "sector_count": 7,
+    "sha256": "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c"
+  },
+  "wrong_offset_control": {
+    "arithmetic_steps": 19,
+    "byte_count": 12740,
+    "copy_steps": 216584,
+    "file_offset": 18686687,
+    "first_sector_byte": 735,
+    "lba": 77809,
+    "sector_count": 7,
+    "sha256": "b1ab71972c4155f728f7f072cd8023f6a1618e8caba5ae137d6f40785e350356",
+    "wrong_offset_rejected_by_host_zlib": true
+  }
+}

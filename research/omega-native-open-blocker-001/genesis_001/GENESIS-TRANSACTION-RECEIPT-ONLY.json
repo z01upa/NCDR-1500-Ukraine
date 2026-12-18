@@ -1,0 +1,156 @@
+{
+  "baseline_lab_members": {
+    "CL": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 69,
+      "file": "DUAL.NON_DRIVABLE.cl.zip1lab",
+      "reused_h23_bytes": true,
+      "sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+    },
+    "CT": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 59,
+      "file": "DUAL.NON_DRIVABLE.ct.zip1lab",
+      "reused_h23_bytes": true,
+      "sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+    },
+    "CTY": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 75,
+      "file": "DUAL.NON_DRIVABLE.cty.zip1lab",
+      "reused_h23_bytes": true,
+      "sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+    },
+    "FEA": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 1750731,
+      "file": "DUAL.NON_DRIVABLE.fealab",
+      "reused_h23_bytes": true,
+      "sha256": "941b99c321d788caa78709790bb93cd1deef668b7cf322aec6d77648d072940d"
+    },
+    "MP0": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 1404035,
+      "file": "DUAL.NON_DRIVABLE.mp0lab",
+      "reused_h23_bytes": false,
+      "sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642"
+    },
+    "RD": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 178654,
+      "file": "DUAL.NON_DRIVABLE.rdlogical",
+      "reused_h23_bytes": true,
+      "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+    },
+    "RL": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 28018,
+      "file": "DUAL.NON_DRIVABLE.rl.zip1lab",
+      "reused_h23_bytes": true,
+      "sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+    },
+    "RT": {
+      "bound_to_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+      "bytes": 36312,
+      "file": "DUAL.NON_DRIVABLE.rt.zip1lab",
+      "reused_h23_bytes": true,
+      "sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+    }
+  },
+  "drivable": false,
+  "gate_passes": 0,
+  "gates": {
+    "1_MINIMUM_RESOURCE_SET": {
+      "status": "PENDING",
+      "why": "Eight lab resources and a 23-kind inventory do not establish first-open necessity."
+    },
+    "2_AUTHOR_METADATA": {
+      "status": "BLOCKED",
+      "why": "No validated author region identity or coherent ZONE.CFG/ABC/catalog metadata."
+    },
+    "3_STOCK_REGION_RECOGNITION": {
+      "status": "NOT_RUN",
+      "why": "No stock recognition of an author region."
+    },
+    "4_STOCK_MP0_OPEN": {
+      "status": "NOT_RUN",
+      "why": "Host file verification is not a returned stock file object."
+    },
+    "5_LIVE_PROVIDER_BYTES": {
+      "status": "NOT_RUN",
+      "why": "No provider-owned reads; host-supplied buffers do not count."
+    },
+    "6_STOCK_DECOMPRESSION": {
+      "status": "NOT_RUN",
+      "why": "H26 isolated parsing is not chained to a live read of the same block."
+    },
+    "7_AUTHOR_GEOMETRY": {
+      "status": "ISOLATED_CONTROL_ONLY",
+      "why": "Exact H26 stock leaf geometry and slot proof have no live provider origin."
+    },
+    "8_ATLAS_FRAME": {
+      "status": "NOT_RUN",
+      "why": "A geometry/position slot does not yield a rendered frame."
+    }
+  },
+  "host_control_mp0": null,
+  "installable": false,
+  "inventory_only_not_in_h26": [
+    "ABC",
+    "AFF",
+    "ASC",
+    "CNY",
+    "IL",
+    "IOF",
+    "MG1",
+    "MG2",
+    "MG3",
+    "PDX",
+    "PTI",
+    "PTP",
+    "STT",
+    "TYP",
+    "ZONE.CFG"
+  ],
+  "isolated_h26_control": {
+    "candidate_count": 48,
+    "catalogue": 82,
+    "live_provider": false,
+    "selected_key": "0x00027015"
+  },
+  "native_accepted": false,
+  "no_iso": true,
+  "physical_files_verified_here": 0,
+  "pinned_evidence_sha256": {
+    "INTEGRATED-PROOF.json": "8f052e44b657c14e9149902828f698cb3c21c03ee37a2f615802a3d37f08e468",
+    "NATIVE-STREET.json": "aec7b9aeb5aa59c14c19b0ef89fa5035939048646ff53835f449edf15330c440",
+    "RESOURCE-PROOF.json": "06c0bbc63c9ecfcb8d53241479c0e99138340b2c889576c4500f7178ba591435",
+    "TRANSACTION.json": "33994208e69d99d127798e7184a386dc0741e56f62c25075288d23e843fede58"
+  },
+  "release": "NO_GO",
+  "resource_policy": "Only exact H26 MP0 may be copied as a host probe. Seven baseline peers are lineage only, not recommended omission from a native map. No dummies, OEM-derived header bytes, live status or identifiers emitted.",
+  "schema": "genesis-first-open-staged-control-v1",
+  "scope": "ISOLATED_HOST_FILE_POSITIVE_CONTROL_NOT_A_NATIVE_MAP",
+  "source_h26_commit": "0be0e2a960e89cdad8c0faa69f3219079fdc942f",
+  "state": "RECEIPT_ONLY",
+  "stub_register": [
+    {
+      "behavior": "half-of-stored-word is 0, first vertex, not real length or valid route",
+      "evidence": "H26 NATIVE-STREET.json control",
+      "item": "S5 edge length word",
+      "policy": "routing forbidden",
+      "value": 1
+    },
+    {
+      "behavior": "not filled in this transaction",
+      "evidence": "H26 integrated proof",
+      "item": "MP0 +90",
+      "value": 0
+    },
+    {
+      "item": "regional metadata",
+      "policy": "unsynthesized; gate 2 stays closed",
+      "value": null
+    }
+  ]
+}

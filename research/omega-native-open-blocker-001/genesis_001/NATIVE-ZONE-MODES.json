@@ -1,0 +1,237 @@
+{
+  "gate1_closed": false,
+  "lab_read_calls_in_executed_slice": 0,
+  "release": "NO_GO",
+  "scope": "unchanged OEM parser entry after preceding string operation with real ISO prefixes; no file I/O, handles, COM, registration, provider, or graphics through Siemens",
+  "short_path_return_static_only": "from 0x11B9E94: logging, shared close, then MOV #0,r0 at 0x11B9EB4 if calls return normally; native replay stops before logging and does not assert a return",
+  "source_ids": {
+    "7184": {
+      "full_original_prefix": {
+        "consumed_extent": 77,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [
+          "0x011B9E20",
+          "0x011B9E2C",
+          "0x011B9E38",
+          "0x011B9E44",
+          "0x011B9E50",
+          "0x011B9E5C",
+          "0x011B9E68",
+          "0x011B9E74",
+          "0x011B9E84",
+          "0x011B9E8E"
+        ],
+        "steps": 76,
+        "stop_pc": "0x11b9eaa",
+        "store_count": 10
+      },
+      "minimal_prefix": {
+        "consumed_extent": 57,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [
+          "0x011B9E20",
+          "0x011B9E2C",
+          "0x011B9E38",
+          "0x011B9E44",
+          "0x011B9E50",
+          "0x011B9E5C",
+          "0x011B9E68",
+          "0x011B9E74",
+          "0x011B9E84",
+          "0x011B9E8E"
+        ],
+        "steps": 76,
+        "stop_pc": "0x11b9eaa",
+        "store_count": 10
+      },
+      "one_byte_short_prefix": {
+        "consumed_extent": 56,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 4,
+          "IL": 4,
+          "IOF": 4,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [],
+        "steps": 12,
+        "stop_pc": "0x11b9e94",
+        "store_count": 0
+      },
+      "one_byte_short_with_prior_stock_state": {
+        "consumed_extent": 56,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [],
+        "steps": 12,
+        "stop_pc": "0x11b9e94",
+        "store_count": 0
+      },
+      "original_bytes": 78,
+      "pvd_effective_names_found": 10,
+      "pvd_names_missing_if_cold_defaults_used": [
+        "CTY",
+        "IL",
+        "IOF"
+      ],
+      "space_cursor": 27
+    },
+    "7186": {
+      "full_original_prefix": {
+        "consumed_extent": 77,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [
+          "0x011B9E20",
+          "0x011B9E2C",
+          "0x011B9E38",
+          "0x011B9E44",
+          "0x011B9E50",
+          "0x011B9E5C",
+          "0x011B9E68",
+          "0x011B9E74",
+          "0x011B9E84",
+          "0x011B9E8E"
+        ],
+        "steps": 76,
+        "stop_pc": "0x11b9eaa",
+        "store_count": 10
+      },
+      "minimal_prefix": {
+        "consumed_extent": 56,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [
+          "0x011B9E20",
+          "0x011B9E2C",
+          "0x011B9E38",
+          "0x011B9E44",
+          "0x011B9E50",
+          "0x011B9E5C",
+          "0x011B9E68",
+          "0x011B9E74",
+          "0x011B9E84",
+          "0x011B9E8E"
+        ],
+        "steps": 76,
+        "stop_pc": "0x11b9eaa",
+        "store_count": 10
+      },
+      "one_byte_short_prefix": {
+        "consumed_extent": 55,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 4,
+          "IL": 4,
+          "IOF": 4,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [],
+        "steps": 12,
+        "stop_pc": "0x11b9e94",
+        "store_count": 0
+      },
+      "one_byte_short_with_prior_stock_state": {
+        "consumed_extent": 55,
+        "effective_modes": {
+          "ABC": 4,
+          "CL": 1,
+          "CT": 1,
+          "CTY": 1,
+          "IL": 1,
+          "IOF": 1,
+          "PDX": 1,
+          "RD": 4,
+          "RL": 1,
+          "RT": 1
+        },
+        "mode_store_sites": [],
+        "steps": 12,
+        "stop_pc": "0x11b9e94",
+        "store_count": 0
+      },
+      "original_bytes": 79,
+      "pvd_effective_names_found": 10,
+      "pvd_names_missing_if_cold_defaults_used": [
+        "CTY",
+        "IL",
+        "IOF"
+      ],
+      "space_cursor": 26
+    }
+  },
+  "stock_default_modes": {
+    "ABC": 4,
+    "CL": 1,
+    "CT": 1,
+    "CTY": 4,
+    "IL": 4,
+    "IOF": 4,
+    "PDX": 1,
+    "RD": 4,
+    "RL": 1,
+    "RT": 1
+  }
+}
