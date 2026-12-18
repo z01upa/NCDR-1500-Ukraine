@@ -1,0 +1,39 @@
+{
+  "cities": {
+    "KHARKIV": {
+      "decimal_house_labels": 8153,
+      "distinct_exact_city_street_label_keys": 8011,
+      "keys_with_multiple_source_objects": 1814,
+      "matched_house_objects": 12215,
+      "missing_or_outside_street_key_policy": 59085,
+      "no_exact_RD_in_city": 657,
+      "no_unique_literal_source_match": 2,
+      "shares_a_source_node_with_named_road": 9,
+      "source_house_objects": 71959
+    },
+    "PISOCHYN": {
+      "decimal_house_labels": 152,
+      "distinct_exact_city_street_label_keys": 200,
+      "keys_with_multiple_source_objects": 3,
+      "matched_house_objects": 204,
+      "missing_or_outside_street_key_policy": 84,
+      "no_exact_RD_in_city": 96,
+      "source_house_objects": 384
+    }
+  },
+  "graph_sha256": "87c596e4690b1cbb1a922623670af3bc8cf8ad735078de79a137a233077990b0",
+  "interpolation": {
+    "source_interpolation_ways": 0
+  },
+  "iof_il_emitted": false,
+  "ledger_sha256": "b5c33848cc1284677ed8aa92a865cf809724907443210173f219526c00eb822f",
+  "native_destination": false,
+  "outside_or_unresolved": {
+    "not_wholly_in_exactly_one_city": 6
+  },
+  "rd_sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108",
+  "release": "NO_GO",
+  "s8_emitted": false,
+  "scope": "OSM house labels and city-scoped RD only; no approach point, legal access, curve or S8",
+  "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+}
