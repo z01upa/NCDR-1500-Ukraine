@@ -68,6 +68,25 @@ def interp(start,stop,q):
     assert k==int(6*(q-start)/(stop-start)+.5)+1
     return dict(value=k,steps=v.steps)
 
+from s4_field_291 import STACK
+def stock_distance(raw,idx,cls):
+    assert 2<=cls<=6
+    o,n,e=struct.unpack_from('<HHH',raw,20)
+    assert o+14*n==e and 0<=idx<n
+    wire=raw[o+14*idx:o+14*(idx+1)]
+    edge,t=call(wire,0x104d8a0,0x104d97a,dict(r4=OUT,r5=1,r6=NODE),16)
+    length=struct.unpack_from('<I',edge,12)[0]
+    assert length==struct.unpack_from('<I',wire,10)[0] and length>0
+    v=VM(nav);v.base=0xfd1000
+    src=bytes(52)+struct.pack('<I',NODE+56)+edge
+    v.run(src,entry=0x101b428,allowed=(0x101b428,0x101b44e),abi=dict(r4=NODE,r5=0),budget=60)
+    assert v.regs()['r0']==length
+    x=VM(nav);x.base=0xfd1000
+    x.run(b'',entry=0xffee0c,stop_at=0xffee66,allowed=(0xffee0c,0xffee64),abi=dict(r4=cls),
+          setup=lambda v:v.put(STACK+0x28,struct.pack('<I',length)),budget=80)
+    got=x.regs()['r4'];assert got==(cls-1)*length//6
+    return dict(native_length_word=length,native_offset_word=got,steps=[t,v.steps,x.steps])
+
 delft=[]
 for i in (307,315):
     w=wire(5527,i); ed,tag,rd,_=struct.unpack('<HBII',w)
@@ -76,6 +95,10 @@ for i in (307,315):
     start,stop=struct.unpack_from('<2i',out,4+8*j)
     classes={key:interp(start,stop,q) for key,q in (('start',start),('mid',(start+stop)//2),('125',125),('end',stop))}
     assert [classes[key]['value'] for key in ('start','mid','end')]==[1,4,7]
-    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace,interpolation=classes))
+    parcel_row,z=rows[5527],blocks[5527]
+    raw=z if parcel_row[5]==parcel_row[6] else inflate(z,parcel_row[5])
+    distance=stock_distance(raw,ed,classes['125']['value'])
+    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace,interpolation=classes,distance=distance))
 assert [r['interpolation']['125']['value'] for r in delft]==[5,4]
+assert [r['distance']['native_offset_word'] for r in delft]==[192,199]
 print(json.dumps(dict(scope='isolated stock leaves, not address search or registration',mp0_sha256=sha(mp),cases=result,delft_125_two_eligible_rows=delft,native_accepted=False),indent=2,sort_keys=True))
