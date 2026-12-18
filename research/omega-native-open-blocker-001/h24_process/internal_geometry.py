@@ -121,6 +121,18 @@ def select(line,lengths,offset,reverse):
     assert out[8:8+0x14]==bytes([0xA5])*0x14 and out[60:]==bytes([0xA5])*4
     return j,k,sum_before,out[36:60],v.steps
 
+def native_wrapper_tail(pair,prior,offset):
+    # Exact post-101F2B8 stack operands that 0xFFEE82 consumed in the full caller:
+    # prior measured by the preceding independent stock leaf, then both real vertices.
+    # Enter AFTER the status branch, rather than passing a made-up success value.
+    assert len(pair)==24 and 0<=prior<=offset
+    def setup(vm):
+        vm.put(STACK+0x18,U(prior));vm.put(STACK+0x70,pair)
+    xy,v=run(b"",0xffee8c,0xffeea2,dict(r9=offset,r10=OUT),12,stop=0xffeedc,
+             allowed_extra=((0x101f510,0x101f628),*METRIC),setup=setup)
+    assert v.regs()["r0"]==0
+    return xy,v.steps
+
 def interp_clamp(pair,width,r):
     xy,v=run(pair,0x101f510,0x101f628,dict(r4=NODE,r5=NODE+12,r6=r,r7=OUT),12,
               allowed_extra=METRIC)
@@ -128,13 +140,37 @@ def interp_clamp(pair,width,r):
     f=f32(r/max(width,r))
     expected=tuple(int(f32(f32(x)+f32(f32(y-x)*f))+.5) for x,y in zip(*points(pair)))
     assert points(xy)==[expected] and xy[8:10]==pair[8:10]
-    return digest(xy[:10]),xy[:8].hex(),v.steps
+    return xy,v.steps
 
 B=h23.parcel(mp,5527)
 S0=decode_nodes(B)
 s8,c8=h23.table(B,8)
+prior=None
+for sec in (7,8):
+    bank,n=h23.table(B,sec)
+    nbank,_=h23.normalize(make,NODE,OUT,sec,bank,n)
+    _,prior=h23.collect(make,NODE,OUT,STACK,5527,357959,sec,nbank,bank,n,initial=prior)
+picker,relations=prior
+assert len(picker)==24*52
+
+def stock_choose(house):
+    def setup(v):
+        v.put(OUT,struct.pack("<IIII",0,999999,0,0xFEC0FFEE))
+        v.put(STACK+0x14,struct.pack("<II",NODE,len(picker)//52))
+        v.put(STACK+0x50,U(OUT+12))
+    chosen,v=run(picker,0x101ea56,0x101eb92,dict(r8=house,r11=OUT+8,r12=OUT+4,r13=OUT),
+                 16,stop=0x101eb94,setup=setup,budget=1800)
+    exact,_,_,key=struct.unpack("<IIII",chosen)
+    viable=[k for k,(modes,ranges) in relations.items() if
+            any((m==2 or (m<2 and house%2==m)) and min(start,end)<=house<=max(start,end)
+                for m,(start,end) in zip(modes,ranges))]
+    assert exact==1 and viable and key==viable[0]
+    return key&4095, [i&4095 for i in viable],v.steps
+
 cases=[]
 for row,edge,house in ((15,18,20),(20,27,58),(43,58,160),(46,65,201),(59,79,208)):
+    chosen,eligible,chooser_steps=stock_choose(house)
+    assert chosen==edge and eligible==[edge]
     wire=s8[row*11:(row+1)*11];assert h23.split(wire)==(edge,0,357959)
     normal,_=h23.normalize(make,NODE,OUT,8,wire,1)
     read=h23.decode(make,NODE,OUT,8,normal,wire)
@@ -152,8 +188,12 @@ for row,edge,house in ((15,18,20),(20,27,58),(43,58,160),(46,65,201),(59,79,208)
     line,native_expand_steps=expand_shape(S0[12*ia:12*(ia+1)],S0[12*ib:12*(ib+1)],delta)
     lens=chords(line)
     j,k,c,pair,selector_steps=select(line,lens,of,False)
-    result,own_xy,xy_steps=interp_clamp(pair,lens[j],of-c)
-    _,baseline_xy,_=interp_clamp(line[:12]+line[-12:],chords(line[:12]+line[-12:])[0],of)
+    result,xy_steps=interp_clamp(pair,lens[j],of-c)
+    wrapped,wrapper_steps=native_wrapper_tail(pair,c,of)
+    assert wrapped==result
+    baseline_xy,_=interp_clamp(line[:12]+line[-12:],chords(line[:12]+line[-12:])[0],of)
+    wrong_residual,_=interp_clamp(pair,lens[j],of)
+    assert (wrong_residual!=result)==bool(c)
     hits=[]
     for reverse in (False,True):
         cum=0; shifted=lens[::-1] if reverse else lens
@@ -162,13 +202,15 @@ for row,edge,house in ((15,18,20),(20,27,58),(43,58,160),(46,65,201),(59,79,208)
             before,at,after=(select(line,lens,p,reverse)[:3] for p in (cum-1,cum,cum+1))
             assert before[1]==at[1]==step and after[1]==step+1 and after[2]==cum
             hits.append(dict(reverse=reverse,boundary=cum,chord_before=before[0],chord_at=at[0],chord_after=after[0]))
-    cases.append(dict(row=row,edge=edge,house=house,side_index=side,range_class=q,length=length,
+    cases.append(dict(row=row,edge=edge,house=house,native_chosen_s5=chosen,local_exact_eligible_s5=eligible,native_chooser_steps=chooser_steps,side_index=side,range_class=q,length=length,
         input_sha256=digest(wire+edge_wire+delta),interior_vertices=len(delta)//4,geometry_sha256=digest(line),
         chord_words=lens,offset=of,chord_index=j,walk_index=k,prior_distance=c,
-        xy_sha256=result,different_from_endpoint_chord=own_xy!=baseline_xy,boundaries=hits,
-        native_steps=[native_expand_steps,selector_steps,xy_steps]))
+        xy_sha256=digest(result[:10]),different_from_endpoint_chord=result[:8]!=baseline_xy[:8],
+        passing_full_distance_is_wrong=wrong_residual[:8]!=result[:8],boundaries=hits,
+        native_steps=[native_expand_steps,selector_steps,xy_steps,wrapper_steps]))
 assert any(i["different_from_endpoint_chord"] and i["chord_index"]>0 for i in cases)
-print(json.dumps(dict(scope="stock isolated S10 delta / curved chord selection / legacy XY leaves; no provider acquisition, CoLocation or SetDestination",
+print(json.dumps(dict(scope="stock isolated one-parcel chooser / S10 delta / curved chord selection / legacy XY leaves; no provider acquisition, CoLocation or SetDestination",
+                      chooser_candidates=24,chooser_input_sha256=digest(picker),
                       mp0_sha256=digest(mp),h23_dependency_sha256=H23_SHA,parcel=5527,rd=357959,
                       selection_input="forward matches 0xffee7e call; reverse only direct selector probes",
                       cases=cases,provider=False,native_destination=False),sort_keys=True,indent=2))
