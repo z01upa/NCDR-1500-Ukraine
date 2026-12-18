@@ -85,9 +85,14 @@ def audit(source,mp0,rd,crosswalk,rd_sidecar,typed,kh,piso):
     need(len(work)==len(physical),'coverage mismatch')
     for v in road_index.values(): v.sort()
     drv=C.defaultdict(list);connector_count=0
+    gdrv=C.defaultdict(set);complete_with_repeats=0;component_receipts=[]
     for w,(version,refs,tags) in ways.items():
-        if (tags.get('highway'),tags.get('service'))!=('service','driveway') or len(refs)<2 or len(set(refs))!=len(refs): continue
+        if (tags.get('highway'),tags.get('service'))!=('service','driveway') or len(refs)<2: continue
         if not all((i,a,b) in all_ways[w] for i,(a,b) in enumerate(zip(refs,refs[1:]))): continue
+        complete_with_repeats+=1
+        for a,b in zip(refs,refs[1:]):
+            gdrv[a].add(b);gdrv[b].add(a)
+        if len(set(refs))!=len(refs): continue
         connector_count+=1
         drv[refs[0]].append((w,refs));drv[refs[-1]].append((w,refs[::-1]))
     out=[C.Counter() for _ in CITY];keys=C.Counter();direct=[];connectors=[]
@@ -109,6 +114,15 @@ def audit(source,mp0,rd,crosswalk,rd_sidecar,typed,kh,piso):
         c=out[city];c['matched_house_objects']+=1;keys[(city,r,label)]+=1
         ent={j for j in obj if nt.get(j,{}).get('entrance') in entrance_values}
         if ent:c['has_explicit_entrance_node']+=1
+        for anchor in sorted(ent.intersection(gdrv)):
+            seen={anchor:0};queue=C.deque([anchor])
+            while queue:
+                cur=queue.popleft()
+                for adj in sorted(gdrv[cur]):
+                    if adj not in seen and polys[city].covers(LineString([points[cur],points[adj]])):
+                        seen[adj]=seen[cur]+1;queue.append(adj)
+            hits=[(seen[n],len(road_index[(r,n)])) for n in sorted(seen) if road_index.get((r,n))]
+            component_receipts.append([city,len(seen),hits])
         contact=incidence(road_index,r,obj)
         if contact:
             c['same_named_road_node_identity']+=1;c['shared_address_node' if typ=='node' else 'shared_footprint_or_way_vertex']+=1
@@ -131,7 +145,8 @@ def audit(source,mp0,rd,crosswalk,rd_sidecar,typed,kh,piso):
         if v>1:out[city]['keys_with_multiple_source_objects']+=1
     return dict(scope='exact civil OSM topology only; no road side, legal access, house ordering or native writer',release='NO_GO',
         pins=PINS,stats={city:dict(o) for city,o in zip(CITY,out)},source_street_membership_relations=len(relations),
-        full_crosswalk_driveways=connector_count,direct_contacts_sha256=sha(canonical(sorted(direct))),
+        full_crosswalk_driveways=connector_count,
+        complete_driveways_including_repeated_nodes=complete_with_repeats,component_receipts=sorted(component_receipts),direct_contacts_sha256=sha(canonical(sorted(direct))),
         explicit_connectors_sha256=sha(canonical(sorted(connectors))),s7_emitted=False,s8_emitted=False,s9_emitted=False,destination_emitted=False)
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
