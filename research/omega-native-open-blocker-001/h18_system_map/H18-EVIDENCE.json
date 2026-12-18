@@ -1,0 +1,300 @@
+{
+  "ADLER": {
+    "controls": [
+      {
+        "input": "author",
+        "invalid_trailer_rejected_by_host": true,
+        "logical": 50000,
+        "parcel": 40,
+        "plaintext_sha256": "bd7e2fdab3e88233c7d8615748d1b05ad3a0e6a6ddb75ee847f6cdd070362c1d",
+        "seeded_split_verified": true,
+        "stock_adler": "1819ae39",
+        "stock_steps": 217432,
+        "stored": 20115
+      },
+      {
+        "input": "BeNeLux",
+        "invalid_trailer_rejected_by_host": true,
+        "logical": 21209,
+        "parcel": 0,
+        "plaintext_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+        "seeded_split_verified": true,
+        "stock_adler": "4374d29a",
+        "stock_steps": 92209,
+        "stored": 12599
+      }
+    ],
+    "scope": "host_raw_DEFLATE_plus_stock_Adler_leaf_on_plaintext_not_native_inflate"
+  },
+  "ENTRY": {
+    "probes": [
+      {
+        "alias_mapped": false,
+        "pc": "0x8c1f3d4a",
+        "steps": 10,
+        "stop": "external control transfer ac1f3d54",
+        "trace": [
+          "0x8c1f0000",
+          "0x8c1f0002",
+          "0x8c1f0004",
+          "0x8c1f0006",
+          "0x8c1f0008",
+          "0x8c1f3d44",
+          "0x8c1f3d46",
+          "0x8c1f3d48",
+          "0x8c1f3d4a"
+        ]
+      },
+      {
+        "alias_mapped": true,
+        "pc": "0xac1f3d5e",
+        "steps": 15,
+        "stop": "mmio_store_stopped_0xffc0000c_2B_00a5",
+        "trace": [
+          "0x8c1f0000",
+          "0x8c1f0002",
+          "0x8c1f0004",
+          "0x8c1f0006",
+          "0x8c1f0008",
+          "0x8c1f3d44",
+          "0x8c1f3d46",
+          "0x8c1f3d48",
+          "0x8c1f3d4a",
+          "0xac1f3d54",
+          "0xac1f3d56",
+          "0xac1f3d58",
+          "0xac1f3d5a",
+          "0xac1f3d5c",
+          "0xac1f3d5e"
+        ]
+      }
+    ],
+    "scope": "rom_entry_not_hardware_reset_or_kernel_boot"
+  },
+  "EXTENT": {
+    "author_extent": 1217091,
+    "changed_offsets": [
+      90,
+      91,
+      92
+    ],
+    "independent_link_reader": {
+      "same_edges": 109820,
+      "same_parcels": 70
+    },
+    "negative_author_controls": 4,
+    "originals": [
+      {
+        "extent": 86787782,
+        "sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a"
+      },
+      {
+        "extent": 239035589,
+        "sha256": "a5ec5f9b24f1dc647bc199bd08d8d0ada75623a26ce367aeb406d718a4fe9736"
+      },
+      {
+        "extent": 220367720,
+        "sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a"
+      },
+      {
+        "extent": 30199076,
+        "sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e"
+      }
+    ],
+    "out_sha256": "167fbc10c70bfc84a14e11359090e93b7f5ee6e3f37ecc5561b1f90148de40ce",
+    "release": "NO_GO",
+    "scope": "derived_extent_only_no_native_claim"
+  },
+  "FEA": {
+    "controls": [
+      {
+        "input": "BeNeLux",
+        "levels": [
+          {
+            "compressed": 33536,
+            "empty": 252778,
+            "first_block": {
+              "1": 24110,
+              "2": 9426
+            },
+            "raw": 48596
+          },
+          {
+            "compressed": 18878,
+            "empty": 103278,
+            "first_block": {
+              "1": 12674,
+              "2": 6204
+            },
+            "raw": 20796
+          },
+          {
+            "compressed": 1865,
+            "empty": 3696,
+            "first_block": {
+              "1": 1136,
+              "2": 729
+            },
+            "raw": 201
+          },
+          {
+            "compressed": 219,
+            "empty": 341,
+            "first_block": {
+              "1": 114,
+              "2": 105
+            },
+            "raw": 12
+          }
+        ],
+        "output_sha256": "e65e5b6090eff22156772c8e98263ccf57d792bfd5cea240627e652cd19db3a6",
+        "rejected": [
+          "short",
+          "tail",
+          "checksum",
+          "small",
+          "large"
+        ]
+      },
+      {
+        "input": "Kharkiv H6",
+        "levels": [
+          {
+            "compressed": 1716,
+            "empty": 1856,
+            "first_block": {
+              "1": 298,
+              "2": 1418
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 975,
+            "empty": 2597,
+            "first_block": {
+              "1": 447,
+              "2": 528
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 672,
+            "empty": 2900,
+            "first_block": {
+              "1": 341,
+              "2": 331
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 489,
+            "empty": 3083,
+            "first_block": {
+              "1": 256,
+              "2": 233
+            },
+            "raw": 0
+          }
+        ],
+        "output_sha256": "7e21d2374b19aa7983e8bfa993a9dac3eb109f520cec4beda5400a31e7ee49a4",
+        "rejected": [
+          "short",
+          "tail",
+          "checksum",
+          "small",
+          "large"
+        ]
+      },
+      {
+        "input": "Kharkiv-Pisochyn H6",
+        "levels": [
+          {
+            "compressed": 1785,
+            "empty": 2022,
+            "first_block": {
+              "1": 309,
+              "2": 1476
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 1006,
+            "empty": 2801,
+            "first_block": {
+              "1": 444,
+              "2": 562
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 692,
+            "empty": 3115,
+            "first_block": {
+              "1": 350,
+              "2": 342
+            },
+            "raw": 0
+          },
+          {
+            "compressed": 502,
+            "empty": 3305,
+            "first_block": {
+              "1": 266,
+              "2": 236
+            },
+            "raw": 0
+          }
+        ],
+        "output_sha256": "e89d0205feea2f54da44c4f8711893e294abbdb211257c8283bc98318074b136",
+        "rejected": [
+          "short",
+          "tail",
+          "checksum",
+          "small",
+          "large"
+        ]
+      }
+    ],
+    "scope": "host_only"
+  },
+  "STATE": {
+    "controls": [
+      {
+        "boundaries": [
+          4,
+          8,
+          12
+        ],
+        "case": "straight",
+        "output": 19,
+        "requested": [
+          4,
+          8,
+          12
+        ],
+        "steps": 8
+      },
+      {
+        "boundaries": [
+          8
+        ],
+        "case": "delayed_branch",
+        "output": 12,
+        "requested": [
+          4,
+          6,
+          8
+        ],
+        "steps": 5
+      }
+    ],
+    "rejected": [
+      "tampered",
+      "different_input",
+      "different_rom",
+      "different_stop",
+      "override_abi"
+    ],
+    "scope": "authored_CPU_only_no_CE_state"
+  }
+}
