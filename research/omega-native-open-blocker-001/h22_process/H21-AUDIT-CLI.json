@@ -1,0 +1,37 @@
+{
+  "scope": "endpoint pair audit only; NO_GO",
+  "result": {
+    "city_physical": 111105,
+    "greater_physical": 116050,
+    "city_unique_endpoint_pairs": 109815,
+    "greater_unique_endpoint_pairs": 114648,
+    "city_pairs_missing_greater": 0,
+    "greater_new_endpoint_pairs": 4833,
+    "common_physical_keys": 93257,
+    "common_keys_equal_pairs": 31965,
+    "common_keys_different_pairs": 61292,
+    "city_physical_keys_absent_greater": 17848,
+    "city_keys_with_unchanged_pair": 31965,
+    "city_pairs_retaining_any_key": 31642,
+    "city_pairs_with_multiple_physical_keys": 1290,
+    "greater_pairs_with_multiple_physical_keys": 1402,
+    "city_keys_with_multiple_target_candidates": 2089,
+    "city_control_key": "0x00028012",
+    "greater_candidates_for_city_control": [
+      "0x00013018"
+    ],
+    "same_control_key_pair_equal": false,
+    "city_pair_multiplicity": {
+      "1": 108525,
+      "2": 1290
+    },
+    "greater_pair_multiplicity": {
+      "1": 113246,
+      "2": 1402
+    }
+  },
+  "city_mp0_sha256": "baf288f76fb7bdcd5da2cd74ac018c1786261e8414c75b3e00301d7a04e2e688",
+  "greater_mp0_sha256": "87c596e4690b1cbb1a922623670af3bc8cf8ad735078de79a137a233077990b0",
+  "same_revision_accepted": true,
+  "mixed_revision_rejected": true
+}
