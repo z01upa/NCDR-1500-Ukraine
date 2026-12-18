@@ -1,4 +1,4 @@
-"""Replay isolated stock NavigationRem parcel ordering for untouched BeNeLux controls.
+"""Replay isolated stock NavigationRem parcel ordering for untouched regional controls.
 
 The host loads the pinned originals and maps byte-equivalent rectangle inputs.
 No FILESYS, provider dispatch, initialization result, or destination is simulated.
@@ -18,6 +18,22 @@ TREE_EXTRA = ((0x1020354, 0x10204E6), (0x1000464, 0x1000536))
 TREE_CALLBACKS = (0x1000464, 0x10004E4, 0x10004EC)
 TABLE, QUERY, DIRECTORY, ROOT_BOUNDS = (0x16000000, 0x16100000, 0x16200000, 0x16300000)
 G0, G1 = 0x10DEDF8, 0x10DEE20
+
+BNL_CASES = (
+    (357959, (343, 5527)), (67039, (140, 1130)),
+    (75426, (578, 1158)), (23092, (133, 4313, 134, 4324)),
+)
+SC_HELSINKI = (208, 3347, 13392, 6696, 13394, 1674, 6699, 13399, 13400, 13403, 13405)
+SC_CASES = (
+    (954510, SC_HELSINKI), (954511, SC_HELSINKI),
+    (955077, (13394,)), (955078, (13394,)),
+)
+EDITIONS = {
+    "bnl": ("BNLZ.MP0", MP0_SHA, "BNL.RD", RD_SHA, 7766, BNL_CASES),
+    "sc": ("SCZ.MP0", "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+           "SC.RD", "ba7813d6f75ee4cb57f97394184287196010a1d4685dc5c214dbcd6abd70a4db",
+           17697, SC_CASES),
+}
 
 
 def preorder_hits(boxes, rect):
@@ -41,12 +57,13 @@ def preorder_hits(boxes, rect):
     return result
 
 
-def run(modules, vm_path, db):
+def run(modules, vm_path, db, edition="bnl"):
+    mp0_name, mp0_sha, rd_name, rd_sha, expected_count, cases = EDITIONS[edition]
     factory, node, out, stack = vm_factory(modules, vm_path)
-    mp0 = pin(db / "BNLZ.MP0", MP0_SHA)
-    rd = pin(db / "BNL.RD", RD_SHA)
+    mp0 = pin(db / mp0_name, mp0_sha)
+    rd = pin(db / rd_name, rd_sha)
     n = struct.unpack_from("<I", mp0, 86)[0]
-    if n != 7766 or 114 + n * 24 > len(mp0):
+    if n != expected_count or 114 + n * 24 > len(mp0):
         raise ValueError("unexpected original directory")
     box_rows = tuple(mp0[114 + i * 24:130 + i * 24] for i in range(n))
     boxes = tuple(struct.unpack("<4i", row) for row in box_rows)
@@ -57,7 +74,7 @@ def run(modules, vm_path, db):
     # Normalizer 101AF4C calls 104D588 on the first 16 bytes of each directory row.
     # The four wire LE32 fields and memory LE32 fields coincide. Execute the leaf
     # on all observed hits plus directory endpoints; full file/allocator path is out of scope.
-    leaf_controls = (0, 133, 134, 140, 343, 578, 1130, 1158, 4313, 4324, 5527, n - 1)
+    leaf_controls = sorted({0, n - 1, *(i for _, order in cases for i in order)})
     leaf_steps = {}
     for i in leaf_controls:
         v = factory()
@@ -116,7 +133,7 @@ def run(modules, vm_path, db):
 
         data, _ = v.run(b"", entry=TREE[0], allowed=TREE, allowed_extra=TREE_EXTRA,
                         abi={"r4": 2, "r5": DIRECTORY, "r6": n, "r7": QUERY},
-                        setup=setup, budget=150000, output_size=2 * cap + len(guard))
+                        setup=setup, budget=400000, output_size=2 * cap + len(guard))
         count = v.regs()["r0"]
         prefix_size = 2 * min(count, cap)
         emitted = tuple(v[0] for v in struct.iter_unpack("<H", data[:prefix_size]))
@@ -126,16 +143,14 @@ def run(modules, vm_path, db):
         return dict(control=label, capacity=cap, returned_count=count, emitted=emitted,
                     order_sha256=digest(data[:prefix_size]), guard_unchanged=True, steps=v.steps)
 
-    trials = [execute(str(i), rd_rect(i), expected) for i, expected in (
-        (357959, (343, 5527)), (67039, (140, 1130)), (75426, (578, 1158)),
-        (23092, (133, 4313, 134, 4324)),
-    )]
-    trials.append(execute("357959_capacity_1", rd_rect(357959), (343, 5527), cap=1))
+    trials = [execute(str(i), rd_rect(i), expected) for i, expected in cases]
+    first, expected = cases[0]
+    trials.append(execute(f"{first}_capacity_1", rd_rect(first), expected, cap=1))
     x = min(a for a, _, _, _ in boxes)
     y = min(b for _, b, _, _ in boxes)
     trials.append(execute("outside_original_extent", (x - 2, y - 2, x - 1, y - 1), ()))
     return dict(scope="isolated_original_rectangle_and_spatial_tree_no_file_provider",
-                source_sha256={"MP0": MP0_SHA, "RD": RD_SHA},
+                source_sha256={"MP0": mp0_sha, "RD": rd_sha},
                 original_directory_count=n, mp0_leaf_steps=leaf_steps,
                 world_initializer_steps=start_vm.steps, controls=trials,
                 connection_to_provider="static only: 0x10008BC walks output ordinal array",
@@ -147,7 +162,8 @@ if __name__ == "__main__":
     p.add_argument("modules", type=Path)
     p.add_argument("vm_source", type=Path)
     p.add_argument("db", type=Path)
+    p.add_argument("--edition", choices=EDITIONS, default="bnl")
     args = p.parse_args()
-    print(json.dumps(run(args.modules, args.vm_source, args.db),
+    print(json.dumps(run(args.modules, args.vm_source, args.db, args.edition),
                      sort_keys=True, indent=2))
 
