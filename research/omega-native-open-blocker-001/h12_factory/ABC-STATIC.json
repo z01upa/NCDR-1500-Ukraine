@@ -1,0 +1,81 @@
+{
+  "scope": "NaviDB uncompressed .text; MOV.L r0 with local JSR and immediate r5",
+  "opens": [
+    {
+      "call": "0x11b1038",
+      "selector": 0
+    },
+    {
+      "call": "0x11b19ec",
+      "selector": 3
+    },
+    {
+      "call": "0x11b357e",
+      "selector": 2
+    },
+    {
+      "call": "0x11ba47a",
+      "selector": 8
+    },
+    {
+      "call": "0x11ba5dc",
+      "selector": 7
+    },
+    {
+      "call": "0x11baa84",
+      "selector": 9
+    },
+    {
+      "call": "0x11bf60c",
+      "selector": 6
+    },
+    {
+      "call": "0x11c003a",
+      "selector": 5
+    }
+  ],
+  "selectors": {
+    "0": {
+      "mode": 4,
+      "extension": "abc"
+    },
+    "2": {
+      "mode": 1,
+      "extension": "ct"
+    },
+    "3": {
+      "mode": 1,
+      "extension": "cl"
+    },
+    "5": {
+      "mode": 1,
+      "extension": "rt"
+    },
+    "6": {
+      "mode": 1,
+      "extension": "rl"
+    },
+    "7": {
+      "mode": 4,
+      "extension": "il"
+    },
+    "8": {
+      "mode": 4,
+      "extension": "iof"
+    },
+    "9": {
+      "mode": 1,
+      "extension": "pdx"
+    }
+  },
+  "selectable_tables": {
+    "city": {
+      "table": "0x11c4b44",
+      "slot_0x18": "0x11b3758"
+    },
+    "road": {
+      "table": "0x11c4ee4",
+      "slot_0x18": "0x11c0224"
+    }
+  }
+}
