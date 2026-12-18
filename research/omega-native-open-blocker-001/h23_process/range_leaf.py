@@ -87,6 +87,38 @@ def stock_distance(raw,idx,cls):
     got=x.regs()['r4'];assert got==(cls-1)*length//6
     return dict(native_length_word=length,native_offset_word=got,steps=[t,v.steps,x.steps])
 
+from tools.NCDR224_INDEPENDENT_VERIFIER import read as verify_graph
+def stock_xy(raw,idx,ofs):
+    s0,n0,e0=struct.unpack_from('<HHH',raw,0)
+    o,n=struct.unpack_from('<HH',raw,20);assert 0<=idx<n
+    flags,_,i,j,_=struct.unpack_from('<HIHHI',raw,o+14*idx)
+    assert not flags&0xb000 and i<n0 and j<n0 and ofs>0
+    vm=VM(nav);vm.base=0xfd1000
+    dec,_=vm.run(raw[s0:e0],entry=0x104d6f0,allowed=(0x104d6f0,0x104d7e2),
+        abi=dict(r4=OUT,r5=n0,r6=NODE),budget=40*n0+300,output_size=n0*12)
+    o,nt,end=struct.unpack_from('<HHH',raw,4);assert end-o==3*nt
+    tag=VM(nav);tag.base=0xfd1000
+    tagged,_=tag.run(raw[o:end],entry=0x104d7e4,allowed=(0x104d7e4,0x104d844),
+        abi=dict(r4=OUT,r5=nt,r6=NODE),budget=25*nt+100,output_size=n0*12,
+        setup=lambda v:v.put(OUT,dec))
+    pts=[tagged[12*k:12*(k+1)] for k in (i,j)]
+    ep=[struct.unpack_from('<ii',u,0) for u in pts]
+    g=verify_graph(raw);assert [tuple(g['coordinates'][k]) for k in (i,j)]==ep
+    bounds=((0x106b420,0x106b472),(0x10b3bcc,0x10b3bd2),(0x1fbd98c,0x1fbdcec),
+            (0xff8910,0xff8916),(0x1fbf638,0x1fbf6d2))
+    metric=InterpVM(nav);metric.base=0xfd1000
+    metric.run(b''.join(pts),entry=0x103b53c,allowed=(0x103b53c,0x103b6ba),allowed_extra=bounds,
+        abi=dict(r4=NODE,r5=NODE+12),budget=1200)
+    chord=metric.regs()['r0'];assert chord>0
+    v=InterpVM(nav);v.base=0xfd1000
+    result,_=v.run(b''.join(pts),entry=0x101f510,allowed=(0x101f510,0x101f628),
+        allowed_extra=((0x103b53c,0x103b6ba),*bounds),
+        abi=dict(r4=NODE,r5=NODE+12,r6=ofs,r7=OUT),budget=1200,output_size=12)
+    assert v.regs()['r0']==0
+    ratio=ofs/max(chord,ofs)
+    assert struct.unpack_from('<ii',result)==tuple(int(a+(b-a)*ratio+0.5) for a,b in zip(*ep))
+    return dict(chord_word=chord,XY_sha256=sha(result[:8]),steps=[vm.steps,tag.steps,metric.steps,v.steps])
+
 delft=[]
 for i in (307,315):
     w=wire(5527,i); ed,tag,rd,_=struct.unpack('<HBII',w)
@@ -98,7 +130,12 @@ for i in (307,315):
     parcel_row,z=rows[5527],blocks[5527]
     raw=z if parcel_row[5]==parcel_row[6] else inflate(z,parcel_row[5])
     distance=stock_distance(raw,ed,classes['125']['value'])
-    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace,interpolation=classes,distance=distance))
+    xy=stock_xy(raw,ed,distance['native_offset_word'])
+    assert xy['chord_word']==distance['native_length_word']
+    delft.append(dict(parcel=5527,row=i,S5=ed,wire_sha256=sha(w),leaf=got,steps=trace,interpolation=classes,distance=distance,xy=xy))
 assert [r['interpolation']['125']['value'] for r in delft]==[5,4]
 assert [r['distance']['native_offset_word'] for r in delft]==[192,199]
+assert [r['xy']['XY_sha256'] for r in delft]==[
+'4b2be5b2fd5fc7e27d299deae6384617f967889ce28f8ae1ecc4157024f93a08',
+'1893e6c53e4f6a98d9847be565eb0d8301d0d350fa8139b72520557b2297f874']
 print(json.dumps(dict(scope='isolated stock leaves, not address search or registration',mp0_sha256=sha(mp),cases=result,delft_125_two_eligible_rows=delft,native_accepted=False),indent=2,sort_keys=True))
