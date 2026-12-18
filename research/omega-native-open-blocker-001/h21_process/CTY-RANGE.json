@@ -1,0 +1,266 @@
+{
+  "fixtures": {
+    "BNL": {
+      "cases": [
+        {
+          "case": "forward_inclusive",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 3,
+          "host_row_window_sha256": "b5eb16c5d95346ca0d6f7e500abc01af87917471cd54fc4a09bb171d0265fbc7",
+          "row": 0,
+          "steps": 39,
+          "stock_status": 0
+        },
+        {
+          "case": "forward_exclusive",
+          "count": 1,
+          "file_offset": 272,
+          "flags": 1,
+          "host_row_window_sha256": "e98c2d96d457dd8c59265d071bf5afbc36adc14e87938e3ad2c018abeb5c3c8a",
+          "row": 0,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "backward_inclusive_last",
+          "count": 2,
+          "file_offset": 5787764,
+          "flags": 2,
+          "host_row_window_sha256": "25bb9e98b1e8fc3436a4f8a41e9cbd818268c073aa7046bb3ba40d32ae8f1729",
+          "row": 32516,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "past_extent",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 32518,
+          "steps": 33,
+          "stock_status": -1
+        },
+        {
+          "case": "caller_bound_zero",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 32516,
+          "steps": 33,
+          "stock_status": -1
+        }
+      ],
+      "physical_sha256": "c18a135b1ae7c1bca715bd426a01bff2d508bf34e4b961163581b535898e7da7",
+      "provenance": "immutable OEM ZIP1 input",
+      "rows": 32517,
+      "wire_plus_90": 5788120
+    },
+    "CE": {
+      "cases": [
+        {
+          "case": "forward_inclusive",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 3,
+          "host_row_window_sha256": "b5eb16c5d95346ca0d6f7e500abc01af87917471cd54fc4a09bb171d0265fbc7",
+          "row": 0,
+          "steps": 39,
+          "stock_status": 0
+        },
+        {
+          "case": "forward_exclusive",
+          "count": 1,
+          "file_offset": 272,
+          "flags": 1,
+          "host_row_window_sha256": "e98c2d96d457dd8c59265d071bf5afbc36adc14e87938e3ad2c018abeb5c3c8a",
+          "row": 0,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "backward_inclusive_last",
+          "count": 2,
+          "file_offset": 19396932,
+          "flags": 2,
+          "host_row_window_sha256": "025bd0c3cb5fecc8f0b190f49826c1c8624ce25a265984f45fb9c8ea8695e678",
+          "row": 108972,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "past_extent",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 108974,
+          "steps": 33,
+          "stock_status": -1
+        },
+        {
+          "case": "caller_bound_zero",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 108972,
+          "steps": 33,
+          "stock_status": -1
+        }
+      ],
+      "physical_sha256": "fed8147ef5a8b141b06080a1fe405f598d5d27f2baa00278002ef92c5049dda6",
+      "provenance": "immutable OEM ZIP1 input",
+      "rows": 108973,
+      "wire_plus_90": 19397288
+    },
+    "Kharkiv": {
+      "cases": [
+        {
+          "case": "forward_inclusive",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 3,
+          "host_row_window_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+          "row": 0,
+          "steps": 39,
+          "stock_status": 0
+        },
+        {
+          "case": "backward_inclusive_last",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 2,
+          "host_row_window_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+          "row": 0,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "past_extent",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 2,
+          "steps": 33,
+          "stock_status": -1
+        }
+      ],
+      "physical_sha256": "55db89bc4426a1ddf291d2dee4bbe570884732ccabc087035d0ed354e8b62a93",
+      "provenance": "immutable author H6 ZIP1 input",
+      "rows": 1,
+      "wire_plus_90": 272
+    },
+    "Kharkiv-Pisochyn": {
+      "cases": [
+        {
+          "case": "forward_inclusive",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 3,
+          "host_row_window_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+          "row": 0,
+          "steps": 39,
+          "stock_status": 0
+        },
+        {
+          "case": "forward_exclusive",
+          "count": 1,
+          "file_offset": 272,
+          "flags": 1,
+          "host_row_window_sha256": "c8289040ed527227e39f068b0b5d538e4a0be3d8308ed49fb2a233527e91d099",
+          "row": 0,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "backward_inclusive_last",
+          "count": 2,
+          "file_offset": 94,
+          "flags": 2,
+          "host_row_window_sha256": "065b81f59d63892daad2730cc79a291cb0e8de262f8086fff8e64d4178db7e9b",
+          "row": 1,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "past_extent",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 3,
+          "steps": 33,
+          "stock_status": -1
+        },
+        {
+          "case": "caller_bound_zero",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 1,
+          "steps": 33,
+          "stock_status": -1
+        }
+      ],
+      "physical_sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836",
+      "provenance": "immutable author H6 ZIP1 input",
+      "rows": 2,
+      "wire_plus_90": 450
+    },
+    "SC": {
+      "cases": [
+        {
+          "case": "forward_inclusive",
+          "count": 1,
+          "file_offset": 94,
+          "flags": 3,
+          "host_row_window_sha256": "b5eb16c5d95346ca0d6f7e500abc01af87917471cd54fc4a09bb171d0265fbc7",
+          "row": 0,
+          "steps": 39,
+          "stock_status": 0
+        },
+        {
+          "case": "forward_exclusive",
+          "count": 1,
+          "file_offset": 272,
+          "flags": 1,
+          "host_row_window_sha256": "e98c2d96d457dd8c59265d071bf5afbc36adc14e87938e3ad2c018abeb5c3c8a",
+          "row": 0,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "backward_inclusive_last",
+          "count": 2,
+          "file_offset": 9255382,
+          "flags": 2,
+          "host_row_window_sha256": "81251e256294060359ccf6117af47928a699eb61ce85da38f34875731d6014ac",
+          "row": 51997,
+          "steps": 40,
+          "stock_status": 0
+        },
+        {
+          "case": "past_extent",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 51999,
+          "steps": 33,
+          "stock_status": -1
+        },
+        {
+          "case": "caller_bound_zero",
+          "count": 1,
+          "file_offset": null,
+          "flags": 3,
+          "row": 51997,
+          "steps": 33,
+          "stock_status": -1
+        }
+      ],
+      "physical_sha256": "3ea03c66c082a1a87e0aae68d860b1f5f08698b4e10f15d5036c68979d7bb75b",
+      "provenance": "immutable OEM ZIP1 input",
+      "rows": 51998,
+      "wire_plus_90": 9255738
+    }
+  },
+  "scope": "stock range arguments; host ZIP1 windows; no stock read/decode or registration"
+}
