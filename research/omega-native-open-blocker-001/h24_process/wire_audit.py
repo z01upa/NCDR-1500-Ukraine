@@ -6,6 +6,11 @@ import json, struct, zlib
 from pathlib import Path
 
 PINS={
+ 'GALLZ.MP0':'1f3ba7e51c099bfc54841b5b48c13e7fa62fe8fdab84d2b28e08b15c2cedb6cf',
+ 'FALLZ.MP0':'34271e55f107398f237703a10f4f9c2a453910d0200e46915ff74fd1745aacdd',
+ 'IZ.MP0':'6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22',
+ 'SPZ.MP0':'9ab8777254e751521e408610c218b1c1085e5b9f71b289c0fdbaafc1c678cf2f',
+ 'UKZ.MP0':'5af3e6d52e4125d99a3e01113a97764ab333418373db3eddc27a5eb77f72ebbf',
  'BNLZ.MP0':'5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a',
  'CEZ.MP0':'a5ec5f9b24f1dc647bc199bd08d8d0ada75623a26ce367aeb406d718a4fe9736',
  'SCZ.MP0':'d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a',
@@ -68,7 +73,7 @@ def audit(path):
         f.seek(0); h=f.read(114); n=struct.unpack_from('<I',h,86)[0]
         need(h.startswith(b'(*$SIEMENS&^)') and n>0,'MP0 header')
         rows=list(struct.iter_unpack('<4iIHH',f.read(n*24)))
-        modes=Counter(); nums={8:Counter(),9:Counter()}; cross=Counter(); geom_copies=Counter()
+        modes=Counter(); nums={8:Counter(),9:Counter()}; cross=Counter()
         tie={}; s9narrow=None
         for p,(*_,pos,size,stored) in enumerate(rows):
             f.seek(pos); b=f.read(stored)
@@ -103,7 +108,7 @@ def audit(path):
                             for k in (1,3,5,7,9,11):
                                 quo,rem=divmod(d*k,12); q=x+quo
                                 if rem==0 and q>0 and (s==2 or (q&1)==s):
-                                    tie[str(sect)]=dict(parcel=p,row=i,side=j,numerator=k,denominator=12)
+                                    tie[str(sect)]=dict(parcel=p,row=i,slot=j,numerator=k,denominator=12)
                                     break
                             if str(sect) in tie:break
             cross.update(mode.values())
@@ -136,9 +141,32 @@ def audit(path):
                 exact_numeric_inverse=nc,first_native_half_tie_witness=tie,
                 first_S9_to_S8_exact_witness=None if s9narrow is None else dict(parcel=s9narrow[0],row=s9narrow[1]))
 
+def totals(cases):
+    p=0; rows=Counter(); numeric={s:Counter() for s in ('8','9')}; sections=Counter()
+    for v in cases.values():
+        p+=v['parcels']
+        rows.update(v['rows']); sections.update(v['distinct_parcel_edge_RD_section_sets'])
+        for s in ('8','9'):numeric[s].update(v['exact_numeric_inverse'][s]['counts'])
+    return dict(parcels=p,rows=dict(rows),numeric={s:dict(c) for s,c in numeric.items()},sectionSets=dict(sections))
+
+def receipt(results):
+    stock={k:v for k,v in results.items() if k!='EUZ.MP0'}
+    mixed={k:v for k,v in results.items() if k=='EUZ.MP0'}
+    return dict(scope='read-only original regional MP0 corpus (eight SHA-pinned regional images); previously extracted EUZ separate; no regional resource authored or accepted',
+                originals=stock,regional_totals=totals(stock),update_associated_preextracted_MP0_only=mixed)
+
 if __name__=='__main__':
+    from concurrent.futures import ProcessPoolExecutor
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('mp0',nargs='+',type=Path)
-    cases={q.name:audit(q) for q in p.parse_args().mp0}
-    print(json.dumps(dict(status='NO_GO; no resource admitted or written',originals=cases),sort_keys=True,indent=2))
+    p.add_argument('--workers',default=1,type=int)
+    a=p.parse_args()
+    if len({v.name for v in a.mp0})!=len(a.mp0):p.error('duplicate media basename')
+    if not 1<=a.workers<=9:p.error('worker count must be 1..9')
+    if a.workers>1:
+        with ProcessPoolExecutor(max_workers=min(a.workers,len(a.mp0))) as pool:
+            cases=dict(zip((q.name for q in a.mp0),pool.map(audit,a.mp0),strict=True))
+    else:
+        cases={q.name:audit(q) for q in a.mp0}
+    print(json.dumps(receipt(cases),sort_keys=True,indent=2))
 
