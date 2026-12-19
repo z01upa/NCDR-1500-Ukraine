@@ -1,0 +1,162 @@
+{
+  "actual_native_file_open": false,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "cases": {
+    "read_from_complete_mf002": {
+      "edition_copy": {
+        "cache_read_or_write": false,
+        "copy_steps": 24,
+        "full_getter_status_observed": false,
+        "header94_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d",
+        "readfile_executed": false,
+        "source_slot": 48,
+        "visible_len": 0,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "edition_plus48_is_empty": true,
+      "header94_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d",
+      "native_file_open": false,
+      "version_branch": {
+        "comparison_output_on_exit": 0,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 220,
+        "observed_cut": "0xffb6fa",
+        "r0": -1,
+        "stock_version_succeeded": false,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0x1017946",
+            "stage": "missing_first_dot_branch"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          },
+          {
+            "pc": "0xffb6be",
+            "stage": "reject_negative_status"
+          }
+        ]
+      }
+    },
+    "read_from_complete_mf005": {
+      "edition_copy": {
+        "cache_read_or_write": false,
+        "copy_steps": 24,
+        "full_getter_status_observed": false,
+        "header94_sha256": "2a49ed521ddbf0a88a13a8ed85abf2b065b79dd1e474695a1322881cfa88f3a4",
+        "readfile_executed": false,
+        "source_slot": 48,
+        "visible_len": 0,
+        "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "edition_plus48_is_empty": true,
+      "header94_sha256": "2a49ed521ddbf0a88a13a8ed85abf2b065b79dd1e474695a1322881cfa88f3a4",
+      "native_file_open": false,
+      "version_branch": {
+        "comparison_output_on_exit": 1,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 377,
+        "observed_cut": "0xffb6cc",
+        "r0": 0,
+        "stock_version_succeeded": true,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          }
+        ]
+      }
+    },
+    "read_from_pinned_original_bnl": {
+      "edition_copy": {
+        "cache_read_or_write": false,
+        "copy_steps": 44,
+        "full_getter_status_observed": false,
+        "header94_sha256": "cbce6eb12fddf8d17411534bb7e8e3a2c41f28864e6ea4fd3506c830dfde9bf8",
+        "readfile_executed": false,
+        "source_slot": 48,
+        "visible_len": 14,
+        "visible_sha256": "4d6aa6f68b3b1d28e149062de12b013fa3393349429708213ba18607a302498a"
+      },
+      "edition_plus48_is_empty": false,
+      "header94_sha256": "cbce6eb12fddf8d17411534bb7e8e3a2c41f28864e6ea4fd3506c830dfde9bf8",
+      "native_file_open": false,
+      "version_branch": {
+        "comparison_output_on_exit": 1,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 377,
+        "observed_cut": "0xffb6cc",
+        "r0": 0,
+        "stock_version_succeeded": true,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          }
+        ]
+      }
+    }
+  },
+  "complete_bytes_verified": 1577462,
+  "exact_edits": [
+    64,
+    65,
+    66,
+    67,
+    68
+  ],
+  "full_mf002_input_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+  "full_mf005_input_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "helpers": {
+    "map_factory_003/native_map_header_branch.py": "6eb4ff00958757c8741883e70dc6b70ca6b4ad368c2bbdee04f26c2593ed2311",
+    "map_factory_004/mp0_native_version_controls.py": "b7a602e140f4db3efb5554fe2fb4294019d64a3e19df1b2c9d5e9d6d93cc5689",
+    "map_factory_004/mp0_version_probe.py": "e02ed8d8cc800c60923177fe08cff6227f1f160e966a63dbed86d54a873e37d8"
+  },
+  "installable": false,
+  "native_registration": false,
+  "native_volume_or_provider": false,
+  "original_benelux_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "release": "NO_GO",
+  "schema": "mf005-complete-mp0-bounded-stock-header-replay-v1",
+  "scope": "host input reads, exact native post-read projection/getter/version and separate edition copy"
+}

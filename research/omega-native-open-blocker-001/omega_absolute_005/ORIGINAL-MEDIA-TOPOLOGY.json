@@ -1,0 +1,2591 @@
+{
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "complete_eight_edition_corpus": true,
+  "limitations": [
+    "Logical 2048-byte-sector image only; actual ATAPI TOC, sessions, raw sectors, and drive signals not observable.",
+    "A matching path, extent, layout, data hash, or host read is not native registration or compatible mastering.",
+    "Unknown descriptor/layout variants outside these pinned files are not generalized."
+  ],
+  "metadata_only_host_analysis": true,
+  "native_services_executed": false,
+  "no_image_write_mount_or_launch": true,
+  "originals": {
+    "7178": {
+      "all_member_path_extent_sha256": "8bbd9f64a36438b809c02e921bb8cc6ced4c748620b01b1d3af4524afcebe26f",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 171,
+          "envelope": "DIRECT",
+          "lba": 46,
+          "sha256": "68e20479185726528079c697acc39a28a2a9a9a01dfd77e00de03c0b0d6d66ed"
+        },
+        "AFF": {
+          "bytes": 91,
+          "envelope": "ZIP1",
+          "lba": 48169,
+          "sha256": "64339b552984cd09818df32b0bf22291182f64f895b4e40fdd68d82e000d5345"
+        },
+        "ASC": {
+          "bytes": 614250,
+          "envelope": "ZIP1",
+          "lba": 48170,
+          "sha256": "84d8094e24d790edae2776eb857a1395d191e7ad6f291df8c7e50b09df812b74"
+        },
+        "CL": {
+          "bytes": 1888287,
+          "envelope": "ZIP1",
+          "lba": 48470,
+          "sha256": "853e2482cc7e84b9fcfdbdd369a4bb29dcd5fe791e54686e2477cd46a2cbfc44"
+        },
+        "CNY": {
+          "bytes": 16130,
+          "envelope": "ZIP1",
+          "lba": 49393,
+          "sha256": "8f0539a3e250735b226c7e325ad048edd8898a7e129dc000925cb54860f43ef8"
+        },
+        "CT": {
+          "bytes": 881952,
+          "envelope": "ZIP1",
+          "lba": 49401,
+          "sha256": "30450660d50b4a2a5490a4f3d2f1c2f57fdf6ce1babd2fe1890348171a736615"
+        },
+        "CTY": {
+          "bytes": 2839538,
+          "envelope": "ZIP1",
+          "lba": 49832,
+          "sha256": "004d036f3fe9a5f2d415562b3612152a44250911087e0281e87cbb026ace8c16"
+        },
+        "FEA": {
+          "bytes": 62004961,
+          "envelope": "DIRECT",
+          "lba": 51219,
+          "sha256": "52bac334db6d9a8afe15f310f0e93a698b33e51be2933913a350d2f6fd768f6e"
+        },
+        "IL": {
+          "bytes": 11708559,
+          "envelope": "ZIP1",
+          "lba": 81495,
+          "sha256": "fe2ebabe49269810a341e50d2a9c6b0833940ae4fba0932aa1ee11da8d1f8876"
+        },
+        "IOF": {
+          "bytes": 2095333,
+          "envelope": "ZIP1",
+          "lba": 87213,
+          "sha256": "c47d2359255277d7b7b29443115c44b81ff360d83f4f0cb6084d63fa431885f1"
+        },
+        "MG1": {
+          "bytes": 47897565,
+          "envelope": "DIRECT",
+          "lba": 88237,
+          "sha256": "626a31644fee1e68e0bcddd663ce297d90540010c15c6f18a304d2e22e2e5a4d"
+        },
+        "MG2": {
+          "bytes": 25044008,
+          "envelope": "DIRECT",
+          "lba": 111625,
+          "sha256": "89639313515d15fe46ed413d185d6a9270dbdfbeb213b336bdc62fb58375e04e"
+        },
+        "MG3": {
+          "bytes": 13127665,
+          "envelope": "DIRECT",
+          "lba": 123854,
+          "sha256": "503dffd70980f85e6f93de72b8caeedd5d98370a63a900113e324a3852648d66"
+        },
+        "MP0": {
+          "bytes": 216426366,
+          "envelope": "DIRECT",
+          "lba": 130264,
+          "sha256": "1f3ba7e51c099bfc54841b5b48c13e7fa62fe8fdab84d2b28e08b15c2cedb6cf"
+        },
+        "PDX": {
+          "bytes": 26763052,
+          "envelope": "ZIP1",
+          "lba": 235941,
+          "sha256": "ee0bc9befc1870dfdf15166d38f51201ad65bb227f21bf8172c46356a65e4788"
+        },
+        "PTI": {
+          "bytes": 5682,
+          "envelope": "ZIP1",
+          "lba": 249009,
+          "sha256": "1e673038d94cdf4d46eb6c3ec946dcee2e384700acd9f8bcb54d083970462903"
+        },
+        "PTP": {
+          "bytes": 826,
+          "envelope": "ZIP1",
+          "lba": 249012,
+          "sha256": "fbff07eae32d5dd7b24898da49979043a2e543c6da1ef1e18b0f60ddcfb21d00"
+        },
+        "RD": {
+          "bytes": 98516014,
+          "envelope": "DIRECT",
+          "lba": 47,
+          "sha256": "da0609f42964797ec7a518798988281f0ab90f62aa6080a70e8cb0332fddf07c"
+        },
+        "RL": {
+          "bytes": 38719214,
+          "envelope": "ZIP1",
+          "lba": 249013,
+          "sha256": "0409619cadb99a1ca5794e1706c74f8d2737403e23dd1ca043579adb7fc710bc"
+        },
+        "RT": {
+          "bytes": 31303494,
+          "envelope": "ZIP1",
+          "lba": 267919,
+          "sha256": "fcc122098da9368a9e034c089159463c6b2cb2e6742d0ae55cfd9a5f0affb77c"
+        },
+        "STT": {
+          "bytes": 36346,
+          "envelope": "DIRECT",
+          "lba": 48151,
+          "sha256": "e7744ef2f7c8fe7f105a3cbb4de4994ea1587982711b0ab45442730dbd533e4f"
+        },
+        "TYP": {
+          "bytes": 8976,
+          "envelope": "ZIP1",
+          "lba": 283204,
+          "sha256": "f126b5150a2c833f5249b03c65e6de5ea239fdb8cd530a440a63c81345e023d2"
+        },
+        "ZONE.CFG": {
+          "bytes": 79,
+          "envelope": "DIRECT",
+          "lba": 283209,
+          "sha256": "f88cd8b575601315d07c05dc5e4dc503c6f8095843518502975ecdeb95567dbe"
+        }
+      },
+      "declared_volume_sectors": 289593,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 112,
+        "db_resources": 23,
+        "other_files": 89
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 593086464,
+      "image_sha256": "6018955b273fb83966e38937f7b5eb84c37072b5e16fb21f62c5335774800811",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 289593
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 289593
+        }
+      },
+      "non_db_path_sha256": "1b3c307db7779b14b930820eed775b52d721a0a0f4773b98130b272fa0167b3a",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 289550,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 344,
+        "envelope": "DIRECT",
+        "lba": 43,
+        "sha256": "09a24b5b9d1f9029750ba8d5c56c58a60ecc945fb8bb6a620ecabce3d39aed9d"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7182": {
+      "all_member_path_extent_sha256": "f7fc6045f61ceb8e057976129a3da08d90e5bbc62362e204858644e0f55aa8a0",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 170,
+          "envelope": "DIRECT",
+          "lba": 46,
+          "sha256": "052a663bdb436976753b2bc7d0dd6d70bc8a55d4139605ffc11db351d2c080a3"
+        },
+        "AFF": {
+          "bytes": 91,
+          "envelope": "ZIP1",
+          "lba": 62814,
+          "sha256": "1fa87fba125ae44cb651849e3529fc2db5cc3e8855eece0e54f296a832167c88"
+        },
+        "ASC": {
+          "bytes": 462909,
+          "envelope": "ZIP1",
+          "lba": 62815,
+          "sha256": "d85af0268f8ced92bbb8e95a86d2c1f3a87c53fcdf67f25c597e0fa5fe3a65a0"
+        },
+        "CL": {
+          "bytes": 1230237,
+          "envelope": "ZIP1",
+          "lba": 63042,
+          "sha256": "4e0e5495951723c20cd1a790c37841c78559a524bf9bcf09b909058100cdbe93"
+        },
+        "CNY": {
+          "bytes": 15337,
+          "envelope": "ZIP1",
+          "lba": 63643,
+          "sha256": "17f95d607796c05015e3c606c4b5ff80f3c865213ad07f55bf84ec65441d6065"
+        },
+        "CT": {
+          "bytes": 659780,
+          "envelope": "ZIP1",
+          "lba": 63651,
+          "sha256": "2d69d9e5e26a42e190d31d555f1027e65f31e14cebf8661b83033211abbda1a7"
+        },
+        "CTY": {
+          "bytes": 2143669,
+          "envelope": "ZIP1",
+          "lba": 63974,
+          "sha256": "7b2e60f2c709216938155f31642b18984be81e26ee57c8717973bfa382d326ab"
+        },
+        "FEA": {
+          "bytes": 58589846,
+          "envelope": "DIRECT",
+          "lba": 65021,
+          "sha256": "828b525d54f968714ba043f872c62f00c5b7451c5a4255e3077e48a635a4a176"
+        },
+        "IL": {
+          "bytes": 14558314,
+          "envelope": "ZIP1",
+          "lba": 93630,
+          "sha256": "322d1836f0a5a9ef81a108bc1215b2906cbe94993dbe972b1d859480e406c85e"
+        },
+        "IOF": {
+          "bytes": 2558786,
+          "envelope": "ZIP1",
+          "lba": 100739,
+          "sha256": "7c9a8fb2729aecc7b623256c40775371cde792dfe009e49b74672cb1ef65ed42"
+        },
+        "MG1": {
+          "bytes": 45441045,
+          "envelope": "DIRECT",
+          "lba": 101989,
+          "sha256": "14a9d65c19283cb194471e8a7bb5aa69d78e5bc4489cdb53e6d9241f9c06c3c9"
+        },
+        "MG2": {
+          "bytes": 24352877,
+          "envelope": "DIRECT",
+          "lba": 124178,
+          "sha256": "80ecb9ee5273523ba9bad6360a7cf90c31359ba4f0bd6e036b8517acaef2a064"
+        },
+        "MG3": {
+          "bytes": 13129378,
+          "envelope": "DIRECT",
+          "lba": 136070,
+          "sha256": "094ae6986cfb7ca9c9cc69fd66b470d37f64310a46b9e85301c8f0855e3fde56"
+        },
+        "MP0": {
+          "bytes": 235793229,
+          "envelope": "DIRECT",
+          "lba": 142481,
+          "sha256": "34271e55f107398f237703a10f4f9c2a453910d0200e46915ff74fd1745aacdd"
+        },
+        "PDX": {
+          "bytes": 21703099,
+          "envelope": "ZIP1",
+          "lba": 257615,
+          "sha256": "dfa916a366e3efac87a75a632f403aa4b679394b89d8e145befea8feb2203b89"
+        },
+        "PTI": {
+          "bytes": 5785,
+          "envelope": "ZIP1",
+          "lba": 268213,
+          "sha256": "b42e4f2606c658dc9e2b383e2801d6f6b020312be3459a51f75d6a7a7287a8c7"
+        },
+        "PTP": {
+          "bytes": 834,
+          "envelope": "ZIP1",
+          "lba": 268216,
+          "sha256": "67b61211c9aeac1f6740f2d0bc3f8bd0e4b1feb594db48dec24448b8b7d8426c"
+        },
+        "RD": {
+          "bytes": 128509774,
+          "envelope": "DIRECT",
+          "lba": 47,
+          "sha256": "f7d8e90394b993a05f10447111ea1f971b029fef8a156cdc3b365da2861f50a6"
+        },
+        "RL": {
+          "bytes": 71696542,
+          "envelope": "ZIP1",
+          "lba": 268217,
+          "sha256": "b394edb16897be0795d3c03fc73fcec8185ae9f310a58f8762feb6456e1cc1d8"
+        },
+        "RT": {
+          "bytes": 59600539,
+          "envelope": "ZIP1",
+          "lba": 303226,
+          "sha256": "a2d7b6b910221193a304af158ef0ea39f6f55ec1488d0bb22a9359d499fdf172"
+        },
+        "STT": {
+          "bytes": 36346,
+          "envelope": "DIRECT",
+          "lba": 62796,
+          "sha256": "1f3847d013a5e92cb0873837cf5dc64e6b6e8a7257ba712c12ec3afe055bbfb4"
+        },
+        "TYP": {
+          "bytes": 13298,
+          "envelope": "ZIP1",
+          "lba": 332328,
+          "sha256": "5569eb71442766aea75a9190373bef4c5cfe5a2f304553442e2ac404a1ca5953"
+        },
+        "ZONE.CFG": {
+          "bytes": 79,
+          "envelope": "DIRECT",
+          "lba": 332335,
+          "sha256": "770fb21e392d71c253794ddecd2c730f8a4664242585329612f9b8b76b9d5dba"
+        }
+      },
+      "declared_volume_sectors": 338719,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 112,
+        "db_resources": 23,
+        "other_files": 89
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 693696512,
+      "image_sha256": "7e12d7e15ea10bcd82391eb4367f0e6a9861cdc200557c8d80fa099fdae83a28",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 338719
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 338719
+        }
+      },
+      "non_db_path_sha256": "1b3c307db7779b14b930820eed775b52d721a0a0f4773b98130b272fa0167b3a",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 338676,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 353,
+        "envelope": "DIRECT",
+        "lba": 43,
+        "sha256": "abcd7198fffbd8a6f2b6afda24fdda29317976ccabae31739f4b999c7a4cb837"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7183": {
+      "all_member_path_extent_sha256": "b5ab2bc36c74180bfd82355832052155652f75859693c17ab0ccec6d087f746c",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 171,
+          "envelope": "DIRECT",
+          "lba": 46,
+          "sha256": "1ac1c091bbdec03a7808a4df3761e7beb08ee2a75f37fa314059faa8da3897cc"
+        },
+        "AFF": {
+          "bytes": 90,
+          "envelope": "ZIP1",
+          "lba": 49154,
+          "sha256": "6f10c40b71fea9932e03643be969a6bf85abcdb4f3962c189512bb59b5058468"
+        },
+        "ASC": {
+          "bytes": 702170,
+          "envelope": "ZIP1",
+          "lba": 49155,
+          "sha256": "bc1b944711e40a89313c9bd9695948756fa944e77cc328f880dcb42cf28370fd"
+        },
+        "CL": {
+          "bytes": 2134352,
+          "envelope": "ZIP1",
+          "lba": 49498,
+          "sha256": "9599f0e39663cb93d341ee8cccc3a0276f2f8c678e7608e162426fbfb62b9622"
+        },
+        "CNY": {
+          "bytes": 17447,
+          "envelope": "ZIP1",
+          "lba": 50541,
+          "sha256": "6b6517f99d1254760ada32da5b82a9ca65c9133bf1a376f4c62931c7a863fbfc"
+        },
+        "CT": {
+          "bytes": 1008613,
+          "envelope": "ZIP1",
+          "lba": 50550,
+          "sha256": "d7d50264fb8834abdd43b7fdfa904c6d819c15a6e5dbf19e377bfa849aefed35"
+        },
+        "CTY": {
+          "bytes": 3232748,
+          "envelope": "ZIP1",
+          "lba": 51043,
+          "sha256": "fed8147ef5a8b141b06080a1fe405f598d5d27f2baa00278002ef92c5049dda6"
+        },
+        "FEA": {
+          "bytes": 80448427,
+          "envelope": "DIRECT",
+          "lba": 52622,
+          "sha256": "619beaf54396dba8fdfb96645b43336b3ad8262bb6021c393a5a215422bcb2b4"
+        },
+        "IL": {
+          "bytes": 11687291,
+          "envelope": "ZIP1",
+          "lba": 91904,
+          "sha256": "9c6eaebba8b0f3ffaf5c018166817d953664de7dd72f0e15f5c86efeaff1c457"
+        },
+        "IOF": {
+          "bytes": 2081983,
+          "envelope": "ZIP1",
+          "lba": 97611,
+          "sha256": "f12e40f97d546030305407a32945ebc0e803e1bfaa2f0175c0d6940b59ad80d7"
+        },
+        "MG1": {
+          "bytes": 45621118,
+          "envelope": "DIRECT",
+          "lba": 98628,
+          "sha256": "3b46821a4ed8c4562a1b0449257b2108d01efe9901dec1b1b36811ec5d54659c"
+        },
+        "MG2": {
+          "bytes": 23748186,
+          "envelope": "DIRECT",
+          "lba": 120904,
+          "sha256": "eaacac2a0ef8cf07311162fbe9c25c1290cde144a2b663cdc458d1ec207e25df"
+        },
+        "MG3": {
+          "bytes": 13127894,
+          "envelope": "DIRECT",
+          "lba": 132500,
+          "sha256": "efa72f3d20933edfa4c873447ddde091d30138f79368c9555ace519252d748e5"
+        },
+        "MP0": {
+          "bytes": 239594583,
+          "envelope": "DIRECT",
+          "lba": 138911,
+          "sha256": "a5ec5f9b24f1dc647bc199bd08d8d0ada75623a26ce367aeb406d718a4fe9736"
+        },
+        "PDX": {
+          "bytes": 34085943,
+          "envelope": "ZIP1",
+          "lba": 255901,
+          "sha256": "c4954ba156021d750681c6becab59e597a7e97cc075d4a49c94495e015779631"
+        },
+        "PTI": {
+          "bytes": 5785,
+          "envelope": "ZIP1",
+          "lba": 272545,
+          "sha256": "052403cbf21f64b4ede871e471ca15999f8c1b7244f441f684ff925dcd39c961"
+        },
+        "PTP": {
+          "bytes": 834,
+          "envelope": "ZIP1",
+          "lba": 272548,
+          "sha256": "2ca3b29fb61bf14c8a40a7919f9a9f5afe6523694378c2d8c8ff42fce917b277"
+        },
+        "RD": {
+          "bytes": 100533034,
+          "envelope": "DIRECT",
+          "lba": 47,
+          "sha256": "57b261e4e3ba80b96f3ddd43feb0d2188a1587c4fd55cd33c2b0c8c4f7d02d58"
+        },
+        "RL": {
+          "bytes": 44226807,
+          "envelope": "ZIP1",
+          "lba": 272549,
+          "sha256": "3b9a4d92321b38da0e74657cdc826ba0b53f45f010c2b0a94e5407d0be88499c"
+        },
+        "RT": {
+          "bytes": 39374519,
+          "envelope": "ZIP1",
+          "lba": 294145,
+          "sha256": "56c061106225b64e98a8a73fe73d3b92dbcc2cf8eddd170e44dccec9504870e0"
+        },
+        "STT": {
+          "bytes": 36688,
+          "envelope": "DIRECT",
+          "lba": 49136,
+          "sha256": "ba9567d75a8050be4a196b37b166344923ec4c0c56e7d94eeb4aae81d7d2ca5e"
+        },
+        "TYP": {
+          "bytes": 12506,
+          "envelope": "ZIP1",
+          "lba": 313371,
+          "sha256": "535cbaa2c1d7769128b716ce36ec587f4a984c72cd75daaaaa3c473f6feebdf6"
+        },
+        "ZONE.CFG": {
+          "bytes": 77,
+          "envelope": "DIRECT",
+          "lba": 313378,
+          "sha256": "ee65d3aed977d35413ce2f52902736e74804251cfa0632ff6195cf24583e0b3d"
+        }
+      },
+      "declared_volume_sectors": 319762,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 112,
+        "db_resources": 23,
+        "other_files": 89
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 654872576,
+      "image_sha256": "f905ec9bbb96dd6c8d7701d394aadc180f04604a5f1c801d976229387fccbbb6",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 319762
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 319762
+        }
+      },
+      "non_db_path_sha256": "1b3c307db7779b14b930820eed775b52d721a0a0f4773b98130b272fa0167b3a",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 319719,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 347,
+        "envelope": "DIRECT",
+        "lba": 43,
+        "sha256": "970fa30098aab7e23c9032c2acfa176712a8d62c708e69dabc3b6e1d4f5080f6"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7184": {
+      "all_member_path_extent_sha256": "e93a0561e8e894e87f776b605a85ef80f473680871cf0a6d78dbc53f402ca249",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 171,
+          "envelope": "DIRECT",
+          "lba": 2094,
+          "sha256": "056876442c530e9e0782cff2b2847f7b7b0bcdbdf14e056a4fe0b4d688fe1dab"
+        },
+        "AFF": {
+          "bytes": 91,
+          "envelope": "ZIP1",
+          "lba": 19920,
+          "sha256": "5cb076224dd9dd61c69f177e5846a16ad910a8dbce6c6c87dc5a2eca63a7cf9c"
+        },
+        "ASC": {
+          "bytes": 204833,
+          "envelope": "ZIP1",
+          "lba": 19921,
+          "sha256": "8065f45a270ea83ede6dfe743174ef2ff9b16e25f8ded54a94c161185892ab88"
+        },
+        "CL": {
+          "bytes": 571219,
+          "envelope": "ZIP1",
+          "lba": 20022,
+          "sha256": "2dd12daeb7466175395a8b3db1db798ee59dc4f84eab3c9b293ad0293c148f0c"
+        },
+        "CNY": {
+          "bytes": 15421,
+          "envelope": "ZIP1",
+          "lba": 20301,
+          "sha256": "4797f4f73aa873a3c819f3ef526fed5ade88c143f6135114186c7d82171b1bd5"
+        },
+        "CT": {
+          "bytes": 285346,
+          "envelope": "ZIP1",
+          "lba": 20309,
+          "sha256": "9990cee38cc61e8c09996aa6f323445c921ce77c71cb73803e28c78671b77625"
+        },
+        "CTY": {
+          "bytes": 950864,
+          "envelope": "ZIP1",
+          "lba": 20449,
+          "sha256": "c18a135b1ae7c1bca715bd426a01bff2d508bf34e4b961163581b535898e7da7"
+        },
+        "FEA": {
+          "bytes": 37683255,
+          "envelope": "DIRECT",
+          "lba": 20914,
+          "sha256": "dd2f2c4e33c8d74dfd16b759b6280076176e2b9b3e2c2535f30761850d75508b"
+        },
+        "IL": {
+          "bytes": 5052964,
+          "envelope": "ZIP1",
+          "lba": 39315,
+          "sha256": "1d15b3cab059d182ced64ec778f62dde786acc5058853fe41ca95899dde351c2"
+        },
+        "IOF": {
+          "bytes": 800398,
+          "envelope": "ZIP1",
+          "lba": 41783,
+          "sha256": "2b1bfde85afd2140071e0802c47538e3aa1551a161cca444d8e9d79fa8efcd1b"
+        },
+        "MG1": {
+          "bytes": 23199970,
+          "envelope": "DIRECT",
+          "lba": 42174,
+          "sha256": "a186efea3d658fb1aef799470b378253250e3fd0bd31ba0792a5633713dd41f8"
+        },
+        "MG2": {
+          "bytes": 17966179,
+          "envelope": "DIRECT",
+          "lba": 53503,
+          "sha256": "f9995d6f9ae47505e9bf497d3b4d39b3dbb8520d87a083b0bd97a2948879d5fe"
+        },
+        "MG3": {
+          "bytes": 13125308,
+          "envelope": "DIRECT",
+          "lba": 62276,
+          "sha256": "e98f5fb5410864fcbeb61d3a836b7f402a2c6d638ca1d0cfc5c96569c6c602be"
+        },
+        "MP0": {
+          "bytes": 87005344,
+          "envelope": "DIRECT",
+          "lba": 68685,
+          "sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a"
+        },
+        "PDX": {
+          "bytes": 9113776,
+          "envelope": "ZIP1",
+          "lba": 111169,
+          "sha256": "40e21b32ecf63790e93cff080601e60b949e162287abe120d8e2a0a0059d7726"
+        },
+        "PTI": {
+          "bytes": 5786,
+          "envelope": "ZIP1",
+          "lba": 115620,
+          "sha256": "8efbc99861bc041fb1bc820c309a10ec4859f77a00dbf1bc9a787db64f15ad27"
+        },
+        "PTP": {
+          "bytes": 835,
+          "envelope": "ZIP1",
+          "lba": 115623,
+          "sha256": "6d9d7de3c06bbb0d0fa112c39cbec79832c214e434a93289c16bf61578a4a73b"
+        },
+        "RD": {
+          "bytes": 36467674,
+          "envelope": "DIRECT",
+          "lba": 2095,
+          "sha256": "b29a7781ce0989b3beab49c2801010f83ba0b61b210937b9d911cc57556cc828"
+        },
+        "RL": {
+          "bytes": 17411490,
+          "envelope": "ZIP1",
+          "lba": 115624,
+          "sha256": "2f8bd9cd5022503289d8721a934222046539db7b0f383c47ce0cd9510f6160ff"
+        },
+        "RT": {
+          "bytes": 13788056,
+          "envelope": "ZIP1",
+          "lba": 124126,
+          "sha256": "70ab0c9e5867695ec806106298e592a2ed0b2e96bf71c497308c4338036eac53"
+        },
+        "STT": {
+          "bytes": 36460,
+          "envelope": "DIRECT",
+          "lba": 19902,
+          "sha256": "50fda1e9c4551d0f02f738f25325f7af84a51ac1abc6ace8acda1964df4c7c25"
+        },
+        "TYP": {
+          "bytes": 10495,
+          "envelope": "ZIP1",
+          "lba": 130859,
+          "sha256": "69c56d9e5f1dd776a3df1ac6a34243813f485b9dbc634ac8547909c6060057ca"
+        },
+        "ZONE.CFG": {
+          "bytes": 78,
+          "envelope": "DIRECT",
+          "lba": 130865,
+          "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+        }
+      },
+      "declared_volume_sectors": 137249,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 113,
+        "db_resources": 23,
+        "other_files": 90
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 281085952,
+      "image_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+      "independent_host_controlled_mp0_range": {
+        "bytes": 12740,
+        "first_lba": 77809,
+        "last_lba": 77815,
+        "member_lba": 68685,
+        "native_or_physical_drive_read": false,
+        "one_byte_prior_same_length_rejected": true,
+        "relative_offset": 18686688,
+        "sha256": "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c"
+      },
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 137249
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 137249
+        }
+      },
+      "non_db_path_sha256": "027d624ea791a40565024592dcfc93e937d3c5a4b95b135b3b5081de50277caa",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 137206,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 349,
+        "envelope": "DIRECT",
+        "lba": 2091,
+        "sha256": "53490dda470aee10e7a2e0ad2dcea9262b63797a23f93d8c328a004f523aa5ca"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7185": {
+      "all_member_path_extent_sha256": "1845fe9605d2dec6c05672c153d5750fa4323dcf23de2041f6133f04fcddf9db",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 170,
+          "envelope": "DIRECT",
+          "lba": 2094,
+          "sha256": "c9d152f45b22f98c64daf8d8a74c5ef45639793a61cabfc78b81d094b32c7210"
+        },
+        "AFF": {
+          "bytes": 89,
+          "envelope": "ZIP1",
+          "lba": 38628,
+          "sha256": "b34f31454966a95f1c48de6561f7bc59f5580d6025fbd2883ada9f2a4e3fb4ad"
+        },
+        "ASC": {
+          "bytes": 421936,
+          "envelope": "ZIP1",
+          "lba": 38629,
+          "sha256": "13d9fe2a67de9e22c1d287c1bdd1eae47f8190b6fc34c373bdbafbba9d3284e5"
+        },
+        "CL": {
+          "bytes": 1186789,
+          "envelope": "ZIP1",
+          "lba": 38836,
+          "sha256": "1672138958023905586820fdee087d99856d3d60b204af099cacd82ccd22d9c8"
+        },
+        "CNY": {
+          "bytes": 15529,
+          "envelope": "ZIP1",
+          "lba": 39416,
+          "sha256": "5b0e1412c3e2a96c256fbb4fa1fb9ffa249fed4da8fc3d9c2348853af086b8eb"
+        },
+        "CT": {
+          "bytes": 561969,
+          "envelope": "ZIP1",
+          "lba": 39424,
+          "sha256": "5a4b193bb42892b0f4a75b10081aafa16cb1f83f8f085e4ad7db524edcaef93a"
+        },
+        "CTY": {
+          "bytes": 1881994,
+          "envelope": "ZIP1",
+          "lba": 39699,
+          "sha256": "ac549e6a4292e18e99364088ed22f29741b95dbd50c8076112568430c42a122a"
+        },
+        "FEA": {
+          "bytes": 49271198,
+          "envelope": "DIRECT",
+          "lba": 40618,
+          "sha256": "fd69b583d6ca43b39bc2bb4e2d24abf56f468fcb6ad4f9acfa5c9a1bc2922068"
+        },
+        "IL": {
+          "bytes": 10774732,
+          "envelope": "ZIP1",
+          "lba": 64677,
+          "sha256": "7f731e3082da763075776792fea24970d6c68fa87f9e61fa0a3d9c639a252cd0"
+        },
+        "IOF": {
+          "bytes": 1592764,
+          "envelope": "ZIP1",
+          "lba": 69939,
+          "sha256": "956e60d1d342d6ab5724b6b5daf95857425a8f6a38b1a5c161f6e3185f255288"
+        },
+        "MG1": {
+          "bytes": 33832155,
+          "envelope": "DIRECT",
+          "lba": 70717,
+          "sha256": "01ef8e311f8706edf22c02490d77ac4e8fb0b9a9a026f20145cc21a7c4cf02b8"
+        },
+        "MG2": {
+          "bytes": 20336210,
+          "envelope": "DIRECT",
+          "lba": 87237,
+          "sha256": "77d173f4743410b9a14a781f015b8306c6c74bd29f9d83a644032fb7b9ec84f6"
+        },
+        "MG3": {
+          "bytes": 13125559,
+          "envelope": "DIRECT",
+          "lba": 97167,
+          "sha256": "eadd84ff673091763ce69060783f394451f1ff725fd1afc8744e6485bfca9e2d"
+        },
+        "MP0": {
+          "bytes": 165510023,
+          "envelope": "DIRECT",
+          "lba": 103576,
+          "sha256": "6532140353fb3ec5a0776df9c0115bb00fe46be2c9c8e46041789884320cbf22"
+        },
+        "PDX": {
+          "bytes": 14951766,
+          "envelope": "ZIP1",
+          "lba": 184392,
+          "sha256": "2e0a3084bedc88c4c8460535623ba7d730ecd2665ff8077bd8af98dbea4361af"
+        },
+        "PTI": {
+          "bytes": 5649,
+          "envelope": "ZIP1",
+          "lba": 191693,
+          "sha256": "5795afc3ee62da2ecb3b9ecf1fdeba69cdaf828aea11f4f5cbdbf608809c8bf1"
+        },
+        "PTP": {
+          "bytes": 805,
+          "envelope": "ZIP1",
+          "lba": 191696,
+          "sha256": "e1d9c34b1761ded72a05ad7e427e675e1203777effcfb8c2c7c3582755f4d2c6"
+        },
+        "RD": {
+          "bytes": 74781874,
+          "envelope": "DIRECT",
+          "lba": 2095,
+          "sha256": "5143aea4bd2042564440cf4bb982d53b651e8f32200ea74cbf1fb112df84684f"
+        },
+        "RL": {
+          "bytes": 47615480,
+          "envelope": "ZIP1",
+          "lba": 191697,
+          "sha256": "e7291f832cd621bd9b96467c19664eae5b90e4eadb0aedadbac6a4bc7100eb93"
+        },
+        "RT": {
+          "bytes": 43626559,
+          "envelope": "ZIP1",
+          "lba": 214947,
+          "sha256": "391cead61a51795c118033f4a2c55bd15572b9fdd18492682f6047ab7ac80ff6"
+        },
+        "STT": {
+          "bytes": 36346,
+          "envelope": "DIRECT",
+          "lba": 38610,
+          "sha256": "7c6e3cd014db100c615c6292acda1170c523eb149a6c192bae994d1e29da90a7"
+        },
+        "TYP": {
+          "bytes": 12218,
+          "envelope": "ZIP1",
+          "lba": 236250,
+          "sha256": "d98f4bcfbf7fc8dc09be99e4ce1a90f626e5ca36870c40c61c8ca828ea09c2ef"
+        },
+        "ZONE.CFG": {
+          "bytes": 78,
+          "envelope": "DIRECT",
+          "lba": 236256,
+          "sha256": "c4fe1c1de8e76f0224c0fd7d7ef03062389975502bfa13478cbc40dcd7691a21"
+        }
+      },
+      "declared_volume_sectors": 242640,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 113,
+        "db_resources": 23,
+        "other_files": 90
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 496926720,
+      "image_sha256": "ac013b7717698b96147b6c339ef7d75ae61738be0d366a5bd9baf5f8f22ab119",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 242640
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 242640
+        }
+      },
+      "non_db_path_sha256": "027d624ea791a40565024592dcfc93e937d3c5a4b95b135b3b5081de50277caa",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 242597,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 349,
+        "envelope": "DIRECT",
+        "lba": 2091,
+        "sha256": "bd824bca3d9654e4cf05647177928391489c49e401bc8faac9f3927b6bc2d6c2"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7186": {
+      "all_member_path_extent_sha256": "07edb74c5b1ae7adfed4ad0d8b0a019b18b86653a3ebaac0ab3f17e843b9f7b6",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 170,
+          "envelope": "DIRECT",
+          "lba": 2094,
+          "sha256": "b3d5af6cdb6f73e42ea706efcd3b36c96ec64a64c17b0af106be88985f04f0ac"
+        },
+        "AFF": {
+          "bytes": 88,
+          "envelope": "ZIP1",
+          "lba": 35427,
+          "sha256": "7455eca4dc45f1f91635046c790eabdbc6b3ad668d20471946f255e08b3ee223"
+        },
+        "ASC": {
+          "bytes": 301098,
+          "envelope": "ZIP1",
+          "lba": 35428,
+          "sha256": "67a415325ca09f1900c137279f07c831957af1d384e3a321c3ea074c79e1dfa3"
+        },
+        "CL": {
+          "bytes": 828272,
+          "envelope": "ZIP1",
+          "lba": 35576,
+          "sha256": "fc978297600f953da1a5219cf64dfd98ff48cdf20f003384e35dd5a16834f2ed"
+        },
+        "CNY": {
+          "bytes": 15342,
+          "envelope": "ZIP1",
+          "lba": 35981,
+          "sha256": "cfcd240c6f5c7930da13524fae15d844e69fa95476d6c0cdfa03d41f2fa32c20"
+        },
+        "CT": {
+          "bytes": 409615,
+          "envelope": "ZIP1",
+          "lba": 35989,
+          "sha256": "a76c0e24b300c8d01c125e061b903aa34bbc3a341ab2069a010a3427e673611f"
+        },
+        "CTY": {
+          "bytes": 1493275,
+          "envelope": "ZIP1",
+          "lba": 36190,
+          "sha256": "3ea03c66c082a1a87e0aae68d860b1f5f08698b4e10f15d5036c68979d7bb75b"
+        },
+        "FEA": {
+          "bytes": 65801872,
+          "envelope": "DIRECT",
+          "lba": 36920,
+          "sha256": "b9ca0477e74c4bd28c6c1671fe90a6bf661905e986ca0bfce2846e6e4deb9f3b"
+        },
+        "IL": {
+          "bytes": 7260990,
+          "envelope": "ZIP1",
+          "lba": 69050,
+          "sha256": "e19449c4dd42d5d3f364a910cf5b1d5e2c212135abf59d729770c28df9308cb7"
+        },
+        "IOF": {
+          "bytes": 1301184,
+          "envelope": "ZIP1",
+          "lba": 72596,
+          "sha256": "e7ccc87e80aa8619ae8ace1e9cc6688b8aee53d5dbb3a10545987c926df5544d"
+        },
+        "MG1": {
+          "bytes": 27741662,
+          "envelope": "DIRECT",
+          "lba": 73232,
+          "sha256": "0d18dcdc842f24c3d78c33e3bc33e12ef9ab4f8376a5d49caeca48d78b37436a"
+        },
+        "MG2": {
+          "bytes": 19514991,
+          "envelope": "DIRECT",
+          "lba": 86778,
+          "sha256": "3bf66b5839fed9ab67857f57530a9e1b64bfcd3805436c63e25f8a8a7cb1a60a"
+        },
+        "MG3": {
+          "bytes": 13132351,
+          "envelope": "DIRECT",
+          "lba": 96307,
+          "sha256": "41b711adf9ec56eb6eeca467d38e7ea43e664357eb262938dee165ee4ba04860"
+        },
+        "MP0": {
+          "bytes": 220863350,
+          "envelope": "DIRECT",
+          "lba": 102720,
+          "sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a"
+        },
+        "PDX": {
+          "bytes": 7828535,
+          "envelope": "ZIP1",
+          "lba": 210564,
+          "sha256": "313d4b1f4b548f2403eec7d9d3ed0f27ebfc396a9e37ef3fd3bb276dfd8490a1"
+        },
+        "PTI": {
+          "bytes": 5784,
+          "envelope": "ZIP1",
+          "lba": 214387,
+          "sha256": "f0202aa6a0782f7a26d1b9828e12c6bf324ad1fdfb402ab35cd7bf6398e9ba43"
+        },
+        "PTP": {
+          "bytes": 832,
+          "envelope": "ZIP1",
+          "lba": 214390,
+          "sha256": "202f9128acc4d6a9712dc0d2dd063c831c66b5dffda40c3e2fce1f8960e30397"
+        },
+        "RD": {
+          "bytes": 68225914,
+          "envelope": "DIRECT",
+          "lba": 2095,
+          "sha256": "ba7813d6f75ee4cb57f97394184287196010a1d4685dc5c214dbcd6abd70a4db"
+        },
+        "RL": {
+          "bytes": 26524744,
+          "envelope": "ZIP1",
+          "lba": 214391,
+          "sha256": "ca6c98b66ec372b62a8141b9b862d283237600eb4cb90489686af0e41c2d9d60"
+        },
+        "RT": {
+          "bytes": 22667423,
+          "envelope": "ZIP1",
+          "lba": 227343,
+          "sha256": "e76d3427ed27c7b9ba2db51974787342d8cf9cb797aefd639da904c3436a7fbe"
+        },
+        "STT": {
+          "bytes": 36460,
+          "envelope": "DIRECT",
+          "lba": 35409,
+          "sha256": "f71506de611f5fe6905bdd562c9b48c69250dc2ed022aee0a2ca6f6bfa4b9f23"
+        },
+        "TYP": {
+          "bytes": 9565,
+          "envelope": "ZIP1",
+          "lba": 238412,
+          "sha256": "be5ba3e137f3a31b5a46a28659cea84cc2e34aae42af1b3631a8163924777e3f"
+        },
+        "ZONE.CFG": {
+          "bytes": 79,
+          "envelope": "DIRECT",
+          "lba": 238417,
+          "sha256": "30f129b52aa5566c36fd45216d45466a35638c3be084f8d4e5d402998ffb8e4b"
+        }
+      },
+      "declared_volume_sectors": 244801,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 113,
+        "db_resources": 23,
+        "other_files": 90
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 501352448,
+      "image_sha256": "58859ac41d4668cc5bb93cbe007881f3ac2bc1a11177ce8f52648c0ce64a996c",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 244801
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 130,
+          "file_flags_histogram": {
+            "0": 113
+          },
+          "files": 113,
+          "files_with_version_1": 0,
+          "files_without_version": 113,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 118
+          },
+          "volume_space_logical_sectors": 244801
+        }
+      },
+      "non_db_path_sha256": "027d624ea791a40565024592dcfc93e937d3c5a4b95b135b3b5081de50277caa",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 244758,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 347,
+        "envelope": "DIRECT",
+        "lba": 2091,
+        "sha256": "61d8b80cc80e934e1d29bfbb83a466ac15329adbdb2979c46b282777eefe0b08"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7187": {
+      "all_member_path_extent_sha256": "99635c99e84c98d88f53ad0250f0f554899f34a0671788cf48ef7c4668ec77e4",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 171,
+          "envelope": "DIRECT",
+          "lba": 46,
+          "sha256": "4c7d7be411eb40c0413ede66e51c6374457e60589a7992c6adb684b638ea0c04"
+        },
+        "AFF": {
+          "bytes": 90,
+          "envelope": "ZIP1",
+          "lba": 36616,
+          "sha256": "caca103f6fb86367a8e4aed33c1373e78c136fe79aaf2a56f1016a22544efa22"
+        },
+        "ASC": {
+          "bytes": 486726,
+          "envelope": "ZIP1",
+          "lba": 36617,
+          "sha256": "4fb83e9cc1a8c3bef990895cdb975a7ae580f810dd5c6ffddf977ca2e5ff686c"
+        },
+        "CL": {
+          "bytes": 1352408,
+          "envelope": "ZIP1",
+          "lba": 36855,
+          "sha256": "cd8764afae7a01ea971882447fc6a69e6bbbbcf4adb0843ef62ffddfbf68f433"
+        },
+        "CNY": {
+          "bytes": 15613,
+          "envelope": "ZIP1",
+          "lba": 37516,
+          "sha256": "a91d54900691b3a4f960268be791fa8e19431a9702196b987d1bec384e29f944"
+        },
+        "CT": {
+          "bytes": 677175,
+          "envelope": "ZIP1",
+          "lba": 37524,
+          "sha256": "dbdc67f0c80de7338d0cba34b052bc85b1e780042e0a39b6230bf8d75349cb70"
+        },
+        "CTY": {
+          "bytes": 2159236,
+          "envelope": "ZIP1",
+          "lba": 37855,
+          "sha256": "297a6cfdcdf66922405d0eabe56eb1868dc5fef77084ac5b7b5fab71e5e7009a"
+        },
+        "FEA": {
+          "bytes": 54321345,
+          "envelope": "DIRECT",
+          "lba": 38910,
+          "sha256": "caf10fd29db16dec81af3437cf9bdab03997c214218b14bd3f60fb1974853e2e"
+        },
+        "IL": {
+          "bytes": 7739579,
+          "envelope": "ZIP1",
+          "lba": 65435,
+          "sha256": "a115fb6d45d76b8d70351d7aac832882a4f41f0b9fb624f36395bbbf322a33a9"
+        },
+        "IOF": {
+          "bytes": 1467714,
+          "envelope": "ZIP1",
+          "lba": 69215,
+          "sha256": "d917170c781e6b87a28642a6b4affb832881806233d16cf99daa5e11b2e77187"
+        },
+        "MG1": {
+          "bytes": 30127717,
+          "envelope": "DIRECT",
+          "lba": 69932,
+          "sha256": "09beaa7b968299c322ea7ce41b9683b8a35156cb9879043428b9699ea97cad41"
+        },
+        "MG2": {
+          "bytes": 19277080,
+          "envelope": "DIRECT",
+          "lba": 84643,
+          "sha256": "14775b77679948adaf8c2e584c167ac73db176c35da49d9efa79a5db396c3953"
+        },
+        "MG3": {
+          "bytes": 13127627,
+          "envelope": "DIRECT",
+          "lba": 94056,
+          "sha256": "a75c5aca0ea63a992e0eeb507e173e98298933d4fe789b05d9a85f37a0964e5c"
+        },
+        "MP0": {
+          "bytes": 200184607,
+          "envelope": "DIRECT",
+          "lba": 100466,
+          "sha256": "9ab8777254e751521e408610c218b1c1085e5b9f71b289c0fdbaafc1c678cf2f"
+        },
+        "PDX": {
+          "bytes": 15343556,
+          "envelope": "ZIP1",
+          "lba": 198213,
+          "sha256": "296e53420d0f3cec1fc4147bd77a837a252c68d89bc1012bfcf42c911f3993b4"
+        },
+        "PTI": {
+          "bytes": 5743,
+          "envelope": "ZIP1",
+          "lba": 205705,
+          "sha256": "3d065d3510d81abeddb3a19387efac2e596e9431a64a1d49e85cd1ab8faaf56f"
+        },
+        "PTP": {
+          "bytes": 817,
+          "envelope": "ZIP1",
+          "lba": 205708,
+          "sha256": "1cdc1e6afab68f5afca3ae99d674e34bfe5648a07744383ec6d9c563b713374c"
+        },
+        "RD": {
+          "bytes": 74853994,
+          "envelope": "DIRECT",
+          "lba": 47,
+          "sha256": "1b8c9eaf40d31a46ec44aaeb4249d1a3dbaad7c9e7cdec5a980a33e76e068271"
+        },
+        "RL": {
+          "bytes": 55749309,
+          "envelope": "ZIP1",
+          "lba": 205709,
+          "sha256": "7efd71885f8e92afe9f5d5a1a37d3af7aa388ad8f3fe1ea26166ee8524e9abb2"
+        },
+        "RT": {
+          "bytes": 50417570,
+          "envelope": "ZIP1",
+          "lba": 232931,
+          "sha256": "ccd5ca528686a9a978d0304c3ddd442e2d32b82a912bbdcc8029765faa78d9c8"
+        },
+        "STT": {
+          "bytes": 38284,
+          "envelope": "DIRECT",
+          "lba": 36597,
+          "sha256": "c87ae22ad973daadbeda1522ea496d4c71a02d294d42381b552b50c0fcab02c3"
+        },
+        "TYP": {
+          "bytes": 14140,
+          "envelope": "ZIP1",
+          "lba": 257549,
+          "sha256": "6548534fceef5b06706eb959b409b60bf477394d0dd016df3d6ef3d47723d76b"
+        },
+        "ZONE.CFG": {
+          "bytes": 79,
+          "envelope": "DIRECT",
+          "lba": 257556,
+          "sha256": "3a42c4840b697b604e624ccdf5f4685bbc2abe8b3b3e5063597f3e3e50ff05fa"
+        }
+      },
+      "declared_volume_sectors": 263940,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 112,
+        "db_resources": 23,
+        "other_files": 89
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 540549120,
+      "image_sha256": "9618e4f43a4954a69084075e26429bf5aa999b77c40b3c4ad1a0dd970683e2e7",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 263940
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 263940
+        }
+      },
+      "non_db_path_sha256": "1b3c307db7779b14b930820eed775b52d721a0a0f4773b98130b272fa0167b3a",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 263897,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 347,
+        "envelope": "DIRECT",
+        "lba": 43,
+        "sha256": "3851c19298e0741dcde8087b18db71aaade30d4352585e4fe73fd02a7008982c"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    },
+    "7188": {
+      "all_member_path_extent_sha256": "b989ee1cb47603a28ddf837a6e6e4c0ca84b1ffd465ebbb5eb5a6e3dd5199eed",
+      "boot_record_observed": false,
+      "db_role_extents": {
+        "ABC": {
+          "bytes": 172,
+          "envelope": "DIRECT",
+          "lba": 46,
+          "sha256": "e58de84c8dfee21cfe1e27ff6b67e701ead5d7afb26e745c8cc1443734e9895c"
+        },
+        "AFF": {
+          "bytes": 88,
+          "envelope": "ZIP1",
+          "lba": 33771,
+          "sha256": "395b2a10c9d08140c4afd7fe171a07a61d883358ce2d5ed05c623fd9e3c604d3"
+        },
+        "ASC": {
+          "bytes": 593239,
+          "envelope": "ZIP1",
+          "lba": 33772,
+          "sha256": "25e787baa024a0a3c268a53b33828d1e90d2d979a684805b03e2fc187547af3e"
+        },
+        "CL": {
+          "bytes": 1677289,
+          "envelope": "ZIP1",
+          "lba": 34062,
+          "sha256": "fbd06eed673970835afe4ff7cbb52ad500efbf61fe2244c5b653b5280ce28a95"
+        },
+        "CNY": {
+          "bytes": 16059,
+          "envelope": "ZIP1",
+          "lba": 34881,
+          "sha256": "14b2686eaeebea671e12438dbb766c73f1c590f09d57cbc32113bc07234eb3ab"
+        },
+        "CT": {
+          "bytes": 1031339,
+          "envelope": "ZIP1",
+          "lba": 34889,
+          "sha256": "64d0c796b9023a484815236f5e1973e679baf0dcc760d9b25eb1bf09dd6e712f"
+        },
+        "CTY": {
+          "bytes": 2683221,
+          "envelope": "ZIP1",
+          "lba": 35393,
+          "sha256": "6a0cd519ffb04e8de8496d0ae63329d8f99c9071fa4376ac8df53116aea92ddb"
+        },
+        "FEA": {
+          "bytes": 41251450,
+          "envelope": "DIRECT",
+          "lba": 36704,
+          "sha256": "c4bc7da2ac0ab3f1a4fda64b4a5876c4bdf5456bd607f152c1f42a0f6c47961e"
+        },
+        "IL": {
+          "bytes": 7318307,
+          "envelope": "ZIP1",
+          "lba": 56847,
+          "sha256": "1bd961fd85c96b294cc35c5ed09fbfbd78f2ff937ce31f7acc4aa13a030d3c8e"
+        },
+        "IOF": {
+          "bytes": 1304615,
+          "envelope": "ZIP1",
+          "lba": 60421,
+          "sha256": "fab2fd029efc5c76b976b611e29052fd41218f55367fec951bd4b6f1693a5206"
+        },
+        "MG1": {
+          "bytes": 29321007,
+          "envelope": "DIRECT",
+          "lba": 61059,
+          "sha256": "7e36db0cb43ad013ed920aaeaf374c3e89ae0ae979c40f2000aca02223a73ca8"
+        },
+        "MG2": {
+          "bytes": 19845169,
+          "envelope": "DIRECT",
+          "lba": 75376,
+          "sha256": "e45425d3d8affdad527b83801177dc2324b463e497ef0639d32b7aafa203ca09"
+        },
+        "MG3": {
+          "bytes": 13126769,
+          "envelope": "DIRECT",
+          "lba": 85067,
+          "sha256": "23c2f8bd9389367c2ffd5d891dd27cd25df109f38dce2b9397a8cb1cac1612af"
+        },
+        "MP0": {
+          "bytes": 129207282,
+          "envelope": "DIRECT",
+          "lba": 91477,
+          "sha256": "5af3e6d52e4125d99a3e01113a97764ab333418373db3eddc27a5eb77f72ebbf"
+        },
+        "PDX": {
+          "bytes": 13974292,
+          "envelope": "ZIP1",
+          "lba": 154567,
+          "sha256": "33ab405ed4b439da8fe7231eda69279e4823ed62cbb56a71fe13238f2d4c5f64"
+        },
+        "PTI": {
+          "bytes": 5767,
+          "envelope": "ZIP1",
+          "lba": 161391,
+          "sha256": "5077213b156efdfc9fbe00d45ba9f3852f7db00a89e8eb5f07c8a6bfb8301642"
+        },
+        "PTP": {
+          "bytes": 828,
+          "envelope": "ZIP1",
+          "lba": 161394,
+          "sha256": "219554374af6c55eb745bddb52cda5a8cd70c9a9559a810929fd783bbdb268bc"
+        },
+        "RD": {
+          "bytes": 69023014,
+          "envelope": "DIRECT",
+          "lba": 47,
+          "sha256": "2b96b77ec65708f42b12d218a989d5042d2184702bdef5ba7d0725dda0dbed68"
+        },
+        "RL": {
+          "bytes": 26328193,
+          "envelope": "ZIP1",
+          "lba": 161395,
+          "sha256": "80f870f7a6c8e534f777d695149854b97d975b1210cd845183e5326356e34002"
+        },
+        "RT": {
+          "bytes": 22367280,
+          "envelope": "ZIP1",
+          "lba": 174251,
+          "sha256": "1168725d45d6cf0c49efba8f7fb11797f53c6571f8c2dd8f370589b050c90b87"
+        },
+        "STT": {
+          "bytes": 41248,
+          "envelope": "DIRECT",
+          "lba": 33750,
+          "sha256": "b9cea0de22d3cdb4324a28d9e83167ff57d9297406d23256daf2e243e287ce37"
+        },
+        "TYP": {
+          "bytes": 9221,
+          "envelope": "ZIP1",
+          "lba": 185173,
+          "sha256": "b9a531cf56ab00cc6c07dbe3f2af47321db0b896aca695dce9f22ac76020690a"
+        },
+        "ZONE.CFG": {
+          "bytes": 77,
+          "envelope": "DIRECT",
+          "lba": 185178,
+          "sha256": "b36089f66f433bed8cf7d70497ef2fe678a5a8fb0161427fef182cedcefd52f4"
+        }
+      },
+      "declared_volume_sectors": 191562,
+      "descriptors": [
+        {
+          "lba": 16,
+          "type": 1
+        },
+        {
+          "lba": 17,
+          "type": 2
+        },
+        {
+          "lba": 18,
+          "type": 255
+        }
+      ],
+      "directory_counts": {
+        "all_files": 112,
+        "db_resources": 23,
+        "other_files": 89
+      },
+      "file_inode_or_drive_discovery_not_observed": true,
+      "image_bytes": 392318976,
+      "image_sha256": "295d5c512eaba4dc8650abe24077bb3281fa0c15d7fd9ddb8f9d7ffa3d5263fb",
+      "namespaces": {
+        "Joliet": {
+          "descriptor_lba": 17,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": 3,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 96,
+              "lba": 24,
+              "sha256": "2b429d24a639f3e2dc08190ca61b434efcf782188655d03a16789da488705525"
+            },
+            "M": {
+              "bytes": 96,
+              "lba": 26,
+              "sha256": "54d2ccbb7c83df48dd8460ba623e0fe7d908a72d9277cdcb6cade91488f5abb8"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 35,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 191562
+        },
+        "PVD": {
+          "descriptor_lba": 16,
+          "directories_including_root": 6,
+          "directory_flags_histogram": {
+            "2": 5
+          },
+          "directory_records": 129,
+          "file_flags_histogram": {
+            "0": 112
+          },
+          "files": 112,
+          "files_with_version_1": 0,
+          "files_without_version": 112,
+          "joliet_level": null,
+          "path_records": 6,
+          "path_tables": {
+            "L": {
+              "bytes": 76,
+              "lba": 20,
+              "sha256": "7116b0c88a879b4bc0c131b114a0a1562980e73a55c9df6aa01a16b30ff1b2aa"
+            },
+            "M": {
+              "bytes": 76,
+              "lba": 22,
+              "sha256": "c5c2d5ff448493908ed5651fc325fbe59dd7e24c71f1d45dbee004f3c645d0f4"
+            }
+          },
+          "path_tables_match_directory_lbas": true,
+          "root_directory_lba": 28,
+          "system_use_size_histogram": {
+            "0": 117
+          },
+          "volume_space_logical_sectors": 191562
+        }
+      },
+      "non_db_path_sha256": "1b3c307db7779b14b930820eed775b52d721a0a0f4773b98130b272fa0167b3a",
+      "physical_layout": {
+        "allocated_sector_classes": {
+          "Joliet:L": 1,
+          "Joliet:M": 1,
+          "Joliet:directory": 8,
+          "PVD:L": 1,
+          "PVD:M": 1,
+          "PVD:directory": 7,
+          "file_data": 191519,
+          "system_area": 16,
+          "volume_descriptors": 3
+        },
+        "member_padding_nonzero_files": 0,
+        "post_volume_trailing_all_zero": true,
+        "post_volume_trailing_sectors": 0,
+        "system_area_all_zero": true,
+        "unreferenced_runs_containing_nonzero_bytes": [
+          {
+            "matches_poweriso_text_followed_only_by_zero_padding": true,
+            "sectors": 1,
+            "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+            "start": 19
+          }
+        ],
+        "unreferenced_runs_inside_declared_volume": [
+          [
+            19,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "unreferenced_sectors_inside_volume": 5
+      },
+      "resource_order_ascending_lba": [
+        "ABC",
+        "RD",
+        "STT",
+        "AFF",
+        "ASC",
+        "CL",
+        "CNY",
+        "CT",
+        "CTY",
+        "FEA",
+        "IL",
+        "IOF",
+        "MG1",
+        "MG2",
+        "MG3",
+        "MP0",
+        "PDX",
+        "PTI",
+        "PTP",
+        "RL",
+        "RT",
+        "TYP",
+        "ZONE.CFG"
+      ],
+      "root_cdrom_toc_file": {
+        "bytes": 359,
+        "envelope": "DIRECT",
+        "lba": 43,
+        "sha256": "3cb978f15a2cfcecb0bea9782f4e7452668ecb29fa735f7b2d081816e62ee5f6"
+      },
+      "same_canonical_file_extents_both_namespaces": true
+    }
+  },
+  "profile_summary": {
+    "all_images_exclusively_one_data_session_not_inferred": true,
+    "boot_record_edition_count": 0,
+    "different_sha_images": 8,
+    "directory_count_values_by_namespace": {
+      "Joliet": [
+        6
+      ],
+      "PVD": [
+        6
+      ]
+    },
+    "live_sector_addressing_not_inferred": true,
+    "poweriso_padded_text_gap_edition_count": 8,
+    "resource_physical_order_multiplicities": [
+      8
+    ],
+    "trailing_sector_counts": [
+      0
+    ]
+  },
+  "release": "NO_GO",
+  "schema": "omega-map-factory-005-original-media-topology-v1"
+}
