@@ -1,0 +1,55 @@
+{
+  "actual_calls": {
+    "native_negative_comparisons": 167,
+    "native_positive_comparisons": 18,
+    "wire_decoder_calls": 112,
+    "wire_decoder_steps": 9632
+  },
+  "base_commit": "b24d1acd7240f3dbebb9877ef315a343fb6bf12f",
+  "baseline_manifest_sha256": "da83ee8195e3510ac8f374c09edd9a07cd355c036c3f589c86c69cbb80afd1ad",
+  "cases": [
+    {
+      "city": "KHARKIV",
+      "native_checked_city_path_rows": 2,
+      "native_checked_road_path_rows": 6,
+      "rd": 1106,
+      "street": "KOSMICHNA"
+    },
+    {
+      "city": "KHARKIV",
+      "native_checked_city_path_rows": 2,
+      "native_checked_road_path_rows": 5,
+      "rd": 1175,
+      "street": "KULTURY"
+    },
+    {
+      "city": "PISOCHYN",
+      "native_checked_city_path_rows": 2,
+      "native_checked_road_path_rows": 4,
+      "rd": 2817,
+      "street": "KULTURY"
+    },
+    {
+      "city": "PISOCHYN",
+      "native_checked_city_path_rows": 2,
+      "native_checked_road_path_rows": 3,
+      "rd": null,
+      "street": "KOSMICHNA"
+    },
+    {
+      "city": "NOT A CITY",
+      "native_checked_city_path_rows": 1,
+      "native_checked_road_path_rows": null,
+      "rd": null,
+      "street": "KOSMICHNA"
+    }
+  ],
+  "live_search": false,
+  "logical_ct_sha256": "9e2cc79b964b608e3beb01e0a0a81c21a42c835e24a5df952d4512f6d60e3e01",
+  "logical_rt_sha256": "c3741dbf8be867e484c1f8b7434a89332248816a54fcb503409f57cc36f45c3e",
+  "navidb_text_sha256": "26bc4d4cbc30118e1a5d671231ecd2b562f72f3b796ed5841b7d1ee3e5692d8d",
+  "real_file_provider": false,
+  "release": "NO_GO",
+  "scope": "raw exact authored CT/RT native parser and exact-byte comparator, host traversal",
+  "source_mp0_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f"
+}
