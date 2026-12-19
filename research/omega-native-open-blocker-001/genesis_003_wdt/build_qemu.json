@@ -1,0 +1,29 @@
+{
+  "compiled_binary_reproducibility_claim": false,
+  "guest_cases_passed": 24,
+  "guest_fixture_source_sha256": "cc94f21b6b5b5d43c25366fdfa5fd7eccdd39d6e8644989d3eb4136613074493",
+  "independent_clean_rebuild_binary_sha256": "fd2636303cf57d6ee8960cac48eea281623aa9df6656544e3f648a430042c3bc",
+  "live_CE_confirmed": false,
+  "matching_guest_receipts_ignoring_binary_fingerprint": true,
+  "original_candidate_binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+  "patch_sha256": "4867f7269e3d07a05dc14097b53d946dba40ebe916e21593e4ee33ce34e2d88c",
+  "portable_build_sha256": "b62c4754f7f583d191a91e84b626455e0efc712477f07b3e777504cad8260b44",
+  "qemu_source_commit": "98f88efe8f07067667b8d9b1a5ce9551d34036c1",
+  "qtest_device_results": [
+    "sh7750r: 212 checks PASS (qtest, 8 divisors, two wraps each)",
+    "sh7751r: 212 checks PASS (qtest, 8 divisors, two wraps each)"
+  ],
+  "release": "NO_GO",
+  "scope": "independent fresh-source WDT-only rebuild and authored conformance, no OEM input",
+  "source_flags": [
+    "--target-list=sh4-softmmu",
+    "--disable-docs",
+    "--disable-download",
+    "--without-default-features",
+    "--enable-tcg",
+    "--disable-werror",
+    "--disable-debug-info",
+    "--enable-fdt=internal",
+    "--disable-plugins"
+  ]
+}

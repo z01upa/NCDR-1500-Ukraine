@@ -1,0 +1,103 @@
+{
+  "authentic_ce_boot": false,
+  "file_handle": false,
+  "fixture_entry": "0x8C040000",
+  "fixture_sha256": "b9782876f305532474ac40b056db82596deada7b966876339ba77508e2a5caae",
+  "no_block_device_attached": true,
+  "note": "Own caller plus two unchanged ROM leaves in an independent CPU engine, not a cold start.",
+  "only_expected_code_translated": true,
+  "qemu_binary_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "qmp_helper_sha256": "7e0dd5f65e8572e1a9ff1f3c50f39ae4386e27c4afe449a39f16103b35ce4191",
+  "results": [
+    {
+      "byte_count": 64,
+      "guards_intact": true,
+      "matches_independent_host_and_pypcode": true,
+      "sha256": "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553"
+    },
+    {
+      "byte_count": 1230,
+      "guards_intact": true,
+      "matches_independent_host_and_pypcode": true,
+      "sha256": "e34a7a11da478875c1629a54294ab083d8380841ef41a39437df3f088b33b41e"
+    }
+  ],
+  "returned_rom_pointer": "0x8D1FBCD8",
+  "rom_file_size": 6663,
+  "rom_image_windows": [
+    {
+      "logical_address": "0x8C1F222C",
+      "physical_address": "0x0C1F222C",
+      "sha256": "118aa86a487894a5f4f9db3f1a5133aa988b4080d8192ff2cf9f7331829a45cb",
+      "size": 4
+    },
+    {
+      "logical_address": "0x8C20AA68",
+      "physical_address": "0x0C20AA68",
+      "sha256": "5646a28e6ce00809661451c421ee54eb1f506f2839759f2615c9714290ff35bf",
+      "size": 160
+    },
+    {
+      "logical_address": "0x8C20EB10",
+      "physical_address": "0x0C20EB10",
+      "sha256": "c1e6f60f8b3645c5976131c0186ecfbb9de78a95dc44361662053bc666b816e3",
+      "size": 80
+    },
+    {
+      "logical_address": "0x8C20EFA8",
+      "physical_address": "0x0C20EFA8",
+      "sha256": "cf2b747a56889cb9aefc6cb5a9343ce05ea048fecfeb906bef0d40b904df88bd",
+      "size": 340
+    },
+    {
+      "logical_address": "0x8C20F2E0",
+      "physical_address": "0x0C20F2E0",
+      "sha256": "7fd576f4112977c8cbda9acad68a040db2b6a1e8969e5d85c626b5e6e05168da",
+      "size": 312
+    },
+    {
+      "logical_address": "0x8C2157E8",
+      "physical_address": "0x0C2157E8",
+      "sha256": "9ca9b90cd53af620b310a9c58a58da84cd3e8ed3288bdc543da915ba30b67e22",
+      "size": 456
+    },
+    {
+      "logical_address": "0x8C701FF6",
+      "physical_address": "0x0C701FF6",
+      "sha256": "a68e36dd9f2b694b0fd1f06761ec409fed4ad5773dc80e489e02f65b847bd995",
+      "size": 10
+    },
+    {
+      "logical_address": "0x8C711FC4",
+      "physical_address": "0x0C711FC4",
+      "sha256": "d349148739daf8b42196e5feb5cfeffb24a988528e0ecafb7c4f01c97d103720",
+      "size": 48
+    },
+    {
+      "logical_address": "0x8D1D1DD8",
+      "physical_address": "0x0D1D1DD8",
+      "sha256": "985c06b188afab5101ab7e5cfe2d528fbca842f26493a4debd0b3651182695d5",
+      "size": 77905
+    },
+    {
+      "logical_address": "0x8D1FBCD8",
+      "physical_address": "0x0D1FBCD8",
+      "sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+      "size": 6663
+    },
+    {
+      "logical_address": "0x8D2F66CC",
+      "physical_address": "0x0D2F66CC",
+      "sha256": "d1804a9bcc1de3b6a7e09b0a092781f44e024bc3090b19bbb89a8d9468621d78",
+      "size": 84
+    },
+    {
+      "logical_address": "0x8D2F7A60",
+      "physical_address": "0x0D2F7A60",
+      "sha256": "6eb4ceb3d25c919eb7d70144f2aec380698d28ab0add01711c92f2c05ef27116",
+      "size": 140
+    }
+  ],
+  "w32a_registration": false
+}

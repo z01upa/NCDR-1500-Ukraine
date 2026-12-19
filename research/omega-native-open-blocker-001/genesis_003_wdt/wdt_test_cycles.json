@@ -1,0 +1,451 @@
+{
+  "controls": [
+    {
+      "binary_sha256": "711063dd4f1245098c06ef6be8977ddb9da465b8e33ddd84eaae0350ccb3fd91",
+      "candidate_documented_controls": 0,
+      "control": "local_upstream_without_patch",
+      "expected": "stock-missing",
+      "guest_cases": 24,
+      "icount_shift": 5,
+      "meets_expected": true,
+      "named_stock_aborts": 24,
+      "published_full_receipt": "wdt_test_stock.json",
+      "qemu": "QEMU emulator version 10.0.13 (v10.0.13)",
+      "sha256_of_full_receipt": "c73e73d58a9467a9bfe2f3edd45a2aa06a8b0cd0558eb2da2465f9b67b2b764f",
+      "terminal_kind_counts": {
+        "process_SIGABRT": 24
+      }
+    },
+    {
+      "binary_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "candidate_documented_controls": 0,
+      "control": "debian_binary_without_patch",
+      "expected": "stock-missing",
+      "guest_cases": 24,
+      "icount_shift": 5,
+      "meets_expected": true,
+      "named_stock_aborts": 24,
+      "published_full_receipt": null,
+      "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "sha256_of_full_receipt": "8bc25f81184f53097391d0504460fe8ffaf9dcd58c5a0f6184e1daeff175809f",
+      "terminal_kind_counts": {
+        "process_SIGABRT": 24
+      }
+    },
+    {
+      "binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+      "candidate_documented_controls": 24,
+      "control": "local_upstream_with_patch",
+      "expected": "all",
+      "guest_cases": 24,
+      "icount_shift": 5,
+      "meets_expected": true,
+      "named_stock_aborts": 0,
+      "published_full_receipt": "wdt_test_candidate.json",
+      "qemu": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+      "samples": {
+        "Area7_noncacheable_TLB_alias": {
+          "count_0": 131,
+          "count_1": 131,
+          "csr_0": 103,
+          "csr_1": 103,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS0_by_32": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 128,
+          "csr_1": 0,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS7_by_4096": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 135,
+          "csr_1": 7,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_interrupt_repeats_after_ack": {
+          "count_0": 108,
+          "count_1": 108,
+          "csr_0": 0,
+          "csr_1": 0,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 2,
+          "irq_count": 2,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_pending_under_BL": {
+          "count_0": 3,
+          "count_1": 3,
+          "csr_0": 141,
+          "csr_1": 5,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 1,
+          "outcome": 1,
+          "sr_under_BL": 1342177281,
+          "ssr_at_irq": 1073741824
+        },
+        "watchdog_manual_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 101,
+          "csr_1": 245,
+          "csr_3_or_intevt": 245,
+          "csr_4_or_irq_count_held_or_reset_expevt": 32,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "watchdog_power_on_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 69,
+          "csr_1": 213,
+          "csr_3_or_intevt": 213,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        }
+      },
+      "sha256_of_full_receipt": "239c4e460d970825c5fa8c76a29594ef72bafe2f16cbe45ead767f4bbf3c397a",
+      "terminal_kind_counts": {
+        "guest_end_marker": 24
+      }
+    },
+    {
+      "binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+      "candidate_documented_controls": 24,
+      "control": "patched_repeat_changed_python_hash_seed",
+      "expected": "all",
+      "guest_cases": 24,
+      "icount_shift": 5,
+      "meets_expected": true,
+      "named_stock_aborts": 0,
+      "published_full_receipt": null,
+      "qemu": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+      "samples": {
+        "Area7_noncacheable_TLB_alias": {
+          "count_0": 131,
+          "count_1": 131,
+          "csr_0": 103,
+          "csr_1": 103,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS0_by_32": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 128,
+          "csr_1": 0,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS7_by_4096": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 135,
+          "csr_1": 7,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_interrupt_repeats_after_ack": {
+          "count_0": 108,
+          "count_1": 108,
+          "csr_0": 0,
+          "csr_1": 0,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 2,
+          "irq_count": 2,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_pending_under_BL": {
+          "count_0": 3,
+          "count_1": 3,
+          "csr_0": 141,
+          "csr_1": 5,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 1,
+          "outcome": 1,
+          "sr_under_BL": 1342177281,
+          "ssr_at_irq": 1073741824
+        },
+        "watchdog_manual_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 101,
+          "csr_1": 245,
+          "csr_3_or_intevt": 245,
+          "csr_4_or_irq_count_held_or_reset_expevt": 32,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "watchdog_power_on_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 69,
+          "csr_1": 213,
+          "csr_3_or_intevt": 213,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        }
+      },
+      "sha256_of_full_receipt": "239c4e460d970825c5fa8c76a29594ef72bafe2f16cbe45ead767f4bbf3c397a",
+      "terminal_kind_counts": {
+        "guest_end_marker": 24
+      }
+    },
+    {
+      "binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+      "candidate_documented_controls": 24,
+      "control": "patched_same_nominal_duration_shift4",
+      "expected": "all",
+      "guest_cases": 24,
+      "icount_shift": 4,
+      "meets_expected": true,
+      "named_stock_aborts": 0,
+      "published_full_receipt": null,
+      "qemu": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+      "samples": {
+        "Area7_noncacheable_TLB_alias": {
+          "count_0": 131,
+          "count_1": 131,
+          "csr_0": 103,
+          "csr_1": 103,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS0_by_32": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 128,
+          "csr_1": 0,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS7_by_4096": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 135,
+          "csr_1": 7,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_interrupt_repeats_after_ack": {
+          "count_0": 106,
+          "count_1": 106,
+          "csr_0": 0,
+          "csr_1": 0,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 2,
+          "irq_count": 2,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_pending_under_BL": {
+          "count_0": 3,
+          "count_1": 3,
+          "csr_0": 141,
+          "csr_1": 5,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 1,
+          "outcome": 1,
+          "sr_under_BL": 1342177281,
+          "ssr_at_irq": 1073741824
+        },
+        "watchdog_manual_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 101,
+          "csr_1": 245,
+          "csr_3_or_intevt": 245,
+          "csr_4_or_irq_count_held_or_reset_expevt": 32,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "watchdog_power_on_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 69,
+          "csr_1": 213,
+          "csr_3_or_intevt": 213,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        }
+      },
+      "sha256_of_full_receipt": "7ae9328eb6e3ed47d425da9cbd22f8cb20f1d3adaad3af1def972ac43746e312",
+      "terminal_kind_counts": {
+        "guest_end_marker": 24
+      }
+    },
+    {
+      "binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+      "candidate_documented_controls": 24,
+      "control": "patched_same_nominal_duration_shift6",
+      "expected": "all",
+      "guest_cases": 24,
+      "icount_shift": 6,
+      "meets_expected": true,
+      "named_stock_aborts": 0,
+      "published_full_receipt": null,
+      "qemu": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+      "samples": {
+        "Area7_noncacheable_TLB_alias": {
+          "count_0": 131,
+          "count_1": 131,
+          "csr_0": 103,
+          "csr_1": 103,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS0_by_32": {
+          "count_0": 99,
+          "count_1": 100,
+          "csr_0": 128,
+          "csr_1": 0,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "divider_CKS7_by_4096": {
+          "count_0": 99,
+          "count_1": 99,
+          "csr_0": 135,
+          "csr_1": 7,
+          "csr_3_or_intevt": 0,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_interrupt_repeats_after_ack": {
+          "count_0": 2,
+          "count_1": 2,
+          "csr_0": 0,
+          "csr_1": 0,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 2,
+          "irq_count": 2,
+          "outcome": 1,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "interval_pending_under_BL": {
+          "count_0": 3,
+          "count_1": 3,
+          "csr_0": 141,
+          "csr_1": 5,
+          "csr_3_or_intevt": 1376,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 1,
+          "outcome": 1,
+          "sr_under_BL": 1342177281,
+          "ssr_at_irq": 1073741824
+        },
+        "watchdog_manual_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 101,
+          "csr_1": 245,
+          "csr_3_or_intevt": 245,
+          "csr_4_or_irq_count_held_or_reset_expevt": 32,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        },
+        "watchdog_power_on_reset": {
+          "count_0": 248,
+          "count_1": 0,
+          "csr_0": 69,
+          "csr_1": 213,
+          "csr_3_or_intevt": 213,
+          "csr_4_or_irq_count_held_or_reset_expevt": 0,
+          "irq_count": 0,
+          "outcome": 2,
+          "sr_under_BL": 0,
+          "ssr_at_irq": 0
+        }
+      },
+      "sha256_of_full_receipt": "7da01147c9589c3d69448a05186a4d735fc56c8f2c3d02e9e6c11015f67c8afa",
+      "terminal_kind_counts": {
+        "guest_end_marker": 24
+      }
+    }
+  ],
+  "fixture_source_sha256": "cc94f21b6b5b5d43c25366fdfa5fd7eccdd39d6e8644989d3eb4136613074493",
+  "harness_source_sha256": "09559e52bb5f6a285663ed80735eb8796cbbad007adbfae4306626d589178701",
+  "model_input_clock_hz": 60000000,
+  "patch_file_sha256": "4867f7269e3d07a05dc14097b53d946dba40ebe916e21593e4ee33ce34e2d88c",
+  "patched_shift5_repeated_full_receipt_byte_identical": true,
+  "scope": "Independent authored SH-4 probes; no OEM, no ISO, no hardware board emulation",
+  "upstream_git_base": "98f88efe8f07067667b8d9b1a5ce9551d34036c1"
+}

@@ -1,0 +1,294 @@
+diff --git a/hw/sh4/sh7750.c b/hw/sh4/sh7750.c
+index 81c54d0..229b6b1 100644
+--- a/hw/sh4/sh7750.c
++++ b/hw/sh4/sh7750.c
+@@ -24,11 +24,16 @@
+  */
+ 
+ #include "qemu/osdep.h"
++#include "qemu/host-utils.h"
++#include "qemu/timer.h"
++#include "qapi/qapi-events-run-state.h"
+ #include "qapi/error.h"
+ #include "hw/sysbus.h"
+ #include "hw/irq.h"
+ #include "hw/sh4/sh.h"
+ #include "system/system.h"
++#include "system/reset.h"
++#include "system/runstate.h"
+ #include "hw/qdev-properties.h"
+ #include "hw/qdev-properties-system.h"
+ #include "sh7750_regs.h"
+@@ -39,6 +44,12 @@
+ #include "exec/cputlb.h"
+ #include "trace.h"
+ 
++typedef enum SH7750WDTReset {
++    SH7750_WDT_RESET_NONE,
++    SH7750_WDT_RESET_POWER_ON,
++    SH7750_WDT_RESET_MANUAL,
++} SH7750WDTReset;
++
+ typedef struct SH7750State {
+     MemoryRegion iomem;
+     MemoryRegion iomem_1f0;
+@@ -52,6 +63,14 @@ typedef struct SH7750State {
+     SuperHCPU *cpu;
+     /* Peripheral frequency in Hz */
+     uint32_t periph_freq;
++    /* Watchdog timer */
++    uint32_t wdt_input_hz;
++    QEMUTimer *wdt_timer;
++    qemu_irq wdt_irq;
++    uint64_t wdt_last_tick;
++    uint8_t wtcnt;
++    uint8_t wtcsr;
++    SH7750WDTReset wdt_reset_pending;
+     /* SDRAM controller */
+     uint32_t bcr1;
+     uint16_t bcr2;
+@@ -165,9 +184,172 @@ static void ignore_access(const char *kind, hwaddr addr)
+             kind, regname(addr), addr);
+ }
+ 
++/*
++ * Watchdog timer, SH7751/SH7751R Hardware Manual R01UH0457EJ0401
++ * sections 10.7--10.9. Use a fixed divider-2 input clock because the
++ * clock pulse generator (including standby, PLL and FRQCR) is not modeled.
++ * Virtual time gives a reproducible free-running prescaler phase.
++ */
++static unsigned sh7750_wdt_shift(const SH7750State *s)
++{
++    return 5 + (s->wtcsr & SH7750_WTCSR_CKS);
++}
++
++static uint64_t sh7750_wdt_ticks(const SH7750State *s)
++{
++    return muldiv64(qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL),
++                    s->wdt_input_hz, NANOSECONDS_PER_SECOND) >>
++                    sh7750_wdt_shift(s);
++}
++
++static void sh7750_wdt_irq(SH7750State *s)
++{
++    qemu_set_irq(s->wdt_irq, !(s->wtcsr & SH7750_WTCSR_MODE) &&
++                            (s->wtcsr & SH7750_WTCSR_IOVF));
++}
++
++static void sh7750_wdt_arm(SH7750State *s)
++{
++    uint64_t cycles;
++
++    if (!(s->wtcsr & SH7750_WTCSR_TME) || s->wdt_reset_pending) {
++        timer_del(s->wdt_timer);
++        return;
++    }
++
++    cycles = (s->wdt_last_tick + 256 - s->wtcnt) << sh7750_wdt_shift(s);
++    timer_mod_ns(s->wdt_timer, muldiv64_round_up(cycles, NANOSECONDS_PER_SECOND,
++                                                s->wdt_input_hz));
++}
++
++static void sh7750_wdt_manual_reset(CPUState *cs, run_on_cpu_data data)
++{
++    SH7750State *s = data.host_ptr;
++
++    if (s->wdt_reset_pending != SH7750_WDT_RESET_MANUAL) {
++        return;
++    }
++
++    /*
++     * Implement the processor's manual reset entry. This does not
++     * attempt to model peripheral-specific manual reset domains.
++     */
++    cpu_reset(cs);
++    s->cpu->env.expevt = SH7750_EVT_MANUAL_RST;
++    s->wdt_reset_pending = SH7750_WDT_RESET_NONE;
++    sh7750_wdt_arm(s);
++    trace_sh7750_wdt_reset(true, s->wtcnt, s->wtcsr);
++}
++
++static void sh7750_wdt_sync(SH7750State *s)
++{
++    uint64_t ticks, count;
++
++    if (!(s->wtcsr & SH7750_WTCSR_TME) || s->wdt_reset_pending) {
++        return;
++    }
++
++    ticks = sh7750_wdt_ticks(s);
++    if (ticks <= s->wdt_last_tick) {
++        return;
++    }
++
++    count = s->wtcnt + ticks - s->wdt_last_tick;
++    s->wdt_last_tick = ticks;
++    s->wtcnt = (uint8_t)count;
++    if (count < 256) {
++        return;
++    }
++
++    if (s->wtcsr & SH7750_WTCSR_MODE) {
++        s->wtcsr |= SH7750_WTCSR_WOVF;
++        trace_sh7750_wdt_overflow(s->wtcnt, s->wtcsr);
++        if (s->wtcsr & SH7750_WTCSR_RSTS) {
++            s->wdt_reset_pending = SH7750_WDT_RESET_MANUAL;
++            async_run_on_cpu(CPU(s->cpu), sh7750_wdt_manual_reset,
++                             RUN_ON_CPU_HOST_PTR(s));
++        } else {
++            s->wdt_reset_pending = SH7750_WDT_RESET_POWER_ON;
++            qapi_event_send_watchdog(WATCHDOG_ACTION_RESET);
++            qemu_system_reset_request(SHUTDOWN_CAUSE_GUEST_RESET);
++        }
++    } else {
++        s->wtcsr |= SH7750_WTCSR_IOVF;
++        trace_sh7750_wdt_overflow(s->wtcnt, s->wtcsr);
++        sh7750_wdt_irq(s);
++    }
++}
++
++static void sh7750_wdt_expired(void *opaque)
++{
++    SH7750State *s = opaque;
++
++    sh7750_wdt_sync(s);
++    sh7750_wdt_arm(s);
++}
++
++static void sh7750_wdt_reset(void *opaque)
++{
++    SH7750State *s = opaque;
++
++    if (s->wdt_reset_pending == SH7750_WDT_RESET_POWER_ON) {
++        /*
++         * The internal power-on reset preserves WDT registers. The
++         * machine reset handler ran first, and may have selected a
++         * direct kernel boot address instead of the hardware vector.
++         */
++        s->cpu->env.pc = 0xa0000000;
++        s->cpu->env.expevt = SH7750_EVT_POWER_ON_RST;
++        trace_sh7750_wdt_reset(false, s->wtcnt, s->wtcsr);
++    } else {
++        /* Ordinary machine reset models external power-on for the WDT. */
++        s->wtcnt = 0;
++        s->wtcsr = 0;
++        s->wdt_last_tick = 0;
++    }
++
++    s->wdt_reset_pending = SH7750_WDT_RESET_NONE;
++    sh7750_wdt_irq(s);
++    sh7750_wdt_arm(s);
++}
++
++static void sh7750_wdt_write(SH7750State *s, hwaddr addr, uint16_t value)
++{
++    bool control = addr == SH7750_WTCSR_A7;
++    uint16_t key = control ? SH7750_WTCSR_KEY : SH7750_WTCNT_KEY;
++    bool keyed = (value & 0xff00) == key;
++
++    trace_sh7750_wdt_write(control, value, keyed);
++    if (!keyed) {
++        return;
++    }
++
++    sh7750_wdt_sync(s);
++    if (control) {
++        /* WTCSR fields, including both status flags, are read/write. */
++        s->wtcsr = (uint8_t)value;
++        s->wdt_last_tick = sh7750_wdt_ticks(s);
++        sh7750_wdt_irq(s);
++    } else {
++        s->wtcnt = (uint8_t)value;
++    }
++    sh7750_wdt_arm(s);
++}
++
+ static uint32_t sh7750_mem_readb(void *opaque, hwaddr addr)
+ {
++    SH7750State *s = opaque;
++    uint8_t value;
++    bool control = addr == SH7750_WTCSR_A7;
++
+     switch (addr) {
++    case SH7750_WTCNT_A7:
++    case SH7750_WTCSR_A7:
++        sh7750_wdt_sync(s);
++        sh7750_wdt_arm(s);
++        value = control ? s->wtcsr : s->wtcnt;
++        trace_sh7750_wdt_read(control, value);
++        return value;
+     default:
+         error_access("byte read", addr);
+         abort();
+@@ -283,6 +465,11 @@ static void sh7750_mem_writew(void *opaque, hwaddr addr,
+     uint16_t temp;
+ 
+     switch (addr) {
++    case SH7750_WTCNT_A7:
++    case SH7750_WTCSR_A7:
++        sh7750_wdt_write(s, addr, mem_value);
++        return;
++
+         /* SDRAM controller */
+     case SH7750_BCR2_A7:
+         s->bcr2 = mem_value;
+@@ -442,11 +629,27 @@ static void sh7750_mem_writefn(void *opaque, hwaddr addr,
+     }
+ }
+ 
++static bool sh7750_mem_accepts(void *opaque, hwaddr addr, unsigned size,
++                               bool is_write, MemTxAttrs attrs)
++{
++    switch (addr & ~3ULL) {
++    case SH7750_WTCNT_A7:
++    case SH7750_WTCSR_A7:
++        if ((addr & 3) || size != (is_write ? 2 : 1)) {
++            trace_sh7750_wdt_reject(addr, size, is_write);
++            return false;
++        }
++        break;
++    }
++    return true;
++}
++
+ static const MemoryRegionOps sh7750_mem_ops = {
+     .read = sh7750_mem_readfn,
+     .write = sh7750_mem_writefn,
+     .valid.min_access_size = 1,
+     .valid.max_access_size = 4,
++    .valid.accepts = sh7750_mem_accepts,
+     .endianness = DEVICE_NATIVE_ENDIAN,
+ };
+ 
+@@ -720,6 +923,8 @@ SH7750State *sh7750_init(SuperHCPU *cpu, MemoryRegion *sysmem)
+     s = g_new0(SH7750State, 1);
+     s->cpu = cpu;
+     s->periph_freq = 60000000; /* 60MHz */
++    /* Fixed lab clock, not a measured frequency of any SH775x board. */
++    s->wdt_input_hz = 60000000;
+     memory_region_init_io(&s->iomem, NULL, &sh7750_mem_ops, s,
+                           "memory", 0x1fc01000);
+ 
+@@ -841,6 +1046,9 @@ SH7750State *sh7750_init(SuperHCPU *cpu, MemoryRegion *sysmem)
+     sh_intc_register_sources(&s->intc,
+                                 _INTC_ARRAY(vectors_irl),
+                                 _INTC_ARRAY(groups_irl));
++    s->wdt_irq = s->intc.irqs[WDT];
++    s->wdt_timer = timer_new_ns(QEMU_CLOCK_VIRTUAL, sh7750_wdt_expired, s);
++    qemu_register_reset(sh7750_wdt_reset, s);
+     return s;
+ }
+ 
+diff --git a/hw/sh4/trace-events b/hw/sh4/trace-events
+index 6bfd7ee..7a2b1a5 100644
+--- a/hw/sh4/trace-events
++++ b/hw/sh4/trace-events
+@@ -1,3 +1,8 @@
+ # sh7750.c
+ sh7750_porta(uint16_t prev, uint16_t cur, uint16_t pdtr, uint16_t pctr) "porta changed from 0x%04x to 0x%04x (pdtra=0x%04x, pctra=0x%08x)"
+ sh7750_portb(uint16_t prev, uint16_t cur, uint16_t pdtr, uint16_t pctr) "portb changed from 0x%04x to 0x%04x (pdtrb=0x%04x, pctrb=0x%08x)"
++sh7750_wdt_read(bool control, uint8_t value) "control=%d value=0x%02x"
++sh7750_wdt_write(bool control, uint16_t value, bool keyed) "control=%d value=0x%04x keyed=%d"
++sh7750_wdt_reject(uint64_t addr, unsigned size, bool write) "address=0x%08" PRIx64 " size=%u write=%d"
++sh7750_wdt_overflow(uint8_t wtcnt, uint8_t wtcsr) "wtcnt=0x%02x wtcsr=0x%02x"
++sh7750_wdt_reset(bool manual, uint8_t wtcnt, uint8_t wtcsr) "manual=%d wtcnt=0x%02x wtcsr=0x%02x"

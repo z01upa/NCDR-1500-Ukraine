@@ -1,0 +1,413 @@
+{
+  "covered_area3_load_map_sha256": "cfa2360f07db6cdd056d6e5e74d09cd0c981da523edbef8eeb85159f7ceffbf7",
+  "exact_authorized_input_sha256": {
+    "coverage": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "image": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "transport": "d5a626f03cd1ef945d699b17332d57acf8f7c6fd7bbe765fbbcc771e14d90847"
+  },
+  "loaded_area3_bytes": 17845716,
+  "loaded_area3_range_count": 277,
+  "no_CD_or_OEM_flash": true,
+  "release": "NO_GO",
+  "runs": {
+    "baseline": {
+      "0x8C1F0000": {
+        "debugger_sstep_defaults_leave_IRQ_timers_out": true,
+        "debugger_sstep_mask_observed": "0x7",
+        "diagnostics": [
+          "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+        ],
+        "emulator_binary_sha256": "711063dd4f1245098c06ef6be8977ddb9da465b8e33ddd84eaae0350ccb3fd91",
+        "emulator_version": "QEMU emulator version 10.0.13 (v10.0.13)",
+        "entry_PC_only_transfer": "0x8C1F0000",
+        "first_native_RAM_write": null,
+        "guest_registers_except_PC_preserved_by_debugger": true,
+        "independent_QEMU_WDT_model_write_trace": [],
+        "independent_QEMU_WDT_model_write_trace_enabled": false,
+        "initial_ROMHDR_RAM_readback": null,
+        "last_completed_transition": [
+          "0xAC1F3D5C",
+          "0xAC1F3D5E"
+        ],
+        "live_W32A_or_CE_session": false,
+        "no_OEM_reset_or_handoff_observed": true,
+        "no_Siemens_MMIO_replies_supplied": true,
+        "pc_transition_trace_sha256": "a06236a2da4737299d9673c0aaa567f8633440f11f11101003c6acfb7b265169",
+        "reset_PC_before_debugger_transfer": "0xA0000000",
+        "standard_register_access_intents_and_returns": [
+          {
+            "did_return_to_debugger": false,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D5E",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A500",
+            "width": 2
+          }
+        ],
+        "stop_PC_last_paused": "0xAC1F3D5E",
+        "stop_address": "0xFFC0000C",
+        "stop_category": "QEMU_process_SIGABRT",
+        "successful_debugger_steps": 16,
+        "traced_translation_block_headers": 17,
+        "transitions_before_first_WTCSR_sha256": "a06236a2da4737299d9673c0aaa567f8633440f11f11101003c6acfb7b265169",
+        "unique_verified_instruction_bytes_sites": 17,
+        "watchdog_write_return_count": 0
+      },
+      "0x8C1F0004": {
+        "debugger_sstep_defaults_leave_IRQ_timers_out": true,
+        "debugger_sstep_mask_observed": "0x7",
+        "diagnostics": [
+          "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+        ],
+        "emulator_binary_sha256": "711063dd4f1245098c06ef6be8977ddb9da465b8e33ddd84eaae0350ccb3fd91",
+        "emulator_version": "QEMU emulator version 10.0.13 (v10.0.13)",
+        "entry_PC_only_transfer": "0x8C1F0004",
+        "first_native_RAM_write": null,
+        "guest_registers_except_PC_preserved_by_debugger": true,
+        "independent_QEMU_WDT_model_write_trace": [],
+        "independent_QEMU_WDT_model_write_trace_enabled": false,
+        "initial_ROMHDR_RAM_readback": null,
+        "last_completed_transition": [
+          "0xAC1F3D5C",
+          "0xAC1F3D5E"
+        ],
+        "live_W32A_or_CE_session": false,
+        "no_OEM_reset_or_handoff_observed": true,
+        "no_Siemens_MMIO_replies_supplied": true,
+        "pc_transition_trace_sha256": "9832a933732d5da878865752b83491c6805d1d4b3c15cfb9eb9e4c294d94f126",
+        "reset_PC_before_debugger_transfer": "0xA0000000",
+        "standard_register_access_intents_and_returns": [
+          {
+            "did_return_to_debugger": false,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D5E",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A500",
+            "width": 2
+          }
+        ],
+        "stop_PC_last_paused": "0xAC1F3D5E",
+        "stop_address": "0xFFC0000C",
+        "stop_category": "QEMU_process_SIGABRT",
+        "successful_debugger_steps": 14,
+        "traced_translation_block_headers": 15,
+        "transitions_before_first_WTCSR_sha256": "9832a933732d5da878865752b83491c6805d1d4b3c15cfb9eb9e4c294d94f126",
+        "unique_verified_instruction_bytes_sites": 15,
+        "watchdog_write_return_count": 0
+      }
+    },
+    "watchdog_candidate": {
+      "0x8C1F0000": {
+        "debugger_sstep_defaults_leave_IRQ_timers_out": true,
+        "debugger_sstep_mask_observed": "0x7",
+        "diagnostics": [
+          "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported"
+        ],
+        "emulator_binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+        "emulator_version": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+        "entry_PC_only_transfer": "0x8C1F0000",
+        "first_native_RAM_write": {
+          "observed_by_debugger": true,
+          "pc": "0xAC1F75F4",
+          "physical": "0x0D4F17DC",
+          "value": "0xB1800000",
+          "virtual": "0xAD4F17DC",
+          "width": 4
+        },
+        "guest_registers_except_PC_preserved_by_debugger": true,
+        "independent_QEMU_WDT_model_write_trace": [
+          {
+            "keyed": true,
+            "register": "WTCSR",
+            "value": "0x0000A500"
+          },
+          {
+            "keyed": true,
+            "register": "WTCSR",
+            "value": "0x0000A505"
+          },
+          {
+            "keyed": true,
+            "register": "WTCNT",
+            "value": "0x00005A00"
+          }
+        ],
+        "independent_QEMU_WDT_model_write_trace_enabled": true,
+        "initial_ROMHDR_RAM_readback": {
+          "agrees_with_GENESIS002_isolated_ROMHDR_reference": true,
+          "byte_count": 49124,
+          "physical_writes_recorded_by_this_guest": true,
+          "sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+          "virtual_begin": "0x8D4F1C00",
+          "virtual_end_exclusive": "0x8D4FDBE4"
+        },
+        "last_completed_transition": [
+          "0x8C1F3EDE",
+          "0x8C1F3EE0"
+        ],
+        "live_W32A_or_CE_session": false,
+        "no_OEM_reset_or_handoff_observed": true,
+        "no_Siemens_MMIO_replies_supplied": true,
+        "pc_transition_trace_sha256": "89d5fdd8ca92a49ae5d9177bd19ac9c5f7f198db72433edc10eb583595ba972c",
+        "reset_PC_before_debugger_transfer": "0xA0000000",
+        "standard_register_access_intents_and_returns": [
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D5E",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A500",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D62",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A505",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC00008",
+            "pc": "0xAC1F3D68",
+            "register": "WTCNT",
+            "value_before_execution": "0x00005A00",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F3D6E",
+            "register": "CCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFD80000",
+            "pc": "0xAC1F3D74",
+            "register": "TOCR",
+            "value_before_execution": "0x00000001",
+            "width": 1
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F7610",
+            "register": "CCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F7616",
+            "register": "CCR",
+            "value_before_execution": "0x00000808",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "read",
+            "p4_address": "0xFF000010",
+            "pc": "0x8C1F3ED0",
+            "register": "MMUCR",
+            "value_before_execution": null,
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF000010",
+            "pc": "0x8C1F3ED8",
+            "register": "MMUCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": false,
+            "direction": "read",
+            "p4_address": "0xFF000034",
+            "pc": "0x8C1F3EE0",
+            "register": "PTEA",
+            "value_before_execution": null,
+            "width": 4
+          }
+        ],
+        "stop_PC_last_paused": "0x8C1F3EE0",
+        "stop_address": "0xFF000034",
+        "stop_category": "QEMU_process_SIGABRT",
+        "successful_debugger_steps": 26002,
+        "traced_translation_block_headers": 26003,
+        "transitions_before_first_WTCSR_sha256": "a06236a2da4737299d9673c0aaa567f8633440f11f11101003c6acfb7b265169",
+        "unique_verified_instruction_bytes_sites": 254,
+        "watchdog_write_return_count": 3
+      },
+      "0x8C1F0004": {
+        "debugger_sstep_defaults_leave_IRQ_timers_out": true,
+        "debugger_sstep_mask_observed": "0x7",
+        "diagnostics": [
+          "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported"
+        ],
+        "emulator_binary_sha256": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+        "emulator_version": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+        "entry_PC_only_transfer": "0x8C1F0004",
+        "first_native_RAM_write": {
+          "observed_by_debugger": true,
+          "pc": "0xAC1F75F4",
+          "physical": "0x0D4F17DC",
+          "value": "0xB1800000",
+          "virtual": "0xAD4F17DC",
+          "width": 4
+        },
+        "guest_registers_except_PC_preserved_by_debugger": true,
+        "independent_QEMU_WDT_model_write_trace": [
+          {
+            "keyed": true,
+            "register": "WTCSR",
+            "value": "0x0000A500"
+          },
+          {
+            "keyed": true,
+            "register": "WTCSR",
+            "value": "0x0000A505"
+          },
+          {
+            "keyed": true,
+            "register": "WTCNT",
+            "value": "0x00005A00"
+          }
+        ],
+        "independent_QEMU_WDT_model_write_trace_enabled": true,
+        "initial_ROMHDR_RAM_readback": {
+          "agrees_with_GENESIS002_isolated_ROMHDR_reference": true,
+          "byte_count": 49124,
+          "physical_writes_recorded_by_this_guest": true,
+          "sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+          "virtual_begin": "0x8D4F1C00",
+          "virtual_end_exclusive": "0x8D4FDBE4"
+        },
+        "last_completed_transition": [
+          "0x8C1F3EDE",
+          "0x8C1F3EE0"
+        ],
+        "live_W32A_or_CE_session": false,
+        "no_OEM_reset_or_handoff_observed": true,
+        "no_Siemens_MMIO_replies_supplied": true,
+        "pc_transition_trace_sha256": "82083b76768119e55e60c3d5643c7edddcbd87e7c4684473404d23d2468ae13e",
+        "reset_PC_before_debugger_transfer": "0xA0000000",
+        "standard_register_access_intents_and_returns": [
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D5E",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A500",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC0000C",
+            "pc": "0xAC1F3D62",
+            "register": "WTCSR",
+            "value_before_execution": "0x0000A505",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFC00008",
+            "pc": "0xAC1F3D68",
+            "register": "WTCNT",
+            "value_before_execution": "0x00005A00",
+            "width": 2
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F3D6E",
+            "register": "CCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFFD80000",
+            "pc": "0xAC1F3D74",
+            "register": "TOCR",
+            "value_before_execution": "0x00000001",
+            "width": 1
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F7610",
+            "register": "CCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF00001C",
+            "pc": "0xAC1F7616",
+            "register": "CCR",
+            "value_before_execution": "0x00000808",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "read",
+            "p4_address": "0xFF000010",
+            "pc": "0x8C1F3ED0",
+            "register": "MMUCR",
+            "value_before_execution": null,
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": true,
+            "direction": "write",
+            "p4_address": "0xFF000010",
+            "pc": "0x8C1F3ED8",
+            "register": "MMUCR",
+            "value_before_execution": "0x00000000",
+            "width": 4
+          },
+          {
+            "did_return_to_debugger": false,
+            "direction": "read",
+            "p4_address": "0xFF000034",
+            "pc": "0x8C1F3EE0",
+            "register": "PTEA",
+            "value_before_execution": null,
+            "width": 4
+          }
+        ],
+        "stop_PC_last_paused": "0x8C1F3EE0",
+        "stop_address": "0xFF000034",
+        "stop_category": "QEMU_process_SIGABRT",
+        "successful_debugger_steps": 26000,
+        "traced_translation_block_headers": 26001,
+        "transitions_before_first_WTCSR_sha256": "9832a933732d5da878865752b83491c6805d1d4b3c15cfb9eb9e4c294d94f126",
+        "unique_verified_instruction_bytes_sites": 252,
+        "watchdog_write_return_count": 3
+      }
+    }
+  },
+  "scope": "bounded stock NK execution after an explicit debugger PC transfer on generic R2D; not OEM reset"
+}

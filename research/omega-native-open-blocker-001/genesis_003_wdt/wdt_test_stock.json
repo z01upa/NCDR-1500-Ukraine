@@ -1,0 +1,621 @@
+{
+  "Windows_CE_boot": false,
+  "binutils": "GNU assembler (GNU Binutils for Debian) 2.44",
+  "documented_tests_passed": 0,
+  "expected": "stock-missing",
+  "fixture_source_sha256": "cc94f21b6b5b5d43c25366fdfa5fd7eccdd39d6e8644989d3eb4136613074493",
+  "loop_time_control": {
+    "divider2_input_model_hz": 60000000,
+    "icount_shift": 5
+  },
+  "meets_expectation": true,
+  "qemu": "QEMU emulator version 10.0.13 (v10.0.13)",
+  "qemu_executable_sha256": "711063dd4f1245098c06ef6be8977ddb9da465b8e33ddd84eaae0350ccb3fd91",
+  "scope": "authored SH-4 R2D conformance probes, no OEM, no ISO, no unknown MMIO",
+  "stock_missing_reproduced": 24,
+  "terminal_kind_counts": {
+    "process_SIGABRT": 24
+  },
+  "tests": [
+    {
+      "case": 0,
+      "device_diagnostic": [
+        "byte read to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "c89d06f74078a2e0e485541c777544a0918b090d785f206079c13d41dd95c5bc"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "cold_register_defaults",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 1,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "6344472078951a971cc96b8c1adc2fbaad19df702f517883d0bd800704614769"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "keyed_P4_roundtrip",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 2,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "2d750be0e6788eb8e4f965ee376d677cbadc2d19ca2b723d8b1d895dbf154a25"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "wrong_and_crossed_keys",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 3,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "3e09306e9672b3c2ad7bee247a8663735f4a6a9bb37881789e3a0efc31514cd7"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "WTCNT_byte_write",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 4,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "4a79ad74bbe4da959e0942f11845c5aed17fdeeabcb514530f85f5ed60887298"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "WTCSR_byte_write",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 5,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "adbe084e549398d441082d4e4747bab731d85c08c79ccab55fdea2b821dacd76"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "WTCNT_long_write",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 6,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "197b802ab71213a54c20ff4b6361ef070d6162533a8d28be865b70be478b8300"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "WTCSR_long_write",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 7,
+      "device_diagnostic": [
+        "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "c3c834e24be109da7bb10b40de14023d42a7a4a04cd4cf8d330ffd27c135b011"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "Area7_noncacheable_TLB_alias",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 8,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "680ee5ef086ada0cc24ecec64571f15e66b5dad0b389adcb77ff2a3cc1e24c33"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "stop_freeze_and_resume",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 9,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "ff83cedb90b68447e1a7734d75cc4ad1e10b7f1f751ba10b0c4d1e81d17d1cbf"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "active_keyed_feed",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 10,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "0024d29da185e80d7b9b0de616b033239849d1f00f61b0238bb862af5c9b3f7e"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS0_by_32",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 11,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 512,
+        "sha256": "a857e391db59d613d194015289fedc105b1989c689fc6c907ba3e5216e755ba3"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS1_by_64",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 12,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 1024,
+        "sha256": "047ae8ec067fb817c7ac6f74ca167fd3f38f81e2458ea41f59e5fa395d5ea842"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS2_by_128",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 13,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 2048,
+        "sha256": "18e59d5aa16ae777ccc6d9d19448aa1a86f9a89939c76c2dcff6a1707a5217ac"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS3_by_256",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 14,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 4096,
+        "sha256": "2e22a2e521c467cd3036b12748aedd097396a9a8dacb5a67cd3f85e6ba5c0185"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS4_by_512",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 15,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 8192,
+        "sha256": "2f1c6fef1c4a4edd8ac6be722090d2a9abdd6712ee7fab0cc25459f4ffc0a383"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS5_by_1024",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 16,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 16384,
+        "sha256": "cf9eb9a37ee7924c31952904b39a6d1b842245283af2539fb6f95cc4044a444b"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS6_by_2048",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 17,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 32768,
+        "sha256": "fbe09c79446190e62e8a0bd23860cfcd375a64665b8eeb0ac145b3af12f0114e"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "divider_CKS7_by_4096",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 18,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "e683abd260d16f3f7ad6ab785a865de2548e1d5c0c6d09e3feed1e9599536196"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "interval_IRQ_priority_F",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 19,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "1ba0331403cd06c1509f05912a33598aef802a9049273a8d9b5a416300c92393"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "interval_priority_zero",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 20,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5712,
+        "delay_loop_iterations": 256,
+        "sha256": "06a0459c7107b185b33f8b0d57c659dd07d0044e2944a87f8cf54ba3cf4db156"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "interval_pending_under_BL",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 21,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5716,
+        "delay_loop_iterations": 256,
+        "sha256": "619723d2a1066340cbcff838d2b03a1c89aa5c5f610534c8e3972ed88d7d00a0"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "interval_interrupt_repeats_after_ack",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 22,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "d818f1c8c599173e8751e5774b8f55227df77950f326c8b62963170f4eb3d3a0"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "watchdog_power_on_reset",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    },
+    {
+      "case": 23,
+      "device_diagnostic": [
+        "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported"
+      ],
+      "documented_controls": {
+        "genuine_guest_receipt": false
+      },
+      "emulator_exit_code": -6,
+      "fixture": {
+        "bytes": 5704,
+        "delay_loop_iterations": 256,
+        "sha256": "ffd5091bc4ca5adb30e470904c81f41a97c59a0112b15f807538deef71d184b0"
+      },
+      "guest": null,
+      "harness_issue": null,
+      "initial_PC": 2684354560,
+      "label": "watchdog_manual_reset",
+      "pass_documented": false,
+      "qmp_event_counts": {},
+      "qmp_events_first_8": [],
+      "stock_expected_WDT_Missing": true,
+      "terminal": "process_SIGABRT",
+      "terminal_PC": null
+    }
+  ]
+}

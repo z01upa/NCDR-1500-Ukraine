@@ -1,0 +1,55 @@
+{
+  "upstream_version": "10.0.13",
+  "upstream_commit": "98f88efe8f07067667b8d9b1a5ce9551d34036c1",
+  "build_target": "sh4-softmmu",
+  "emulator_binary_sha256_this_lab_only": {
+    "upstream_stock": "711063dd4f1245098c06ef6be8977ddb9da465b8e33ddd84eaae0350ccb3fd91",
+    "watchdog_only": "a31c4fdbd038cc1b35f3bbad90e2a1ea15e747922532694e2852b095eadf9c5b",
+    "watchdog_and_optional_PTEA": "01c430358da9be30d0f0e58a5d2daa638b863bd1744d6636bf263c7197769401"
+  },
+  "fixture_and_patch_sha256": {
+    "watchdog-qemu-10.0.13.patch": "4867f7269e3d07a05dc14097b53d946dba40ebe916e21593e4ee33ce34e2d88c",
+    "watchdog-optional-ptea-readback.patch": "7cf8b3ff61301ebdb48fc28297202fb1f19899873a89dee933237f28ec1b04c8",
+    "watchdog_qtest.py": "da19bce843272fa521c6573399d1fcf95905fd1f1dc24aa400db97a4718511c6",
+    "watchdog_ptea_probe.S": "5543f74214f38db0610f4b02fc751ec9845421613be26e9177ecce7a94df2979",
+    "watchdog_ptea_probe.py": "f9faf2dbe5b53d4f05b4d205ab25a654b1edee037268d5c2163fa6031e8fc00b"
+  },
+  "controller_qtest": {
+    "watchdog_only": {
+      "SH7750R_passed": 212,
+      "SH7751R_passed": 212
+    },
+    "watchdog_and_optional_PTEA": {
+      "SH7750R_passed": 212,
+      "SH7751R_passed": 212
+    },
+    "stock_first_byte_read": "unsupported WTCNT_A7",
+    "divider2_model_input_Hz": 60000000,
+    "scope": "deterministic virtual time and MMIO; no guest or OEM inputs"
+  },
+  "PTEA_TCG_control": {
+    "watchdog_only": {
+      "SH7750R": "named SIGABRT",
+      "SH7751R": "named SIGABRT"
+    },
+    "watchdog_and_optional_PTEA": {
+      "SH7750R": {
+        "PTEA_after_explicit_writes": [
+          11,
+          4,
+          0
+        ],
+        "TTB_unchanged": true
+      },
+      "SH7751R": {
+        "PTEA_after_explicit_writes": [
+          11,
+          4,
+          0
+        ],
+        "TTB_unchanged": true
+      }
+    },
+    "scope": "authored guest, 32-bit P4 state readback, no board-specific values"
+  }
+}

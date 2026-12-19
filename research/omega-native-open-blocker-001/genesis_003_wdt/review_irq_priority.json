@@ -1,0 +1,58 @@
+{
+  "base_fixture_sha256": "cc94f21b6b5b5d43c25366fdfa5fd7eccdd39d6e8644989d3eb4136613074493",
+  "mismatches_priority_imask": [
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "renesas_complete_mask_contract": false,
+  "results": [
+    {
+      "authored_fixture_sha256": "d824a4952514d09c6d8b527af80c50a1b89af94a522b55862b3643f1046c78b0",
+      "expected_delivery": true,
+      "guest_vector": 1376,
+      "iprb_priority": 4,
+      "iprb_readback": 16384,
+      "observed_delivery": true,
+      "sr_imask": 3,
+      "wtcsr_after_interval": 5
+    },
+    {
+      "authored_fixture_sha256": "9e8332ffe2e9f5da9849cb66524b846b87c5dce20792c8c59e56c31eb75af178",
+      "expected_delivery": false,
+      "guest_vector": 1376,
+      "iprb_priority": 4,
+      "iprb_readback": 16384,
+      "observed_delivery": true,
+      "sr_imask": 4,
+      "wtcsr_after_interval": 5
+    },
+    {
+      "authored_fixture_sha256": "807f934e2e2fe9899bf72581f78830a125bedf5b6896ff56d39b00b3b3272ece",
+      "expected_delivery": false,
+      "guest_vector": 1376,
+      "iprb_priority": 4,
+      "iprb_readback": 16384,
+      "observed_delivery": true,
+      "sr_imask": 7,
+      "wtcsr_after_interval": 5
+    },
+    {
+      "authored_fixture_sha256": "8e5f8df28a4637b58b4da99c2247f6c65b918f6b9952a6f8df3d75f229d33763",
+      "expected_delivery": false,
+      "guest_vector": 0,
+      "iprb_priority": 4,
+      "iprb_readback": 16384,
+      "observed_delivery": false,
+      "sr_imask": 15,
+      "wtcsr_after_interval": 141
+    }
+  ],
+  "scope": "authored R2D only, no Siemens or Windows CE",
+  "version": "QEMU emulator version 10.0.13 (v10.0.13-dirty)"
+}

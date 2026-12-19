@@ -1,0 +1,105 @@
+{
+  "ce_live": false,
+  "optical_media": false,
+  "results": [
+    {
+      "after_reset_entry": "direct_veneer_at_ac800000",
+      "case": "external_host_cold",
+      "direct_veneer_sha256": "65e2cf2d08f0bf3e13e6aff7e2e4c569406a3999e34a2e8e82aa097f3034fc18",
+      "fixture_registers": {
+        "expevt": 0,
+        "phase": 51,
+        "prior_phase": 17,
+        "sr": 1879048432,
+        "vbr": 0,
+        "wtcnt_after_freeze": 0,
+        "wtcnt_after_wait_without_write": 0,
+        "wtcnt_at_reset_entry": 0,
+        "wtcsr_at_reset_entry": 0
+      },
+      "host_reset_pc_if_stimulated": "0xac800000",
+      "initial_pc": "0xac800000",
+      "observed_internal_wdt_entry": [],
+      "observed_wdt_overflows": [],
+      "pflash_firmware_sha256": "9399a33d366833afe70bf9ee3d3078164731ec18262121c08d784a04f251ab90",
+      "qmp_system_events": [
+        [
+          "RESET",
+          {
+            "guest": false,
+            "reason": "host-qmp-system-reset"
+          }
+        ]
+      ]
+    },
+    {
+      "after_reset_entry": "pflash_at_a0000000",
+      "case": "internal_wdt_power_on",
+      "direct_veneer_sha256": "7b13262096dd5c84d32db8c2d27fa7ae25f1aaadad0211303aad4b8c07bd18ca",
+      "fixture_registers": {
+        "expevt": 0,
+        "phase": 34,
+        "prior_phase": 17,
+        "sr": 1879048433,
+        "vbr": 0,
+        "wtcnt_after_freeze": 2,
+        "wtcnt_after_wait_without_write": 2,
+        "wtcnt_at_reset_entry": 0,
+        "wtcsr_at_reset_entry": 215
+      },
+      "host_reset_pc_if_stimulated": null,
+      "initial_pc": "0xac800000",
+      "observed_internal_wdt_entry": [
+        "manual=0 wtcnt=0x00 wtcsr=0xd7"
+      ],
+      "observed_wdt_overflows": [
+        "wtcnt=0x00 wtcsr=0xd7"
+      ],
+      "pflash_firmware_sha256": "18135177dd3d6f1b04d3f345878d264de44f544766e12ddb36e17eae5d3fce67",
+      "qmp_system_events": [
+        [
+          "WATCHDOG",
+          {
+            "action": "reset"
+          }
+        ],
+        [
+          "RESET",
+          {
+            "guest": true,
+            "reason": "guest-reset"
+          }
+        ]
+      ]
+    },
+    {
+      "after_reset_entry": "pflash_at_a0000000",
+      "case": "internal_wdt_manual",
+      "direct_veneer_sha256": "c4afa3d96d54a51d456d080124e6151e3214c72eb201ce60d84b35007cff412a",
+      "fixture_registers": {
+        "expevt": 32,
+        "phase": 34,
+        "prior_phase": 17,
+        "sr": 1879048433,
+        "vbr": 0,
+        "wtcnt_after_freeze": 2,
+        "wtcnt_after_wait_without_write": 2,
+        "wtcnt_at_reset_entry": 0,
+        "wtcsr_at_reset_entry": 247
+      },
+      "host_reset_pc_if_stimulated": null,
+      "initial_pc": "0xac800000",
+      "observed_internal_wdt_entry": [
+        "manual=1 wtcnt=0x00 wtcsr=0xf7"
+      ],
+      "observed_wdt_overflows": [
+        "wtcnt=0x00 wtcsr=0xf7"
+      ],
+      "pflash_firmware_sha256": "90067e469c9b19d1df3eb5932cef41dff2ac69613cde769046263b4b5e80a5cc",
+      "qmp_system_events": []
+    }
+  ],
+  "scope": "two authored SH4 payloads; R2D direct-loader negative discriminator",
+  "siemens_rom": false,
+  "version": "QEMU emulator version 10.0.13 (v10.0.13-dirty)"
+}

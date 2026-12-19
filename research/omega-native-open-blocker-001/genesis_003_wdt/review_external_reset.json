@@ -1,0 +1,71 @@
+{
+  "ce_live": false,
+  "fixture_sha256": "582345fbe969f0f420789543114436866cdd1db3a08e7f7edf0846b6999979c0",
+  "fixture_size": 172,
+  "optical_media": false,
+  "patched": {
+    "after_host_reset": {
+      "dirty_expevt": 480,
+      "dirty_vbr": 2889744640,
+      "live_wtcnt": 93,
+      "live_wtcsr": 67,
+      "phase": 34,
+      "post_reset_expevt": 0,
+      "post_reset_sr": 1879048432,
+      "post_reset_vbr": 0,
+      "post_reset_wtcnt": 0,
+      "post_reset_wtcsr": 0,
+      "poweron_expevt": 0,
+      "poweron_sr": 1879048433,
+      "poweron_vbr": 0,
+      "poweron_wtcnt": 0,
+      "poweron_wtcsr": 0,
+      "prior_phase_seen": 17,
+      "programmed_wtcnt": 93,
+      "programmed_wtcsr": 67
+    },
+    "before_reset": {
+      "dirty_expevt": 480,
+      "dirty_vbr": 2889744640,
+      "live_wtcnt": 93,
+      "live_wtcsr": 67,
+      "phase": 17,
+      "post_reset_expevt": 0,
+      "post_reset_sr": 0,
+      "post_reset_vbr": 0,
+      "post_reset_wtcnt": 0,
+      "post_reset_wtcsr": 0,
+      "poweron_expevt": 0,
+      "poweron_sr": 1879048433,
+      "poweron_vbr": 0,
+      "poweron_wtcnt": 0,
+      "poweron_wtcsr": 0,
+      "prior_phase_seen": 0,
+      "programmed_wtcnt": 93,
+      "programmed_wtcsr": 67
+    },
+    "reset_event": {
+      "guest": false,
+      "reason": "host-qmp-system-reset"
+    },
+    "reset_pc_host_qmp": "0xa0000000",
+    "reset_pc_initial": "0xa0000000",
+    "retained_scratch_reused_only_to_detect_second_entry": true,
+    "stop_resume_negative_fresh_mmio": {
+      "control": 67,
+      "counter": 93,
+      "polls_increased": true
+    },
+    "version": "QEMU emulator version 10.0.13 (v10.0.13-dirty)"
+  },
+  "qmp_helper_sha256": "7e0dd5f65e8572e1a9ff1f3c50f39ae4386e27c4afe449a39f16103b35ce4191",
+  "scope": "synthetic_SH7751R_R2D_host_QMP_cold_reset_only",
+  "siemens_rom": false,
+  "stock": {
+    "device_message": "byte read to SH7750_WTCNT_A7 (0x000000001fc00008) not supported",
+    "note": "same synthetic fixture first documented WTCNT byte read",
+    "reset_pc": "0xa0000000",
+    "termination": "SIGABRT",
+    "version": "QEMU emulator version 10.0.13 (v10.0.13)"
+  }
+}

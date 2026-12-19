@@ -1,0 +1,74 @@
+{
+  "PTEA_reset_initial_value_asserted": false,
+  "qemu_versions": {
+    "wdt_and_optional_ptea": "QEMU emulator version 10.0.13 (v10.0.13-dirty)",
+    "wdt_only": "QEMU emulator version 10.0.13 (v10.0.13-dirty)"
+  },
+  "results": [
+    {
+      "cpu": "sh7750r",
+      "optional_ptea_positive": [
+        {
+          "read": 5,
+          "read_alias": "0xff000034",
+          "source_alias_readback_matches": true,
+          "written": 5,
+          "written_address": "0x1f000034"
+        },
+        {
+          "read": 11,
+          "read_alias": "0x1f000034",
+          "source_alias_readback_matches": true,
+          "written": 11,
+          "written_address": "0xff000034"
+        },
+        {
+          "read": 0,
+          "read_alias": "0xff000034",
+          "source_alias_readback_matches": true,
+          "written": 0,
+          "written_address": "0x1f000034"
+        }
+      ],
+      "wdt_only_negative": {
+        "attempted_read": "0xff000034",
+        "diagnostic": "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported",
+        "documented_width_write_completed": true,
+        "result": "SIGABRT"
+      }
+    },
+    {
+      "cpu": "sh7751r",
+      "optional_ptea_positive": [
+        {
+          "read": 5,
+          "read_alias": "0xff000034",
+          "source_alias_readback_matches": true,
+          "written": 5,
+          "written_address": "0x1f000034"
+        },
+        {
+          "read": 11,
+          "read_alias": "0x1f000034",
+          "source_alias_readback_matches": true,
+          "written": 11,
+          "written_address": "0xff000034"
+        },
+        {
+          "read": 0,
+          "read_alias": "0xff000034",
+          "source_alias_readback_matches": true,
+          "written": 0,
+          "written_address": "0x1f000034"
+        }
+      ],
+      "wdt_only_negative": {
+        "attempted_read": "0xff000034",
+        "diagnostic": "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported",
+        "documented_width_write_completed": true,
+        "result": "SIGABRT"
+      }
+    }
+  ],
+  "scope": "physical QEMU qtest MMIO without guest, no Siemens ROM or external bus"
+}
