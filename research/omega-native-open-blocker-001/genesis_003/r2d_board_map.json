@@ -1,0 +1,95 @@
+{
+  "no_binding_status": "named mappings only, no assumptions for unmapped accesses",
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "register_values_observed": false,
+  "rows": [
+    {
+      "P2_virt": "0xb4000000",
+      "containing_flatview_regions": [],
+      "label": "ATAPI command base",
+      "mapped_span_probe_bytes": 2,
+      "physical": "0x14000000",
+      "scope": "Siemens OAL/ATAPI"
+    },
+    {
+      "P2_virt": "0xb6000000",
+      "containing_flatview_regions": [],
+      "label": "ATAPI control base",
+      "mapped_span_probe_bytes": 2,
+      "physical": "0x16000000",
+      "scope": "Siemens OAL/ATAPI"
+    },
+    {
+      "P2_virt": "0xb2800000",
+      "containing_flatview_regions": [],
+      "label": "ATAPI IRQ mask aperture",
+      "mapped_span_probe_bytes": 1,
+      "physical": "0x12800000",
+      "scope": "Siemens OAL"
+    },
+    {
+      "P2_virt": "0xb900000e",
+      "containing_flatview_regions": [],
+      "label": "optional debug UART bank 0",
+      "mapped_span_probe_bytes": 1,
+      "physical": "0x1900000e",
+      "scope": "Siemens debug"
+    },
+    {
+      "P2_virt": "0xb9a0000e",
+      "containing_flatview_regions": [],
+      "label": "optional debug UART bank 1",
+      "mapped_span_probe_bytes": 1,
+      "physical": "0x19a0000e",
+      "scope": "Siemens debug"
+    },
+    {
+      "P2_virt": "0xb9500000",
+      "containing_flatview_regions": [],
+      "label": "debug mirror byte store",
+      "mapped_span_probe_bytes": 1,
+      "physical": "0x19500000",
+      "scope": "Siemens debug"
+    },
+    {
+      "P2_virt": "0xb1000000",
+      "containing_flatview_regions": [],
+      "label": "UART-like hardware aperture",
+      "mapped_span_probe_bytes": 1,
+      "physical": "0x11000000",
+      "scope": "Siemens NK/serial"
+    },
+    {
+      "P2_virt": "0xb4001000",
+      "containing_flatview_regions": [
+        "ide-mmio.1"
+      ],
+      "label": "generic R2D IDE data positive",
+      "mapped_span_probe_bytes": 2,
+      "physical": "0x14001000",
+      "scope": "generic R2D"
+    },
+    {
+      "P2_virt": "0xb400080c",
+      "containing_flatview_regions": [
+        "ide-mmio.2"
+      ],
+      "label": "generic R2D IDE control positive",
+      "mapped_span_probe_bytes": 2,
+      "physical": "0x1400080c",
+      "scope": "generic R2D"
+    },
+    {
+      "P2_virt": "0xad4f17dc",
+      "containing_flatview_regions": [
+        "r2d.sdram"
+      ],
+      "label": "generic RAM positive",
+      "mapped_span_probe_bytes": 4,
+      "physical": "0xd4f17dc",
+      "scope": "generic R2D"
+    }
+  ],
+  "scope": "actual R2D system FlatView at reset with empty ATAPI drive, CPU paused",
+  "stock_code_executed": false
+}

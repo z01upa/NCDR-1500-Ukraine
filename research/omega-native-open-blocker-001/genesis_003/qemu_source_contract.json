@@ -1,0 +1,336 @@
+{
+  "no_OEM_image": true,
+  "scope": "static selected upstream handler audit; runtime not tested here",
+  "tags": {
+    "v10.0.13": {
+      "BCR1_lowercase_field_references_in_this_translation_unit": [
+        56,
+        219,
+        341
+      ],
+      "handlers": {
+        "sh7750_mem_readl": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "return s->bcr1;",
+              "line": 218,
+              "stored_or_read_from_field": true
+            },
+            "INTEVT": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.intevt;",
+              "line": 245,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.mmucr;",
+              "line": 231,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.pteh;",
+              "line": 233,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writel": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr1 = mem_value;",
+              "line": 340,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "if (mem_value & MMUCR_TI) {",
+              "line": 370,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "defaulted": false,
+              "handler_first_statement": "s->cpu->env.ptea = mem_value & 0x0000000f;",
+              "line": 386,
+              "stored_or_read_from_field": true
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "/* If asid changes, clear all registered tlb entries. */",
+              "line": 376,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writew": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR2": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr2 = mem_value;",
+              "line": 287,
+              "stored_or_read_from_field": true
+            },
+            "RTCSR": {
+              "defaulted": false,
+              "handler_first_statement": "ignore_access(\"word write\", addr);",
+              "line": 301,
+              "stored_or_read_from_field": false
+            },
+            "WTCNT": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "WTCSR": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            }
+          }
+        }
+      },
+      "source": "https://github.com/qemu/qemu/blob/v10.0.13/hw/sh4/sh7750.c",
+      "source_sha256": "15af845f54d79f07443982d9cbce8eebac144e347a4bd5ea757c281b486bc3bb"
+    },
+    "v11.0.0": {
+      "BCR1_lowercase_field_references_in_this_translation_unit": [
+        56,
+        219,
+        341
+      ],
+      "handlers": {
+        "sh7750_mem_readl": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "return s->bcr1;",
+              "line": 218,
+              "stored_or_read_from_field": true
+            },
+            "INTEVT": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.intevt;",
+              "line": 245,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.mmucr;",
+              "line": 231,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.pteh;",
+              "line": 233,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writel": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr1 = mem_value;",
+              "line": 340,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "if (mem_value & MMUCR_TI) {",
+              "line": 370,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "defaulted": false,
+              "handler_first_statement": "s->cpu->env.ptea = mem_value & 0x0000000f;",
+              "line": 386,
+              "stored_or_read_from_field": true
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "/* If asid changes, clear all registered tlb entries. */",
+              "line": 376,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writew": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR2": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr2 = mem_value;",
+              "line": 287,
+              "stored_or_read_from_field": true
+            },
+            "RTCSR": {
+              "defaulted": false,
+              "handler_first_statement": "ignore_access(\"word write\", addr);",
+              "line": 301,
+              "stored_or_read_from_field": false
+            },
+            "WTCNT": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "WTCSR": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            }
+          }
+        }
+      },
+      "source": "https://github.com/qemu/qemu/blob/v11.0.0/hw/sh4/sh7750.c",
+      "source_sha256": "5956205262772a1fea0bb6967c83634c18619099dd4070549e8168f53411cb4e"
+    },
+    "v11.1.3": {
+      "BCR1_lowercase_field_references_in_this_translation_unit": [
+        56,
+        219,
+        341
+      ],
+      "handlers": {
+        "sh7750_mem_readl": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "return s->bcr1;",
+              "line": 218,
+              "stored_or_read_from_field": true
+            },
+            "INTEVT": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.intevt;",
+              "line": 245,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.mmucr;",
+              "line": 231,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "return s->cpu->env.pteh;",
+              "line": 233,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writel": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR1": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr1 = mem_value;",
+              "line": 340,
+              "stored_or_read_from_field": true
+            },
+            "MMUCR": {
+              "defaulted": false,
+              "handler_first_statement": "if (mem_value & MMUCR_TI) {",
+              "line": 370,
+              "stored_or_read_from_field": true
+            },
+            "PTEA": {
+              "defaulted": false,
+              "handler_first_statement": "s->cpu->env.ptea = mem_value & 0x0000000f;",
+              "line": 386,
+              "stored_or_read_from_field": true
+            },
+            "PTEH": {
+              "defaulted": false,
+              "handler_first_statement": "/* If asid changes, clear all registered tlb entries. */",
+              "line": 376,
+              "stored_or_read_from_field": true
+            }
+          }
+        },
+        "sh7750_mem_writew": {
+          "default": {
+            "abort": true,
+            "error_access": true
+          },
+          "registers": {
+            "BCR2": {
+              "defaulted": false,
+              "handler_first_statement": "s->bcr2 = mem_value;",
+              "line": 287,
+              "stored_or_read_from_field": true
+            },
+            "RTCSR": {
+              "defaulted": false,
+              "handler_first_statement": "ignore_access(\"word write\", addr);",
+              "line": 301,
+              "stored_or_read_from_field": false
+            },
+            "WTCNT": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            },
+            "WTCSR": {
+              "default_aborts": true,
+              "defaulted": true,
+              "line": null
+            }
+          }
+        }
+      },
+      "source": "https://github.com/qemu/qemu/blob/v11.1.3/hw/sh4/sh7750.c",
+      "source_sha256": "d69060de8c42da410142414476e4330bbdb46bdef28a621b38249aa30af820d4"
+    }
+  }
+}

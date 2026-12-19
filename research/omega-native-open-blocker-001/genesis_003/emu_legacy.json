@@ -1,0 +1,94 @@
+{
+  "cases": {
+    "mmu/1": {
+      "authored_fixture": {
+        "bytes": 9488,
+        "sha256": "a47ee9a65798061e7901effb138bdf73b1dd9c137e8680d9aea3f9509fedeb55"
+      },
+      "fault": "unsupported CALLOTHER at a0000050",
+      "last_pc": 2684354640,
+      "observed": {
+        "before_exception_r4_bank": 0,
+        "expevt": 0,
+        "magic": 1194544461,
+        "mmucr_before": 0,
+        "outcome": 0,
+        "p1_word_a": 0,
+        "p2_word_a": 0,
+        "p2_word_b": 0,
+        "physical_a_after_exception": 0,
+        "pteh": 0,
+        "spc": 0,
+        "ssr": 0,
+        "tea": 0,
+        "value_a1": 0,
+        "value_a2": 0,
+        "value_a3": 0,
+        "value_b1": 0,
+        "value_b2": 0,
+        "vector_offset_high_byte": 0
+      },
+      "reached_authored_end": false,
+      "steps": 41
+    },
+    "mmu/4": {
+      "authored_fixture": {
+        "bytes": 9488,
+        "sha256": "5871df37898df27829d1a504af4453999428fdee597ea676a0a9b755f1ffb387"
+      },
+      "fault": "unmapped operand 8c020024/4 at a0000040",
+      "last_pc": 2684354624,
+      "observed": {
+        "before_exception_r4_bank": 0,
+        "expevt": 0,
+        "magic": 1194544461,
+        "mmucr_before": 0,
+        "outcome": 0,
+        "p1_word_a": 0,
+        "p2_word_a": 0,
+        "p2_word_b": 0,
+        "physical_a_after_exception": 0,
+        "pteh": 0,
+        "spc": 0,
+        "ssr": 0,
+        "tea": 0,
+        "value_a1": 0,
+        "value_a2": 0,
+        "value_a3": 0,
+        "value_b1": 0,
+        "value_b2": 0,
+        "vector_offset_high_byte": 0
+      },
+      "reached_authored_end": false,
+      "steps": 33
+    },
+    "tmu0/1": {
+      "authored_fixture": {
+        "bytes": 5760,
+        "sha256": "a8e9799054c32449497a12cd92848dc0ce4c58b6a82a67a08e3aebecbd852e63"
+      },
+      "fault": null,
+      "last_pc": 2684354660,
+      "observed": {
+        "intevt": 0,
+        "ipra": 16384,
+        "irq_count": 0,
+        "irq_count_after_first_wait": 0,
+        "magic": 1194546253,
+        "outcome": 1,
+        "ssr_irq_entry": 0,
+        "tcnt_after_first_wait": 63,
+        "tcr_after_first_wait": 32,
+        "tcr_at_irq_entry": 0,
+        "tcr_final": 32,
+        "vbr_seen_in_irq": 0
+      },
+      "reached_authored_end": true,
+      "steps": 4145
+    }
+  },
+  "opened_oem_image": false,
+  "pypcode": "3.3.3",
+  "scope": "unchanged byte-addressed lab interpreter, authored code only",
+  "vm_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+}

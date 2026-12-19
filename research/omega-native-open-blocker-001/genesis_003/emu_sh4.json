@@ -1,0 +1,551 @@
+{
+  "all_documented_controls_observed": false,
+  "binutils": "GNU assembler (GNU Binutils for Debian) 2.44",
+  "families": {
+    "mmu": {
+      "address_translation_disabled": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "5871df37898df27829d1a504af4453999428fdee597ea676a0a9b755f1ffb387"
+        },
+        "case": 4,
+        "documented_controls": {
+          "P0_is_direct_with_AT_disabled": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 0,
+          "magic": 1194544461,
+          "mmucr_before": 0,
+          "outcome": 1,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 0,
+          "pteh": 0,
+          "spc": 0,
+          "ssr": 0,
+          "tea": 0,
+          "value_a1": 288576887,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "initial_page_write": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "7b9c7a52e4ebbf418bd0f57e9129ec3962eab942310f275d1067876122c9683a"
+        },
+        "case": 8,
+        "documented_controls": {
+          "initial_write_trap_no_physical_store": true,
+          "mapped_before_negative": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 128,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 4210737,
+          "spc": 2684354704,
+          "ssr": 1073742064,
+          "tea": 4210724,
+          "value_a1": 288576887,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 1
+        },
+        "reset_pc": 2684354560
+      },
+      "invalidate_TLB": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "c06d8e72383cfbeacdc0547c3a99a898dbed81eeb42e0fb16055157880bddcbf"
+        },
+        "case": 5,
+        "documented_controls": {
+          "actual_read_or_fetch_miss": true,
+          "fault_VPN_and_context": true,
+          "mapped_before_negative": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 64,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 4210737,
+          "spc": 2684354722,
+          "ssr": 1073742064,
+          "tea": 4210724,
+          "value_a1": 288576887,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 4
+        },
+        "reset_pc": 2684354560
+      },
+      "next_4KiB_page": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "4d78cf67d79f6bf7fccd2914933e91521af6e017e5b53ec77d0fa8737c5111e8"
+        },
+        "case": 3,
+        "documented_controls": {
+          "actual_read_or_fetch_miss": true,
+          "fault_VPN_and_context": true,
+          "mapped_before_negative": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 64,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 4214833,
+          "spc": 2684354704,
+          "ssr": 1073742064,
+          "tea": 4214820,
+          "value_a1": 288576887,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 4
+        },
+        "reset_pc": 2684354560
+      },
+      "nonresident_ASID": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "3880e601a744061392203a874118c82b76c9afaa14b291dca3ce4f5b442ee75b"
+        },
+        "case": 2,
+        "documented_controls": {
+          "actual_read_or_fetch_miss": true,
+          "fault_VPN_and_context": true,
+          "mapped_before_negative": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 64,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 4210739,
+          "spc": 2684354722,
+          "ssr": 1073742064,
+          "tea": 4210724,
+          "value_a1": 288576887,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 4
+        },
+        "reset_pc": 2684354560
+      },
+      "same_VPN_two_ASIDs": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "a47ee9a65798061e7901effb138bdf73b1dd9c137e8680d9aea3f9509fedeb55"
+        },
+        "case": 1,
+        "documented_controls": {
+          "same_address_distinct_ASID_and_repeat_switch": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 0,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 1,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 0,
+          "pteh": 0,
+          "spc": 0,
+          "ssr": 0,
+          "tea": 0,
+          "value_a1": 288576887,
+          "value_a2": 288576887,
+          "value_a3": 288576887,
+          "value_b1": 574908040,
+          "value_b2": 574908040,
+          "vector_offset_high_byte": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "shared_1KiB_present_across_ASID_change": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "e551971c7784ba095f280b17aec78fd6ced6b88b1ab3b96af396dc3d8c4e0179"
+        },
+        "case": 9,
+        "documented_controls": {
+          "1KiB_shared_page_not_filtered_by_ASID": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 0,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 1,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 0,
+          "pteh": 0,
+          "spc": 0,
+          "ssr": 0,
+          "tea": 0,
+          "value_a1": 288576887,
+          "value_a2": 288576887,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "user_P0_fetch_and_data": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "d576b1f340f08c53424ac190a1d944ef7df43304fe7612c6e89a8fa5ccc5eae4"
+        },
+        "case": 6,
+        "documented_controls": {
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true,
+          "user_fetch_and_data_reach_own_software_trap": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 288576887,
+          "expevt": 352,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 71327793,
+          "spc": 71329030,
+          "ssr": 240,
+          "tea": 0,
+          "value_a1": 0,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 1
+        },
+        "reset_pc": 2684354560
+      },
+      "user_instruction_page_miss": {
+        "authored_fixture": {
+          "bytes": 9488,
+          "sha256": "6acbb7cf643b1d0c90f1347ccabe76f651b15e844c48cf15dd50da77c1fc0b94"
+        },
+        "case": 7,
+        "documented_controls": {
+          "actual_read_or_fetch_miss": true,
+          "fault_VPN_and_context": true,
+          "three_untranslated_alias_checks": true,
+          "translation_mode_readback": true
+        },
+        "observed": {
+          "before_exception_r4_bank": 0,
+          "expevt": 64,
+          "magic": 1194544461,
+          "mmucr_before": 1,
+          "outcome": 2,
+          "p1_word_a": 288576887,
+          "p2_word_a": 288576887,
+          "p2_word_b": 574908040,
+          "physical_a_after_exception": 288576887,
+          "pteh": 71332913,
+          "spc": 71333120,
+          "ssr": 240,
+          "tea": 71333120,
+          "value_a1": 0,
+          "value_a2": 0,
+          "value_a3": 0,
+          "value_b1": 0,
+          "value_b2": 0,
+          "vector_offset_high_byte": 4
+        },
+        "reset_pc": 2684354560
+      }
+    },
+    "tmu0": {
+      "interrupt_full_mask": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "3f9f80a07e9f3e6b631421ceac0efbcef904f91c2553853283c43429e91e3ea6"
+        },
+        "case": 7,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": true,
+          "exactly_expected_irq_count": true,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": true,
+          "phase_1_delivery": true,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 0,
+          "ipra": 16384,
+          "irq_count": 0,
+          "irq_count_after_first_wait": 0,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288,
+          "tcr_at_irq_entry": 0,
+          "tcr_final": 288,
+          "vbr_seen_in_irq": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "interrupt_mask_above_priority": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "840c4b26902feb34191945ff2508a2fc93e7f6e9f6b5c96f69a1dd9a2abf98c3"
+        },
+        "case": 6,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": false,
+          "exactly_expected_irq_count": false,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": false,
+          "phase_1_delivery": false,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 1024,
+          "ipra": 16384,
+          "irq_count": 1,
+          "irq_count_after_first_wait": 1,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 1073741905,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32,
+          "tcr_at_irq_entry": 288,
+          "tcr_final": 32,
+          "vbr_seen_in_irq": 2684358656
+        },
+        "reset_pc": 2684354560
+      },
+      "interrupt_mask_equals_priority": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "acd736a117f272faf9f2a878b9e4ffe785fd3386362d0b192bc3c5333f8194a9"
+        },
+        "case": 2,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": false,
+          "exactly_expected_irq_count": false,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": false,
+          "phase_1_delivery": false,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 1024,
+          "ipra": 16384,
+          "irq_count": 1,
+          "irq_count_after_first_wait": 1,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 1073741889,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32,
+          "tcr_at_irq_entry": 288,
+          "tcr_final": 32,
+          "vbr_seen_in_irq": 2684358656
+        },
+        "reset_pc": 2684354560
+      },
+      "interrupt_priority_zero": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "6c199a127ab75662259db972f7b13172756560fdb741f235c7448ad2572abe07"
+        },
+        "case": 4,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": true,
+          "exactly_expected_irq_count": true,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": true,
+          "phase_1_delivery": true,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 0,
+          "ipra": 0,
+          "irq_count": 0,
+          "irq_count_after_first_wait": 0,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288,
+          "tcr_at_irq_entry": 0,
+          "tcr_final": 288,
+          "vbr_seen_in_irq": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "interrupt_source_disabled": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "f59fc539372879f8b75d9799c3cf854e94cbfc4ebec0be334b2a3eb250c36930"
+        },
+        "case": 3,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": true,
+          "exactly_expected_irq_count": true,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": false,
+          "phase_1_delivery": true,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": false
+        },
+        "observed": {
+          "intevt": 0,
+          "ipra": 16384,
+          "irq_count": 0,
+          "irq_count_after_first_wait": 0,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 0,
+          "tcr_at_irq_entry": 0,
+          "tcr_final": 0,
+          "vbr_seen_in_irq": 0
+        },
+        "reset_pc": 2684354560
+      },
+      "interrupt_unmasked": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "a8e9799054c32449497a12cd92848dc0ce4c58b6a82a67a08e3aebecbd852e63"
+        },
+        "case": 1,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": true,
+          "exactly_expected_irq_count": true,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": true,
+          "phase_1_delivery": true,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 1024,
+          "ipra": 16384,
+          "irq_count": 1,
+          "irq_count_after_first_wait": 1,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 1073741873,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32,
+          "tcr_at_irq_entry": 288,
+          "tcr_final": 32,
+          "vbr_seen_in_irq": 2684358656
+        },
+        "reset_pc": 2684354560
+      },
+      "pending_until_BL_cleared": {
+        "authored_fixture": {
+          "bytes": 5760,
+          "sha256": "2e91d0762cfb30890604dbe1f07f2d74f560bdaac8bbeec26009df18f5c1e56a"
+        },
+        "case": 5,
+        "documented_controls": {
+          "counter_reloaded_independent_of_UNF": true,
+          "delivery_or_nondelivery_appropriate": true,
+          "exactly_expected_irq_count": true,
+          "guest_continued_and_stopped_timer": true,
+          "observed_ack_or_pending": true,
+          "phase_1_delivery": true,
+          "priority_configuration_readback": true,
+          "underflow_flag_set": true
+        },
+        "observed": {
+          "intevt": 1024,
+          "ipra": 16384,
+          "irq_count": 1,
+          "irq_count_after_first_wait": 0,
+          "magic": 1194546253,
+          "outcome": 1,
+          "ssr_irq_entry": 1073741872,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288,
+          "tcr_at_irq_entry": 288,
+          "tcr_final": 32,
+          "vbr_seen_in_irq": 2684358656
+        },
+        "reset_pc": 2684354560
+      }
+    }
+  },
+  "icount": "shift=5,align=off,sleep=off",
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "scope": "authored architectural controls only; no Windows CE or Siemens code/peripheral"
+}

@@ -1,0 +1,55 @@
+{
+  "assembler": "GNU assembler (GNU Binutils for Debian) 2.44",
+  "assembly_text_sha256": "0865b5f0f34ee5a6baf5e14c027a93e66bbe3bc6db668fe2141de2bc0ca8355e",
+  "assembly_text_size": 112,
+  "authentic_ce_boot": false,
+  "linux_kernel_loader": {
+    "A3SZ_BCR2": 3,
+    "DRAMTP_BCR1": 2,
+    "area3_stack_address_physical": "0x0D4F17DC",
+    "first_pc": "0xAC800000",
+    "guest_BSC_written": false,
+    "measurements": {
+      "BCR1": "0x00000008",
+      "BCR2": "0x000000C0",
+      "MCR": "0x00000000",
+      "MMUCR": "0x00000000",
+      "RTCSR": "0x00000000",
+      "SR": "0x700000F0",
+      "VBR": "0x00000000",
+      "done": "0x42335343",
+      "post_push_R15": "0xAD4F17DC",
+      "readback_P1": "0x273A5C61",
+      "readback_P2": "0x273A5C61"
+    },
+    "physical_ram_after_guest": "0x273A5C61",
+    "physical_ram_before_guest": "0x00000000"
+  },
+  "pflash_cold": {
+    "A3SZ_BCR2": 0,
+    "DRAMTP_BCR1": 0,
+    "area3_stack_address_physical": "0x0D4F17DC",
+    "first_pc": "0xA0000000",
+    "guest_BSC_written": false,
+    "measurements": {
+      "BCR1": "0x00000000",
+      "BCR2": "0x00000000",
+      "MCR": "0x00000000",
+      "MMUCR": "0x00000000",
+      "RTCSR": "0x00000000",
+      "SR": "0x700000F0",
+      "VBR": "0x00000000",
+      "done": "0x42335343",
+      "post_push_R15": "0xAD4F17DC",
+      "readback_P1": "0x273A5C61",
+      "readback_P2": "0x273A5C61"
+    },
+    "physical_ram_after_guest": "0x273A5C61",
+    "physical_ram_before_guest": "0x00000000"
+  },
+  "physical_sdram_initialization_proved": false,
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "requires_questionable_siemens_values": false,
+  "scope": "authored reset fixture in QEMU only; no OEM images or CE",
+  "source_sha256": "6dcbaec2f43d2ed3b182d8f6fa108ef38607c23ac0119f719076bab1e6d2d4d1"
+}

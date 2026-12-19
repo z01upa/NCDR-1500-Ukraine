@@ -1,0 +1,1100 @@
+{
+  "file_handle_obtained": false,
+  "input_pin": {
+    "coverage": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "decoder": "90f0d80ea6a2f686863de1e908ca66c0f44992645e00e99c90c489750ef7ce2b",
+    "gen2_rom_parser": "c9c848ae19182c95b5facd9eab70a4900cef238414143cb28c363b0770b58511",
+    "gen2_sparse_reader": "fceeb53bf3798f4aa424b6449f86c3ce88bb2927fcb7c0fb622035bbe488d7ea",
+    "image": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "vm": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+  },
+  "live_rom_path_opened": false,
+  "nk_worker_controls": [
+    {
+      "entry": "0x8C1FCE64",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "output_bytes_changed": 0,
+      "return_value": null,
+      "steps": 41,
+      "stop": {
+        "address": "0x8D4FA864",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C0E",
+        "width": 4
+      }
+    },
+    {
+      "entry": "0x8C1FCE64",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "output_bytes_changed": 0,
+      "return_value": null,
+      "steps": 42,
+      "stop": {
+        "address": "0x00005808",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C10",
+        "width": 4
+      }
+    }
+  ],
+  "note": "Separate unmodified routine calls and passive static evidence only. No CPU dispatch, file instance, live handle, data, or process state supplied.",
+  "optical_bytes_received": false,
+  "pypcode": "3.3.3",
+  "reference_bytes_host_only": [
+    {
+      "first64_sha256": "186fd6d488a40365cc4e8fe0c2bae48befbde6b2ca498c66b8b7cb9dd849f12b",
+      "full_sha256": "956d0308fe739c0012f95babb8817aa302896486f24adc0d10d49594390ccf79",
+      "host_only": true,
+      "last11_sha256": "6a478c1f62c707ed5ef1908c621daeb79c2cb14ef2d2a8425017c83ff78688fd",
+      "logical_count": 136398,
+      "ordinal": 0,
+      "path": "\\Windows\\wince.nls",
+      "rom_row_attr": "0x00000807",
+      "stored_count": 77905
+    },
+    {
+      "first64_sha256": "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553",
+      "full_sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+      "host_only": true,
+      "last11_sha256": "88bd9ec36fc9614d44e4b596234fe70c50daf9f8e10faf4ea328e1afa5253477",
+      "logical_count": 6663,
+      "ordinal": 4,
+      "path": "\\Windows\\LK841_17.fnt",
+      "rom_row_attr": "0x00000007",
+      "stored_count": 6663
+    }
+  ],
+  "released": false,
+  "rom_byte_backend_controls": [
+    {
+      "candidate_length_before_read": 64,
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 82,
+      "stop": {
+        "address": "0x8D4FA824",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C0E",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 64,
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 83,
+      "stop": {
+        "address": "0x00005808",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C10",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 11,
+      "entry": "0x8C20A8B0",
+      "file_offset": 136387,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 84,
+      "stop": {
+        "address": "0x8D4FA824",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C0E",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 11,
+      "entry": "0x8C20A8B0",
+      "file_offset": 136387,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 85,
+      "stop": {
+        "address": "0x00005808",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C10",
+        "width": 4
+      }
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 136398,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 58,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 136398,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 58,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 136399,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 48,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 136399,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 48,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 0,
+      "return_value": 0,
+      "steps": 56,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 0,
+      "output_bytes_changed": 0,
+      "requested": 0,
+      "return_value": 0,
+      "steps": 56,
+      "stop": null
+    },
+    {
+      "candidate_length_before_read": 64,
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 82,
+      "stop": {
+        "address": "0x8D4FA824",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C0E",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 64,
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 83,
+      "stop": {
+        "address": "0x00005808",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C10",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 11,
+      "entry": "0x8C20A8B0",
+      "file_offset": 6652,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 84,
+      "stop": {
+        "address": "0x8D4FA824",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C0E",
+        "width": 4
+      }
+    },
+    {
+      "candidate_length_before_read": 11,
+      "entry": "0x8C20A8B0",
+      "file_offset": 6652,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": null,
+      "steps": 85,
+      "stop": {
+        "address": "0x00005808",
+        "kind": "unmapped_read",
+        "pc": "0x8C201C10",
+        "width": 4
+      }
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 6663,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 58,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 6663,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 58,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 6664,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 48,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 6664,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 64,
+      "return_value": 0,
+      "steps": 48,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 0,
+      "return_value": 0,
+      "steps": 56,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20A8B0",
+      "file_offset": 0,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "only_native_romhdr_ram_replayed": true,
+      "ordinal": 4,
+      "output_bytes_changed": 0,
+      "requested": 0,
+      "return_value": 0,
+      "steps": 56,
+      "stop": null
+    }
+  ],
+  "rom_file_metadata": [
+    {
+      "attributes": "0x00000847",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 136398,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 56,
+      "return_value": 1,
+      "steps": 168,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000047",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 6663,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 62,
+      "return_value": 1,
+      "steps": 198,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000845",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 184,
+      "filename": "VersionData.xml",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 109,
+      "output_bytes_changed": 65,
+      "return_value": 1,
+      "steps": 228,
+      "stop": null
+    },
+    {
+      "attributes": "0x00002047",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 107106,
+      "filename": "filesys.exe",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 1,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 2,
+      "output_bytes_changed": 60,
+      "return_value": 1,
+      "steps": 183,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000847",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 435309,
+      "filename": "default.fdf",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 2,
+      "output_bytes_changed": 60,
+      "return_value": 1,
+      "steps": 188,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20AB08",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 2,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 619,
+      "output_bytes_changed": 0,
+      "return_value": 0,
+      "steps": 28,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20AB08",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 165,
+      "mode": 1,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 154,
+      "output_bytes_changed": 0,
+      "return_value": 0,
+      "steps": 25,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000847",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 136398,
+      "filename": "wince.nls",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 0,
+      "output_bytes_changed": 56,
+      "return_value": 1,
+      "steps": 168,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000047",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 6663,
+      "filename": "LK841_17.fnt",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 4,
+      "output_bytes_changed": 62,
+      "return_value": 1,
+      "steps": 198,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000845",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 184,
+      "filename": "VersionData.xml",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 109,
+      "output_bytes_changed": 68,
+      "return_value": 1,
+      "steps": 228,
+      "stop": null
+    },
+    {
+      "attributes": "0x00002047",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 107106,
+      "filename": "filesys.exe",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 1,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 2,
+      "output_bytes_changed": 60,
+      "return_value": 1,
+      "steps": 183,
+      "stop": null
+    },
+    {
+      "attributes": "0x00000847",
+      "directory_descriptor_matches": true,
+      "entry": "0x8C20AB08",
+      "file_size": 435309,
+      "filename": "default.fdf",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 2,
+      "name_offset": 40,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 2,
+      "output_bytes_changed": 60,
+      "return_value": 1,
+      "steps": 188,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20AB08",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 2,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 619,
+      "output_bytes_changed": 0,
+      "return_value": 0,
+      "steps": 28,
+      "stop": null
+    },
+    {
+      "entry": "0x8C20AB08",
+      "guard_bytes_unchanged": true,
+      "initial_fill": 90,
+      "mode": 1,
+      "only_native_romhdr_ram_replayed": false,
+      "ordinal": 154,
+      "output_bytes_changed": 0,
+      "return_value": 0,
+      "steps": 25,
+      "stop": null
+    }
+  ],
+  "romhdr_output": {
+    "preserves_live_thread": false,
+    "reapplied_native_content_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+    "starting_at": "0x8D4F1C00",
+    "steps": 21770,
+    "written_bytes": 49124
+  },
+  "static": {
+    "api_identity": {
+      "CreateEventW": {
+        "api_group": 0,
+        "entry": "0x01FA8B98",
+        "export_ordinal": 495,
+        "method": 52,
+        "nk_backend": "0x8C1FAE84",
+        "selector": "0xFFFFFD99"
+      },
+      "CreateProcessW": {
+        "api_group": 0,
+        "entry": "0x01FA91B0",
+        "export_ordinal": 493,
+        "method": 53,
+        "nk_backend": "0x8C201294",
+        "selector": "0xFFFFFD97"
+      },
+      "CreateThread": {
+        "api_group": 0,
+        "entry": "0x01FA91B8",
+        "export_ordinal": 492,
+        "method": 54,
+        "nk_backend": "0x8C1FBC40",
+        "selector": "0xFFFFFD95"
+      },
+      "GetRomFileBytes": {
+        "api_group": 0,
+        "entry": "0x01FA8F2C",
+        "export_ordinal": 576,
+        "method": 33,
+        "nk_backend": "0x8C20A8B0",
+        "selector": "0xFFFFFDBF"
+      },
+      "GetRomFileInfo": {
+        "api_group": 0,
+        "entry": "0x01FA8F24",
+        "export_ordinal": 575,
+        "method": 32,
+        "nk_backend": "0x8C20AB08",
+        "selector": "0xFFFFFDC1"
+      },
+      "RegEnumValueW": {
+        "api_group": 20,
+        "entry": "0x01FBADD8",
+        "export_ordinal": 459,
+        "method": 21,
+        "nk_backend": null,
+        "selector": "0xFFFFD5D7"
+      },
+      "RegOpenKeyExW": {
+        "api_group": 20,
+        "entry": "0x01FBADE8",
+        "export_ordinal": 461,
+        "method": 23,
+        "nk_backend": null,
+        "selector": "0xFFFFD5D3"
+      },
+      "SignalStarted": {
+        "api_group": 0,
+        "entry": "0x01FA9138",
+        "export_ordinal": 639,
+        "method": 102,
+        "nk_backend": "0x8C1FCCB8",
+        "selector": "0xFFFFFD35"
+      },
+      "WaitForMultipleObjects": {
+        "api_group": 0,
+        "entry": "0x01FA8BCC",
+        "export_ordinal": 498,
+        "method": 58,
+        "nk_backend": "0x8C1FEA70",
+        "selector": "0xFFFFFD8D"
+      }
+    },
+    "filesys_call_bindings": [
+      {
+        "api": "SignalStarted",
+        "caller_literal_pc": "0x00013AB4",
+        "iat": "0x0002A114",
+        "thunk": "0x00028B08"
+      },
+      {
+        "api": "GetRomFileInfo",
+        "caller_literal_pc": "0x00012194",
+        "iat": "0x0002A054",
+        "thunk": "0x000288D4"
+      },
+      {
+        "api": "GetRomFileBytes",
+        "caller_literal_pc": "0x00012156",
+        "iat": "0x0002A050",
+        "thunk": "0x000288C8"
+      },
+      {
+        "api": "CreateProcessW",
+        "caller_literal_pc": "0x00013A46",
+        "iat": "0x0002A10C",
+        "thunk": "0x00028AF0"
+      }
+    ],
+    "filesys_optional_process": {
+      "failure_continues_past_wait": true,
+      "in_rom_executable_table": false,
+      "in_rom_file_table": false,
+      "path": "\\Windows\\SystemPatchModule.exe"
+    },
+    "filesys_sections_traced": [
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x000139CA"
+      },
+      {
+        "literal": "0x00028AF0",
+        "op": "mov.l",
+        "operands": "0x13b24,r0",
+        "pc": "0x00013A46"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00013A58"
+      },
+      {
+        "op": "tst",
+        "operands": "r0,r0",
+        "pc": "0x00013A5C"
+      },
+      {
+        "op": "bt",
+        "operands": "0x13a68",
+        "pc": "0x00013A5E"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00013A64"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00013A6A"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00013A70"
+      },
+      {
+        "literal": "0x00028B08",
+        "op": "mov.l",
+        "operands": "0x13b34,r0",
+        "pc": "0x00013AB4"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x0,r4",
+        "pc": "0x00013ABA"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00013ABC"
+      },
+      {
+        "literal": "0x000288C8",
+        "op": "mov.l",
+        "operands": "0x12178,r0",
+        "pc": "0x00012156"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x2,r4",
+        "pc": "0x00012158"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x0001215C"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r0,@r9",
+        "pc": "0x00012160"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r3,@r8",
+        "pc": "0x00012166"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x1,r0",
+        "pc": "0x00012168"
+      },
+      {
+        "literal": "0x000288D4",
+        "op": "mov.l",
+        "operands": "0x121f0,r0",
+        "pc": "0x00012194"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x2,r4",
+        "pc": "0x00012196"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x0001219A"
+      }
+    ],
+    "nk_create_thread_helper": "0x8C1FBD3C",
+    "nk_create_thread_worker": "0x8C1FCE64",
+    "nk_first_filesys_argument": "filesys.exe",
+    "nk_init_registry_after_wait": true,
+    "nk_init_registry_uses_w32a": true,
+    "nk_sections_traced": [
+      {
+        "literal": "0x8C1FBD3C",
+        "op": "mov.l",
+        "operands": "0x8c1fd978,r0",
+        "pc": "0x8C1FD900"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x3,r6",
+        "pc": "0x8C1FD902"
+      },
+      {
+        "literal": "0x8C1FCE64",
+        "op": "mov.l",
+        "operands": "0x8c1fd974,r4",
+        "pc": "0x8C1FD904"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FD906"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x0,r5",
+        "pc": "0x8C1FD908"
+      },
+      {
+        "literal": "0x8C1FAE84",
+        "op": "mov.l",
+        "operands": "0x8c1fcfb0,r0",
+        "pc": "0x8C1FCE7E"
+      },
+      {
+        "literal": "0x8D4FAA14",
+        "op": "mov.l",
+        "operands": "0x8c1fcfd0,r8",
+        "pc": "0x8C1FCE82"
+      },
+      {
+        "literal": "0x8D4FA920",
+        "op": "mov.l",
+        "operands": "0x8c1fcfe0,r9",
+        "pc": "0x8C1FCE86"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FCE8C"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x0,r4",
+        "pc": "0x8C1FCE8E"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r0,@r8",
+        "pc": "0x8C1FCE94"
+      },
+      {
+        "literal": "0x8C201294",
+        "op": "mov.l",
+        "operands": "0x8c1fcff4,r0",
+        "pc": "0x8C1FCE98"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r1,@r9",
+        "pc": "0x8C1FCE9C"
+      },
+      {
+        "literal": "0x8C1F2070",
+        "op": "mov.l",
+        "operands": "0x8c1fcfd8,r4",
+        "pc": "0x8C1FCEAA"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FCEAC"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r7,@(0x24,r15)",
+        "pc": "0x8C1FCEAE"
+      },
+      {
+        "literal": "0x8C1FEA70",
+        "op": "mov.l",
+        "operands": "0x8c1fcfc0,r0",
+        "pc": "0x8C1FCEB0"
+      },
+      {
+        "op": "mov",
+        "operands": "r8,r5",
+        "pc": "0x8C1FCEB2"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x0,r6",
+        "pc": "0x8C1FCEB4"
+      },
+      {
+        "op": "mov",
+        "operands": "#-0x1,r7",
+        "pc": "0x8C1FCEB6"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FCEB8"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x1,r4",
+        "pc": "0x8C1FCEBA"
+      },
+      {
+        "literal": "0x8D4FA920",
+        "op": "mov.l",
+        "operands": "0x8c1fcd18,r5",
+        "pc": "0x8C1FCCBE"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r5,r5",
+        "pc": "0x8C1FCCC0"
+      },
+      {
+        "op": "bt",
+        "operands": "0x8c1fcd06",
+        "pc": "0x8C1FCCC4"
+      },
+      {
+        "op": "tst",
+        "operands": "r4,r4",
+        "pc": "0x8C1FCCC6"
+      },
+      {
+        "op": "bf",
+        "operands": "0x8c1fccd8",
+        "pc": "0x8C1FCCC8"
+      },
+      {
+        "literal": "0x8C1FAD6C",
+        "op": "mov.l",
+        "operands": "0x8c1fcd1c,r0",
+        "pc": "0x8C1FCCCA"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x3,r5",
+        "pc": "0x8C1FCCCC"
+      },
+      {
+        "literal": "0x8D4FAA14",
+        "op": "mov.l",
+        "operands": "0x8c1fcd10,r1",
+        "pc": "0x8C1FCCCE"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FCCD0"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r1,r4",
+        "pc": "0x8C1FCCD2"
+      },
+      {
+        "literal": "0x0000D5D3",
+        "op": "mov.w",
+        "operands": "0x8c1fd00e,r3",
+        "pc": "0x8C1FCF70"
+      },
+      {
+        "literal": "0x80000002",
+        "op": "mov.l",
+        "operands": "0x8c1fcfa8,r4",
+        "pc": "0x8C1FCF74"
+      },
+      {
+        "literal": "0x8C1F20FC",
+        "op": "mov.l",
+        "operands": "0x8c1fcfac,r5",
+        "pc": "0x8C1FCF78"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r3",
+        "pc": "0x8C1FCF7E"
+      },
+      {
+        "literal": "0x0000D5D7",
+        "op": "mov.w",
+        "operands": "0x8c1fd17a,r3",
+        "pc": "0x8C1FD028"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r3",
+        "pc": "0x8C1FD030"
+      },
+      {
+        "literal": "0x8C1F2108",
+        "op": "mov.l",
+        "operands": "0x8c1fd170,r5",
+        "pc": "0x8C1FD042"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FD044"
+      },
+      {
+        "literal": "0x8C1F2118",
+        "op": "mov.l",
+        "operands": "0x8c1fd160,r5",
+        "pc": "0x8C1FD0B6"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C1FD0BA"
+      },
+      {
+        "literal": "0x8C203100",
+        "op": "mov.l",
+        "operands": "0x8c20aa60,r0",
+        "pc": "0x8C20A91E"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C20A928"
+      },
+      {
+        "literal": "0x8D4FA820",
+        "op": "mov.l",
+        "operands": "0x8c203298,r10",
+        "pc": "0x8C203132"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x8C203136"
+      },
+      {
+        "literal": "0x00005808",
+        "op": "mov.w",
+        "operands": "0x8c201c44,r0",
+        "pc": "0x8C201C0C"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@(0x4,r8),r2",
+        "pc": "0x8C201C0E"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r0,r6",
+        "pc": "0x8C201C10"
+      }
+    ],
+    "nk_signal_started0_uses_same_event": "0x8D4FAA14",
+    "nk_signal_state_gate": "0x8D4FA920",
+    "nk_wait_one_event_after_filesys_call": "0x8D4FAA14",
+    "note": "Static paths, not launched processes, signaled events or a restored GUI-free session."
+  },
+  "status": "NO_GO",
+  "w32a_created_or_registered": false,
+  "windows_ce_started": false
+}

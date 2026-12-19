@@ -1,0 +1,281 @@
+{
+  "accesses": [
+    {
+      "a56pcm_bit0_at_access": null,
+      "access": "read",
+      "area_a28_a26": 4,
+      "p2": "0xB2000000",
+      "pc": "0x8C1F4960",
+      "physical": "0x12000000",
+      "ptea_sa_tc_applicable": false,
+      "width_bits": 8
+    },
+    {
+      "a56pcm_bit0_at_access": 0,
+      "access": "read",
+      "area_a28_a26": 6,
+      "p2": "0xB9800000",
+      "pc": "0x8C1F4982",
+      "physical": "0x19800000",
+      "ptea_sa_tc_applicable": false,
+      "width_bits": 16
+    },
+    {
+      "a56pcm_bit0_at_access": 1,
+      "access": "write",
+      "area_a28_a26": 4,
+      "p2": "0xB1000001",
+      "pc": "0x8C1F4634",
+      "physical": "0x11000001",
+      "ptea_sa_tc_applicable": false,
+      "width_bits": 8
+    },
+    {
+      "a56pcm_bit0_at_access": 1,
+      "access": "write_conditional_revision_eq_1",
+      "area_a28_a26": 6,
+      "p2": "0xB9A00002",
+      "pc": "0x8C1F468A",
+      "physical": "0x19A00002",
+      "ptea_sa_tc_applicable": true,
+      "width_bits": 8
+    }
+  ],
+  "addressed_image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "bcr1": [
+    {
+      "area6_burst": 0,
+      "area_2_3_dramtp": 2,
+      "areas_5_6_pcmcia_select_a56pcm": 0,
+      "memmpx": 0,
+      "p4": "0xFF800000",
+      "pc": "0x8C1F497C",
+      "width_bits": 32,
+      "written": "0x00000008"
+    },
+    {
+      "area6_burst": 0,
+      "area_2_3_dramtp": 2,
+      "areas_5_6_pcmcia_select_a56pcm": 1,
+      "memmpx": 0,
+      "p4": "0xFF800000",
+      "pc": "0x8C1F4998",
+      "width_bits": 32,
+      "written": "0x00000009"
+    }
+  ],
+  "documentary_map": {
+    "P2_physical_projection": "P2 & 0x1fffffff",
+    "area_field": "physical >> 26, i.e. A28:A26 over external 29-bit space",
+    "manual_sections": [
+      "3.3.1/2; 3.4.1 (SA/TC)",
+      "13.1.4/5/6",
+      "13.2.1 BCR1"
+    ],
+    "renesas": "https://www.renesas.com/en/document/mah/sh7750-sh7750s-sh7750r-group-users-manual-hardware?r=1055166"
+  },
+  "live_ce": false,
+  "operations": {
+    "board_and_bcr1": [
+      {
+        "literal_value": "0xB2000000",
+        "operands": "0x8c1f4ad0,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F495C"
+      },
+      {
+        "operands": "@r2,r2",
+        "operation": "mov.b",
+        "pc": "0x8C1F4960"
+      },
+      {
+        "operands": "#-0x5,r3",
+        "operation": "mov",
+        "pc": "0x8C1F496A"
+      },
+      {
+        "operands": "#-0x7b,r3",
+        "operation": "add",
+        "pc": "0x8C1F4972"
+      },
+      {
+        "operands": "r3",
+        "operation": "shll16",
+        "pc": "0x8C1F4976"
+      },
+      {
+        "operands": "#0x8,r2",
+        "operation": "mov",
+        "pc": "0x8C1F497A"
+      },
+      {
+        "operands": "r2,@r3",
+        "operation": "mov.l",
+        "pc": "0x8C1F497C"
+      },
+      {
+        "operands": "#-0xe,r2",
+        "operation": "mov",
+        "pc": "0x8C1F497E"
+      },
+      {
+        "literal_value": "0xB9800000",
+        "operands": "0x8c1f4ad4,r3",
+        "operation": "mov.l",
+        "pc": "0x8C1F4980"
+      },
+      {
+        "operands": "@r3,r3",
+        "operation": "mov.w",
+        "pc": "0x8C1F4982"
+      },
+      {
+        "literal_value": "0x8C1F4630",
+        "operands": "0x8c1f4b20,r0",
+        "operation": "mov.l",
+        "pc": "0x8C1F498C"
+      },
+      {
+        "operands": "#-0x72,r2",
+        "operation": "add",
+        "pc": "0x8C1F498E"
+      },
+      {
+        "operands": "r2",
+        "operation": "shll16",
+        "pc": "0x8C1F4992"
+      },
+      {
+        "operands": "#0x9,r1",
+        "operation": "mov",
+        "pc": "0x8C1F4994"
+      },
+      {
+        "operands": "@r0",
+        "operation": "jsr",
+        "pc": "0x8C1F4996"
+      },
+      {
+        "operands": "r1,@r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F4998"
+      }
+    ],
+    "board_save_and_ptea": [
+      {
+        "literal_value": "0xFF000010",
+        "operands": "0x8c1f3f00,r1",
+        "operation": "mov.l",
+        "pc": "0x8C1F3ECE"
+      },
+      {
+        "operands": "@r1,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F3ED0"
+      },
+      {
+        "literal_value": "0xFFFFFFFE",
+        "operands": "0x8c1f3f04,r3",
+        "operation": "mov.l",
+        "pc": "0x8C1F3ED4"
+      },
+      {
+        "operands": "r2,@r1",
+        "operation": "mov.l",
+        "pc": "0x8C1F3ED8"
+      },
+      {
+        "literal_value": "0xFF000034",
+        "operands": "0x8c1f3f08,r1",
+        "operation": "mov.l",
+        "pc": "0x8C1F3EDE"
+      },
+      {
+        "operands": "@r1,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F3EE0"
+      },
+      {
+        "literal_value": "0x0000000D",
+        "operands": "0x8c1f3f0c,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F3EE6"
+      },
+      {
+        "operands": "r2,@r1",
+        "operation": "mov.l",
+        "pc": "0x8C1F3EE8"
+      }
+    ],
+    "mode_consumers": [
+      {
+        "literal_value": "0xB1000001",
+        "operands": "0x8c1f4660,r3",
+        "operation": "mov.l",
+        "pc": "0x8C1F4630"
+      },
+      {
+        "operands": "r0,@r3",
+        "operation": "mov.b",
+        "pc": "0x8C1F4634"
+      },
+      {
+        "literal_value": "0x8D4FDBA8",
+        "operands": "0x8c1f48f0,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F466C"
+      },
+      {
+        "operands": "r2,r1",
+        "operation": "cmp/eq",
+        "pc": "0x8C1F4674"
+      },
+      {
+        "operands": "0x8c1f467c",
+        "operation": "bt",
+        "pc": "0x8C1F4676"
+      },
+      {
+        "literal_value": "0xB9A00002",
+        "operands": "0x8c1f48d0,r3",
+        "operation": "mov.l",
+        "pc": "0x8C1F4688"
+      },
+      {
+        "operands": "r1,@r3",
+        "operation": "mov.b",
+        "pc": "0x8C1F468A"
+      },
+      {
+        "literal_value": "0xFF000034",
+        "operands": "0x8c1f3f44,r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F3F2A"
+      },
+      {
+        "operands": "r1,@r2",
+        "operation": "mov.l",
+        "pc": "0x8C1F3F2C"
+      }
+    ]
+  },
+  "ptea": {
+    "p4": "0xFF000034",
+    "pcmcia_sa": 6,
+    "pcmcia_tc": 1,
+    "restore_at_pc": "0x8C1F3F2C",
+    "sa_meaning_if_pc_mode_valid": "8-bit attribute space",
+    "saved_at_pc": "0x8C1F3EE0",
+    "saved_value": null,
+    "tc_meaning_if_pc_mode_valid": "area-6 WCR2/PCR timing fields",
+    "write_at_pc": "0x8C1F3EE8",
+    "written": "0x0000000D"
+  },
+  "release": "NO_GO",
+  "scope": "pinned static SH-4 access sequence and manual projection; no ROM instruction or board transaction executed",
+  "unknowns": [
+    "exact external board data/parts/lane decoding",
+    "AREA4 and AREA6 bus width from prior settings (instruction width not bus width)",
+    "board reset/handoff register and pin/latency state"
+  ]
+}

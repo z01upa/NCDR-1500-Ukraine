@@ -1,0 +1,117 @@
+{
+  "live_ce": false,
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "qmp_helper_sha256": "7e0dd5f65e8572e1a9ff1f3c50f39ae4386e27c4afe449a39f16103b35ce4191",
+  "release": "NO_GO",
+  "results": [
+    {
+      "author_fixture_text_sha256": "e62701bbbd8736fc84ef27f73a9e8408e3dcfdace4671cca9d42e461843e1cfd",
+      "case": "mmucr_long_read",
+      "device_log": null,
+      "operation": "read32",
+      "p4": "0xff000010",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": {
+        "begin": "534e4742",
+        "end": "454e4f44",
+        "register_value_0": 0,
+        "register_value_1": 0
+      },
+      "terminal": "guest_end_marker"
+    },
+    {
+      "author_fixture_text_sha256": "4135af4eb34902bbec4501b8fe8cc8c4e9ba2d486a0aba976bd2c3aeed25b0c2",
+      "case": "bcr1_write_8_9_readback",
+      "device_log": null,
+      "operation": "write32/read32",
+      "p4": "0xff800000",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": {
+        "begin": "534e4742",
+        "end": "454e4f44",
+        "register_value_0": 8,
+        "register_value_1": 9
+      },
+      "terminal": "guest_end_marker"
+    },
+    {
+      "author_fixture_text_sha256": "873853107f32de9e1f0b32cdf8c1237ead958c27f67a109efa3fbefa04688e3c",
+      "case": "ptea_long_write",
+      "device_log": null,
+      "operation": "write32",
+      "p4": "0xff000034",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": {
+        "begin": "534e4742",
+        "end": "454e4f44",
+        "register_value_0": 0,
+        "register_value_1": 0
+      },
+      "terminal": "guest_end_marker"
+    },
+    {
+      "author_fixture_text_sha256": "4118fc12d5cb9b1f070736b9c12cedb6238063e17bd7409cf3a63b8dc4723a57",
+      "case": "ptea_long_read_fresh",
+      "device_log": "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported",
+      "operation": "read32",
+      "p4": "0xff000034",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": null,
+      "terminal": "process_SIGABRT"
+    },
+    {
+      "author_fixture_text_sha256": "ed631d22da34803d129163c7d9c267112d89c6f2c538d24509c774bc3e38da62",
+      "case": "ptea_long_read_after_write",
+      "device_log": "long read to SH7750_PTEA_A7 (0x000000001f000034) not supported",
+      "operation": "write32/read32",
+      "p4": "0xff000034",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": null,
+      "terminal": "process_SIGABRT"
+    },
+    {
+      "author_fixture_text_sha256": "94f8b8fd02fc7c3917d2e1c9786848555b46bb4f56656f3e6472286106e9e075",
+      "case": "wtcsr_keyed_word_write",
+      "device_log": "word write to SH7750_WTCSR_A7 (0x000000001fc0000c) not supported",
+      "operation": "write16",
+      "p4": "0xffc0000c",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": null,
+      "terminal": "process_SIGABRT"
+    },
+    {
+      "author_fixture_text_sha256": "a309c88fab8fb3c3c81034812a9fcefb90dde02144cc320203e32116ab076765",
+      "case": "wtcnt_keyed_word_write",
+      "device_log": "word write to SH7750_WTCNT_A7 (0x000000001fc00008) not supported",
+      "operation": "write16",
+      "p4": "0xffc00008",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": null,
+      "terminal": "process_SIGABRT"
+    },
+    {
+      "author_fixture_text_sha256": "5e990085b3bbddf3f3c6e1efe6aa9dbac8787ec35948ef90db671f3b6d2ccdbf",
+      "case": "wcr2_long_read",
+      "device_log": "long read to SH7750_WCR2_A7 (0x000000001f80000c) ignored",
+      "operation": "read32",
+      "p4": "0xff80000c",
+      "reset_pc": "0xa0000000",
+      "scope": "authored SH-4 probe, fresh QEMU R2D (no NK)",
+      "scratch_written_by_guest": {
+        "begin": "534e4742",
+        "end": "454e4f44",
+        "register_value_0": 0,
+        "register_value_1": 0
+      },
+      "terminal": "guest_end_marker"
+    }
+  ],
+  "scope": "authored register contract tests only"
+}

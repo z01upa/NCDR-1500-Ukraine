@@ -1,0 +1,867 @@
+{
+  "audio_static": {
+    "initial_irq_low_byte": 31,
+    "irq_call": {
+      "bound_target": "0x01fa90c4",
+      "iat": "0x00947050",
+      "indirect_thunk": "0x00945f48",
+      "load": "0x00944eda",
+      "name": "InterruptInitialize"
+    },
+    "relevant": [
+      {
+        "literal": "0xa8000000",
+        "op": "mov.l",
+        "operands": "0x942820,r4",
+        "pc": "0x009425b8"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x009425bc"
+      },
+      {
+        "literal": "0xa9000000",
+        "op": "mov.l",
+        "operands": "0x942828,r4",
+        "pc": "0x009425d8"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x009425dc"
+      },
+      {
+        "literal": "0xb1800000",
+        "op": "mov.l",
+        "operands": "0x942830,r4",
+        "pc": "0x00942600"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00942604"
+      },
+      {
+        "literal": "0x00947090",
+        "op": "mov.l",
+        "operands": "0x944f60,r10",
+        "pc": "0x00944ed4"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00944ee2"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r10,r4",
+        "pc": "0x00944ee4"
+      }
+    ]
+  },
+  "clock_ram_only": {
+    "calculation": {
+      "entry": "0x8c2131a8",
+      "r0": 50625,
+      "steps": 249,
+      "stop": "0x8c2131e8",
+      "stores": [
+        {
+          "addr": "0x8d4fdba4",
+          "pc": "0x8c2131c4",
+          "value": 12
+        },
+        {
+          "addr": "0x8d4fdba0",
+          "pc": "0x8c2131e4",
+          "value": 50625
+        }
+      ]
+    },
+    "defaults": {
+      "entry": "0x8c214754",
+      "r0": 0,
+      "steps": 16,
+      "stop": "0xffff0000",
+      "stores": [
+        {
+          "addr": "0x8d4fdb68",
+          "pc": "0x8c214758",
+          "value": 81000000
+        },
+        {
+          "addr": "0x8d4fdb64",
+          "pc": "0x8c21475e",
+          "value": 1073741824
+        },
+        {
+          "addr": "0x8d4fdb6c",
+          "pc": "0x8c214764",
+          "value": 20
+        },
+        {
+          "addr": "0x8d4fdb98",
+          "pc": "0x8c21476a",
+          "value": 212097150
+        },
+        {
+          "addr": "0x8d4fdb60",
+          "pc": "0x8c214770",
+          "value": 0
+        }
+      ]
+    },
+    "firmware_clock_hypothesis_hz": 81000000,
+    "missing_input_control": "unmapped operand 8d4fdb68/4 at 8c2131b8",
+    "period_us_if_60mhz": 13500,
+    "period_us_if_81mhz": 10000,
+    "reload": 50624,
+    "scale": 12,
+    "ticks_per_period": 50625
+  },
+  "graphics_static": {
+    "irq_call": {
+      "bound_target": "0x01fa90c4",
+      "iat": "0x00971014",
+      "indirect_thunk": "0x00969b2c",
+      "load": "0x0096237a",
+      "name": "InterruptInitialize"
+    },
+    "objects": [
+      "EVENT_DDVERTICALBLANKHQ",
+      "EVENT_DDBLTDONEHQ"
+    ],
+    "relevant": [
+      {
+        "literal": "0xa5000000",
+        "op": "mov.l",
+        "operands": "0x9623cc,r5",
+        "pc": "0x009622b0"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x009622b4"
+      },
+      {
+        "literal": "0xa4000000",
+        "op": "mov.l",
+        "operands": "0x9623c4,r5",
+        "pc": "0x009622d8"
+      },
+      {
+        "literal": "0x00800000",
+        "op": "mov.l",
+        "operands": "0x9623bc,r6",
+        "pc": "0x009622da"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x009622de"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x11,r4",
+        "pc": "0x00962370"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x0096237e"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r8,r5",
+        "pc": "0x00962380"
+      }
+    ]
+  },
+  "input_sha256": {
+    "alternative": "c9c848ae19182c95b5facd9eab70a4900cef238414143cb28c363b0770b58511",
+    "decoder": "90f0d80ea6a2f686863de1e908ca66c0f44992645e00e99c90c489750ef7ce2b",
+    "image": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "vm": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+  },
+  "irq_delivered": false,
+  "mp0_bytes_read": false,
+  "native_w32a_created": false,
+  "oem_path": [
+    {
+      "op": "jsr",
+      "operands": "@r1",
+      "pc": "0x8c1f51f4"
+    },
+    {
+      "op": "ldc",
+      "operands": "r3,VBR",
+      "pc": "0x8c1f51f6"
+    },
+    {
+      "literal": "0x8c214108",
+      "op": "mov.l",
+      "operands": "0x8c1f76b4,r0",
+      "pc": "0x8c1f7690"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r0",
+      "pc": "0x8c1f7692"
+    },
+    {
+      "literal": "0x8c1f6f34",
+      "op": "mov.l",
+      "operands": "0x8c1f5234,r8",
+      "pc": "0x8c1f5206"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r8",
+      "pc": "0x8c1f520a"
+    },
+    {
+      "op": "mov.b",
+      "operands": "@r2,r2",
+      "pc": "0x8c214128"
+    },
+    {
+      "literal": "0xb2800000",
+      "op": "mov.l",
+      "operands": "0x8c214278,r1",
+      "pc": "0x8c214188"
+    },
+    {
+      "op": "mov.b",
+      "operands": "r2,@r1",
+      "pc": "0x8c214198"
+    },
+    {
+      "literal": "0x8c214754",
+      "op": "mov.l",
+      "operands": "0x8c2142d0,r0",
+      "pc": "0x8c2141a0"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r0",
+      "pc": "0x8c2141a2"
+    },
+    {
+      "literal": "0x8c215354",
+      "op": "mov.l",
+      "operands": "0x8c2142c8,r0",
+      "pc": "0x8c2141a6"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r0",
+      "pc": "0x8c2141a8"
+    },
+    {
+      "literal": "0x8c2131a8",
+      "op": "mov.l",
+      "operands": "0x8c2142c0,r0",
+      "pc": "0x8c2141ac"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r0",
+      "pc": "0x8c2141ae"
+    },
+    {
+      "literal": "0xb1800000",
+      "op": "mov.l",
+      "operands": "0x8c214288,r1",
+      "pc": "0x8c2141b8"
+    },
+    {
+      "op": "mov.b",
+      "operands": "r2,@r1",
+      "pc": "0x8c2141bc"
+    },
+    {
+      "literal": "0x8c1fcb20",
+      "op": "mov.l",
+      "operands": "0x8c201a8c,r7",
+      "pc": "0x8c201a28"
+    },
+    {
+      "literal": "0x8c1fd888",
+      "op": "mov.l",
+      "operands": "0x8c1fcc70,r4",
+      "pc": "0x8c1fcc0a"
+    },
+    {
+      "literal": "0x8c1fce64",
+      "op": "mov.l",
+      "operands": "0x8c1fd974,r4",
+      "pc": "0x8c1fd904"
+    },
+    {
+      "literal": "0x8c1f2070",
+      "op": "mov.l",
+      "operands": "0x8c1fcfd8,r4",
+      "pc": "0x8c1fceaa"
+    },
+    {
+      "op": "jsr",
+      "operands": "@r0",
+      "pc": "0x8c1fceac"
+    }
+  ],
+  "oem_startup_observed": false,
+  "oem_string": "*** Start of OEMInit(), version 2 ***",
+  "optical_static": {
+    "command_p2": "0xb4000000",
+    "control_p2": "0xb6000000",
+    "disable_string": "+OEMInterruptDisable: SYSINTR_ATAPI",
+    "driver": [
+      {
+        "literal": "0xb4000000",
+        "op": "mov.l",
+        "operands": "0x9267cc,r5",
+        "pc": "0x0092667e"
+      },
+      {
+        "literal": "0xb6000000",
+        "op": "mov.l",
+        "operands": "0x9267c0,r5",
+        "pc": "0x009266e2"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00926888"
+      },
+      {
+        "op": "shll2",
+        "operands": "r6",
+        "pc": "0x0092688a"
+      },
+      {
+        "literal": "0x009297c8",
+        "op": "mov.l",
+        "operands": "0x926ba4,r6",
+        "pc": "0x00926b3c"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00926b40"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00929802"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x18,r4",
+        "pc": "0x00929804"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00929826"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r0",
+        "pc": "0x00929894"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x18,r4",
+        "pc": "0x00929896"
+      }
+    ],
+    "driver_calls": [
+      {
+        "bound_target": "0x01fa90c4",
+        "iat": "0x0092b078",
+        "indirect_thunk": "0x0092a154",
+        "load": "0x009297fa",
+        "name": "InterruptInitialize"
+      },
+      {
+        "bound_target": "0x01fa90cc",
+        "iat": "0x0092b07c",
+        "indirect_thunk": "0x0092a160",
+        "load": "0x00929892",
+        "name": "InterruptDone"
+      },
+      {
+        "bound_target": "0x01fa8e94",
+        "iat": "0x0092b018",
+        "indirect_thunk": "0x0092a070",
+        "load": "0x00926880",
+        "name": "VirtualCopy"
+      }
+    ],
+    "enable_string": "+OEMInterruptEnable: SYSINTR_ATAPI",
+    "hook_string": "HookInterrupt for LK with ASM_ATAPI_ISR",
+    "ioctl": [
+      {
+        "literal": "0xb2800000",
+        "op": "mov.l",
+        "operands": "0x8c215034,r1",
+        "pc": "0x8c215024"
+      },
+      {
+        "op": "or",
+        "operands": "#0x40,r0",
+        "pc": "0x8c21502a"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r0,@r1",
+        "pc": "0x8c21502c"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x18,r0",
+        "pc": "0x8c215032"
+      },
+      {
+        "op": "cmp/eq",
+        "operands": "r4,r2",
+        "pc": "0x8c214384"
+      },
+      {
+        "op": "bt",
+        "operands": "0x8c2143ca",
+        "pc": "0x8c214386"
+      },
+      {
+        "op": "add",
+        "operands": "#0x40,r3",
+        "pc": "0x8c2143d6"
+      },
+      {
+        "literal": "0xb2800000",
+        "op": "mov.l",
+        "operands": "0x8c2144a4,r1",
+        "pc": "0x8c2143dc"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r2,@r1",
+        "pc": "0x8c2143e6"
+      },
+      {
+        "op": "bt",
+        "operands": "0x8c214556",
+        "pc": "0x8c214520"
+      },
+      {
+        "literal": "0xb2800000",
+        "op": "mov.l",
+        "operands": "0x8c2145c4,r3",
+        "pc": "0x8c214560"
+      },
+      {
+        "op": "or",
+        "operands": "#0x40,r0",
+        "pc": "0x8c214566"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r1,@r3",
+        "pc": "0x8c21456e"
+      },
+      {
+        "op": "bt",
+        "operands": "0x8c21468e",
+        "pc": "0x8c214638"
+      },
+      {
+        "op": "add",
+        "operands": "#0x40,r1",
+        "pc": "0x8c214692"
+      },
+      {
+        "literal": "0xb2800000",
+        "op": "mov.l",
+        "operands": "0x8c214724,r2",
+        "pc": "0x8c214698"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r3,@r2",
+        "pc": "0x8c2146a2"
+      }
+    ],
+    "mask_p2": "0xb2800000"
+  },
+  "out_of_range_slot_control": {
+    "entry": "0x8c1f7704",
+    "r0": 0,
+    "steps": 5,
+    "stop": "0xffff0000",
+    "stores": []
+  },
+  "peripheral_irq_slot_controls": {
+    "atapi": {
+      "callback_pointer_literal": "0x8c214226",
+      "event_key_in_vector_table": "0x00000300",
+      "observed_write": {
+        "entry": "0x8c1f7704",
+        "r0": 1,
+        "steps": 8,
+        "stop": "0xffff0000",
+        "stores": [
+          {
+            "addr": "0x8d4f1c7c",
+            "pc": "0x8c1f7710",
+            "value": 2350993444
+          }
+        ]
+      },
+      "oem_callback": "0x8c215024",
+      "source_index": "0x8c21422a",
+      "static_oem_return_code": "0x00000018"
+    },
+    "display": {
+      "callback_pointer_literal": "0x8c2141dc",
+      "event_key_in_vector_table": "0x00000220",
+      "observed_write": {
+        "entry": "0x8c1f7704",
+        "r0": 1,
+        "steps": 8,
+        "stop": "0xffff0000",
+        "stores": [
+          {
+            "addr": "0x8d4f1c60",
+            "pc": "0x8c1f7710",
+            "value": 2350992956
+          }
+        ]
+      },
+      "oem_callback": "0x8c214e3c",
+      "source_index": "0x8c2141e8",
+      "static_oem_return_code": "0x00000011"
+    },
+    "wav": {
+      "callback_pointer_literal": "0x8c214236",
+      "event_key_in_vector_table": "0x00000640",
+      "observed_write": {
+        "entry": "0x8c1f7704",
+        "r0": 1,
+        "steps": 8,
+        "stop": "0xffff0000",
+        "stores": [
+          {
+            "addr": "0x8d4f1ce4",
+            "pc": "0x8c1f7710",
+            "value": 2350994188
+          }
+        ]
+      },
+      "oem_callback": "0x8c21530c",
+      "source_index": "0x8c21423a",
+      "static_oem_return_code": "0x0000001f"
+    }
+  },
+  "peripheral_response_injected": false,
+  "pypcode": "3.3.3",
+  "release": "NO_GO",
+  "scope": "stock local RAM writes only; all OEM MMIO, interrupts, initialization order and device I/O are static",
+  "timer_static": {
+    "clock_read": [
+      {
+        "literal": "0x8d4fdba0",
+        "op": "mov.l",
+        "operands": "0x8c2132d0,r5",
+        "pc": "0x8c21329c"
+      },
+      {
+        "literal": "0x8d4f1888",
+        "op": "mov.l",
+        "operands": "0x8c2132d8,r4",
+        "pc": "0x8c21329e"
+      },
+      {
+        "literal": "0xffd8000c",
+        "op": "mov.l",
+        "operands": "0x8c2132cc,r1",
+        "pc": "0x8c2132a6"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r1,r5",
+        "pc": "0x8c2132a8"
+      },
+      {
+        "op": "bf",
+        "operands": "0x8c2132a4",
+        "pc": "0x8c2132b8"
+      },
+      {
+        "literal": "0x8d4fdba4",
+        "op": "mov.l",
+        "operands": "0x8c2132d4,r3",
+        "pc": "0x8c2132bc"
+      },
+      {
+        "op": "mul.l",
+        "operands": "r7,r3",
+        "pc": "0x8c2132c0"
+      }
+    ],
+    "dispatch": [
+      {
+        "op": "mov.l",
+        "operands": "@(0x28,r7),r6",
+        "pc": "0x8c1f5780"
+      },
+      {
+        "literal": "0x8d4f1c1c",
+        "op": "mov.l",
+        "operands": "0x8c1f580c,r0",
+        "pc": "0x8c1f5782"
+      },
+      {
+        "op": "mov",
+        "operands": "r6,r1",
+        "pc": "0x8c1f5784"
+      },
+      {
+        "op": "shlr2",
+        "operands": "r1",
+        "pc": "0x8c1f5786"
+      },
+      {
+        "op": "shlr",
+        "operands": "r1",
+        "pc": "0x8c1f5788"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@(r0,r1),r1",
+        "pc": "0x8c1f578a"
+      },
+      {
+        "op": "sts",
+        "operands": "PR,r7",
+        "pc": "0x8c1f578c"
+      },
+      {
+        "op": "jsr",
+        "operands": "@r1",
+        "pc": "0x8c1f578e"
+      },
+      {
+        "op": "nop",
+        "operands": "",
+        "pc": "0x8c1f5790"
+      }
+    ],
+    "event_offset_from_ff000000": "0x28",
+    "handler": [
+      {
+        "literal": "0xffd80000",
+        "op": "mov.l",
+        "operands": "0x8c214e34,r1",
+        "pc": "0x8c214e10"
+      },
+      {
+        "literal": "0x8d4f1888",
+        "op": "mov.l",
+        "operands": "0x8c214e38,r2",
+        "pc": "0x8c214e12"
+      },
+      {
+        "op": "mov.w",
+        "operands": "@(0x10,r1),r0",
+        "pc": "0x8c214e14"
+      },
+      {
+        "op": "and",
+        "operands": "#0xff,r0",
+        "pc": "0x8c214e16"
+      },
+      {
+        "op": "mov.w",
+        "operands": "r0,@(0x10,r1)",
+        "pc": "0x8c214e18"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x1,r3",
+        "pc": "0x8c214e1a"
+      },
+      {
+        "op": "mov.w",
+        "operands": "@(0x10,r1),r0",
+        "pc": "0x8c214e1c"
+      },
+      {
+        "op": "shll8",
+        "operands": "r3",
+        "pc": "0x8c214e1e"
+      },
+      {
+        "op": "tst",
+        "operands": "r3,r0",
+        "pc": "0x8c214e20"
+      },
+      {
+        "op": "bf",
+        "operands": "0x8c214e16",
+        "pc": "0x8c214e22"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@r2,r3",
+        "pc": "0x8c214e24"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@(0x4,r2),r0",
+        "pc": "0x8c214e26"
+      },
+      {
+        "op": "add",
+        "operands": "#0xa,r3",
+        "pc": "0x8c214e28"
+      },
+      {
+        "op": "add",
+        "operands": "#0xa,r0",
+        "pc": "0x8c214e2a"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r3,@r2",
+        "pc": "0x8c214e2c"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r0,@(0x4,r2)",
+        "pc": "0x8c214e2e"
+      },
+      {
+        "op": "rts",
+        "operands": "",
+        "pc": "0x8c214e30"
+      },
+      {
+        "op": "mov",
+        "operands": "#0x1,r0",
+        "pc": "0x8c214e32"
+      }
+    ],
+    "irq_entry_from_vbr": "0x8c1f5780",
+    "setup": [
+      {
+        "op": "mov",
+        "operands": "#0x21,r0",
+        "pc": "0x8c2131f0"
+      },
+      {
+        "literal": "0xffd80004",
+        "op": "mov.l",
+        "operands": "0x8c213268,r2",
+        "pc": "0x8c2131f2"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r3,@r2",
+        "pc": "0x8c2131fc"
+      },
+      {
+        "op": "mov.w",
+        "operands": "r0,@(0xc,r2)",
+        "pc": "0x8c2131fe"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r1,@r2",
+        "pc": "0x8c213206"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r3,@(0x4,r2)",
+        "pc": "0x8c21320c"
+      },
+      {
+        "literal": "0xffd00004",
+        "op": "mov.l",
+        "operands": "0x8c21326c,r1",
+        "pc": "0x8c213210"
+      },
+      {
+        "op": "mov.w",
+        "operands": "r2,@r1",
+        "pc": "0x8c213220"
+      },
+      {
+        "literal": "0x8d4f1c5c",
+        "op": "mov.l",
+        "operands": "0x8c213280,r1",
+        "pc": "0x8c213222"
+      },
+      {
+        "literal": "0x8c214e10",
+        "op": "mov.l",
+        "operands": "0x8c213288,r2",
+        "pc": "0x8c213224"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r2,@(r0,r1)",
+        "pc": "0x8c213226"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r0,@r3",
+        "pc": "0x8c213232"
+      },
+      {
+        "op": "mov.w",
+        "operands": "r0,@(0x18,r3)",
+        "pc": "0x8c21323e"
+      },
+      {
+        "literal": "0xffd80014",
+        "op": "mov.l",
+        "operands": "0x8c213260,r1",
+        "pc": "0x8c213242"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r3,@r1",
+        "pc": "0x8c213244"
+      },
+      {
+        "op": "mov.l",
+        "operands": "r3,@(0x4,r1)",
+        "pc": "0x8c213246"
+      },
+      {
+        "op": "mov.b",
+        "operands": "r0,@r3",
+        "pc": "0x8c213250"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@(0x18,r0),r1",
+        "pc": "0x8c215398"
+      },
+      {
+        "op": "mov.l",
+        "operands": "@(0x18,r0),r2",
+        "pc": "0x8c21539c"
+      },
+      {
+        "op": "bf",
+        "operands": "0x8c21539c",
+        "pc": "0x8c2153a0"
+      }
+    ],
+    "tmu0_event": "0x400",
+    "tmu0_slot": "0x8d4f1c9c",
+    "tmu_handler": "0x8c214e10"
+  }
+}

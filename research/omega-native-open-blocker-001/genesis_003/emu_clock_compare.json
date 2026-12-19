@@ -1,0 +1,150 @@
+{
+  "documented_controls_identical": true,
+  "icount_shifts": {
+    "4": {
+      "case_count": 16,
+      "receipt_sha256": "ce63c80460fd6a2577bbde51bf25b806ab15171f7097ddaadba7c31c8ad86beb",
+      "tmus": {
+        "interrupt_full_mask": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 10874,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_mask_above_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741904,
+          "tcnt_after_first_wait": 12283,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_mask_equals_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741888,
+          "tcnt_after_first_wait": 12283,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_priority_zero": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 10874,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_source_disabled": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 10874,
+          "tcr_after_first_wait": 0
+        },
+        "interrupt_unmasked": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741872,
+          "tcnt_after_first_wait": 12283,
+          "tcr_after_first_wait": 32
+        },
+        "pending_until_BL_cleared": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741872,
+          "tcnt_after_first_wait": 10874,
+          "tcr_after_first_wait": 288
+        }
+      }
+    },
+    "5": {
+      "case_count": 16,
+      "receipt_sha256": "446628cb173a687351c7cb0e7f9c4d18d913ce7196a84a67d81167f968716da7",
+      "tmus": {
+        "interrupt_full_mask": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_mask_above_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741905,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_mask_equals_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741889,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_priority_zero": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_source_disabled": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 0
+        },
+        "interrupt_unmasked": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741873,
+          "tcnt_after_first_wait": 9391,
+          "tcr_after_first_wait": 32
+        },
+        "pending_until_BL_cleared": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741872,
+          "tcnt_after_first_wait": 9397,
+          "tcr_after_first_wait": 288
+        }
+      }
+    },
+    "6": {
+      "case_count": 16,
+      "receipt_sha256": "adf42b9b01fb4ba9fe4b7084d4bbd3cf69fc4e701aee22677636a4c83183dcc9",
+      "tmus": {
+        "interrupt_full_mask": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 6443,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_mask_above_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741905,
+          "tcnt_after_first_wait": 6431,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_mask_equals_priority": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741889,
+          "tcnt_after_first_wait": 6431,
+          "tcr_after_first_wait": 32
+        },
+        "interrupt_priority_zero": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 6443,
+          "tcr_after_first_wait": 288
+        },
+        "interrupt_source_disabled": {
+          "irq_count": 0,
+          "ssr_irq_entry": 0,
+          "tcnt_after_first_wait": 6443,
+          "tcr_after_first_wait": 0
+        },
+        "interrupt_unmasked": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741873,
+          "tcnt_after_first_wait": 6431,
+          "tcr_after_first_wait": 32
+        },
+        "pending_until_BL_cleared": {
+          "irq_count": 1,
+          "ssr_irq_entry": 1073741872,
+          "tcnt_after_first_wait": 6443,
+          "tcr_after_first_wait": 288
+        }
+      }
+    }
+  },
+  "scope": "same authored QEMU fixtures at three virtual instruction-clock scales; no OEM"
+}
