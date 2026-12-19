@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Reproduce the historical disabled H26 reference using exact public OSM inputs.
-# No firmware, optical image, or delivery package is produced.
+# No firmware or optical image is produced. The canonical H23 archive is a private intermediate.
 set -euo pipefail
 umask 077
+unset PYTHONOPTIMIZE
 if (( $# != 5 )); then
   echo "usage: $0 REPO GEOFABRIK_261215_PBF KHARKIV_RELATION_FULL_OSM EXACT_H6_DUAL_ZIP NEW_WORK_DIR" >&2
   exit 2
@@ -15,10 +16,12 @@ WORK=$(realpath -m -- "$5")
 R="$BASE/research/omega-native-open-blocker-001"
 ARM="$BASE/research/omega-armageddon"
 CITY="$BASE/research/omega-kharkiv-complete/source"
-PY=${PYTHON:-python3.12}
+PY=$(command -v -- "${PYTHON:-python3.12}")
+export M2_RECOVERY_PY="$PY"
 P="$WORK/source"
 D="$WORK/reference"
 test "$(git -C "$BASE" rev-parse HEAD)" = "1c937dffe827431830d9e3f531a2b9272e958f8d"
+git -C "$BASE" diff --exit-code HEAD -- "$R" "$ARM" "$CITY"
 printf '%s  %s\n' 82c23adb881ae522359af9fc11a2b95077ab089dd1d156ee38bb9bf0833e8dad "$NATIONAL" | sha256sum -c -
 printf '%s  %s\n' b1acf45d4e04e9dc44ccbd62a81aeec403db69972fe87614363fa3ab56c8555c "$H6" | sha256sum -c -
 "$PY" -I -B - <<'PY_ENV'
@@ -33,9 +36,15 @@ assert (version('osmium'), version('shapely')) == ('4.4.0', '2.2.0')
 PY_DIST
 export PYTHONPATH="$R/h21_process:$R/h22_process:$R/h23_process:$R/h25_process:$R/h5_factory:$ARM/factory${PYTHONPATH:+:$PYTHONPATH}"
 mkdir -- "$WORK"
-mkdir -- "$P"
+mkdir -- "$P" "$WORK/runtime-bin"
+printf '%s\n' '#!/bin/sh' 'exec "$M2_RECOVERY_PY" "$@"' > "$WORK/runtime-bin/python"
+chmod 700 "$WORK/runtime-bin/python"
 cp -- "$KNOW_BOUNDARY" "$P/boundary.osm"
+if [[ -n ${M2_FROZEN_CITY:-} ]]; then
+  cp -- "$M2_FROZEN_CITY" "$P/envelope.CIVIL_ONLY.osm"
+fi
 cp -- "$ARM/territory/PISOCHYN-OSM-3559942-v35.geojson" "$P/"
+printf '%s  %s\n' 3b30b87c9a9cf9907bd459d6ca1033a5e4f64c8065cfcdec8ddbec533d09023e "$P/PISOCHYN-OSM-3559942-v35.geojson" | sha256sum -c -
 (
 cd -- "$P"
 "$PY" -B "$CITY/boundary_polygon.py" > boundary-extracted-current.geojson
@@ -90,7 +99,9 @@ PY_PREPARE
 # exact source index is stored. Both final XML digests and the union receipt
 # must still match those published before this campaign.
 export TMPDIR="$WORK" M2_LOCATION_INDEX="$WORK/pisochyn.locations.idx"
-"$PY" -B city_exact_bbox_prefilter.py "$NATIONAL" envelope.CIVIL_ONLY.osm > CITY-EXTRACT.json
+if [[ -z ${M2_FROZEN_CITY:-} ]]; then
+  "$PY" -B city_exact_bbox_prefilter.py "$NATIONAL" envelope.CIVIL_ONLY.osm > CITY-EXTRACT.json
+fi
 echo 'b7cc34aca3cc7f7f492cc0b4d2fc19a65c8cf21b03387c9c36a8ee14501c9a52  envelope.CIVIL_ONLY.osm' | sha256sum -c -
 PYTHONPATH="$ARM/territory:$PYTHONPATH" "$PY" -B union_exact_tag_filter.py "$NATIONAL" envelope.CIVIL_ONLY.osm PISOCHYN-OSM-3559942-v35.geojson DUAL-SOURCE.osm > UNION.json
 cmp UNION.json "$R/h22_process/UNION.json"
@@ -129,8 +140,9 @@ Z="$D/H23-DISABLED/H23-DUAL-EIGHT.NON_DRIVABLE.zip"
 hash_check 'b2a0f790a584129b45924071142719696759f57d522876998e97d28d616ddecc' "$Z"
 cmp "$D/H23-DISABLED/H23-MANIFEST.json" "$R/h23_process/CANONICAL-MANIFEST.json"
 echo H26_IMMUTABLE_LAB_REBUILD
-PATH="$(dirname "$(command -v "$PY")"):$PATH" bash "$R/h26_process/rebuild_h26.sh" "$D" "$D/H22-LOGICAL" "$Z" "$D/H26"
+PATH="$WORK/runtime-bin:$PATH" bash "$R/h26_process/rebuild_h26.sh" "$D" "$D/H22-LOGICAL" "$Z" "$D/H26"
 hash_check '824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642' "$D/H26/H26.NON_DRIVABLE.MP0.lab"
 hash_check '1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7' "$D/H26/FINAL-CROSSWALK.private.json"
 cmp "$D/H26/TRANSACTION.json" "$R/h26_process/TRANSACTION.json"
+rm -f -- "$WORK/pisochyn.locations.idx"
 echo H26_EXACT_TRIPLE_AND_MANIFEST_CONFIRMED

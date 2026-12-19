@@ -1,0 +1,89 @@
+{
+  "code_base_commit": "1c937dffe827431830d9e3f531a2b9272e958f8d",
+  "counts": {
+    "logical_s5": 114653,
+    "parcels": 82,
+    "physical_s5": 116090,
+    "physical_s7": 44204,
+    "reciprocal_pairs": 1437,
+    "source_heads": 106061
+  },
+  "dependent_resource_receipt_status": "CHECK_REBIND_IN_INTEGRATOR;_NOT_WRITTEN_BY_METRIC_WRITER",
+  "drivable": false,
+  "encoded_word_origin": "MF001_EMPIRICAL_STRAIGHT_RULE_APPLIED_TO_EXACT_AUTHORED_XY",
+  "established_native_words_claimed": 0,
+  "experimental_words_written": 116090,
+  "firmware_modified": false,
+  "geometry_scope": "COMPLETE_CONSECUTIVE_OSM_NODE_PAIR_NO_S10",
+  "input_mp0_bytes": 1404035,
+  "input_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+  "installable": false,
+  "iso_created": false,
+  "kosmichna": {
+    "experimental_word": 60,
+    "input_and_output_key": "0x00050018",
+    "rd_ordinal": 1106,
+    "source_identity_sha256": "8f93b19215c11ecc4ce1a0bad9870dc2aefb1b721c4c492aeebf3bfa8df3d966"
+  },
+  "live_provider_used": false,
+  "native_accepted": false,
+  "native_routes_tested": false,
+  "output_mp0_bytes": 1577462,
+  "output_mp0_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+  "preflight_receipt_sha256": "906c90bb8a39dac12cf801257a892048773e772a9b1382f6b706b02026564a0c",
+  "preservation": {
+    "all_s7_bytes_and_all_physical_keys_unchanged": true,
+    "candidate_max_word": 3163,
+    "candidate_min_word": 2,
+    "candidate_word_2_count": 264,
+    "candidate_word_3_count": 0,
+    "compression_zlib_runtime": "1.4",
+    "evidence_by_physical_copy": {
+      "BELOW_ORIGINAL_WORD_FLOOR_2_OR_3_LOCAL_STOCK_READER_ONLY": 264,
+      "MF001_EMPIRICAL_STRAIGHT_RULE_APPLIED_TO_EXACT_AUTHORED_XY": 115826
+    },
+    "independent_raw_byte_inverse_for_every_parcel": true,
+    "independent_s5_words_read_back": 116090,
+    "input_plus90": 0,
+    "layout_only_changes": [
+      "S5+10 LE32",
+      "physical descriptor offset/stored size",
+      "physical data extent at +90 only if it was nonzero"
+    ],
+    "max_raw_bytes": 64051,
+    "max_stored_bytes": 29274,
+    "min_raw_headroom": 1484,
+    "mp0_plus64_unchanged": true,
+    "output_plus90": 0,
+    "packed_overflow_count": 0,
+    "parcel_descriptor_summary_sha256": "eaec88813136227987ab9360c408034ac7ac31c72d9fda0ba75323226556f37a",
+    "raw_fallback_parcels": 0,
+    "raw_overflow_count": 0,
+    "stored_size_changes": 82
+  },
+  "private_row_columns": [
+    "parcel",
+    "s5_ordinal",
+    "osm_way",
+    "way_pair_ordinal",
+    "osm_from",
+    "osm_to",
+    "exact_source_wgs84_mm",
+    "snapped_geometry_wgs84_mm",
+    "straight_model_candidate_units",
+    "established_native_word",
+    "experimental_word",
+    "evidence_level"
+  ],
+  "private_rows_sha256": "6dd39ba8ef989a590ead8b97e52f1eb72e267926c27a19513e654fb47fa96d5d",
+  "release": "NO_GO",
+  "schema": "map-factory-002-h26-s5-writer-v1",
+  "separate_geodesic_origin": "EXACT_SOURCE_AND_SNAPPED_WGS84_KARNEY_MM_DIAGNOSTIC_ONLY",
+  "source_binding": {
+    "crosswalk": "1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7",
+    "mp0": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+    "source": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+  },
+  "source_graph_commit": "0be0e2a960e89cdad8c0faa69f3219079fdc942f",
+  "unresolved_policy": "ABORT_IF_ANY_UNKNOWN_OR_PARTIAL;_DISABLED_SHORT_WORDS_2_3_EXPLICITLY_LABELED"
+}

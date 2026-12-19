@@ -37,7 +37,7 @@ H26_COUNTS = {"parcels": 82, "logical_s5": 114653, "physical_s5": 116090,
               "logical_s7": 43374, "reciprocal_s7": 830}
 H26_RECORDS = "ddc59a1ba63f0ae949e542567f1866fb32e7d113fcacaa1f8df24869520b739d"
 KOSMICHNA_ID = "8f93b19215c11ecc4ce1a0bad9870dc2aefb1b721c4c492aeebf3bfa8df3d966"
-KOSMICHNA_KEY = (5, 24)
+KOSMICHNA_KEY = divmod(0x00050018, 4096)
 KOSMICHNA_RD = 1106
 
 
@@ -289,20 +289,35 @@ def source_rows(blob, wanted_nodes, wanted_ways):
             require(elem.tag!="remark", "incomplete OSM response")
             if elem.tag in ("node","way"):
                 key=int(elem.attrib["id"])
-                if elem.tag=="node" and key in wanted_nodes:
+                if elem.tag=="node":
                     x,y=(D(elem.attrib[k]) for k in ("lon","lat"))
                     require(key not in nodes and x.is_finite() and y.is_finite() and
                             abs(x)<=180 and abs(y)<=90, "invalid or repeated source node")
-                    nodes[key]=(int((x*100000).to_integral_value(rounding=ROUND_HALF_EVEN)),
-                                int((y*100000).to_integral_value(rounding=ROUND_HALF_EVEN)))
+                    sx,sy=x*10**7,y*10**7
+                    require(sx==int(sx) and sy==int(sy), "unexpected source coordinate precision")
+                    # Historical H23 identity covers whole way including source
+                    # vertices not retained as endpoints of the authored MP0.
+                    nodes[key]=(int(sx),int(sy))
                 if elem.tag=="way" and key in wanted_ways:
                     version=int(elem.attrib["version"])
-                    require(key not in ways and version>0, "duplicate or unversioned source way")
-                    ways[key]=(version,tuple(int(e.attrib["ref"]) for e in elem.findall("nd")))
+                    refs=tuple(int(e.attrib["ref"]) for e in elem.findall("nd"))
+                    tags=sorted((e.attrib["k"],e.attrib["v"]) for e in elem.findall("tag"))
+                    require(key not in ways and version>0 and len(refs)>=2 and
+                            len({k for k,_ in tags})==len(tags), "duplicate or invalid source way fingerprint")
+                    ways[key]=(version,refs,tags)
             root.remove(elem)
         depth-=1
-    require(nodes.keys()==wanted_nodes and ways.keys()==wanted_ways, "source occurrence missing")
-    return nodes,ways
+    require(wanted_nodes<=nodes.keys() and ways.keys()==wanted_ways, "source occurrence missing")
+    ways_full={}
+    for key,(version,refs,tags) in ways.items():
+        require(all(n in nodes for n in refs), "whole-way provenance coordinate absent")
+        way_geometry=sha(canon([[n,*nodes[n]] for n in refs]))
+        way_tags=sha(canon(tags))
+        ways_full[key]=(version,refs,way_geometry,way_tags)
+    unit=D(100)
+    snapped={node:tuple(int((D(value)/unit).to_integral_value(rounding=ROUND_HALF_EVEN))
+                        for value in nodes[node]) for node in wanted_nodes}
+    return snapped,ways_full
 
 
 def _source_identity(values):
@@ -365,7 +380,7 @@ def audit(source,before,after,cross_raw,repeat,*,pins=None,counts=None,rd_count=
         require(min(w,a,b)>0 and a!=b and i>=0 and type(forward) is bool and forward==(a<b)
                 and (w,i) not in ids_seen, "invalid or repeated source identity")
         ids_seen.add((w,i))
-        version,way=ways[w]
+        version,way,way_geometry,way_tags=ways[w]
         require(way[i:i+2]==(a,b), "crosswalk does not resolve adjacent source way nodes")
         endpoints=tuple(sorted((a,b)))
         keys=tuple(map(tuple,(h0,h1)))
@@ -382,7 +397,7 @@ def audit(source,before,after,cross_raw,repeat,*,pins=None,counts=None,rd_count=
         length,margin=model(node_xy[a],node_xy[b])
         minimum_margin=min(minimum_margin,margin)
         magnitudes[length]+=1
-        ident=_source_identity([w,version,i,a,b])
+        ident=_source_identity([w,version,i,a,b,way_geometry,way_tags])
         state=set()
         seen_rd=set()
         physical_keys=[]
@@ -428,8 +443,9 @@ def audit(source,before,after,cross_raw,repeat,*,pins=None,counts=None,rd_count=
         reciprocal_s7=reciprocal_named)
     require(actual_counts==expected, "wrong graph and address cardinalities")
     if exact_h26:
-        require(len(controls)==1 and {rd for p in new.parcels for rd in p.names.values()}==set(range(rd_count)),
-                "Kosmichna control or full RD acyclical key domain lost")
+        require(len(controls)==1, "historical full-way Kosmichna identity not independently reproduced")
+        require({rd for p in new.parcels for rd in p.names.values()}==set(range(rd_count)),
+                "full original RD ordinal domain lost")
     provenance.sort()
     new_sha=sha(after)
     rebound=canon({"summary":dict(s,mp0_sha256=new_sha),"records":rows})+b"\n"

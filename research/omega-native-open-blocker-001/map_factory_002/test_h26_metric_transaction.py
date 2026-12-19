@@ -9,7 +9,7 @@ from unittest import TestCase, main
 from unittest.mock import patch
 import zlib
 
-from h26_metric_readback import MARKER, audit, canon, model, parse_mp0, sha
+from h26_metric_readback import KOSMICHNA_KEY, MARKER, audit, canon, model, parse_mp0, sha
 from h26_metric_transaction import atomic_stage, exclusive_rename, read_baseline, unzip_logical
 
 X=(3600000,3600001,3600021,3600100,3600180)
@@ -196,6 +196,18 @@ class IndependentAuditor(TestCase):
         trace=canon(x)+b"\n"
         with self.assertRaisesRegex(ValueError,"adjacent source"):
             self.a(cross=trace)
+
+    def test_provenance_uses_historical_full_way_geometry_and_tag_fingerprints(self):
+        _,_,rows=self.a()
+        geom=sha(canon([[i,100*x,100*Y] for i,x in enumerate(X,10)]))
+        tags=sha(canon([]))
+        ident=sha(canon([150,7,0,10,11,geom,tags]))
+        self.assertEqual(rows[0][2],ident)
+        self.assertNotEqual(rows[0][2],sha(canon([150,7,0,10,11])))
+
+    def test_h26_control_wire_key_uses_twelve_ordinal_bits(self):
+        self.assertEqual(KOSMICHNA_KEY,(80,24))
+        self.assertEqual((KOSMICHNA_KEY[0]<<12)|KOSMICHNA_KEY[1],0x00050018)
 
     def test_model_boundaries(self):
         self.assertEqual(model((3600000,5000000),(3600001,5000000))[0],2)
