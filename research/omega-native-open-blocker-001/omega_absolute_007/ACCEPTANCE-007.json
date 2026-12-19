@@ -1,0 +1,179 @@
+{
+  "attached_json_files_not_live_approvals": [
+    {
+      "path": "ORIGINAL-MEDIA-INDEPENDENT.json",
+      "sha256": "55331ffde3039dcd9378f7fcccbf6bbb3573d8f2f4b7fab21364a152724e7b66"
+    },
+    {
+      "path": "ORIGINAL-MEDIA-LAYOUT.json",
+      "sha256": "7e4795faf5c4087c2683150e2c3e2c28d899cd8379ebbfb71e29b91a79e9f358"
+    },
+    {
+      "path": "REGRESSION-217-REPLAY.json",
+      "sha256": "09e0ec44254a83c8498a8051388eb602433832ed31bdaa0253d868c4de8b330e"
+    }
+  ],
+  "base": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "confirmed": 0,
+  "first_unconfirmed_gate": 1,
+  "gates": [
+    {
+      "gate": 1,
+      "name": "W32A registration",
+      "required_observation": "Real CreateAPISet identity and completed RegisterAPISet slot 20, captured in a fresh unmodified guest",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": []
+    },
+    {
+      "gate": 2,
+      "name": "ROM file read",
+      "required_observation": "Real handle and 64 bytes from offset 0 of the pinned ROM file in the same session; close and reopen observed",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        1
+      ]
+    },
+    {
+      "gate": 3,
+      "name": "Original BeNeLux open",
+      "required_observation": "Original optical media and real file/provider read, verified against the pinned p80 read-only reference",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        2
+      ]
+    },
+    {
+      "gate": 4,
+      "name": "Original region registered",
+      "required_observation": "Data Manager publishes live original region after checks; file open alone is insufficient",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        3
+      ]
+    },
+    {
+      "gate": 5,
+      "name": "Original Atlas frame",
+      "required_observation": "Actual pixels from original stock Atlas surface with frame provenance",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        4
+      ]
+    },
+    {
+      "gate": 6,
+      "name": "Original native route",
+      "required_observation": "Original stock route with verified destination, graph and route records",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        4
+      ]
+    },
+    {
+      "gate": 7,
+      "name": "Author resources opened",
+      "required_observation": "Stock provider opens full author MP0 and FEA; header leaf is insufficient",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        3,
+        4
+      ]
+    },
+    {
+      "gate": 8,
+      "name": "Kharkiv and Pisochyn registration",
+      "required_observation": "Live region identity and provider activation on both author areas",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        7
+      ]
+    },
+    {
+      "gate": 9,
+      "name": "Author Atlas frame",
+      "required_observation": "Stock Atlas produces verified pixels for Kharkiv and Pisochyn",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        5,
+        8
+      ]
+    },
+    {
+      "gate": 10,
+      "name": "Full address search",
+      "required_observation": "Stock return includes the requested locality, street and source-backed house number",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        8
+      ]
+    },
+    {
+      "gate": 11,
+      "name": "Address to physical edge",
+      "required_observation": "Stock destination points to the audited physical key in that exact graph, with position verified",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        10
+      ]
+    },
+    {
+      "gate": 12,
+      "name": "Author native route",
+      "required_observation": "Stock route returns a verified connected edge sequence on author data",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        6,
+        11
+      ]
+    },
+    {
+      "gate": 13,
+      "name": "Maneuvers and voice",
+      "required_observation": "Confirmed stock maneuver outputs and corresponding played voice prompts",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        12
+      ]
+    },
+    {
+      "gate": 14,
+      "name": "Intercity routing",
+      "required_observation": "Verified stock routes for instructed intercity controls",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        12,
+        13
+      ]
+    },
+    {
+      "gate": 15,
+      "name": "Acceptance ISO",
+      "required_observation": "Separate approved acceptance profile and reproducible image with layout readback",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        9,
+        14
+      ]
+    },
+    {
+      "gate": 16,
+      "name": "Physical acceptance",
+      "required_observation": "Approved stationary test on untouched vehicle unit, separately recorded",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        15
+      ]
+    },
+    {
+      "gate": 17,
+      "name": "Universal compilation",
+      "required_observation": "Independent region build and acceptance with versioned source, provenance and regression results",
+      "status": "not_confirmed",
+      "unconfirmed_prerequisites": [
+        16
+      ]
+    }
+  ],
+  "iso_created": false,
+  "status": "BLOCKER 001 / NO_GO"
+}
