@@ -1,0 +1,743 @@
+{
+  "addressed_image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "binding": {
+    "cross_release_binary_compatibility_established": false,
+    "filesys_postmessage_calls": [
+      {
+        "call_pc": "0x00011716",
+        "literal_site": "0x00011714",
+        "message_constant": "0x000003fd"
+      },
+      {
+        "call_pc": "0x0001177a",
+        "literal_site": "0x00011778",
+        "message_constant": "0x000003fd"
+      },
+      {
+        "call_pc": "0x00027b76",
+        "literal_site": "0x00027b68",
+        "message_constant": "0x000003fd"
+      },
+      {
+        "call_pc": "0x00027be4",
+        "literal_site": "0x00027bdc",
+        "message_constant": "0x000003fd"
+      },
+      {
+        "call_pc": "0x00027c00",
+        "literal_site": "0x00027bfc",
+        "message_constant": null
+      }
+    ],
+    "module_iat_compatibility": {
+      "atapi.dll": {
+        "exact_bound_thunks": {
+          "coredll.dll": 32
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          53248,
+          1436
+        ]
+      },
+      "cdfs.dll": {
+        "exact_bound_thunks": {
+          "coredll.dll": 19,
+          "fsdmgr.dll": 7
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          696320,
+          656
+        ]
+      },
+      "comp.exe": {
+        "exact_bound_thunks": {
+          "compfilesystem.dll": 3,
+          "coredll.dll": 77,
+          "memmgr.dll": 6,
+          "mfcce212.dll": 199,
+          "mtl.dll": 1,
+          "ole32.dll": 2,
+          "traceable.dll": 2,
+          "winsock.dll": 3
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "device.exe": {
+        "exact_bound_thunks": {
+          "coredll.dll": 48
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "filesys.exe": {
+        "exact_bound_thunks": {
+          "coredll.dll": 131
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "fsdmgr.dll": {
+        "exact_bound_thunks": {
+          "coredll.dll": 35
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          24576,
+          924
+        ]
+      },
+      "gwes.exe": {
+        "exact_bound_thunks": {
+          "coredll.dll": 193
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "lk1_logo.exe": {
+        "exact_bound_thunks": {
+          "coredll.dll": 50
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "navidb.dll": {
+        "exact_bound_thunks": {
+          "coredll.dll": 35,
+          "memmgr.dll": 7,
+          "mfcce212.dll": 20,
+          "mtl.dll": 19,
+          "navitrace.dll": 1,
+          "traceable.dll": 6
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          131072,
+          6484
+        ]
+      },
+      "navigationrem.dll": {
+        "exact_bound_thunks": {
+          "commgr.dll": 3,
+          "commondata.dll": 81,
+          "coredll.dll": 147,
+          "memmgr.dll": 8,
+          "mfcce212.dll": 28,
+          "mtl.dll": 19,
+          "navitrace.dll": 28,
+          "ole32.dll": 3,
+          "traceable.dll": 6
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          1650688,
+          52392
+        ]
+      },
+      "navimain.exe": {
+        "exact_bound_thunks": {
+          "commgr.dll": 7,
+          "coredll.dll": 18,
+          "memmgr.dll": 3,
+          "mfcce212.dll": 9,
+          "ole32.dll": 2
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      },
+      "rm_handler.dll": {
+        "exact_bound_thunks": {
+          "commondata.dll": 12,
+          "coredll.dll": 22,
+          "memmgr.dll": 5,
+          "mfcce212.dll": 28,
+          "mtl.dll": 19,
+          "navitrace.dll": 9,
+          "traceable.dll": 6
+        },
+        "flags": "0x210e",
+        "reloc_directory": [
+          57344,
+          1988
+        ]
+      },
+      "shell.exe": {
+        "exact_bound_thunks": {
+          "coredll.dll": 39,
+          "toolhelp.dll": 8
+        },
+        "flags": "0x010f",
+        "reloc_directory": [
+          0,
+          0
+        ]
+      }
+    },
+    "note": "All counts are bound RVA+link comparisons in one ROM, not dynamic dispatch.",
+    "selected_coredll_imports": {
+      "atapi.dll": {},
+      "cdfs.dll": {},
+      "comp.exe": {
+        "PostMessageW": {
+          "iat": "0x0004e0a8",
+          "ordinal": 865,
+          "target": "0x01fa9200"
+        },
+        "SendMessageW": {
+          "iat": "0x0004e058",
+          "ordinal": 868,
+          "target": "0x01fa9210"
+        }
+      },
+      "device.exe": {},
+      "filesys.exe": {
+        "PostMessageW": {
+          "iat": "0x0002a008",
+          "ordinal": 865,
+          "target": "0x01fa9200"
+        }
+      },
+      "fsdmgr.dll": {},
+      "gwes.exe": {
+        "CreateWindowExW": {
+          "iat": "0x0006e17c",
+          "ordinal": 246,
+          "target": "0x01fa91f8"
+        },
+        "DispatchMessageW": {
+          "iat": "0x0006e170",
+          "ordinal": 859,
+          "target": "0x01fa9228"
+        },
+        "GetDC": {
+          "iat": "0x0006e2dc",
+          "ordinal": 262,
+          "target": "0x01fa92d0"
+        },
+        "GetMessageW": {
+          "iat": "0x0006e188",
+          "ordinal": 861,
+          "target": "0x01fa9218"
+        },
+        "PostMessageW": {
+          "iat": "0x0006e018",
+          "ordinal": 865,
+          "target": "0x01fa9200"
+        },
+        "SendMessageW": {
+          "iat": "0x0006e278",
+          "ordinal": 868,
+          "target": "0x01fa9210"
+        },
+        "ShowWindow": {
+          "iat": "0x0006e264",
+          "ordinal": 266,
+          "target": "0x01fa9308"
+        }
+      },
+      "lk1_logo.exe": {
+        "CreateWindowExW": {
+          "iat": "0x00012040",
+          "ordinal": 246,
+          "target": "0x01fa91f8"
+        },
+        "DispatchMessageW": {
+          "iat": "0x00012010",
+          "ordinal": 859,
+          "target": "0x01fa9228"
+        },
+        "GetMessageW": {
+          "iat": "0x00012024",
+          "ordinal": 861,
+          "target": "0x01fa9218"
+        },
+        "RegisterClassW": {
+          "iat": "0x00012030",
+          "ordinal": 95,
+          "target": "0x01fbae18"
+        },
+        "ShowWindow": {
+          "iat": "0x0001203c",
+          "ordinal": 266,
+          "target": "0x01fa9308"
+        }
+      },
+      "navidb.dll": {},
+      "navigationrem.dll": {
+        "CreateWindowExW": {
+          "iat": "0x010d7184",
+          "ordinal": 246,
+          "target": "0x01fa91f8"
+        },
+        "DispatchMessageW": {
+          "iat": "0x010d70c4",
+          "ordinal": 859,
+          "target": "0x01fa9228"
+        },
+        "GetMessageW": {
+          "iat": "0x010d70c0",
+          "ordinal": 861,
+          "target": "0x01fa9218"
+        },
+        "PeekMessageW": {
+          "iat": "0x010d70cc",
+          "ordinal": 864,
+          "target": "0x01fa94c8"
+        },
+        "RegisterClassW": {
+          "iat": "0x010d7198",
+          "ordinal": 95,
+          "target": "0x01fbae18"
+        },
+        "ShowWindow": {
+          "iat": "0x010d71a0",
+          "ordinal": 266,
+          "target": "0x01fa9308"
+        }
+      },
+      "navimain.exe": {},
+      "rm_handler.dll": {},
+      "shell.exe": {
+        "CreateProcessW": {
+          "iat": "0x00016028",
+          "ordinal": 493,
+          "target": "0x01fa91b0"
+        },
+        "GetProcAddressW": {
+          "iat": "0x0001608c",
+          "ordinal": 530,
+          "target": "0x01fa8d84"
+        },
+        "LoadLibraryW": {
+          "iat": "0x00016090",
+          "ordinal": 528,
+          "target": "0x01fa8d74"
+        },
+        "PPSHRestart": {
+          "iat": "0x00016004",
+          "ordinal": 638,
+          "target": "0x01fa9130"
+        },
+        "U_rclose": {
+          "iat": "0x0001604c",
+          "ordinal": 567,
+          "target": "0x01fa8ee4"
+        },
+        "U_ropen": {
+          "iat": "0x00016054",
+          "ordinal": 563,
+          "target": "0x01fa8ec4"
+        },
+        "U_rread": {
+          "iat": "0x0001607c",
+          "ordinal": 564,
+          "target": "0x01fa8ecc"
+        },
+        "U_rwrite": {
+          "iat": "0x00016048",
+          "ordinal": 565,
+          "target": "0x01fa8ed4"
+        }
+      }
+    }
+  },
+  "closed_gates": [],
+  "initial_registry": {
+    "changed_registry": false,
+    "default_fdf_sha256": "d297d85d21ef7e3fd540416b46ee3bbebec099f6ac1fc58ef276d61186782490",
+    "filesys_is_listed": false,
+    "graph_only_all": [
+      10,
+      20,
+      30,
+      50,
+      55,
+      60
+    ],
+    "graph_only_without_gwes30": [
+      10,
+      20
+    ],
+    "graph_only_without_gwes30_excluded": [
+      30,
+      50,
+      55,
+      60
+    ],
+    "launched": false,
+    "navi_main_is_listed": false,
+    "recorded_nodes": [
+      {
+        "id": 10,
+        "program": "shell.exe",
+        "requires": []
+      },
+      {
+        "id": 20,
+        "program": "device.exe",
+        "requires": []
+      },
+      {
+        "id": 30,
+        "program": "gwes.exe",
+        "requires": [
+          20
+        ]
+      },
+      {
+        "id": 50,
+        "program": "lk1_logo.exe",
+        "requires": [
+          20,
+          30
+        ]
+      },
+      {
+        "id": 55,
+        "program": "flashclean.exe",
+        "requires": [
+          50
+        ]
+      },
+      {
+        "id": 60,
+        "program": "comp.exe",
+        "requires": [
+          50
+        ]
+      }
+    ]
+  },
+  "native_abi": {
+    "cases": [
+      {
+        "caller_buffer": "0x11010000",
+        "fill": 123,
+        "systeminfo_isolated_nk_producer": {
+          "dispatch_boundary": null,
+          "entry": "0x8c1f9d2c",
+          "guard_unchanged": true,
+          "output_sha256": "313d02f283eea7809ac150883423b459e22ed6e27ccd972a57b801e87d5c1a33",
+          "return_r0": 0,
+          "steps": 25,
+          "stores": [
+            {
+              "pc": "0x8c1f9d30",
+              "relative_offset": 0,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d36",
+              "relative_offset": 2,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d3c",
+              "relative_offset": 4,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d40",
+              "relative_offset": 8,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d44",
+              "relative_offset": 12,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d48",
+              "relative_offset": 16,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d4c",
+              "relative_offset": 20,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d52",
+              "relative_offset": 24,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d54",
+              "relative_offset": 32,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d58",
+              "relative_offset": 34,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d5a",
+              "relative_offset": 28,
+              "size": 4
+            }
+          ]
+        },
+        "systeminfo_public_path": {
+          "dispatch_boundary": "0xfffffde1",
+          "entry": "0x01fa8df4",
+          "guard_unchanged": true,
+          "output_sha256": "689d1e4fa645189e88647a1d00441b0530d252011084adb5289b3543201996fd",
+          "output_unchanged": true,
+          "return_r0": null,
+          "steps": 3,
+          "stores": []
+        },
+        "version_producer": {
+          "dispatch_boundary": null,
+          "entry": "0x01fa9b50",
+          "guard_unchanged": true,
+          "output_sha256": "3d071c8868d47d928f7fd7393008c47f966f726b7acca137ff7e0b8e3e894127",
+          "return_r0": 1,
+          "steps": 15,
+          "stores": [
+            {
+              "pc": "0x01fa9b54",
+              "relative_offset": 0,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b58",
+              "relative_offset": 4,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b5c",
+              "relative_offset": 8,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b60",
+              "relative_offset": 12,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b64",
+              "relative_offset": 16,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b68",
+              "relative_offset": 20,
+              "size": 2
+            }
+          ]
+        }
+      },
+      {
+        "caller_buffer": "0x11020000",
+        "fill": 242,
+        "systeminfo_isolated_nk_producer": {
+          "dispatch_boundary": null,
+          "entry": "0x8c1f9d2c",
+          "guard_unchanged": true,
+          "output_sha256": "313d02f283eea7809ac150883423b459e22ed6e27ccd972a57b801e87d5c1a33",
+          "return_r0": 0,
+          "steps": 25,
+          "stores": [
+            {
+              "pc": "0x8c1f9d30",
+              "relative_offset": 0,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d36",
+              "relative_offset": 2,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d3c",
+              "relative_offset": 4,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d40",
+              "relative_offset": 8,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d44",
+              "relative_offset": 12,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d48",
+              "relative_offset": 16,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d4c",
+              "relative_offset": 20,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d52",
+              "relative_offset": 24,
+              "size": 4
+            },
+            {
+              "pc": "0x8c1f9d54",
+              "relative_offset": 32,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d58",
+              "relative_offset": 34,
+              "size": 2
+            },
+            {
+              "pc": "0x8c1f9d5a",
+              "relative_offset": 28,
+              "size": 4
+            }
+          ]
+        },
+        "systeminfo_public_path": {
+          "dispatch_boundary": "0xfffffde1",
+          "entry": "0x01fa8df4",
+          "guard_unchanged": true,
+          "output_sha256": "a4221b7b611b85b71ddf2372d39d9871253eff10899a1802d240d23818574fcc",
+          "output_unchanged": true,
+          "return_r0": null,
+          "steps": 3,
+          "stores": []
+        },
+        "version_producer": {
+          "dispatch_boundary": null,
+          "entry": "0x01fa9b50",
+          "guard_unchanged": true,
+          "output_sha256": "c36fc21c9a663803d94a82a1e0cd9c558aff3e02486f749a17960c41b0c00712",
+          "return_r0": 1,
+          "steps": 15,
+          "stores": [
+            {
+              "pc": "0x01fa9b54",
+              "relative_offset": 0,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b58",
+              "relative_offset": 4,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b5c",
+              "relative_offset": 8,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b60",
+              "relative_offset": 12,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b64",
+              "relative_offset": 16,
+              "size": 4
+            },
+            {
+              "pc": "0x01fa9b68",
+              "relative_offset": 20,
+              "size": 2
+            }
+          ]
+        }
+      }
+    ],
+    "e32": [
+      {
+        "n": 154,
+        "subsystem": 9,
+        "subsystem_version": [
+          2,
+          12
+        ]
+      }
+    ],
+    "live_windows_ce_session": false,
+    "nk_reported_type": {
+      "allocation_granularity": 65536,
+      "architecture": 4,
+      "processor_type": 10005,
+      "reported_page": 4096
+    },
+    "notes": "Separate caller pin and isolated information writers. Never dispatch to, chain, or return a kernel result to the public caller.",
+    "os_version": {
+      "build": 0,
+      "csd": "",
+      "major": 2,
+      "minor": 12,
+      "platform_id": 3,
+      "size": 276
+    },
+    "public_sysinfo_dispatch_slot": 16,
+    "romhdr_cpu_field": 0
+  },
+  "native_shell": {
+    "command_loop_reached": false,
+    "direct_abi_caller_not_oem_launch": true,
+    "entry": "0x00013a3c",
+    "handle_synthesized": false,
+    "live_transport_confirmed": false,
+    "runs": [
+      {
+        "callee_name": "U_ropen",
+        "caller_lpwstr": "10",
+        "caller_program_return": "0x000158b8",
+        "dispatch_boundary": "0xfffffddf",
+        "last_guest_pc": "0x01fa8ec6",
+        "request_name": "con",
+        "requested_mode": "0x00010000",
+        "returned_transport_handle": false,
+        "selector_writes": [],
+        "steps": 49
+      },
+      {
+        "callee_name": "LoadLibraryW",
+        "caller_lpwstr": "-c",
+        "caller_program_return": "0x0001586e",
+        "dispatch_boundary": "0xfffffdf1",
+        "last_guest_pc": "0x01fa8d76",
+        "request_name": "COREDLL.DLL",
+        "requested_mode": null,
+        "returned_transport_handle": false,
+        "selector_writes": [
+          {
+            "pc": "0x00013a5c",
+            "va": "0x000160dc",
+            "value": 1
+          }
+        ],
+        "steps": 73
+      }
+    ]
+  },
+  "pypcode": "3.3.3",
+  "scope": "isolated stock ABI/observer evidence and static OEM launch plan, not live CE",
+  "status": "NO_GO"
+}

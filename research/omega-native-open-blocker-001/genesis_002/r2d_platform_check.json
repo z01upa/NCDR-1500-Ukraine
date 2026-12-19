@@ -1,0 +1,105 @@
+{
+  "cases": {
+    "empty_ATAPI_tray": {
+      "named_regions_count": 38,
+      "probes": [
+        {
+          "named_regions": [],
+          "physical": "0x12000000",
+          "probe": "Siemens board read at 0x8C1F4960",
+          "width": 1
+        },
+        {
+          "named_regions": [],
+          "physical": "0x19800000",
+          "probe": "Siemens board read at 0x8C1F4982",
+          "width": 2
+        },
+        {
+          "named_regions": [],
+          "physical": "0x11000001",
+          "probe": "Siemens board write at 0x8C1F4634",
+          "width": 1
+        },
+        {
+          "named_regions": [
+            "r2d.sdram"
+          ],
+          "physical": "0xd4f17dc",
+          "probe": "OEM startup stack (RAM positive control)",
+          "width": 4
+        },
+        {
+          "named_regions": [
+            "ide-mmio.2"
+          ],
+          "physical": "0x1400080c",
+          "probe": "QEMU native IDE control positive",
+          "width": 2
+        },
+        {
+          "named_regions": [
+            "ide-mmio.1"
+          ],
+          "physical": "0x14001000",
+          "probe": "QEMU native IDE data positive",
+          "width": 2
+        }
+      ]
+    },
+    "no_media_backend": {
+      "named_regions_count": 38,
+      "probes": [
+        {
+          "named_regions": [],
+          "physical": "0x12000000",
+          "probe": "Siemens board read at 0x8C1F4960",
+          "width": 1
+        },
+        {
+          "named_regions": [],
+          "physical": "0x19800000",
+          "probe": "Siemens board read at 0x8C1F4982",
+          "width": 2
+        },
+        {
+          "named_regions": [],
+          "physical": "0x11000001",
+          "probe": "Siemens board write at 0x8C1F4634",
+          "width": 1
+        },
+        {
+          "named_regions": [
+            "r2d.sdram"
+          ],
+          "physical": "0xd4f17dc",
+          "probe": "OEM startup stack (RAM positive control)",
+          "width": 4
+        },
+        {
+          "named_regions": [
+            "ide-mmio.2"
+          ],
+          "physical": "0x1400080c",
+          "probe": "QEMU native IDE control positive",
+          "width": 2
+        },
+        {
+          "named_regions": [
+            "ide-mmio.1"
+          ],
+          "physical": "0x14001000",
+          "probe": "QEMU native IDE data positive",
+          "width": 2
+        }
+      ]
+    }
+  },
+  "flatview_scope": "named system regions; unmapped read value not assumed",
+  "live_ce": false,
+  "no_oem_code_executed": true,
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "release": "NO_GO",
+  "startup_receipt_sha256": "ed8e1e3f1c5aef3993cbad9f26630dc1707e06cb23df0fde2afc87c7a5800191",
+  "stopped_at_cpu_reset": true
+}

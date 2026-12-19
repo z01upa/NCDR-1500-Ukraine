@@ -1,0 +1,363 @@
+{
+  "code_sha256": "73374100b3f363a876a8f5a940c3103ec5a5654a397c0d7ab1218a49248587e7",
+  "device_code": {
+    "name_and_dispatch": [
+      [
+        "0x13304",
+        "tst",
+        "r2,r2"
+      ],
+      [
+        "0x13306",
+        "bf",
+        "0x13322"
+      ],
+      [
+        "0x13362",
+        "mov.l",
+        "@(0x2c,r15),r2"
+      ],
+      [
+        "0x13370",
+        "add",
+        "#0x30,r2"
+      ],
+      [
+        "0x13372",
+        "mov.w",
+        "r2,@r1"
+      ],
+      [
+        "0x13374",
+        "mov",
+        "#0x3a,r0"
+      ],
+      [
+        "0x13376",
+        "mov.w",
+        "r0,@(0x2,r1)"
+      ],
+      [
+        "0x133c2",
+        "mov.l",
+        "0x13438,r5",
+        "0x113b8"
+      ],
+      [
+        "0x133c6",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x133cc",
+        "bf",
+        "0x133dc"
+      ],
+      [
+        "0x133d0",
+        "mov.l",
+        "0x13424,r0",
+        "0x12c04"
+      ],
+      [
+        "0x133d2",
+        "mov.l",
+        "@r14,r5"
+      ],
+      [
+        "0x133d8",
+        "jsr",
+        "@r0"
+      ]
+    ],
+    "post_activation_transaction": [
+      [
+        "0x12c18",
+        "mov.l",
+        "0x12c6c,r0",
+        "0x14834"
+      ],
+      [
+        "0x12c24",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x12c2a",
+        "mov",
+        "#-0x1,r1"
+      ],
+      [
+        "0x12c2c",
+        "cmp/eq",
+        "r1,r9"
+      ],
+      [
+        "0x12c2e",
+        "bt",
+        "0x12c52"
+      ],
+      [
+        "0x12c30",
+        "mov.l",
+        "0x12c64,r0",
+        "0x14828"
+      ],
+      [
+        "0x12c42",
+        "mov",
+        "r8,r5"
+      ],
+      [
+        "0x12c46",
+        "mov",
+        "#0x8,r7"
+      ],
+      [
+        "0x12c48",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x12c4c",
+        "mov.l",
+        "0x12c68,r0",
+        "0x14750"
+      ],
+      [
+        "0x12c4e",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x14834",
+        "mov.l",
+        "0x1483c,r0",
+        "0x1508c"
+      ],
+      [
+        "0x14828",
+        "mov.l",
+        "0x14830,r0",
+        "0x15088"
+      ],
+      [
+        "0x14750",
+        "mov.l",
+        "0x14758,r0",
+        "0x15034"
+      ]
+    ],
+    "prefix_and_index": [
+      [
+        "0x130a4",
+        "mov.l",
+        "0x131a8,r5",
+        "0x11338"
+      ],
+      [
+        "0x130ae",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x130d0",
+        "mov.l",
+        "0x13174,r5",
+        "0x11348"
+      ],
+      [
+        "0x130da",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x130de",
+        "tst",
+        "r0,r0"
+      ],
+      [
+        "0x130e0",
+        "bt",
+        "0x130e6"
+      ],
+      [
+        "0x130e2",
+        "mov",
+        "#-0x1,r3"
+      ],
+      [
+        "0x130e4",
+        "mov.l",
+        "r3,@(0x2c,r15)"
+      ],
+      [
+        "0x1478c",
+        "mov.l",
+        "0x14794,r0",
+        "0x1504c"
+      ]
+    ],
+    "scan_same_prefix_and_index": [
+      [
+        "0x13238",
+        "mov",
+        "#-0x1,r1"
+      ],
+      [
+        "0x1323e",
+        "bf",
+        "0x132a6"
+      ],
+      [
+        "0x13244",
+        "mov",
+        "#0x1,r3"
+      ],
+      [
+        "0x1324c",
+        "mov.l",
+        "r3,@(0x2c,r15)"
+      ],
+      [
+        "0x13252",
+        "mov.l",
+        "0x132e4,r10",
+        "0x15128"
+      ],
+      [
+        "0x1325c",
+        "cmp/eq",
+        "r10,r9"
+      ],
+      [
+        "0x13268",
+        "mov",
+        "#0x6,r6"
+      ],
+      [
+        "0x1326a",
+        "jsr",
+        "@r0"
+      ],
+      [
+        "0x13274",
+        "mov.l",
+        "@(0x2c,r15),r3"
+      ],
+      [
+        "0x13276",
+        "cmp/eq",
+        "r3,r2"
+      ],
+      [
+        "0x1328c",
+        "add",
+        "#0x1,r0"
+      ],
+      [
+        "0x1328e",
+        "cmp/eq",
+        "#0xa,r0"
+      ],
+      [
+        "0x13294",
+        "mov",
+        "#0x0,r3"
+      ],
+      [
+        "0x132b6",
+        "mov.l",
+        "0x132ec,r0",
+        "0x1161c"
+      ],
+      [
+        "0x132ba",
+        "mov.l",
+        "@(0x2c,r15),r5"
+      ],
+      [
+        "0x132be",
+        "jsr",
+        "@r0"
+      ]
+    ]
+  },
+  "fdf_sha256": "d297d85d21ef7e3fd540416b46ee3bbebec099f6ac1fc58ef276d61186782490",
+  "flash_control": {
+    "key_at": 430814,
+    "values": {
+      "DBGFlags": {
+        "at": 430908,
+        "value": 0
+      },
+      "Dll": {
+        "at": 431142,
+        "value": "FlashFx.Dll"
+      },
+      "FSD": {
+        "at": 431104,
+        "value": "FATFS.DLL"
+      },
+      "Folder": {
+        "at": 430872,
+        "value": "Flash"
+      },
+      "Index": {
+        "at": 430994,
+        "value": 1
+      },
+      "Ioctl": {
+        "at": 431046,
+        "value": 4
+      },
+      "Length": {
+        "at": 430940,
+        "value": 33554432
+      },
+      "Order": {
+        "at": 431020,
+        "value": 0
+      },
+      "Prefix": {
+        "at": 431072,
+        "value": "FFX"
+      },
+      "Start": {
+        "at": 430968,
+        "value": 2696937472
+      }
+    }
+  },
+  "image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "live_handle_or_ioctl_result_observed": false,
+  "only_builtin_ata_keys": [
+    "drivers\\builtin\\atapi"
+  ],
+  "optical": {
+    "key_at": 431184,
+    "values": {
+      "Dll": {
+        "at": 431326,
+        "value": "Atapi.Dll"
+      },
+      "FSD": {
+        "at": 431238,
+        "value": "CDFS.DLL"
+      },
+      "Ioctl": {
+        "at": 431300,
+        "value": 4
+      },
+      "Order": {
+        "at": 431274,
+        "value": 1
+      },
+      "Prefix": {
+        "at": 431364,
+        "value": "ATA"
+      }
+    }
+  },
+  "scope": "static instruction/registry evidence only, no driver or API executed"
+}

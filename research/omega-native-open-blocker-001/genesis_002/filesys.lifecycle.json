@@ -1,0 +1,261 @@
+{
+  "api_sets_created": false,
+  "api_sets_registered": false,
+  "cdfs_volume_mounted": false,
+  "client_selectors": {
+    "AFS_CreateFileW": "0xfffffe0d",
+    "CloseHandle": "0xfffffe01",
+    "CreateAPIHandle": "0xfffff1fb",
+    "CreateFileW": "0xffffd5ef",
+    "ReadFile": "0xffffeffd",
+    "SetFilePointer": "0xffffeff7"
+  },
+  "driver_callbacks": [
+    {
+      "cdfs_export": "0x00873f90",
+      "driver_callback_offset": "0x00000034",
+      "fsdmgr_method": "0x00862404",
+      "method": 6,
+      "name": "CreateFileW",
+      "tag": "PFSD"
+    },
+    {
+      "cdfs_export": "0x008748a0",
+      "driver_callback_offset": "0x00000060",
+      "fsdmgr_method": "0x00862860",
+      "method": 0,
+      "name": "CloseFile",
+      "tag": "HFSD"
+    },
+    {
+      "cdfs_export": "0x008743b8",
+      "driver_callback_offset": "0x00000068",
+      "fsdmgr_method": "0x00862484",
+      "method": 2,
+      "name": "ReadFile",
+      "tag": "HFSD"
+    },
+    {
+      "cdfs_export": "0x0087452c",
+      "driver_callback_offset": "0x00000074",
+      "fsdmgr_method": "0x0086260c",
+      "method": 5,
+      "name": "SetFilePointer",
+      "tag": "HFSD"
+    },
+    {
+      "cdfs_export": "0x0087492c",
+      "driver_callback_offset": "0x00000090",
+      "fsdmgr_method": "0x008624ec",
+      "method": 12,
+      "name": "ReadFileWithSeek",
+      "tag": "HFSD"
+    }
+  ],
+  "file_handle_obtained": false,
+  "filesys_rva": "0x000039b4",
+  "fsdmgr_api_sets": {
+    "FFSD": {
+      "call": "0x008617ba",
+      "count": 3,
+      "handle_slot": "0x0086409c",
+      "method_sha256": "ce49a8fd6cf76c889dff84c3dd16879cbedb768e821871759b46869e7535d76f",
+      "register_arg": "0x80000008",
+      "signature_sha256": "b389a6884b289d4b53e9b36853b9a933c640fa7a5abe584f859a56c6768c01ba"
+    },
+    "HFSD": {
+      "call": "0x008617a2",
+      "count": 14,
+      "handle_slot": "0x008640b8",
+      "method_sha256": "22f66d9d2f893a496f4f816c8392aa0f845b05c476043f7c07a629e3e9ef04c3",
+      "register_arg": "0x80000007",
+      "signature_sha256": "eb73154305fa495e7cfc9a730b3154661739f292541e09273466f17a7ce1633d"
+    },
+    "PFSD": {
+      "call": "0x00861794",
+      "count": 17,
+      "handle_slot": "0x00864098",
+      "method_sha256": "dcbd757cd80d01130b04615a0cf1417d87bca9c3cb3ff553a1c378cd5f0cdc73",
+      "signature_sha256": "85c14a00fa1a4df426b41ac1c2d28e9c060ece3dffde54bdbabbbc03f9287054"
+    }
+  },
+  "interpreter_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+  "live_session": false,
+  "native_controls": [
+    {
+      "continuation_if_returned": "0x01fa99c2",
+      "entry": "0x000139b4",
+      "last_instruction": "0x01fa99be",
+      "name": "filesys_e32_entry",
+      "observed_module_writes": [
+        {
+          "address": "0x0002f5b8",
+          "pc": "0x000139ca",
+          "size": 4,
+          "value": "0x00000000"
+        },
+        {
+          "address": "0x00030a00",
+          "pc": "0x01fa99b6",
+          "size": 4,
+          "value": "0x00000000"
+        },
+        {
+          "address": "0x00030a04",
+          "pc": "0x01fa99b8",
+          "size": 4,
+          "value": "0x00000000"
+        },
+        {
+          "address": "0x00030a0c",
+          "pc": "0x01fa99ba",
+          "size": 4,
+          "value": "0x00000000"
+        }
+      ],
+      "r4": "0x00030a00",
+      "returned": false,
+      "steps": 36,
+      "trap": "0xfffffd65"
+    },
+    {
+      "continuation_if_returned": "0x01fa99c2",
+      "entry": "0x0086176c",
+      "last_instruction": "0x01fa99be",
+      "name": "fsdmgr_process_attach_helper",
+      "observed_module_writes": [
+        {
+          "address": "0x00864094",
+          "pc": "0x008628b0",
+          "size": 4,
+          "value": "0x00864090"
+        },
+        {
+          "address": "0x00864090",
+          "pc": "0x008628b2",
+          "size": 4,
+          "value": "0x00864090"
+        },
+        {
+          "address": "0x008640a0",
+          "pc": "0x01fa99b6",
+          "size": 4,
+          "value": "0x00000000"
+        },
+        {
+          "address": "0x008640a4",
+          "pc": "0x01fa99b8",
+          "size": 4,
+          "value": "0x00000000"
+        },
+        {
+          "address": "0x008640ac",
+          "pc": "0x01fa99ba",
+          "size": 4,
+          "value": "0x00000000"
+        }
+      ],
+      "r4": "0x008640a0",
+      "returned": false,
+      "steps": 29,
+      "trap": "0xfffffd65"
+    },
+    {
+      "api_tag": "W32H",
+      "continuation_if_returned": "0x00021704",
+      "entry": "0x000216e8",
+      "last_instruction": "0x01fa8e8e",
+      "method_table": "0x000114b8",
+      "methods": 14,
+      "name": "filesys_w32h_argument_control",
+      "observed_module_writes": [],
+      "r4": "0x0001155c",
+      "returned": false,
+      "signature_table": "0x000114f0",
+      "steps": 19,
+      "trap": "0xfffffdfd"
+    },
+    {
+      "entry": "0x00861894",
+      "last_instruction": "0x008618be",
+      "name": "fsdmgr_thread_attach_noop",
+      "observed_module_writes": [],
+      "return_value": "0x00000001",
+      "returned": true,
+      "steps": 12
+    },
+    {
+      "entry": "0x00862ff4",
+      "last_instruction": "0x00863002",
+      "name": "fsdmgr_file_handle_no_volume",
+      "observed_module_writes": [],
+      "return_value": "0x00000000",
+      "returned": true,
+      "steps": 31
+    },
+    {
+      "entry": "0x0086300c",
+      "last_instruction": "0x0086301a",
+      "name": "fsdmgr_search_handle_no_volume",
+      "observed_module_writes": [],
+      "return_value": "0x00000000",
+      "returned": true,
+      "steps": 31
+    }
+  ],
+  "native_read_or_close_completed": false,
+  "release": "NO_GO",
+  "replies_injected": false,
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "scope": "execution prefixes and static ABI evidence only",
+  "static_cdfs": {
+    "fsdmgr_create_api_handle_call": "0x00861e00",
+    "fsdmgr_named_volume_register_afs_call": "0x00862eee",
+    "mount_register_volume_call": "0x008738b4",
+    "open_create_file_handle_call": "0x00874328",
+    "volume_name": "CDROM"
+  },
+  "synchronization": {
+    "allocator_callbacks": [
+      [
+        "LocalAlloc",
+        "0x000309f4"
+      ],
+      [
+        "HeapAlloc",
+        "0x000309e0"
+      ],
+      [
+        "LocalFree",
+        "0x000309ec"
+      ],
+      [
+        "HeapFree",
+        "0x000309f0"
+      ]
+    ],
+    "nk_backend_p1": "0x8c1fe568",
+    "slot": 78
+  },
+  "text_sha256": {
+    "cdfs.dll": "b0587883ebb45028a9fc535a1d4caa1f9bc83c080b1771cd226e12d86929646d",
+    "coredll.dll": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+    "filesys.exe": "c86919a2925f1f687703cc255147371ec7ba3beb522555cbdd3346c6237b3187",
+    "fsdmgr.dll": "1fb5c179f2a020f4781e774d2e698b65dd2a7e6dd8dc9d77fee73c53457457aa",
+    "nk.exe": "ff5d38464459792fda08ea3a7dc128316758823a90412abe13a7dcb0ddfefcf1"
+  },
+  "w32a": {
+    "alternate_fs_open": "0x0001266e",
+    "cached_set_handle": "0x0002f5bc",
+    "cached_value_precedes_register": true,
+    "entry": "0x000124e8",
+    "immediate_register_result_test": false,
+    "local_handle_tags": [
+      "W32H",
+      "FFHN"
+    ],
+    "namespace": 20,
+    "open_method": 9,
+    "separate_store_open": "0x0001262e"
+  }
+}

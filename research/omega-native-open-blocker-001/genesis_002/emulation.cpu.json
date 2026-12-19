@@ -1,0 +1,116 @@
+{
+  "documented_comparison": {
+    "aligned_user_code_reached": true,
+    "aligned_user_p4_matches_documented_address_error": true,
+    "misaligned_word_control_matches": false,
+    "odd_user_p0_matches_documented_address_error": false,
+    "odd_user_p4_matches_documented_address_error": true,
+    "trapa_control_matches": true
+  },
+  "execution_scope": "authored SH-4 R2D user-mode CPU conformance controls; no CE code",
+  "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "trials": {
+    "aligned_user_p0": {
+      "author_text_sha256": "f63a9e3c53c2b8395224c99202114cde8af8443c48f90714f8baf40b55528a1f",
+      "case": 1,
+      "register_observations": {
+        "EXPEVT": 0,
+        "SPC": 0,
+        "SR": 0,
+        "SSR": 0,
+        "TEA": 0,
+        "TRA": 0,
+        "VBR": 0,
+        "VBR_offset_256": 0,
+        "outcome": 2
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x00000906"
+    },
+    "aligned_user_p4": {
+      "author_text_sha256": "6a37b163ec78792ad9ebc95e872a6056472b175fb910be231d84158512ac611e",
+      "case": 6,
+      "register_observations": {
+        "EXPEVT": 224,
+        "SPC": 4294966780,
+        "SR": 1879048432,
+        "SSR": 240,
+        "TEA": 4294966780,
+        "TRA": 0,
+        "VBR": 4096,
+        "VBR_offset_256": 1,
+        "outcome": 1
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x00001630"
+    },
+    "odd_user_p0": {
+      "author_text_sha256": "7e632c88e0e43a9f69acb0902ce74ac71afac0498d048bca6932bcea476421d1",
+      "case": 4,
+      "register_observations": {
+        "EXPEVT": 352,
+        "SPC": 2053,
+        "SR": 1879048432,
+        "SSR": 240,
+        "TEA": 0,
+        "TRA": 100,
+        "VBR": 4096,
+        "VBR_offset_256": 1,
+        "outcome": 1
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x00001630"
+    },
+    "odd_user_p4": {
+      "author_text_sha256": "a02c3377d681cc175d978012b45e0d72d37293f90f4e6a56cf2d86d67d2e59a4",
+      "case": 5,
+      "register_observations": {
+        "EXPEVT": 224,
+        "SPC": 4294966781,
+        "SR": 1879048432,
+        "SSR": 240,
+        "TEA": 4294966781,
+        "TRA": 0,
+        "VBR": 4096,
+        "VBR_offset_256": 1,
+        "outcome": 1
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x00001630"
+    },
+    "odd_word_read": {
+      "author_text_sha256": "2a68b9a849bd00a0ec83f70f4bbe95e74d5d6c5dd0b6a738b481e4caa1bc8e57",
+      "case": 3,
+      "register_observations": {
+        "EXPEVT": 0,
+        "SPC": 0,
+        "SR": 0,
+        "SSR": 0,
+        "TEA": 0,
+        "TRA": 0,
+        "VBR": 0,
+        "VBR_offset_256": 0,
+        "outcome": 26
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x0000020e"
+    },
+    "trapa_0x19": {
+      "author_text_sha256": "be9a92ea43c84e4134c659e57cb79dec4dea26bc04554da607c63cb3bc822af1",
+      "case": 2,
+      "register_observations": {
+        "EXPEVT": 352,
+        "SPC": 514,
+        "SR": 1879048432,
+        "SSR": 240,
+        "TEA": 0,
+        "TRA": 100,
+        "VBR": 4096,
+        "VBR_offset_256": 1,
+        "outcome": 1
+      },
+      "reset_pc": "0xa0000000",
+      "terminal_pc": "0x00001630"
+    }
+  }
+}
