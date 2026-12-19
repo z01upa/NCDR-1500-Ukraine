@@ -1,0 +1,419 @@
+{
+  "author_kosmichna": {
+    "fea_cell": 2296,
+    "local_mask": {
+      "scope": "only mask branch; no point allocation",
+      "slot_bits": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        2,
+        4,
+        8
+      ],
+      "tested_all_profile_slots": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "local_points": {
+      "evidence_scope": "caller-owned buffer, not drawn",
+      "local_stock_decode": true,
+      "points": 2,
+      "steps": 105,
+      "xy_le_sha256": "eb0aac48a61e94876f1bced9eb581500a92c9c4038132e81ecd2749f82aa4e16"
+    },
+    "mp0_physical_key": "0x00050018",
+    "packed_feature_sha256": "d5edbc2f96e28e0752e1e90be87162278bfcd04412ed1902bb1d98874f444fb6",
+    "record": 9
+  },
+  "baseline_fea_sha256": "941b99c321d788caa78709790bb93cd1deef668b7cf322aec6d77648d072940d",
+  "cid_frame": false,
+  "detached_fea_sha256": "b48a9a4b2ddb55fcab395ec822c7c1e79b21f7accd5b43bcf7980e5e8e15b37f",
+  "engine_version": "3.3.3",
+  "fake_success_status": false,
+  "filesys_or_media_executed": false,
+  "header": {
+    "benelux_negative_major_control_host_only": {
+      "branch_status_writes": [
+        [
+          "0x01016F46",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 175,
+      "decision": "MAJOR_FIELD_MISMATCH",
+      "header_input_sha256": "d501ebedb41f0d160fd128127a147e446e3f7a5b00df7ca7b15de7464d76a097",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64
+      ],
+      "projection_steps": 890,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "benelux_unmodified": {
+      "branch_status_writes": [],
+      "comparison_steps": 178,
+      "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+      "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 890,
+      "stop_before": "0x1016f4a",
+      "table_allocation": false
+    },
+    "mf002_exact": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "f0fb5d94ed86a723bdd4ef13ce1a3bd92ef9c05e600bce58ab532f400d496c0a",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 409,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "mf003_detached": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "f0fb5d94ed86a723bdd4ef13ce1a3bd92ef9c05e600bce58ab532f400d496c0a",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 409,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "uk_ireland_unmodified": {
+      "branch_status_writes": [],
+      "comparison_steps": 178,
+      "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+      "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 890,
+      "stop_before": "0x1016f4a",
+      "table_allocation": false
+    }
+  },
+  "installable": false,
+  "live_registration": false,
+  "original_cross_edition": {
+    "common_92_byte_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+    "first_92_identical": true,
+    "header_100_diff_offsets": [
+      93,
+      94,
+      95,
+      98,
+      99
+    ],
+    "proof": "this prefix alone cannot discriminate the two stock editions"
+  },
+  "original_fea_sha256": {
+    "7184": "dd2f2c4e33c8d74dfd16b759b6280076176e2b9b3e2c2535f30761850d75508b",
+    "7188": "c4bc7da2ac0ab3f1a4fda64b4a5876c4bdf5456bd607f152c1f42a0f6c47961e"
+  },
+  "release": "NO_GO",
+  "rendering_discriminator": {
+    "benelux": [
+      {
+        "geometry_or_render_call": false,
+        "special_symbol_branch": false,
+        "steps": 46,
+        "stopped_before": "0x104aefa",
+        "wire_kind": 14
+      },
+      {
+        "geometry_or_render_call": false,
+        "special_symbol_branch": true,
+        "steps": 30,
+        "stopped_before": "0x104b13e",
+        "wire_kind": 20
+      }
+    ],
+    "mf002_exact": {
+      "geometry_or_render_call": false,
+      "special_symbol_branch": true,
+      "steps": 30,
+      "stopped_before": "0x104b13e",
+      "wire_kind": 20
+    }
+  },
+  "scale_selector": {
+    "benelux_unmodified": {
+      "as_levels": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "valid_assignments": 39
+    },
+    "mf002_exact": {
+      "as_levels": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "valid_assignments": 0
+    },
+    "mf003_detached": {
+      "as_levels": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "valid_assignments": 39
+    },
+    "uk_ireland_unmodified": {
+      "as_levels": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "valid_assignments": 39
+    }
+  },
+  "scope": "detached native post-read header projection and checks; native scale mapping and type branch only"
+}

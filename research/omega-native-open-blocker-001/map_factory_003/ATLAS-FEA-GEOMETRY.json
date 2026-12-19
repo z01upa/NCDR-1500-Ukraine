@@ -1,0 +1,203 @@
+{
+  "base": "b24d1acd7240f3dbebb9877ef315a343fb6bf12f",
+  "enabled_resource": false,
+  "input_sha256": {
+    "FEA": "941b99c321d788caa78709790bb93cd1deef668b7cf322aec6d77648d072940d",
+    "MP0": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+    "ROM": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "rebound_crosswalk": "463a8f2d7713c3dcc02d99b97ab08c22c78786b79e3f979029498ded5556cee7"
+  },
+  "installable": false,
+  "observations": {
+    "all_L0_multiset_exact": true,
+    "controls": {
+      "kosmichna": {
+        "cell": 2296,
+        "equality_scope": "unordered_coordinate_pair_not_semantic_type",
+        "layer": 0,
+        "physical_s5_key": "0x00050018",
+        "raw_record_sha256": "d5edbc2f96e28e0752e1e90be87162278bfcd04412ed1902bb1d98874f444fb6",
+        "row": 9
+      }
+    },
+    "exact_logical_s5": 114653,
+    "exact_physical_s5": 116090,
+    "levels": [
+      {
+        "bounds": [
+          3607804,
+          4987107,
+          3649275,
+          5011170
+        ],
+        "distinct_coordinate_pairs": 114648,
+        "empty": 2022,
+        "end_in_another_cell": 10455,
+        "grid": [
+          81,
+          47
+        ],
+        "maximum_cell_index_gap": 2,
+        "nonequal_zlib": 1785,
+        "parent_level_exact_subset": true,
+        "pitch": [
+          512,
+          512
+        ],
+        "processing_gate_32": 0,
+        "records": 114653,
+        "road_generalization_established": false,
+        "synthetic_type20_mask1_count": 114653,
+        "total_in_previous_level": 114653
+      },
+      {
+        "bounds": [
+          3607804,
+          4987107,
+          3649275,
+          5011170
+        ],
+        "distinct_coordinate_pairs": 17977,
+        "empty": 2801,
+        "end_in_another_cell": 1713,
+        "grid": [
+          81,
+          47
+        ],
+        "maximum_cell_index_gap": 2,
+        "nonequal_zlib": 1006,
+        "parent_level_exact_subset": true,
+        "pitch": [
+          512,
+          512
+        ],
+        "processing_gate_32": 0,
+        "records": 17977,
+        "road_generalization_established": false,
+        "synthetic_type20_mask1_count": 17977,
+        "total_in_previous_level": 114653
+      },
+      {
+        "bounds": [
+          3607804,
+          4987107,
+          3649275,
+          5011170
+        ],
+        "distinct_coordinate_pairs": 10518,
+        "empty": 3115,
+        "end_in_another_cell": 25,
+        "grid": [
+          81,
+          47
+        ],
+        "maximum_cell_index_gap": 1,
+        "nonequal_zlib": 692,
+        "parent_level_exact_subset": true,
+        "pitch": [
+          512,
+          512
+        ],
+        "processing_gate_32": 0,
+        "records": 10518,
+        "road_generalization_established": false,
+        "synthetic_type20_mask1_count": 10518,
+        "total_in_previous_level": 17977
+      },
+      {
+        "bounds": [
+          3607804,
+          4987107,
+          3649275,
+          5011170
+        ],
+        "distinct_coordinate_pairs": 7476,
+        "empty": 3305,
+        "end_in_another_cell": 18,
+        "grid": [
+          81,
+          47
+        ],
+        "maximum_cell_index_gap": 1,
+        "nonequal_zlib": 502,
+        "parent_level_exact_subset": true,
+        "pitch": [
+          512,
+          512
+        ],
+        "processing_gate_32": 0,
+        "records": 7476,
+        "road_generalization_established": false,
+        "synthetic_type20_mask1_count": 7476,
+        "total_in_previous_level": 10518
+      }
+    ],
+    "native_frame": false,
+    "native_provider": false
+  },
+  "output": {
+    "bytes": 1750731,
+    "disabled_scale_keys": [
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      5000,
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000
+    ],
+    "exact_changed_byte_offsets": [
+      143,
+      147,
+      151,
+      154,
+      155,
+      218,
+      219,
+      222,
+      223,
+      226,
+      227,
+      294,
+      295,
+      298,
+      299,
+      370,
+      371,
+      373,
+      374,
+      375,
+      377,
+      378,
+      379,
+      381,
+      382,
+      383
+    ],
+    "file": "MF003-SCALE-KEYS-ONLY.NON_DRIVABLE.fealab",
+    "old_keys": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sha256": "b48a9a4b2ddb55fcab395ec822c7c1e79b21f7accd5b43bcf7980e5e8e15b37f"
+  },
+  "regional_identity_written": false,
+  "release": "NO_GO"
+}

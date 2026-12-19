@@ -93,15 +93,11 @@ class IntersectionProof(TestCase):
             summarize(rd,{(0,2):{0:{(77,1)},1:{(78,1)}}},{},{(0,2):(0,0)})
 
     def test_wrong_input_archive_fails_before_readback(self):
-        actual=Path(__file__).resolve().parent.parent/"map_factory_002"
-        if not (actual/"h26_metric_readback.py").exists():
-            # The shared scratch tests use the same checkout as CLI.
-            actual=Path("/tmp/mf3_base/research/omega-native-open-blocker-001/map_factory_002")
         with TemporaryDirectory() as temporary:
             arc=Path(temporary)/"fake_author.zip"
             arc.write_bytes(b"not the source of truth")
             with self.assertRaisesRegex(ValueError,"archive/mixed"):
-                run(arc,actual)
+                run(arc,Path(temporary))
 
 
 class OriginalProof(TestCase):

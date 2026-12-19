@@ -30,3 +30,30 @@ python3 -B mf003_intersection_crosscheck.py \
   "$NEW_RUN_DIR/A/REPLAY.NON_DRIVABLE" MF003-INTERSECTION-WITNESS.json \
   > MF003-INTERSECTION-CROSSCHECK.json
 ```
+
+## Перехресна перевірка двох результатів MF003
+
+- [FEA](MF003-FEA-OVERLAY-CROSSCHECK.json): незалежне зіставлення обох фізично окремих кандидатів з FEA з чистої збірки A. Побайтово змінено рівно 26 байтів у 13 активних полях ключів. Початковий вимкнений заголовок і всі байти комірок незмінні. Три таблиці зі штатної секції даних NavigationRem збігаються; це не доказ відображення.
+- [Перевірка заголовка MP0](MF003-NATIVE-HEADER-CROSSCHECK.json): та сама пінована штатна ABI-лабораторія, але обидва файли отримано у двох нових компіляціях, секції ROM відновлено окремо, а 114 байтів оригіналу взято безпосередньо за сектором 68 685. Усі три первинні спостереження повторено; копія B дала той самий повний результат, що A. BeNeLux дійшов до `FFB6CC`, H26 і обидва файли нового повторення до `FFB6FA` з `r0=-1`. Це гілка перевірки заголовка, **не** спостережена перша відмова живого Data Manager.
+
+```sh
+python3 -B mf003_fea_overlay_check.py \
+  "$NEW_RUN_DIR/A/REPLAY.NON_DRIVABLE/disabled/DUAL.NON_DRIVABLE.fealab" \
+  "$FEA_CANDIDATE_A" "$FEA_CANDIDATE_B" "$NAVIGATIONREM_READ_ONLY_DATA_SECTION"
+
+MP0=H26.MAP-FACTORY-002.NON_DRIVABLE.MP0.lab
+python3 -B mf003_fresh_native_header_check.py \
+  "$FROZEN_CHECKOUT" "$RESTORED_STOCK_MODULES" "$BENELUX_ISO" \
+  "$H26_INPUT/disabled/DUAL.NON_DRIVABLE.mp0lab" \
+  "$NEW_RUN_DIR/A/REPLAY.NON_DRIVABLE/disabled/$MP0" \
+  "$NEW_RUN_DIR/B/REPLAY.NON_DRIVABLE/disabled/$MP0" \
+  NATIVE-MAP-HEADER-BRANCH.json
+```
+
+Окремо кандидатний генератор S8 на пінованому архівному MF002 без приватних підтверджених адрес повторив нуль вихідних записів і не створив ресурсів. Чистий перепакований еквівалент з іншим значенням лічильника викликів свідомо відхиляється точним архівним піном маніфесту; це **не** відмова формату Siemens.
+
+[Кандидати вибору вулиці](MF003-STREET-CANDIDATES-CROSSCHECK.json): незалежний читач фізичних S7 на чистій збірці B підтвердив точний порядок ключів на зазначених у штатній квитанції парселях, включно з протилежним обходом: **48** записів Космічної, **68** для KULTURY Харкова, **50** для KULTURY Пісочина. Це перевірка підмножини доказів пошуку, а не самостійний штатний сеанс чи перевірка виконання CoLocation.
+
+```sh
+python3 -B mf003_street_candidates_check.py "$NEW_RUN_DIR/B/REPLAY.NON_DRIVABLE" NATIVE-METRIC-STREET.json
+```

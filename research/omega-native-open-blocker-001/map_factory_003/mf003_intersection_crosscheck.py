@@ -121,7 +121,7 @@ def main():
                         has_a_cross_parcel_arm=counts["at_least_one_cross_parcel_arm_head_pair_witnesses"],
                         cross_city_witnesses=counts["cross_city_head_pair_witnesses"],
                         kosmichna_distinct_targets=witness["control_rd_1106_candidate_targets"],
-                        kosmichna_physical_witnesses=witness["control_rd_1106_candidate_heads"],
+                        kosmichna_physical_witnesses=witness["control_rd_1106_head_target_witnesses"],
                         witness_rows_sha256=witness["witness_rows_sha256"])
         check(actual == expected, "independent intersection projection differs from witness")
         print(json.dumps(dict(schema="map-factory-003-s7-sql-crosscheck-v1",
