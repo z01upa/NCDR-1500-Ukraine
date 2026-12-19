@@ -1,0 +1,2228 @@
+{
+  "actual_native_stop_before_synchronization_cleanup": "0x01068d00",
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "costs_have_global_route_or_access_semantics": false,
+  "flags_not_authorized_for_writer": true,
+  "independent_integer_oracle_check_counts": {
+    "class5_scaled_then_class3": 52,
+    "class7_nonzero_category_uses_class3": 8,
+    "generic_leaf_extra_checks": 208,
+    "genuine_cost_divergence": 52,
+    "ordinary": 148,
+    "original_arm_speed_pairs": 208
+  },
+  "input_scope": "original bytes via host ISO/zlib; native S4/S5 normalization; numerical ABI, caller buffers",
+  "live_provider": false,
+  "native_junction_post_provider_entry": "0x01068942",
+  "originals": {
+    "BNL": {
+      "controls": [
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "4d2ae1f7ae504143a4473449730bf7964d7ca2e9ad76c030494250064eb202ab",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "78cdbb601d20f31a0bc28f7c222aa5775c80c20154d79f905106e16c6cbfa68d",
+                "local_side": 0,
+                "other_node_key": 13,
+                "packed_key": "0x000000c0",
+                "raw_length_word": 229,
+                "s5": 192,
+                "s5_wire_sha256": "f4e26c15d552ffe643096c1f6d2860689b38009ec1d4f0d6896a8b6b1800496a",
+                "slot": 0,
+                "stock_generic_same_input_cost": 5
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1585
+            },
+            {
+              "all_ordered_arms_sha256": "4d2ae1f7ae504143a4473449730bf7964d7ca2e9ad76c030494250064eb202ab",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "78cdbb601d20f31a0bc28f7c222aa5775c80c20154d79f905106e16c6cbfa68d",
+                "local_side": 0,
+                "other_node_key": 13,
+                "packed_key": "0x000000c0",
+                "raw_length_word": 229,
+                "s5": 192,
+                "s5_wire_sha256": "f4e26c15d552ffe643096c1f6d2860689b38009ec1d4f0d6896a8b6b1800496a",
+                "slot": 0,
+                "stock_generic_same_input_cost": 5
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1585
+            },
+            {
+              "all_ordered_arms_sha256": "4d2ae1f7ae504143a4473449730bf7964d7ca2e9ad76c030494250064eb202ab",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "78cdbb601d20f31a0bc28f7c222aa5775c80c20154d79f905106e16c6cbfa68d",
+                "local_side": 0,
+                "other_node_key": 13,
+                "packed_key": "0x000000c0",
+                "raw_length_word": 229,
+                "s5": 192,
+                "s5_wire_sha256": "f4e26c15d552ffe643096c1f6d2860689b38009ec1d4f0d6896a8b6b1800496a",
+                "slot": 0,
+                "stock_generic_same_input_cost": 5
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1585
+            },
+            {
+              "all_ordered_arms_sha256": "dd6e82c1df8bea380b719f1a5e9826e3f3d9926c89e4416b0e0aeab88b5f361b",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 3,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "78cdbb601d20f31a0bc28f7c222aa5775c80c20154d79f905106e16c6cbfa68d",
+                "local_side": 0,
+                "other_node_key": 13,
+                "packed_key": "0x000000c0",
+                "raw_length_word": 229,
+                "s5": 192,
+                "s5_wire_sha256": "f4e26c15d552ffe643096c1f6d2860689b38009ec1d4f0d6896a8b6b1800496a",
+                "slot": 0,
+                "stock_generic_same_input_cost": 3
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1585
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1165,
+          "normalize_iters": 113106,
+          "parcel": 0,
+          "parcel_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+          "physical_order": [
+            [
+              192,
+              0
+            ],
+            [
+              183,
+              0
+            ],
+            [
+              429,
+              1
+            ]
+          ],
+          "roles": [
+            "both_endpoint_orientations",
+            "foreign_opposite_endpoint",
+            "short_head"
+          ],
+          "s4": 0,
+          "s4_wire_sha256": "b7da6bed694220a00897c49d0d8e9ae03b187fc24a25b8ad9ec0bc22794761e2"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "11085db300f79600e3def62ebc5a0e4146d1be47e60350875fe34323165939c9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 2,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "ff78202b0a06fecbb2c43da654e139e3a73f88d347e564834bb0059a7ee779c9",
+                "local_side": 0,
+                "other_node_key": 47,
+                "packed_key": "0x000001af",
+                "raw_length_word": 91,
+                "s5": 431,
+                "s5_wire_sha256": "f0bd08e9d79b80c9b06f5e3686926646a56144a38e3cbcb8bb9d365b0c67f586",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 0,
+              "stock_instructions": 2884
+            },
+            {
+              "all_ordered_arms_sha256": "11085db300f79600e3def62ebc5a0e4146d1be47e60350875fe34323165939c9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 2,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "ff78202b0a06fecbb2c43da654e139e3a73f88d347e564834bb0059a7ee779c9",
+                "local_side": 0,
+                "other_node_key": 47,
+                "packed_key": "0x000001af",
+                "raw_length_word": 91,
+                "s5": 431,
+                "s5_wire_sha256": "f0bd08e9d79b80c9b06f5e3686926646a56144a38e3cbcb8bb9d365b0c67f586",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 1,
+              "stock_instructions": 2884
+            },
+            {
+              "all_ordered_arms_sha256": "11085db300f79600e3def62ebc5a0e4146d1be47e60350875fe34323165939c9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 2,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "ff78202b0a06fecbb2c43da654e139e3a73f88d347e564834bb0059a7ee779c9",
+                "local_side": 0,
+                "other_node_key": 47,
+                "packed_key": "0x000001af",
+                "raw_length_word": 91,
+                "s5": 431,
+                "s5_wire_sha256": "f0bd08e9d79b80c9b06f5e3686926646a56144a38e3cbcb8bb9d365b0c67f586",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 2,
+              "stock_instructions": 2884
+            },
+            {
+              "all_ordered_arms_sha256": "2bd1477d66a594fa8892daac8f797e3590d518c0930dc1eda4a98fc2d318168f",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 2,
+                "cost_before_edge_options": 1,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "ff78202b0a06fecbb2c43da654e139e3a73f88d347e564834bb0059a7ee779c9",
+                "local_side": 0,
+                "other_node_key": 47,
+                "packed_key": "0x000001af",
+                "raw_length_word": 91,
+                "s5": 431,
+                "s5_wire_sha256": "f0bd08e9d79b80c9b06f5e3686926646a56144a38e3cbcb8bb9d365b0c67f586",
+                "slot": 0,
+                "stock_generic_same_input_cost": 1
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 3,
+              "stock_instructions": 2884
+            }
+          ],
+          "degree": 5,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 2184,
+          "normalize_iters": 113106,
+          "parcel": 0,
+          "parcel_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+          "physical_order": [
+            [
+              431,
+              0
+            ],
+            [
+              195,
+              0
+            ],
+            [
+              424,
+              1
+            ],
+            [
+              186,
+              1
+            ],
+            [
+              432,
+              1
+            ]
+          ],
+          "roles": [
+            "long_head"
+          ],
+          "s4": 45,
+          "s4_wire_sha256": "c2f44727b4768993914df3a792185161b7bc58a069c90e5b5b42e432a73f0474"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "dd95c7a833e0f9fddb83bd02e28dfacd2b0449da17337a1ace005d426825435a",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "a87b4b617a197dbd5f0e15ba60d34059066d7276543076062cf4829f3d64be60",
+                "local_side": 0,
+                "other_node_key": 87,
+                "packed_key": "0x000000f9",
+                "raw_length_word": 658,
+                "s5": 249,
+                "s5_wire_sha256": "4e7b24e3f0ee9cedd99c848fc42077edab559e6cf5099da8b9ccf5abcfd3b9e3",
+                "slot": 0,
+                "stock_generic_same_input_cost": 15
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1614
+            },
+            {
+              "all_ordered_arms_sha256": "ef7b5ae6b89701a915eaa49389cae7bcada831e7b354ed2b7ad11e4535913e13",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "a87b4b617a197dbd5f0e15ba60d34059066d7276543076062cf4829f3d64be60",
+                "local_side": 0,
+                "other_node_key": 87,
+                "packed_key": "0x000000f9",
+                "raw_length_word": 658,
+                "s5": 249,
+                "s5_wire_sha256": "4e7b24e3f0ee9cedd99c848fc42077edab559e6cf5099da8b9ccf5abcfd3b9e3",
+                "slot": 0,
+                "stock_generic_same_input_cost": 44
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1614
+            },
+            {
+              "all_ordered_arms_sha256": "c9b5bff4b689ad7add8de7837d0df4ca47513bdfcf25a049d5dedb26ebcf7080",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "a87b4b617a197dbd5f0e15ba60d34059066d7276543076062cf4829f3d64be60",
+                "local_side": 0,
+                "other_node_key": 87,
+                "packed_key": "0x000000f9",
+                "raw_length_word": 658,
+                "s5": 249,
+                "s5_wire_sha256": "4e7b24e3f0ee9cedd99c848fc42077edab559e6cf5099da8b9ccf5abcfd3b9e3",
+                "slot": 0,
+                "stock_generic_same_input_cost": 15
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1614
+            },
+            {
+              "all_ordered_arms_sha256": "fcbfb35edfe7157f8717bdf5f6d9f629ec18fd594fd08fa0571f83428ed767ed",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "a87b4b617a197dbd5f0e15ba60d34059066d7276543076062cf4829f3d64be60",
+                "local_side": 0,
+                "other_node_key": 87,
+                "packed_key": "0x000000f9",
+                "raw_length_word": 658,
+                "s5": 249,
+                "s5_wire_sha256": "4e7b24e3f0ee9cedd99c848fc42077edab559e6cf5099da8b9ccf5abcfd3b9e3",
+                "slot": 0,
+                "stock_generic_same_input_cost": 13
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1614
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1101,
+          "normalize_iters": 113106,
+          "parcel": 0,
+          "parcel_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+          "physical_order": [
+            [
+              249,
+              0
+            ],
+            [
+              469,
+              0
+            ],
+            [
+              470,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_2"
+          ],
+          "s4": 82,
+          "s4_wire_sha256": "ea27754caced4258e6e90b04896f245a6dcaacb8a887ee071a2d655d623fd376"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "98848eceea4c4d8023d1e7df4f260359f23f5e3029c93a74e648605e09c51aed",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 0,
+                "cost_before_edge_options": 3,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c055f927cb63644fdf29499f695ae30ef980c80339aa7b131ded896e13c7989a",
+                "local_side": 0,
+                "other_node_key": 161,
+                "packed_key": "0x000000b3",
+                "raw_length_word": 217,
+                "s5": 179,
+                "s5_wire_sha256": "6aadbd1848ff32582bd398a9821ad0932ebab596338d9198dd60011b474bf7ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 3
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1801
+            },
+            {
+              "all_ordered_arms_sha256": "ac28db1990c7d4530cb065d81cc66ca2fd671692b9cc0d1de0512dab300f0fb3",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "bfb8d41fd6978d7625407c1b8edb0641e75fb53826b6ba44257619eedbc1c752",
+                "local_side": 0,
+                "other_node_key": 159,
+                "packed_key": "0x0000018e",
+                "raw_length_word": 209,
+                "s5": 398,
+                "s5_wire_sha256": "8fd3c2a3679608da9e31544a44a98461dee3e2bff975a42133ce147bbdc9d717",
+                "slot": 1,
+                "stock_generic_same_input_cost": 14
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1801
+            },
+            {
+              "all_ordered_arms_sha256": "ae981e28b9d4306d471dbc24db2ac4595a36c9f3d7b6f43022628f37d3425269",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 0,
+                "cost_before_edge_options": 2,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c055f927cb63644fdf29499f695ae30ef980c80339aa7b131ded896e13c7989a",
+                "local_side": 0,
+                "other_node_key": 161,
+                "packed_key": "0x000000b3",
+                "raw_length_word": 217,
+                "s5": 179,
+                "s5_wire_sha256": "6aadbd1848ff32582bd398a9821ad0932ebab596338d9198dd60011b474bf7ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1801
+            },
+            {
+              "all_ordered_arms_sha256": "4373ac2148f81393396d566503737f2d26173b8a71b57f295eaf1987d328e02c",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 3,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "bfb8d41fd6978d7625407c1b8edb0641e75fb53826b6ba44257619eedbc1c752",
+                "local_side": 0,
+                "other_node_key": 159,
+                "packed_key": "0x0000018e",
+                "raw_length_word": 209,
+                "s5": 398,
+                "s5_wire_sha256": "8fd3c2a3679608da9e31544a44a98461dee3e2bff975a42133ce147bbdc9d717",
+                "slot": 1,
+                "stock_generic_same_input_cost": 4
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1801
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1282,
+          "normalize_iters": 113106,
+          "parcel": 0,
+          "parcel_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+          "physical_order": [
+            [
+              179,
+              0
+            ],
+            [
+              398,
+              0
+            ],
+            [
+              396,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_4"
+          ],
+          "s4": 152,
+          "s4_wire_sha256": "9a680c5974c5330b1bda7d1982389c1b4a306d0b01b8b9dabfa9b47afeb5de79"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "fb05521f51cf014d9354e503212c20e16e40ff770c3a128c609b3fb6edd6ed78",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 8,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "37a17f2b5a7e46ec8d700f30bcb5c6293ab86a71c595a69b7121e877e4dc9d89",
+                "local_side": 0,
+                "other_node_key": 338,
+                "packed_key": "0x00000080",
+                "raw_length_word": 281,
+                "s5": 128,
+                "s5_wire_sha256": "e26c14e2c5512bb2a53fd6486df12e61653d1759755358c84e1318aa56769dcd",
+                "slot": 1,
+                "stock_generic_same_input_cost": 6
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1798
+            },
+            {
+              "all_ordered_arms_sha256": "2866aadd6e4f447a1b70c90ff5c21f4b8d49642899ef897c5e3cc66fba06ec18",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 8,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "37a17f2b5a7e46ec8d700f30bcb5c6293ab86a71c595a69b7121e877e4dc9d89",
+                "local_side": 0,
+                "other_node_key": 338,
+                "packed_key": "0x00000080",
+                "raw_length_word": 281,
+                "s5": 128,
+                "s5_wire_sha256": "e26c14e2c5512bb2a53fd6486df12e61653d1759755358c84e1318aa56769dcd",
+                "slot": 1,
+                "stock_generic_same_input_cost": 19
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1798
+            },
+            {
+              "all_ordered_arms_sha256": "dc221ab646c4fb17ef98361c9b59f87e7d5785fd0da8cf9b5ddad70ef7a1ca1a",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 8,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "37a17f2b5a7e46ec8d700f30bcb5c6293ab86a71c595a69b7121e877e4dc9d89",
+                "local_side": 0,
+                "other_node_key": 338,
+                "packed_key": "0x00000080",
+                "raw_length_word": 281,
+                "s5": 128,
+                "s5_wire_sha256": "e26c14e2c5512bb2a53fd6486df12e61653d1759755358c84e1318aa56769dcd",
+                "slot": 1,
+                "stock_generic_same_input_cost": 6
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1798
+            },
+            {
+              "all_ordered_arms_sha256": "040f60432f04207e25e6641eedb9ba4b98c34b880dcb3b8ad14852953ac1758e",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 4,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "37a17f2b5a7e46ec8d700f30bcb5c6293ab86a71c595a69b7121e877e4dc9d89",
+                "local_side": 0,
+                "other_node_key": 338,
+                "packed_key": "0x00000080",
+                "raw_length_word": 281,
+                "s5": 128,
+                "s5_wire_sha256": "e26c14e2c5512bb2a53fd6486df12e61653d1759755358c84e1318aa56769dcd",
+                "slot": 1,
+                "stock_generic_same_input_cost": 6
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1798
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1282,
+          "normalize_iters": 113106,
+          "parcel": 0,
+          "parcel_sha256": "ddde79c11dfdf9bb62c3d1d0fd76c9b9e43f1b63b773c560d0f77c7816dd6ad4",
+          "physical_order": [
+            [
+              129,
+              0
+            ],
+            [
+              128,
+              0
+            ],
+            [
+              338,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_3"
+          ],
+          "s4": 329,
+          "s4_wire_sha256": "9db3792e8f1ce265c8b13cf11b311d858813527002e14dbe6ac88cb1b200a010"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "74a1a1dd72e61cbe9973210d9dc0df4c23eb9c4769c8e013049ffe77d6ea50b5",
+              "arm_count": 5,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 7,
+                "cost_before_edge_options": 1,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c5710a671e99566176b5377f91132fc4811e28945ee2d2c25df5b737e30e2529",
+                "local_side": 0,
+                "other_node_key": 4144,
+                "packed_key": "0x0000117a",
+                "raw_length_word": 44,
+                "s5": 378,
+                "s5_wire_sha256": "7b3db6b309ab330ca7069d1086912aee3897e6ed96d53f0a509aa32a8488a793",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 0,
+              "stock_instructions": 2920
+            },
+            {
+              "all_ordered_arms_sha256": "74a1a1dd72e61cbe9973210d9dc0df4c23eb9c4769c8e013049ffe77d6ea50b5",
+              "arm_count": 5,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 7,
+                "cost_before_edge_options": 1,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c5710a671e99566176b5377f91132fc4811e28945ee2d2c25df5b737e30e2529",
+                "local_side": 0,
+                "other_node_key": 4144,
+                "packed_key": "0x0000117a",
+                "raw_length_word": 44,
+                "s5": 378,
+                "s5_wire_sha256": "7b3db6b309ab330ca7069d1086912aee3897e6ed96d53f0a509aa32a8488a793",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 1,
+              "stock_instructions": 2920
+            },
+            {
+              "all_ordered_arms_sha256": "74a1a1dd72e61cbe9973210d9dc0df4c23eb9c4769c8e013049ffe77d6ea50b5",
+              "arm_count": 5,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 7,
+                "cost_before_edge_options": 1,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c5710a671e99566176b5377f91132fc4811e28945ee2d2c25df5b737e30e2529",
+                "local_side": 0,
+                "other_node_key": 4144,
+                "packed_key": "0x0000117a",
+                "raw_length_word": 44,
+                "s5": 378,
+                "s5_wire_sha256": "7b3db6b309ab330ca7069d1086912aee3897e6ed96d53f0a509aa32a8488a793",
+                "slot": 0,
+                "stock_generic_same_input_cost": 2
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 2,
+              "stock_instructions": 2920
+            },
+            {
+              "all_ordered_arms_sha256": "6963c3590d60f75e9cf3b6464e502f4e91e184c5c747ca0aa3384ad4ffd1a1a3",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 7,
+                "cost_before_edge_options": 1,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "c5710a671e99566176b5377f91132fc4811e28945ee2d2c25df5b737e30e2529",
+                "local_side": 0,
+                "other_node_key": 4144,
+                "packed_key": "0x0000117a",
+                "raw_length_word": 44,
+                "s5": 378,
+                "s5_wire_sha256": "7b3db6b309ab330ca7069d1086912aee3897e6ed96d53f0a509aa32a8488a793",
+                "slot": 0,
+                "stock_generic_same_input_cost": 1
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 3,
+              "stock_instructions": 2920
+            }
+          ],
+          "degree": 5,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 2216,
+          "normalize_iters": 144167,
+          "parcel": 1,
+          "parcel_sha256": "773b1534cc630929ab9b506b885263fbf5f024e7b216a56b3c3261a19daedbf0",
+          "physical_order": [
+            [
+              378,
+              0
+            ],
+            [
+              61,
+              0
+            ],
+            [
+              62,
+              0
+            ],
+            [
+              379,
+              1
+            ],
+            [
+              380,
+              1
+            ]
+          ],
+          "roles": [
+            "class7_nonzero_category"
+          ],
+          "s4": 46,
+          "s4_wire_sha256": "45f3b2f57e5b43a1f7391d98eef90290da59b4ec71cda82a620aaba740fbb894"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "3b92af8358f149ad8e141ad358a6c38933e8010b561d474bf697bc1a4220c2ac",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 25,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e082a08b72be723c97e1e3c67d04f0cb2d38f6c364254bf87455b031426e8391",
+                "local_side": 0,
+                "other_node_key": 28675,
+                "packed_key": "0x00007007",
+                "raw_length_word": 744,
+                "s5": 7,
+                "s5_wire_sha256": "69572ce88cbd22c1808aa2dfc90ac8c37262c8f6ac33233c8eaee678e23daa28",
+                "slot": 0,
+                "stock_generic_same_input_cost": 17
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 0,
+              "stock_instructions": 1236
+            },
+            {
+              "all_ordered_arms_sha256": "770b316c71d501a20d172dbbe5fd2d30cf65f1f7b20b5eb6f530834dda27e601",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 25,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e082a08b72be723c97e1e3c67d04f0cb2d38f6c364254bf87455b031426e8391",
+                "local_side": 0,
+                "other_node_key": 28675,
+                "packed_key": "0x00007007",
+                "raw_length_word": 744,
+                "s5": 7,
+                "s5_wire_sha256": "69572ce88cbd22c1808aa2dfc90ac8c37262c8f6ac33233c8eaee678e23daa28",
+                "slot": 0,
+                "stock_generic_same_input_cost": 50
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 1,
+              "stock_instructions": 1236
+            },
+            {
+              "all_ordered_arms_sha256": "3b92af8358f149ad8e141ad358a6c38933e8010b561d474bf697bc1a4220c2ac",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 25,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e082a08b72be723c97e1e3c67d04f0cb2d38f6c364254bf87455b031426e8391",
+                "local_side": 0,
+                "other_node_key": 28675,
+                "packed_key": "0x00007007",
+                "raw_length_word": 744,
+                "s5": 7,
+                "s5_wire_sha256": "69572ce88cbd22c1808aa2dfc90ac8c37262c8f6ac33233c8eaee678e23daa28",
+                "slot": 0,
+                "stock_generic_same_input_cost": 17
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 2,
+              "stock_instructions": 1236
+            },
+            {
+              "all_ordered_arms_sha256": "e023d528fa7f2ed72a85623f3c10e7b27fb71573aec194e861d4baad4b970a7c",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 14,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e082a08b72be723c97e1e3c67d04f0cb2d38f6c364254bf87455b031426e8391",
+                "local_side": 0,
+                "other_node_key": 28675,
+                "packed_key": "0x00007007",
+                "raw_length_word": 744,
+                "s5": 7,
+                "s5_wire_sha256": "69572ce88cbd22c1808aa2dfc90ac8c37262c8f6ac33233c8eaee678e23daa28",
+                "slot": 0,
+                "stock_generic_same_input_cost": 15
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 3,
+              "stock_instructions": 1236
+            }
+          ],
+          "degree": 2,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 869,
+          "normalize_iters": 17182,
+          "parcel": 7,
+          "parcel_sha256": "c2ea60279cd5506ef7f76471d71d51bd8a03010bf3a46d1c72893fd9e24e8289",
+          "physical_order": [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "roles": [
+            "class5_category_0"
+          ],
+          "s4": 0,
+          "s4_wire_sha256": "3246f09721887d76e2f2d20218cde31edc0543e3b37967a4cac101346d9afe74"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "9ad6b58db981fcb840bca088e84364594c1dbb039e52e556fb002953c1928fa0",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 23,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "9fc35e76a4d846b89c7ce643bb0bb3e274ab788085c99ca39e7830db67cd93f4",
+                "local_side": 0,
+                "other_node_key": 37189,
+                "packed_key": "0x0000904d",
+                "raw_length_word": 685,
+                "s5": 77,
+                "s5_wire_sha256": "d2451d79e3ef137c2d80cfb234ee9ad1dcd922a3161b0b17ebc779dbaabec83f",
+                "slot": 1,
+                "stock_generic_same_input_cost": 16
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1643
+            },
+            {
+              "all_ordered_arms_sha256": "23fe79e9527dc805a57b6a2fac23592559a707293eb80275c309201da2122830",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 23,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "9fc35e76a4d846b89c7ce643bb0bb3e274ab788085c99ca39e7830db67cd93f4",
+                "local_side": 0,
+                "other_node_key": 37189,
+                "packed_key": "0x0000904d",
+                "raw_length_word": 685,
+                "s5": 77,
+                "s5_wire_sha256": "d2451d79e3ef137c2d80cfb234ee9ad1dcd922a3161b0b17ebc779dbaabec83f",
+                "slot": 1,
+                "stock_generic_same_input_cost": 46
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1643
+            },
+            {
+              "all_ordered_arms_sha256": "9ad6b58db981fcb840bca088e84364594c1dbb039e52e556fb002953c1928fa0",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 23,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "9fc35e76a4d846b89c7ce643bb0bb3e274ab788085c99ca39e7830db67cd93f4",
+                "local_side": 0,
+                "other_node_key": 37189,
+                "packed_key": "0x0000904d",
+                "raw_length_word": 685,
+                "s5": 77,
+                "s5_wire_sha256": "d2451d79e3ef137c2d80cfb234ee9ad1dcd922a3161b0b17ebc779dbaabec83f",
+                "slot": 1,
+                "stock_generic_same_input_cost": 16
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1643
+            },
+            {
+              "all_ordered_arms_sha256": "fbd5b4007e12929ac67026e3475ff13703298536b79d017d394caad51fd3e14f",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 3,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": false,
+                "foreign_other": true,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 213,
+                "geometry_sha256": "2146e3d6c6a38ac45a628803e7be819f1d4243e21f45086b727e997a8c91612e",
+                "local_side": 0,
+                "other_node_key": -2,
+                "packed_key": "0x0000904e",
+                "raw_length_word": 1744,
+                "s5": 78,
+                "s5_wire_sha256": "717d5a6724a27a224f3661501133416eceaed803e0fc4025b1b00fc10c6a2fe3",
+                "slot": 0,
+                "stock_generic_same_input_cost": 22
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1643
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1133,
+          "normalize_iters": 109685,
+          "parcel": 9,
+          "parcel_sha256": "1eabc28a92595b32e882e59b7c1292ca436f6aab9d288e23621849fbf101c2fa",
+          "physical_order": [
+            [
+              78,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              79,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_1"
+          ],
+          "s4": 309,
+          "s4_wire_sha256": "c70f5fe38bbbfc88d07c7b8f9fec518a2fbb17419a6013f5c905c064f32cc7ff"
+        }
+      ],
+      "oracle_counts": {
+        "class5_scaled_then_class3": 20,
+        "class7_nonzero_category_uses_class3": 4,
+        "generic_leaf_extra_checks": 108,
+        "genuine_cost_divergence": 20,
+        "ordinary": 84,
+        "original_arm_speed_pairs": 108
+      },
+      "original_MP0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+      "original_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+      "source_original": "CD_7184",
+      "tested_cut_count": 8
+    },
+    "SC": {
+      "controls": [
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "c83fa9095d62e8825d03a1b41fded2ff83a7f440debf10a8c0d2e43faf146ee1",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 3,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "aa780d9f9086f30d9b22e81a3588cf17111f95d2385a66ba4b76a72e8a6dca4e",
+                "local_side": 0,
+                "other_node_key": 4,
+                "packed_key": "0x00000230",
+                "raw_length_word": 507,
+                "s5": 560,
+                "s5_wire_sha256": "b80de942392649ae43a60ff67238d45e941cb133b5190400c074e4c06c69b4ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 12
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1521
+            },
+            {
+              "all_ordered_arms_sha256": "c83fa9095d62e8825d03a1b41fded2ff83a7f440debf10a8c0d2e43faf146ee1",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 3,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "aa780d9f9086f30d9b22e81a3588cf17111f95d2385a66ba4b76a72e8a6dca4e",
+                "local_side": 0,
+                "other_node_key": 4,
+                "packed_key": "0x00000230",
+                "raw_length_word": 507,
+                "s5": 560,
+                "s5_wire_sha256": "b80de942392649ae43a60ff67238d45e941cb133b5190400c074e4c06c69b4ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 12
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1521
+            },
+            {
+              "all_ordered_arms_sha256": "c83fa9095d62e8825d03a1b41fded2ff83a7f440debf10a8c0d2e43faf146ee1",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 3,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "aa780d9f9086f30d9b22e81a3588cf17111f95d2385a66ba4b76a72e8a6dca4e",
+                "local_side": 0,
+                "other_node_key": 4,
+                "packed_key": "0x00000230",
+                "raw_length_word": 507,
+                "s5": 560,
+                "s5_wire_sha256": "b80de942392649ae43a60ff67238d45e941cb133b5190400c074e4c06c69b4ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 12
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1521
+            },
+            {
+              "all_ordered_arms_sha256": "eb2e3aebde0598dd509e1add49313464fe75a72d1cc7464b2748a7271dbd3198",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 3,
+                "cost_before_edge_options": 6,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "aa780d9f9086f30d9b22e81a3588cf17111f95d2385a66ba4b76a72e8a6dca4e",
+                "local_side": 0,
+                "other_node_key": 4,
+                "packed_key": "0x00000230",
+                "raw_length_word": 507,
+                "s5": 560,
+                "s5_wire_sha256": "b80de942392649ae43a60ff67238d45e941cb133b5190400c074e4c06c69b4ed",
+                "slot": 0,
+                "stock_generic_same_input_cost": 6
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1521
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1101,
+          "normalize_iters": 137806,
+          "parcel": 0,
+          "parcel_sha256": "c592b97480e5555bd2e346212c7d0be39ff20eebfb79b18680b6c25a7b18c46a",
+          "physical_order": [
+            [
+              560,
+              0
+            ],
+            [
+              558,
+              0
+            ],
+            [
+              336,
+              1
+            ]
+          ],
+          "roles": [
+            "both_endpoint_orientations",
+            "foreign_opposite_endpoint",
+            "short_head"
+          ],
+          "s4": 1,
+          "s4_wire_sha256": "45cb70ad7522a9414b5172af327c135467ed3284a488aabc0b26f4c6e3bacfb7"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "5a10e546fa9f3b5120694c8dd885d2ab9c8100d23699bf7cd72955a644e43cc6",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 7,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "fd2f6c150ad2cf2b1f4dc796ae0ae172f7273c75fb43ee93df1851256f86ab5a",
+                "local_side": 0,
+                "other_node_key": 175,
+                "packed_key": "0x000001ef",
+                "raw_length_word": 206,
+                "s5": 495,
+                "s5_wire_sha256": "558ebc40ab585f0bf5e0c165c103ab5d24bdfc979a7305b5950d4ed986e39031",
+                "slot": 1,
+                "stock_generic_same_input_cost": 9
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1773
+            },
+            {
+              "all_ordered_arms_sha256": "5a10e546fa9f3b5120694c8dd885d2ab9c8100d23699bf7cd72955a644e43cc6",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 7,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "fd2f6c150ad2cf2b1f4dc796ae0ae172f7273c75fb43ee93df1851256f86ab5a",
+                "local_side": 0,
+                "other_node_key": 175,
+                "packed_key": "0x000001ef",
+                "raw_length_word": 206,
+                "s5": 495,
+                "s5_wire_sha256": "558ebc40ab585f0bf5e0c165c103ab5d24bdfc979a7305b5950d4ed986e39031",
+                "slot": 1,
+                "stock_generic_same_input_cost": 9
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1773
+            },
+            {
+              "all_ordered_arms_sha256": "5a10e546fa9f3b5120694c8dd885d2ab9c8100d23699bf7cd72955a644e43cc6",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 7,
+                "cost_before_edge_options": 5,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class7_nonzero_category_uses_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "fd2f6c150ad2cf2b1f4dc796ae0ae172f7273c75fb43ee93df1851256f86ab5a",
+                "local_side": 0,
+                "other_node_key": 175,
+                "packed_key": "0x000001ef",
+                "raw_length_word": 206,
+                "s5": 495,
+                "s5_wire_sha256": "558ebc40ab585f0bf5e0c165c103ab5d24bdfc979a7305b5950d4ed986e39031",
+                "slot": 1,
+                "stock_generic_same_input_cost": 9
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1773
+            },
+            {
+              "all_ordered_arms_sha256": "7bf52e7a09349de95ee5bfa0f40e0a297b1daa56702844413ea09aed17dbe36e",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 7,
+                "cost_before_edge_options": 4,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "75983f5267d62c4952c8e01ce9fff87e875f9b886f496af9e5c38723f04940fb",
+                "local_side": 0,
+                "other_node_key": 170,
+                "packed_key": "0x000001ee",
+                "raw_length_word": 356,
+                "s5": 494,
+                "s5_wire_sha256": "c963e4be9a7f63aa3d281ce1c5702e6bcf647703c7cec2c44242fa5f2623d6bf",
+                "slot": 0,
+                "stock_generic_same_input_cost": 4
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1773
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1346,
+          "normalize_iters": 137806,
+          "parcel": 0,
+          "parcel_sha256": "c592b97480e5555bd2e346212c7d0be39ff20eebfb79b18680b6c25a7b18c46a",
+          "physical_order": [
+            [
+              494,
+              0
+            ],
+            [
+              495,
+              0
+            ],
+            [
+              493,
+              1
+            ]
+          ],
+          "roles": [
+            "class7_nonzero_category"
+          ],
+          "s4": 168,
+          "s4_wire_sha256": "5165113fecf49bd2da296098f41c99336c51920fe8fb5a51da13d842b7f92044"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "10191b6ae47573c3d0d57ebb6899d66f25f8a74220641aabd717b54a4c9e07e9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 7,
+                "cost_before_edge_options": 35,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "5fccc79bd361836cea670e908915500f1f5a9ae122b311dd2e1195421d227b12",
+                "local_side": 0,
+                "other_node_key": 8518,
+                "packed_key": "0x0000207f",
+                "raw_length_word": 776,
+                "s5": 127,
+                "s5_wire_sha256": "2613915a120a9b474162fe190e8ad0e9c14b220d21bce32870ac6ec91f95804c",
+                "slot": 0,
+                "stock_generic_same_input_cost": 35
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 0,
+              "stock_instructions": 2931
+            },
+            {
+              "all_ordered_arms_sha256": "10191b6ae47573c3d0d57ebb6899d66f25f8a74220641aabd717b54a4c9e07e9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 7,
+                "cost_before_edge_options": 35,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "5fccc79bd361836cea670e908915500f1f5a9ae122b311dd2e1195421d227b12",
+                "local_side": 0,
+                "other_node_key": 8518,
+                "packed_key": "0x0000207f",
+                "raw_length_word": 776,
+                "s5": 127,
+                "s5_wire_sha256": "2613915a120a9b474162fe190e8ad0e9c14b220d21bce32870ac6ec91f95804c",
+                "slot": 0,
+                "stock_generic_same_input_cost": 35
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 1,
+              "stock_instructions": 2931
+            },
+            {
+              "all_ordered_arms_sha256": "10191b6ae47573c3d0d57ebb6899d66f25f8a74220641aabd717b54a4c9e07e9",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 7,
+                "cost_before_edge_options": 35,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "5fccc79bd361836cea670e908915500f1f5a9ae122b311dd2e1195421d227b12",
+                "local_side": 0,
+                "other_node_key": 8518,
+                "packed_key": "0x0000207f",
+                "raw_length_word": 776,
+                "s5": 127,
+                "s5_wire_sha256": "2613915a120a9b474162fe190e8ad0e9c14b220d21bce32870ac6ec91f95804c",
+                "slot": 0,
+                "stock_generic_same_input_cost": 35
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 2,
+              "stock_instructions": 2931
+            },
+            {
+              "all_ordered_arms_sha256": "31c3a58cb6006873677982d815e79d3e98ef4a396481c3e760b15aae6e394137",
+              "arm_count": 5,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 7,
+                "cost_before_edge_options": 10,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "5fccc79bd361836cea670e908915500f1f5a9ae122b311dd2e1195421d227b12",
+                "local_side": 0,
+                "other_node_key": 8518,
+                "packed_key": "0x0000207f",
+                "raw_length_word": 776,
+                "s5": 127,
+                "s5_wire_sha256": "2613915a120a9b474162fe190e8ad0e9c14b220d21bce32870ac6ec91f95804c",
+                "slot": 0,
+                "stock_generic_same_input_cost": 10
+              },
+              "native_s5_length_reads": 5,
+              "speed_table_mode": 3,
+              "stock_instructions": 2931
+            }
+          ],
+          "degree": 5,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 2216,
+          "normalize_iters": 109257,
+          "parcel": 2,
+          "parcel_sha256": "bbc74c042ff9a0b8054a43241aeae88fc6dcfc9419a425e8c68e88b5a93fb241",
+          "physical_order": [
+            [
+              127,
+              0
+            ],
+            [
+              103,
+              0
+            ],
+            [
+              92,
+              1
+            ],
+            [
+              128,
+              1
+            ],
+            [
+              129,
+              0
+            ]
+          ],
+          "roles": [
+            "long_head"
+          ],
+          "s4": 285,
+          "s4_wire_sha256": "9bd8faabb9615309559ea87079a041ac6bbe0d7e091af06b38dbe935b009f78e"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "f2226c3ffcef0ac6e97ce5de7e05cd48fa971cdb876fedc4cd871d4c02157a0f",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 19,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e47661f0c772c16d9dce439b2b232d5b57a21f4a0159351073d3e2ea25a19b0e",
+                "local_side": 0,
+                "other_node_key": 12473,
+                "packed_key": "0x00003003",
+                "raw_length_word": 546,
+                "s5": 3,
+                "s5_wire_sha256": "ff99e4af3fb479b195f0afc731bee87accf6f08b77b5864d7a0b92a987c5c421",
+                "slot": 1,
+                "stock_generic_same_input_cost": 12
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1891
+            },
+            {
+              "all_ordered_arms_sha256": "b6e9b2c515436339f6a56d3ce8c22dc7054a668411a9071c4ae12802805e3910",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 19,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e47661f0c772c16d9dce439b2b232d5b57a21f4a0159351073d3e2ea25a19b0e",
+                "local_side": 0,
+                "other_node_key": 12473,
+                "packed_key": "0x00003003",
+                "raw_length_word": 546,
+                "s5": 3,
+                "s5_wire_sha256": "ff99e4af3fb479b195f0afc731bee87accf6f08b77b5864d7a0b92a987c5c421",
+                "slot": 1,
+                "stock_generic_same_input_cost": 36
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1891
+            },
+            {
+              "all_ordered_arms_sha256": "f2226c3ffcef0ac6e97ce5de7e05cd48fa971cdb876fedc4cd871d4c02157a0f",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 19,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e47661f0c772c16d9dce439b2b232d5b57a21f4a0159351073d3e2ea25a19b0e",
+                "local_side": 0,
+                "other_node_key": 12473,
+                "packed_key": "0x00003003",
+                "raw_length_word": 546,
+                "s5": 3,
+                "s5_wire_sha256": "ff99e4af3fb479b195f0afc731bee87accf6f08b77b5864d7a0b92a987c5c421",
+                "slot": 1,
+                "stock_generic_same_input_cost": 12
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1891
+            },
+            {
+              "all_ordered_arms_sha256": "815dcc498261c0047da2539779ecc554f2cabc8c14a7f0076856fce028738103",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 2,
+                "class_index": 5,
+                "cost_before_edge_options": 10,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "e47661f0c772c16d9dce439b2b232d5b57a21f4a0159351073d3e2ea25a19b0e",
+                "local_side": 0,
+                "other_node_key": 12473,
+                "packed_key": "0x00003003",
+                "raw_length_word": 546,
+                "s5": 3,
+                "s5_wire_sha256": "ff99e4af3fb479b195f0afc731bee87accf6f08b77b5864d7a0b92a987c5c421",
+                "slot": 1,
+                "stock_generic_same_input_cost": 11
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1891
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1378,
+          "normalize_iters": 118451,
+          "parcel": 3,
+          "parcel_sha256": "7a097886c1c69be634dff64092fb62b0b8a72c5f41a0b30b3ea151f0fb9f50b4",
+          "physical_order": [
+            [
+              134,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              133,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_2"
+          ],
+          "s4": 169,
+          "s4_wire_sha256": "1dfa82b48c87d4b8e64c3946e95f235aa84a81996536c78c7510ead80e8e8833"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "6a1172c9d982cae8ab2dcd5bb6cb28b9501384b45552bf19718869f0a1c81fa3",
+              "arm_count": 3,
+              "changed_costs": 3,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "562af5a0d0a168846d9fc05c01a9042b04d10a6a99c0a20d27d3bd7adc76824a",
+                "local_side": 0,
+                "other_node_key": 12624,
+                "packed_key": "0x00003108",
+                "raw_length_word": 426,
+                "s5": 264,
+                "s5_wire_sha256": "c1a34b76173e858139b45d4464b3606c3779cc3f1523f38e12508f483f4ab3a7",
+                "slot": 0,
+                "stock_generic_same_input_cost": 10
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 2019
+            },
+            {
+              "all_ordered_arms_sha256": "d40b0b35a9a33acf7b952e2671a76e7743a0590ba00ec7759affc9ba171ec413",
+              "arm_count": 3,
+              "changed_costs": 3,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "562af5a0d0a168846d9fc05c01a9042b04d10a6a99c0a20d27d3bd7adc76824a",
+                "local_side": 0,
+                "other_node_key": 12624,
+                "packed_key": "0x00003108",
+                "raw_length_word": 426,
+                "s5": 264,
+                "s5_wire_sha256": "c1a34b76173e858139b45d4464b3606c3779cc3f1523f38e12508f483f4ab3a7",
+                "slot": 0,
+                "stock_generic_same_input_cost": 28
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 2019
+            },
+            {
+              "all_ordered_arms_sha256": "6a1172c9d982cae8ab2dcd5bb6cb28b9501384b45552bf19718869f0a1c81fa3",
+              "arm_count": 3,
+              "changed_costs": 3,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "562af5a0d0a168846d9fc05c01a9042b04d10a6a99c0a20d27d3bd7adc76824a",
+                "local_side": 0,
+                "other_node_key": 12624,
+                "packed_key": "0x00003108",
+                "raw_length_word": 426,
+                "s5": 264,
+                "s5_wire_sha256": "c1a34b76173e858139b45d4464b3606c3779cc3f1523f38e12508f483f4ab3a7",
+                "slot": 0,
+                "stock_generic_same_input_cost": 10
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 2019
+            },
+            {
+              "all_ordered_arms_sha256": "92237be9cbe545b80bf9aa83205224ff3e4962eabcd3ec83d0d83eb16a3bce22",
+              "arm_count": 3,
+              "changed_costs": 3,
+              "first_differential_or_positive": {
+                "category_bits": 3,
+                "class_index": 5,
+                "cost_before_edge_options": 6,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "562af5a0d0a168846d9fc05c01a9042b04d10a6a99c0a20d27d3bd7adc76824a",
+                "local_side": 0,
+                "other_node_key": 12624,
+                "packed_key": "0x00003108",
+                "raw_length_word": 426,
+                "s5": 264,
+                "s5_wire_sha256": "c1a34b76173e858139b45d4464b3606c3779cc3f1523f38e12508f483f4ab3a7",
+                "slot": 0,
+                "stock_generic_same_input_cost": 8
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 2019
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1314,
+          "normalize_iters": 118451,
+          "parcel": 3,
+          "parcel_sha256": "7a097886c1c69be634dff64092fb62b0b8a72c5f41a0b30b3ea151f0fb9f50b4",
+          "physical_order": [
+            [
+              264,
+              0
+            ],
+            [
+              265,
+              0
+            ],
+            [
+              266,
+              0
+            ]
+          ],
+          "roles": [
+            "class5_category_3"
+          ],
+          "s4": 277,
+          "s4_wire_sha256": "4f239724aa91048418fdb56a67e711692bd012dd35dcd859499afcd9a3268f3e"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "f983e7e52132342438994e34cd167e66784405df40cf48f1b3dd1479d1e3699d",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 77,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "7dd370cb77d6256b1443ffcd18f187a25812a0d13e666938131227b9cfaa3642",
+                "local_side": 0,
+                "other_node_key": 61457,
+                "packed_key": "0x0000f015",
+                "raw_length_word": 2252,
+                "s5": 21,
+                "s5_wire_sha256": "32bb4a678b6de9861834f04a14bdbfeb1d5982ce9b7ae2b2247999103fafd184",
+                "slot": 1,
+                "stock_generic_same_input_cost": 51
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1789
+            },
+            {
+              "all_ordered_arms_sha256": "0ce175ad8ad89fdb53672262ae8c7d5d8879ed74fe8b0d1d1b5d18248a73f30c",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 77,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "7dd370cb77d6256b1443ffcd18f187a25812a0d13e666938131227b9cfaa3642",
+                "local_side": 0,
+                "other_node_key": 61457,
+                "packed_key": "0x0000f015",
+                "raw_length_word": 2252,
+                "s5": 21,
+                "s5_wire_sha256": "32bb4a678b6de9861834f04a14bdbfeb1d5982ce9b7ae2b2247999103fafd184",
+                "slot": 1,
+                "stock_generic_same_input_cost": 150
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1789
+            },
+            {
+              "all_ordered_arms_sha256": "75eb2d3f1d335ada9b6c5312354a5b869e702f2105b2e9fa26412f606dc888d8",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 77,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "7dd370cb77d6256b1443ffcd18f187a25812a0d13e666938131227b9cfaa3642",
+                "local_side": 0,
+                "other_node_key": 61457,
+                "packed_key": "0x0000f015",
+                "raw_length_word": 2252,
+                "s5": 21,
+                "s5_wire_sha256": "32bb4a678b6de9861834f04a14bdbfeb1d5982ce9b7ae2b2247999103fafd184",
+                "slot": 1,
+                "stock_generic_same_input_cost": 51
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1789
+            },
+            {
+              "all_ordered_arms_sha256": "6e84aeae2b4c497a1bb3a63a0bb6926d33183fc14794951dfdc1030d27cf11db",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 0,
+                "class_index": 5,
+                "cost_before_edge_options": 42,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "7dd370cb77d6256b1443ffcd18f187a25812a0d13e666938131227b9cfaa3642",
+                "local_side": 0,
+                "other_node_key": 61457,
+                "packed_key": "0x0000f015",
+                "raw_length_word": 2252,
+                "s5": 21,
+                "s5_wire_sha256": "32bb4a678b6de9861834f04a14bdbfeb1d5982ce9b7ae2b2247999103fafd184",
+                "slot": 1,
+                "stock_generic_same_input_cost": 44
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1789
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1282,
+          "normalize_iters": 156006,
+          "parcel": 15,
+          "parcel_sha256": "c61bcae3d876bdae0a382e52caffaf8fcd2777f91eb4bbac4d14ce88bbbb906d",
+          "physical_order": [
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              373,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_0"
+          ],
+          "s4": 6,
+          "s4_wire_sha256": "de35edefa6143b1f6c4b14d547ec3a4e8e59e4f0013570499ace50bd6d151b70"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "d84790becfafd0300aecae584bae6f71322ba5664aa0807fe8142a25eaba7290",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "3125bb904ce5b88e2f3c56acc31f8fbfb83e461c7eb5d8aa62ed2892033c3d76",
+                "local_side": 0,
+                "other_node_key": 61888,
+                "packed_key": "0x0000f133",
+                "raw_length_word": 366,
+                "s5": 307,
+                "s5_wire_sha256": "a2b08004bced400de314605981754656ab6e0ee0b9bea89b366f18002d1ef18b",
+                "slot": 1,
+                "stock_generic_same_input_cost": 8
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 0,
+              "stock_instructions": 1792
+            },
+            {
+              "all_ordered_arms_sha256": "e8107f8a4ec2643ec6d840a3dc188d601fd2dd8d89689aa191a86bb4b0e38477",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "3125bb904ce5b88e2f3c56acc31f8fbfb83e461c7eb5d8aa62ed2892033c3d76",
+                "local_side": 0,
+                "other_node_key": 61888,
+                "packed_key": "0x0000f133",
+                "raw_length_word": 366,
+                "s5": 307,
+                "s5_wire_sha256": "a2b08004bced400de314605981754656ab6e0ee0b9bea89b366f18002d1ef18b",
+                "slot": 1,
+                "stock_generic_same_input_cost": 24
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 1,
+              "stock_instructions": 1792
+            },
+            {
+              "all_ordered_arms_sha256": "4abf1d18b3ed0865c58cf3530a03e39c8b93b68ccf7a2a6c0db09cbe91f54f8c",
+              "arm_count": 3,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 1,
+                "class_index": 5,
+                "cost_before_edge_options": 12,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "3125bb904ce5b88e2f3c56acc31f8fbfb83e461c7eb5d8aa62ed2892033c3d76",
+                "local_side": 0,
+                "other_node_key": 61888,
+                "packed_key": "0x0000f133",
+                "raw_length_word": 366,
+                "s5": 307,
+                "s5_wire_sha256": "a2b08004bced400de314605981754656ab6e0ee0b9bea89b366f18002d1ef18b",
+                "slot": 1,
+                "stock_generic_same_input_cost": 8
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 2,
+              "stock_instructions": 1792
+            },
+            {
+              "all_ordered_arms_sha256": "8a4e90b3a140b49875d28314ee257ec2d867daea6e4f5eb68fd2568630d428ea",
+              "arm_count": 3,
+              "changed_costs": 0,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 0,
+                "cost_before_edge_options": 7,
+                "cost_differs_from_generic": false,
+                "foreign_other": false,
+                "formula": "ordinary",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "fdde21427478ebfc57e1c182e5701a1758c850520f42658c1d21e8560db80bb9",
+                "local_side": 0,
+                "other_node_key": 61889,
+                "packed_key": "0x0000f132",
+                "raw_length_word": 549,
+                "s5": 306,
+                "s5_wire_sha256": "582b6b2c606896ff4e5eb2b451e3e33a886c875c414944ac3937002d242626de",
+                "slot": 0,
+                "stock_generic_same_input_cost": 7
+              },
+              "native_s5_length_reads": 3,
+              "speed_table_mode": 3,
+              "stock_instructions": 1792
+            }
+          ],
+          "degree": 3,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 1282,
+          "normalize_iters": 156006,
+          "parcel": 15,
+          "parcel_sha256": "c61bcae3d876bdae0a382e52caffaf8fcd2777f91eb4bbac4d14ce88bbbb906d",
+          "physical_order": [
+            [
+              306,
+              0
+            ],
+            [
+              307,
+              0
+            ],
+            [
+              308,
+              1
+            ]
+          ],
+          "roles": [
+            "class5_category_1"
+          ],
+          "s4": 443,
+          "s4_wire_sha256": "4e2205d8530ed8b9d7182b5fb6c310db4c643a5ad5f2fa742904c518e899f884"
+        },
+        {
+          "alternatives": [
+            {
+              "all_ordered_arms_sha256": "c84f8abc1804567935fbc4029e8d6248eac43a92615c7007e183471902cf9574",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "1e02ae19b543366ec387699a7ad93923f844d3ea84943f167f632d9c3cf8eb4b",
+                "local_side": 0,
+                "other_node_key": 61935,
+                "packed_key": "0x0000f14c",
+                "raw_length_word": 885,
+                "s5": 332,
+                "s5_wire_sha256": "94add0fcb8bcce6ffd77dbd65623ba83d7d2ab9d04f1a6b58d066bc5d4613bb7",
+                "slot": 1,
+                "stock_generic_same_input_cost": 20
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 0,
+              "stock_instructions": 1379
+            },
+            {
+              "all_ordered_arms_sha256": "17b80b79c26eb11e5be4fd26cc6a39fdd94d73f5eeddf50550c5f08fe60c406b",
+              "arm_count": 2,
+              "changed_costs": 2,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 7,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "614692ebf836ae4d1e38b4888d9ff1f931924ded05f103732e639415d4f29ce9",
+                "local_side": 0,
+                "other_node_key": 61932,
+                "packed_key": "0x0000f149",
+                "raw_length_word": 291,
+                "s5": 329,
+                "s5_wire_sha256": "e0bb7bff980015af077daf2515570a6267cb9f271ec8e8bd80684836a6e1987e",
+                "slot": 0,
+                "stock_generic_same_input_cost": 19
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 1,
+              "stock_instructions": 1379
+            },
+            {
+              "all_ordered_arms_sha256": "c84f8abc1804567935fbc4029e8d6248eac43a92615c7007e183471902cf9574",
+              "arm_count": 2,
+              "changed_costs": 1,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 22,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "1e02ae19b543366ec387699a7ad93923f844d3ea84943f167f632d9c3cf8eb4b",
+                "local_side": 0,
+                "other_node_key": 61935,
+                "packed_key": "0x0000f14c",
+                "raw_length_word": 885,
+                "s5": 332,
+                "s5_wire_sha256": "94add0fcb8bcce6ffd77dbd65623ba83d7d2ab9d04f1a6b58d066bc5d4613bb7",
+                "slot": 1,
+                "stock_generic_same_input_cost": 20
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 2,
+              "stock_instructions": 1379
+            },
+            {
+              "all_ordered_arms_sha256": "3889a231b94d201932c3670bd3577d4bbe54a2ff2bcaf38a7ee0c41fbd3cad12",
+              "arm_count": 2,
+              "changed_costs": 2,
+              "first_differential_or_positive": {
+                "category_bits": 4,
+                "class_index": 5,
+                "cost_before_edge_options": 4,
+                "cost_differs_from_generic": true,
+                "foreign_other": false,
+                "formula": "class5_scaled_then_class3",
+                "generic_leaf_iterations": 231,
+                "geometry_sha256": "614692ebf836ae4d1e38b4888d9ff1f931924ded05f103732e639415d4f29ce9",
+                "local_side": 0,
+                "other_node_key": 61932,
+                "packed_key": "0x0000f149",
+                "raw_length_word": 291,
+                "s5": 329,
+                "s5_wire_sha256": "e0bb7bff980015af077daf2515570a6267cb9f271ec8e8bd80684836a6e1987e",
+                "slot": 0,
+                "stock_generic_same_input_cost": 6
+              },
+              "native_s5_length_reads": 2,
+              "speed_table_mode": 3,
+              "stock_instructions": 1379
+            }
+          ],
+          "degree": 2,
+          "native_mode8_geometry_match": true,
+          "native_mode8_no_length_load": true,
+          "native_mode8_omitted_cost_iters": 901,
+          "normalize_iters": 156006,
+          "parcel": 15,
+          "parcel_sha256": "c61bcae3d876bdae0a382e52caffaf8fcd2777f91eb4bbac4d14ce88bbbb906d",
+          "physical_order": [
+            [
+              329,
+              0
+            ],
+            [
+              332,
+              0
+            ]
+          ],
+          "roles": [
+            "class5_category_4"
+          ],
+          "s4": 491,
+          "s4_wire_sha256": "b8ab6cd4994b1ed8f0571b286d2b83c5ce9857d336912406c4de87669f835032"
+        }
+      ],
+      "oracle_counts": {
+        "class5_scaled_then_class3": 32,
+        "class7_nonzero_category_uses_class3": 4,
+        "generic_leaf_extra_checks": 100,
+        "genuine_cost_divergence": 32,
+        "ordinary": 64,
+        "original_arm_speed_pairs": 100
+      },
+      "original_MP0_sha256": "d80baf4f2227bd06d87f8815370b14f01562aa8e3bf491aa6db99cd0bfb4c97a",
+      "original_iso_sha256": "58859ac41d4668cc5bb93cbe007881f3ac2bc1a11177ce8f52648c0ce64a996c",
+      "source_original": "CD_7186",
+      "tested_cut_count": 8
+    }
+  },
+  "physical_voice_or_frame": false,
+  "release": "NO_GO",
+  "schema": "mf005-native-original-junction-v1",
+  "set_destination": false,
+  "stock_pins": {
+    "coredll_text_sha256": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+    "harness_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+    "nav_data_sha256": "f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3",
+    "nav_ro_sha256": "87de7ed999f8a2daa6b453095e388db9296d6714050f3d2abb304caf70df8751",
+    "nav_text_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9"
+  },
+  "stock_route": false,
+  "system_responses_substituted": false
+}

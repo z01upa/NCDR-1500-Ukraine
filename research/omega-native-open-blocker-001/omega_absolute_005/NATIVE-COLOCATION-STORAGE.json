@@ -1,0 +1,158 @@
+{
+  "active_db_identity_injected": false,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "cold_constructor": {
+    "got_returned_allocation": false,
+    "native_iterations": 40,
+    "observed_allocator_thunk": "0x015a7ed0",
+    "observed_request_size_bytes": 388,
+    "real_colocation_created": false,
+    "stop": "unmapped operand 00005808/4 at 01fa9a04"
+  },
+  "independent_media_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "live_provider": false,
+  "original_MP0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "out_of_domain_controls": [
+    {
+      "index": 14,
+      "label": "read_past_count",
+      "returned_or_performed_write": false,
+      "stock_boundary": "0x015a48bc",
+      "stock_iters": 15,
+      "target": "0x015a7f48"
+    },
+    {
+      "index": -1,
+      "label": "write_negative_index",
+      "returned_or_performed_write": false,
+      "stock_boundary": "0x015a48f6",
+      "stock_iters": 14,
+      "target": "0x015a7f48"
+    },
+    {
+      "index": 14,
+      "label": "write_requires_growth",
+      "returned_or_performed_write": false,
+      "stock_boundary": "0x015a4908",
+      "stock_iters": 18,
+      "target": "0x015a46f8"
+    }
+  ],
+  "real_colocation_object": false,
+  "release": "NO_GO",
+  "same_stock_geometry_to_internal_position_storage": [
+    {
+      "delft_parcel": 5527,
+      "native_handoff_sha256": "fc4adb7c173a6749e4f9dcc4de22aa9d89e73a01e93b0491d7a79305b4e65d75",
+      "result": {
+        "db_value_window_sha256": "fc4adb7c173a6749e4f9dcc4de22aa9d89e73a01e93b0491d7a79305b4e65d75",
+        "full_public_setter_or_getter": false,
+        "native_get_roundtrip_sha256": "fc4adb7c173a6749e4f9dcc4de22aa9d89e73a01e93b0491d7a79305b4e65d75",
+        "no_db_identity_populated": true,
+        "position_sha256": "fc4adb7c173a6749e4f9dcc4de22aa9d89e73a01e93b0491d7a79305b4e65d75",
+        "stock_get_steps": 11,
+        "stock_store_steps": 10,
+        "untouched_prefix_sha256": "5e7bfee06b423a26f08ce0541a2c0a87eef957479fcfffddf97a81d73491ba74",
+        "words": [
+          {
+            "read_steps": 19,
+            "slot": 11,
+            "store_steps": 22,
+            "word_sha256": "6ef27da7eda52d7b06e4cb8f36b3e62c72b7961d2ce7ca65f4e39794e6a1b6b6"
+          },
+          {
+            "read_steps": 19,
+            "slot": 12,
+            "store_steps": 22,
+            "word_sha256": "1c553770707ab5b24f9b991d1f55030097c5ba87661cdf50571b0d081d56d816"
+          },
+          {
+            "read_steps": 19,
+            "slot": 13,
+            "store_steps": 22,
+            "word_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+          }
+        ]
+      },
+      "s5": 18,
+      "source_geometry_sha256": "9cd7ae84f19ed0545bfff9c90e21058f82794fb9c5e211985249c686ea2ebf2d"
+    },
+    {
+      "delft_parcel": 5527,
+      "native_handoff_sha256": "0a4309ff51b04f4bdfd355446fe36e8971868529279cbd8e8b3047d782a90eaf",
+      "result": {
+        "db_value_window_sha256": "0a4309ff51b04f4bdfd355446fe36e8971868529279cbd8e8b3047d782a90eaf",
+        "full_public_setter_or_getter": false,
+        "native_get_roundtrip_sha256": "0a4309ff51b04f4bdfd355446fe36e8971868529279cbd8e8b3047d782a90eaf",
+        "no_db_identity_populated": true,
+        "position_sha256": "0a4309ff51b04f4bdfd355446fe36e8971868529279cbd8e8b3047d782a90eaf",
+        "stock_get_steps": 11,
+        "stock_store_steps": 10,
+        "untouched_prefix_sha256": "5e7bfee06b423a26f08ce0541a2c0a87eef957479fcfffddf97a81d73491ba74",
+        "words": [
+          {
+            "read_steps": 19,
+            "slot": 11,
+            "store_steps": 22,
+            "word_sha256": "bd5162380ef9202a795c807258daf98b71e626e590e80554d6a76f5b4d17c82e"
+          },
+          {
+            "read_steps": 19,
+            "slot": 12,
+            "store_steps": 22,
+            "word_sha256": "db5dba0d626043f00e37289e00e46c0e9f5e077428a83cfa743002ed5c7f716e"
+          },
+          {
+            "read_steps": 19,
+            "slot": 13,
+            "store_steps": 22,
+            "word_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+          }
+        ]
+      },
+      "s5": 27,
+      "source_geometry_sha256": "99b8cfb48131bdba00da4c14b068300f63d653b8b3a4e1d7171a33b9afb3e042"
+    },
+    {
+      "delft_parcel": 5527,
+      "native_handoff_sha256": "b9682c812fd90d09a30a52fb0effd2bedd2ee5ac21dc23a0d5c8abf90a6514f3",
+      "result": {
+        "db_value_window_sha256": "b9682c812fd90d09a30a52fb0effd2bedd2ee5ac21dc23a0d5c8abf90a6514f3",
+        "full_public_setter_or_getter": false,
+        "native_get_roundtrip_sha256": "b9682c812fd90d09a30a52fb0effd2bedd2ee5ac21dc23a0d5c8abf90a6514f3",
+        "no_db_identity_populated": true,
+        "position_sha256": "b9682c812fd90d09a30a52fb0effd2bedd2ee5ac21dc23a0d5c8abf90a6514f3",
+        "stock_get_steps": 11,
+        "stock_store_steps": 10,
+        "untouched_prefix_sha256": "5e7bfee06b423a26f08ce0541a2c0a87eef957479fcfffddf97a81d73491ba74",
+        "words": [
+          {
+            "read_steps": 19,
+            "slot": 11,
+            "store_steps": 22,
+            "word_sha256": "d8d75aeeebf8b383a54d2d80ca6c7a38fba45499deaf384b6d6c3e47be90c87c"
+          },
+          {
+            "read_steps": 19,
+            "slot": 12,
+            "store_steps": 22,
+            "word_sha256": "c99d8164c8bae790713fac74b92f5c52790406be5168c789f1d96c59ca4797c7"
+          },
+          {
+            "read_steps": 19,
+            "slot": 13,
+            "store_steps": 22,
+            "word_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+          }
+        ]
+      },
+      "s5": 79,
+      "source_geometry_sha256": "9005bf6432d02c3ed28aa08fdfc3d802b681af2c9123f99d4a9bb14a628b3bcf"
+    }
+  ],
+  "schema": "mf005-original-colocation-storage-v1",
+  "scope": "host acquisition/fixed-ABI stock sub-slices; primitive storage, not live CoLocation",
+  "set_destination": false,
+  "stock_route": false,
+  "systems_substituted": false
+}
