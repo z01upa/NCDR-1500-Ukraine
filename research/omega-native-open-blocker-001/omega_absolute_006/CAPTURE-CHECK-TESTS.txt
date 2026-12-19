@@ -22,8 +22,16 @@ test_separate_private_folder_no_overwrite (test_rom_reference.Extents.test_separ
 test_file_plan_and_no_live_claim (test_rom_reference.PinnedOriginal.test_file_plan_and_no_live_claim) ... ok
 test_single_byte_change_in_each_pinned_input (test_rom_reference.PinnedOriginal.test_single_byte_change_in_each_pinned_input) ... ok
 test_wrong_same_role_bytes (test_rom_reference.PinnedOriginal.test_wrong_same_role_bytes) ... ok
+test_distinct_live_witness_gate (test_reference_capture_interop.ReferenceInterop.test_distinct_live_witness_gate) ... ok
+test_p80_continuous_session_and_buffer_identity (test_reference_capture_interop.ReferenceInterop.test_p80_continuous_session_and_buffer_identity) ... ok
+test_pinned_rom_rejects_other_path_and_off_by_one (test_reference_capture_interop.ReferenceInterop.test_pinned_rom_rejects_other_path_and_off_by_one) ... ok
+test_reference_receipts_lineage_and_sectors (test_reference_capture_interop.ReferenceInterop.test_reference_receipts_lineage_and_sectors) ... ok
+test_rom_and_p80_never_claim_live (test_reference_capture_interop.ReferenceInterop.test_rom_and_p80_never_claim_live) ... ok
+test_deterministic_includes_nested_sources_not_itself (test_public_manifest.PublicSourceManifest.test_deterministic_includes_nested_sources_not_itself) ... ok
+test_reject_private_or_opaque_payloads (test_public_manifest.PublicSourceManifest.test_reject_private_or_opaque_payloads) ... ok
+test_reject_symlink_even_to_local_source (test_public_manifest.PublicSourceManifest.test_reject_symlink_even_to_local_source) ... ok
 
 ----------------------------------------------------------------------
-Ran 24 tests in 0.161s
+Ran 32 tests in 0.258s
 
 OK

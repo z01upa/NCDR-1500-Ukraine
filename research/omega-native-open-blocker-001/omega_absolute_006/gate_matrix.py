@@ -28,7 +28,9 @@ GATES = (
 def evaluate(capture_reports=()):
     by_stage = {}
     for report in capture_reports:
-        require(report["base"] == BASE and report["stage"] not in by_stage,
+        require(report["base"] == BASE and report["stage"] in {"rom_file", "benelux_mp0"}
+                and report["stage"] not in by_stage
+                and report["state"] in {"pending_evidence", "synthetic_control_only", "requires_independent_review"},
                 "unknown or duplicated parent capture")
         by_stage[report["stage"]] = report
     gates = []

@@ -18,6 +18,13 @@ class MatrixTests(unittest.TestCase):
             self.assertEqual(r["gates"][1]["status"], "pending_evidence")
             self.assertEqual(r["gates"][1]["supporting_capture"], scope)
 
+    def test_direct_call_rejects_unrecognized_or_duplicate_stage(self):
+        rom = {"base": BASE, "stage": "rom_file", "state": "pending_evidence"}
+        for reports in ([dict(rom, stage="unknown")],
+                        [dict(rom, state="independently_confirmed")], [rom, rom]):
+            with self.assertRaises(ValueError):
+                evaluate(reports)
+
     def test_operator_rom_claim_requires_review_and_does_not_unlock_media(self):
         r = evaluate([{"base": BASE, "stage": "rom_file", "state": "requires_independent_review"}])
         self.assertEqual(r["gates"][0]["status"], "requires_independent_review")
