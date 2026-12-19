@@ -1,0 +1,34 @@
+{
+  "bounded_stock_abi_only": true,
+  "cases": {
+    "BeNeLux_CD_7184": {
+      "observed_cut": "0xffb6cc",
+      "prefix_sha256": "cbce6eb12fddf8d17411534bb7e8e3a2c41f28864e6ea4fd3506c830dfde9bf8",
+      "r0": 0
+    },
+    "exact_H26_control": {
+      "observed_cut": "0xffb6fa",
+      "prefix_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d",
+      "r0": -1
+    },
+    "exact_MF002_author": {
+      "observed_cut": "0xffb6fa",
+      "prefix_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d",
+      "r0": -1
+    },
+    "fresh_B": {
+      "observed_cut": "0xffb6fa",
+      "prefix_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d",
+      "r0": -1
+    }
+  },
+  "exact_primary_cases_reproduced": true,
+  "fresh_A_equals_fresh_B": true,
+  "live_file_open": false,
+  "native_accepted": false,
+  "original_range": "BeNeLux LSN 68685 prefix114",
+  "primary_native_receipt_sha256": "765b457c9aa53fa510202e422fa1666fa0eadfe92d97d41540088b3adb2abdf7",
+  "release": "NO_GO",
+  "replay_method": "same pinned native ABI harness; physically independent author build files",
+  "schema": "map-factory-003-fresh-replay-stock-header-branch-v1"
+}
