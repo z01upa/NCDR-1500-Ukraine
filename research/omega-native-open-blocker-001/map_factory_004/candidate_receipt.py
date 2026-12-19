@@ -45,7 +45,7 @@ def compare(kind, original, first, second):
             raise ValueError("wrong MF003 corrected-scale overlay")
         # This gate is deliberately limited to the known marker and local
         # version fields. It does not define their content or grant admission.
-        proof = delta(old, a, set(range(0, 13)) | set(range(64, 80)))
+        proof = delta(old, a, set(range(0, 13)) | {64, 65})
     else:
         raise ValueError("unknown experiment")
     return {"schema": "mf004-two-detached-output-comparison-v1",

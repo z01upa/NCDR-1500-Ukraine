@@ -49,4 +49,4 @@ cmp run-a/FEA-FORMAT-BUILD.json run-b/FEA-FORMAT-BUILD.json
 cmp run-a/NATIVE-FEA-FORMAT.json run-b/NATIVE-FEA-FORMAT.json
 ```
 
-`probe` використовує PyPcode 3.3.3 і пінований незмінений VM із MF003, без перехоплення штатних викликів. [Квитанція збірки](FEA-FORMAT-BUILD.json) · [штатні локальні докази](NATIVE-FEA-FORMAT.json).
+`probe` використовує PyPcode 3.3.3 і пінований незмінений VM із MF003, без перехоплення штатних викликів. [Квитанція збірки](FORMAT-FIELDS-ONLY.json) · [штатні локальні докази](NATIVE-FEA-FORMAT.json).
