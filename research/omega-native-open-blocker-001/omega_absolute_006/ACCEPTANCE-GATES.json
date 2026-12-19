@@ -1,0 +1,162 @@
+{
+  "base": "8d6a884638d8426c2827a63d80ef1a1646106bfc",
+  "confirmed_gates": 0,
+  "gates": [
+    {
+      "gate": 1,
+      "name": "rom_w32a_read",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": []
+    },
+    {
+      "gate": 2,
+      "name": "benelux_open",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        1
+      ]
+    },
+    {
+      "gate": 3,
+      "name": "benelux_region",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        2
+      ]
+    },
+    {
+      "gate": 4,
+      "name": "benelux_atlas_pixels",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        3
+      ]
+    },
+    {
+      "gate": 5,
+      "name": "benelux_route",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        3
+      ]
+    },
+    {
+      "gate": 6,
+      "name": "author_mp0_fea_open",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        2,
+        3
+      ]
+    },
+    {
+      "gate": 7,
+      "name": "author_region",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        6
+      ]
+    },
+    {
+      "gate": 8,
+      "name": "kharkiv_pisochyn_atlas_pixels",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        4,
+        7
+      ]
+    },
+    {
+      "gate": 9,
+      "name": "author_full_address",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        7
+      ]
+    },
+    {
+      "gate": 10,
+      "name": "author_native_route",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        5,
+        9
+      ]
+    },
+    {
+      "gate": 11,
+      "name": "author_manoeuvre_voice",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        10
+      ]
+    },
+    {
+      "gate": 12,
+      "name": "author_intercity_route",
+      "scope": "live",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        10,
+        11
+      ]
+    },
+    {
+      "gate": 13,
+      "name": "acceptance_disc_image",
+      "scope": "release",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        8,
+        12
+      ]
+    },
+    {
+      "gate": 14,
+      "name": "stationary_device_check",
+      "scope": "physical",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        13
+      ]
+    },
+    {
+      "gate": 15,
+      "name": "countrywide_repeatable_build",
+      "scope": "release",
+      "status": "pending_evidence",
+      "supporting_capture": null,
+      "unresolved_dependencies": [
+        14
+      ]
+    }
+  ],
+  "iso_created": false,
+  "note": "No independent live/physical attestations accepted by this offline tool.",
+  "release": "NO_GO"
+}

@@ -31,13 +31,13 @@ class PacketTests(unittest.TestCase):
             "service_registered": {"service_number": 20, "api_set": "set-20"},
             "media_lock": {"volume": volume},
             "open": {"handle": "live-handle-1", "path": path, "volume": volume},
-            "seek": {"handle": "live-handle-1", "offset": len(prefix)},
-            "read": {"handle": "live-handle-1", "offset": len(prefix), "received": len(payload), "buffer": "buffer-1", "capture": a},
+            "seek": {"handle": "live-handle-1", "offset": len(prefix), "position": len(prefix)},
+            "read": {"handle": "live-handle-1", "offset": len(prefix), "requested": len(payload), "received": len(payload), "buffer": "buffer-1", "capture": a},
             "inflate": {"input": a["sha256"], "input_buffer": "buffer-1", "output": self.write(self.run, "out.bin", decoded),
                         "decoded": len(decoded)},
             "close": {"handle": "live-handle-1"},
         }
-        events = [{"ordinal": i, "kind": kind, "session": "one.cold.run", **data[kind]}
+        events = [{"ordinal": i, "kind": kind, "session": "one.cold.run", "success": True, **data[kind]}
                   for i, (kind, _) in enumerate(rules, start=1)]
         trace = {"base": BASE, "stage": stage, "scope": "synthetic", "session": "one.cold.run",
                  "state": "complete", "events": events,
@@ -56,12 +56,11 @@ class PacketTests(unittest.TestCase):
     def test_exact_disc_and_inflate(self):
         self.assertEqual(self.check(*self.fixture("benelux_mp0"))["events_checked"], 6)
 
-    def test_operator_claim_never_releases(self):
+    def test_wrong_rom_fixture_cannot_be_relabeled_live(self):
         t, p = self.fixture()
         t["scope"] = "operator_claimed_live"
-        r = self.check(t, p)
-        self.assertEqual(r["state"], "requires_independent_review")
-        self.assertEqual(r["release"], "NO_GO")
+        with self.assertRaisesRegex(ValueError, "not a pinned ROM-file control"):
+            self.check(t, p)
 
     def test_all_cold_prefixes(self):
         for stage in ("rom_file", "benelux_mp0"):
@@ -115,11 +114,7 @@ class PacketTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.check(t, p)
 
-    def test_blocked_complete_and_path_escape(self):
-        t, p = self.fixture()
-        t["scope"] = "blocked"
-        with self.assertRaises(ValueError):
-            self.check(t, p)
+    def test_path_escape(self):
         t, p = self.fixture()
         t["run_log"]["file"] = "../ref/control.bin"
         with self.assertRaises(ValueError):
@@ -142,6 +137,16 @@ class PacketTests(unittest.TestCase):
         p["reference_offset"] = 0
         with self.assertRaisesRegex(ValueError, "differ or alias"):
             self.check(t, p)
+
+    def test_status_number_and_seek_position(self):
+        t, p = self.fixture()
+        for i, field, value in ((0, "methods", 63.0), (1, "service_number", 20.0),
+                                (2, "handle", "0X000FFFFFFFF"), (2, "handle", "000000"),
+                                (3, "position", 0), (4, "success", 1), (4, "requested", 100)):
+            bad = deepcopy(t)
+            bad["events"][i][field] = value
+            with self.assertRaises(ValueError):
+                self.check(bad, p)
 
     def test_duplicate_json_fields(self):
         with self.assertRaises(ValueError):

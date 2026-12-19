@@ -10,6 +10,10 @@ from pathlib import Path
 import re
 
 BASE = "8d6a884638d8426c2827a63d80ef1a1646106bfc"
+ROM_PATH = r"\Windows\LK841_17.fnt"
+ROM_WITNESSES = {
+    (0, 64): "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553",
+}
 BNL_PATH = r"\CDROM\DB\BNLZ.MP0"
 BNL_ISO = "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd"
 BNL_PACKED = "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c"
@@ -19,8 +23,8 @@ SHA = re.compile(r"[a-f0-9]{64}\Z")
 ORIGINAL = (
     ("media_lock", ("volume",)),
     ("open", ("handle", "volume", "path")),
-    ("seek", ("handle", "offset")),
-    ("read", ("handle", "offset", "received", "buffer", "capture")),
+    ("seek", ("handle", "offset", "position")),
+    ("read", ("handle", "offset", "requested", "received", "buffer", "capture")),
     ("inflate", ("input", "input_buffer", "output", "decoded")),
     ("close", ("handle",)),
 )
@@ -28,8 +32,8 @@ ROM = (
     ("service_created", ("service", "methods", "api_set")),
     ("service_registered", ("service_number", "api_set")),
     ("open", ("handle", "volume", "path")),
-    ("seek", ("handle", "offset")),
-    ("read", ("handle", "offset", "received", "buffer", "capture")),
+    ("seek", ("handle", "offset", "position")),
+    ("read", ("handle", "offset", "requested", "received", "buffer", "capture")),
     ("close", ("handle",)),
 )
 
@@ -63,6 +67,15 @@ def token(x):
     return isinstance(x, str) and bool(re.fullmatch(r"[a-zA-Z0-9_.:-]{1,96}", x))
 
 
+def handle_token(x):
+    if not token(x) or x.lower() in {"invalid", "null", "-1"}:
+        return False
+    if re.fullmatch(r"(?i)0x[0-9a-f]{1,16}", x) or re.fullmatch(r"[0-9]{1,20}", x):
+        number = int(x, 16 if x[:2].lower() == "0x" else 10)
+        return 0 < number < (1 << 32) - 1
+    return not x.lower().startswith("0x") and not x.isdecimal()
+
+
 def artifact(root, r, limit=None):
     shape(r, ("file", "sha256"), "artifact")
     require(isinstance(r["file"], str) and isinstance(r["sha256"], str)
@@ -94,6 +107,7 @@ def assess(trace, trace_root, plan, plan_root):
     run_log = artifact(trace_root, trace["run_log"], limit=1 << 26)
     require(run_log.stat().st_size > 0, "empty run log")
     reference = artifact(plan_root, plan["reference"])
+    require(not run_log.samefile(reference), "reference cannot stand in for run log")
     with reference.open("rb") as stream:
         require(nat(plan["reference_offset"]), "invalid reference offset")
         stream.seek(plan["reference_offset"])
@@ -102,6 +116,10 @@ def assess(trace, trace_root, plan, plan_root):
     rules = ROM if plan["stage"] == "rom_file" else ORIGINAL
     if rules == ROM:
         require(plan["decoded_reference"] is None, "unexpected ROM decode reference")
+        if trace["scope"] != "synthetic":
+            require(plan["path"].casefold() == ROM_PATH.casefold()
+                    and hashlib.sha256(expected).hexdigest() ==
+                    ROM_WITNESSES.get((plan["offset"], plan["read_size"])), "not a pinned ROM-file control")
     else:
         decoded_ref = artifact(plan_root, plan["decoded_reference"], limit=1 << 20)
         require(decoded_ref.stat().st_size > 0, "empty independent decode")
@@ -115,21 +133,21 @@ def assess(trace, trace_root, plan, plan_root):
     require(isinstance(events, list) and len(events) <= len(rules), "bad event list")
     seen, artifacts = {}, {run_log, reference}
     for index, (event, (kind, required_fields)) in enumerate(zip(events, rules)):
-        shape(event, ("kind", "ordinal", "session", *required_fields), kind)
+        shape(event, ("kind", "ordinal", "session", "success", *required_fields), kind)
         require(kind == event["kind"] and nat(event["ordinal"]) and event["ordinal"] == index + 1,
                 "event order mismatch")
         require(trace["session"] == event["session"], "mixed cold sessions")
+        require(event["success"] is True, "event did not record success")
         if kind == "service_created":
-            require(event["service"] == "W32A" and event["methods"] == 63
+            require(event["service"] == "W32A" and nat(event["methods"]) and event["methods"] == 63
                     and token(event["api_set"]), "unexpected W32A creation")
         elif kind == "service_registered":
-            require(event["service_number"] == 20
+            require(nat(event["service_number"]) and event["service_number"] == 20
                     and event["api_set"] == seen["service_created"]["api_set"], "W32A registration mismatch")
         elif kind == "media_lock":
             require(token(event["volume"]), "missing locked native volume")
         elif kind == "open":
-            require(token(event["handle"]) and event["handle"].lower() not in
-                    {"0", "0x0", "0xffffffff", "invalid", "null", "-1", "4294967295"}
+            require(handle_token(event["handle"])
                     and event["path"] == plan["path"], "open handle/path mismatch")
             volume = seen["media_lock"]["volume"] if rules == ORIGINAL else "ROM"
             require(event["volume"] == volume, "open volume mismatch")
@@ -137,8 +155,11 @@ def assess(trace, trace_root, plan, plan_root):
             require(event["handle"] == seen["open"]["handle"], "foreign handle")
             if kind != "close":
                 require(nat(event["offset"]) and event["offset"] == plan["offset"], "wrong file offset")
+            if kind == "seek":
+                require(nat(event["position"]) and event["position"] == plan["offset"], "wrong reported seek position")
             if kind == "read":
-                require(nat(event["received"]) and event["received"] == len(expected), "short native read")
+                require(nat(event["requested"]) and nat(event["received"]) and
+                        event["requested"] == event["received"] == len(expected), "short or mismatched native read")
                 require(token(event["buffer"]), "missing native read buffer")
                 got = artifact(trace_root, event["capture"], limit=1 << 20)
                 require(not any(got.samefile(f) for f in artifacts) and got.read_bytes() == expected, "native and reference bytes differ or alias")

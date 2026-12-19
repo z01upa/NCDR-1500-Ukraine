@@ -1,18 +1,29 @@
 test_all_cold_prefixes (test_capture_check.PacketTests.test_all_cold_prefixes) ... ok
-test_blocked_complete_and_path_escape (test_capture_check.PacketTests.test_blocked_complete_and_path_escape) ... ok
 test_duplicate_json_fields (test_capture_check.PacketTests.test_duplicate_json_fields) ... ok
 test_exact_disc_and_inflate (test_capture_check.PacketTests.test_exact_disc_and_inflate) ... ok
 test_exact_rom (test_capture_check.PacketTests.test_exact_rom) ... ok
 test_hardlink_does_not_count_as_independent_capture (test_capture_check.PacketTests.test_hardlink_does_not_count_as_independent_capture) ... ok
 test_mixed_session_and_forged_close (test_capture_check.PacketTests.test_mixed_session_and_forged_close) ... ok
-test_operator_claim_never_releases (test_capture_check.PacketTests.test_operator_claim_never_releases) ... ok
+test_path_escape (test_capture_check.PacketTests.test_path_escape) ... ok
 test_reject_fabricated_order_or_identity_fields (test_capture_check.PacketTests.test_reject_fabricated_order_or_identity_fields) ... ok
 test_same_length_wrong_actual_read (test_capture_check.PacketTests.test_same_length_wrong_actual_read) ... ok
+test_status_number_and_seek_position (test_capture_check.PacketTests.test_status_number_and_seek_position) ... ok
 test_truncation_and_wrong_seek (test_capture_check.PacketTests.test_truncation_and_wrong_seek) ... ok
 test_unknown_media_cannot_be_called_pinned (test_capture_check.PacketTests.test_unknown_media_cannot_be_called_pinned) ... ok
 test_wrong_digest_and_decoding (test_capture_check.PacketTests.test_wrong_digest_and_decoding) ... ok
+test_wrong_rom_fixture_cannot_be_relabeled_live (test_capture_check.PacketTests.test_wrong_rom_fixture_cannot_be_relabeled_live) ... ok
+test_all_15_tracked_without_closure (test_gate_matrix.MatrixTests.test_all_15_tracked_without_closure) ... ok
+test_operator_rom_claim_requires_review_and_does_not_unlock_media (test_gate_matrix.MatrixTests.test_operator_rom_claim_requires_review_and_does_not_unlock_media) ... ok
+test_partial_capture_does_not_close_system_or_media_gate (test_gate_matrix.MatrixTests.test_partial_capture_does_not_close_system_or_media_gate) ... ok
+test_exact_extent (test_rom_reference.Extents.test_exact_extent) ... ok
+test_reject_hole_straddle_and_outside (test_rom_reference.Extents.test_reject_hole_straddle_and_outside) ... ok
+test_reject_nonboolean_and_ambiguous_regions (test_rom_reference.Extents.test_reject_nonboolean_and_ambiguous_regions) ... ok
+test_separate_private_folder_no_overwrite (test_rom_reference.Extents.test_separate_private_folder_no_overwrite) ... ok
+test_file_plan_and_no_live_claim (test_rom_reference.PinnedOriginal.test_file_plan_and_no_live_claim) ... ok
+test_single_byte_change_in_each_pinned_input (test_rom_reference.PinnedOriginal.test_single_byte_change_in_each_pinned_input) ... ok
+test_wrong_same_role_bytes (test_rom_reference.PinnedOriginal.test_wrong_same_role_bytes) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.009s
+Ran 24 tests in 0.161s
 
 OK
