@@ -1,0 +1,383 @@
+{
+  "artifact_inventory": {
+    "held/CL.NON_DRIVABLE.lab": {
+      "bytes": 69,
+      "file": "held/CL.NON_DRIVABLE.lab",
+      "sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+    },
+    "held/CT.NON_DRIVABLE.lab": {
+      "bytes": 59,
+      "file": "held/CT.NON_DRIVABLE.lab",
+      "sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+    },
+    "held/CTY.NON_DRIVABLE.lab": {
+      "bytes": 75,
+      "file": "held/CTY.NON_DRIVABLE.lab",
+      "sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+    },
+    "held/FEA.NON_DRIVABLE.lab": {
+      "bytes": 1750731,
+      "file": "held/FEA.NON_DRIVABLE.lab",
+      "sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8"
+    },
+    "held/MP0.NON_DRIVABLE.lab": {
+      "bytes": 1577462,
+      "file": "held/MP0.NON_DRIVABLE.lab",
+      "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    "held/RD.NON_DRIVABLE.lab": {
+      "bytes": 178654,
+      "file": "held/RD.NON_DRIVABLE.lab",
+      "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+    },
+    "held/RL.NON_DRIVABLE.lab": {
+      "bytes": 28018,
+      "file": "held/RL.NON_DRIVABLE.lab",
+      "sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+    },
+    "held/RT.NON_DRIVABLE.lab": {
+      "bytes": 36312,
+      "file": "held/RT.NON_DRIVABLE.lab",
+      "sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+    },
+    "receipts/DETACHED-COMPONENTS.json": {
+      "bytes": 3918,
+      "file": "receipts/DETACHED-COMPONENTS.json",
+      "sha256": "582f152c23d5214ebf0cfb7235ce4a8f0af6f5fc50b95f9b7c8c79375f478bdd"
+    },
+    "receipts/OFFLINE-CHECKS.json": {
+      "bytes": 2180,
+      "file": "receipts/OFFLINE-CHECKS.json",
+      "sha256": "7d4fbf86c2eb579e65f3b4959fc2f495beea8d10ef14d8cef6c42a484bd20fd2"
+    }
+  },
+  "base": "8d6a884638d8426c2827a63d80ef1a1646106bfc",
+  "build_context_sha256": "6be3eea97d0491bdbc86328a532496869b6d9af0e9a0348ef45aa29009b36c8b",
+  "config": {
+    "bbox_e7": null,
+    "parcel_budget": null,
+    "pdx": null,
+    "profile": "mf005-held-h26-replay",
+    "region": "UA-KHARKIV-PISOCHYN",
+    "schema": "omega006-lab-region-config-v1",
+    "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+  },
+  "flags": {
+    "authored_edition_token_emitted": false,
+    "blocker_001": "OPEN",
+    "drivable": false,
+    "firmware_modified": false,
+    "installable": false,
+    "iso_created": false,
+    "native_acceptance_observed": false,
+    "offline_evidence_never_closes_native_gates": true,
+    "release": "NO_GO"
+  },
+  "held_binary_count": 8,
+  "regional_identity_scope": "LAB_ONLY_NOT_OEM_TOKEN",
+  "resource_inventory": {
+    "ABC": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "AFF": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "ASC": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "CL": {
+      "artifacts": [
+        {
+          "bytes": 69,
+          "file": "held/CL.NON_DRIVABLE.lab",
+          "sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-0c704f7313e69ee4d7f8d25772fbf6002f506ab897b2373e40a3ae80a1c87b15",
+      "observed_links": {
+        "CTY": {
+          "kind": "city.ordinal_and_label",
+          "lab_id": "obs-fcca66032147e8f3e1b36edde9cd8fb571393105ae5cf41b7119c1bb74c77947",
+          "physical_sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+        },
+        "RT": {
+          "kind": "per_city.root_offset",
+          "lab_id": "obs-5e5a670bf393e59f4cd0f85277a78ec9bdbd8578a6565866409b1a51609c0f85",
+          "physical_sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "CNY": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "CT": {
+      "artifacts": [
+        {
+          "bytes": 59,
+          "file": "held/CT.NON_DRIVABLE.lab",
+          "sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-a952f461b26fca050b57377a9a479fabf5698690b3f493f38786dbbcb02f169f",
+      "observed_links": {
+        "CL": {
+          "kind": "city.trie_candidate_ranges",
+          "lab_id": "obs-0c704f7313e69ee4d7f8d25772fbf6002f506ab897b2373e40a3ae80a1c87b15",
+          "physical_sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "CTY": {
+      "artifacts": [
+        {
+          "bytes": 75,
+          "file": "held/CTY.NON_DRIVABLE.lab",
+          "sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-fcca66032147e8f3e1b36edde9cd8fb571393105ae5cf41b7119c1bb74c77947",
+      "observed_links": {},
+      "state": "held_complete_binary_not_native"
+    },
+    "FEA": {
+      "artifacts": [
+        {
+          "bytes": 1750731,
+          "file": "held/FEA.NON_DRIVABLE.lab",
+          "sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-f1d0ea4f76d8c95bf4eb9d77fe583ee6f0ef3ab11f1b9118158def4f834d18bd",
+      "observed_links": {
+        "MP0": {
+          "kind": "L0.geometry_multiset",
+          "lab_id": "obs-3d30195ea8f9f9e5bdd8d94bc6953982624c17c8111fe57e21036ab14b345eca",
+          "physical_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "IL": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "IOF": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "MG1": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "MG2": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "MG3": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "MP0": {
+      "artifacts": [
+        {
+          "bytes": 1577462,
+          "file": "held/MP0.NON_DRIVABLE.lab",
+          "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-3d30195ea8f9f9e5bdd8d94bc6953982624c17c8111fe57e21036ab14b345eca",
+      "observed_links": {
+        "RD": {
+          "kind": "S7.RD_ordinal",
+          "lab_id": "obs-c21fd080372cf7d512ea1b836c03a5010c23ca34e858a7b8fb3826ee91b24f1a",
+          "physical_sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "PDX": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "PTI": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "PTP": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "RD": {
+      "artifacts": [
+        {
+          "bytes": 178654,
+          "file": "held/RD.NON_DRIVABLE.lab",
+          "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-c21fd080372cf7d512ea1b836c03a5010c23ca34e858a7b8fb3826ee91b24f1a",
+      "observed_links": {
+        "CTY": {
+          "kind": "city.ordinal",
+          "lab_id": "obs-fcca66032147e8f3e1b36edde9cd8fb571393105ae5cf41b7119c1bb74c77947",
+          "physical_sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "RL": {
+      "artifacts": [
+        {
+          "bytes": 28018,
+          "file": "held/RL.NON_DRIVABLE.lab",
+          "sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-f0098780117207c0a4b0f2d28b6b03b15ba7a34eac29e3a6d845c615598a6dc6",
+      "observed_links": {
+        "RD": {
+          "kind": "street.ordinal_label_city",
+          "lab_id": "obs-c21fd080372cf7d512ea1b836c03a5010c23ca34e858a7b8fb3826ee91b24f1a",
+          "physical_sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "RT": {
+      "artifacts": [
+        {
+          "bytes": 36312,
+          "file": "held/RT.NON_DRIVABLE.lab",
+          "sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+        }
+      ],
+      "blocker": null,
+      "lab_id": "obs-5e5a670bf393e59f4cd0f85277a78ec9bdbd8578a6565866409b1a51609c0f85",
+      "observed_links": {
+        "RL": {
+          "kind": "street.trie_candidate_ranges",
+          "lab_id": "obs-f0098780117207c0a4b0f2d28b6b03b15ba7a34eac29e3a6d845c615598a6dc6",
+          "physical_sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+        }
+      },
+      "state": "held_complete_binary_not_native"
+    },
+    "STT": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "TYP": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    },
+    "ZONE.CFG": {
+      "artifacts": [],
+      "blocker": "no integrated binary in this build profile",
+      "lab_id": null,
+      "observed_links": {},
+      "state": "absent_not_a_native_requirement_claim"
+    }
+  },
+  "rom_and_native_gate_claims": [],
+  "schema": "omega006-lab-resource-registry-v1",
+  "source": {
+    "bytes": 91132112,
+    "declared_bounds_e7_not_coverage": null,
+    "license_notice": "\u00a9 OpenStreetMap contributors \u00b7 ODbL 1.0 \u00b7 https://www.openstreetmap.org/copyright",
+    "object_counts": {
+      "node": 475847,
+      "relation": 1447,
+      "way": 92103
+    },
+    "osm_occurrences_joined": 114653,
+    "osm_source_heads_joined": 106061,
+    "quantized_source_heads_sha256": "30df284fb54b55c9d2c0d0fdcc37e67367d99a59fed07fa4335d8c7281a574e8",
+    "sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+    "source_node_envelope_e7_not_coverage": [
+      360719284,
+      498710718,
+      364902661,
+      501072228
+    ],
+    "type": "osm_xml_0.6"
+  },
+  "source_chain": {
+    "h26_archive_sha256": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36",
+    "h26_crosswalk_sha256": "1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7",
+    "mf002_archive_sha256": "65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039",
+    "mf002_crosswalk_sha256": "463a8f2d7713c3dcc02d99b97ab08c22c78786b79e3f979029498ded5556cee7",
+    "mf005_manifest_sha256": "fd409d4a5461a7b7fdd0f6de5954bdaee353eefbd4cf23a4e4c81d3d32641055"
+  },
+  "upstream_evidence": [
+    {
+      "basename": "FEA-AUTHOR-PAIRED-VECTORS.json",
+      "kind": "upstream_offline_not_live",
+      "sha256": "412f3bb2112db6f638ebc147ffb37aa98f16aef6d7b5c4f5998c21f45c578053"
+    },
+    {
+      "basename": "FEA-VECTOR-NATIVE.json",
+      "kind": "upstream_offline_not_live",
+      "sha256": "af417fbd59def7deb5a7108692a8fc9e6676164e24e7c8b25bcbba8a7ad1167f"
+    },
+    {
+      "basename": "PDX-PRIMARY-CORPUS.json",
+      "kind": "upstream_offline_not_live",
+      "sha256": "edbe92b1d81d86fa2b7148261710a326208b90e68fe40427c0e29592e625e7e2"
+    }
+  ]
+}

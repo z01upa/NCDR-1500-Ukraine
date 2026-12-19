@@ -1,0 +1,95 @@
+{
+  "attached": {
+    "fea-author-closed-cells": {
+      "candidate_fea_sha256": {
+        "Kharkiv": "224b39c0088bb6b4c709cf42473ebe65d948d9d2bc237701d22849cc81a4aee4",
+        "Pisochyn": "3676cf95b796e23e41e354efca51dc7d4b7405d5b52dcd3ce88f2d4f1dfde676"
+      },
+      "classification": "AUTHOR_CANDIDATES_QUARANTINED",
+      "native_frame": false,
+      "receipt_sha256": "65bbed50845f29786a9ffb763b6286a56b5522b61c4e570ce01840ddf33f9da9",
+      "retained_held_fea_sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8",
+      "role": "FEA"
+    },
+    "fea-ownership-corpus": {
+      "classification": "ORIGINAL_GEOMETRY_CORPUS_ONLY",
+      "native_frame": false,
+      "not_author_data": true,
+      "outside_closed_cell": 0,
+      "receipt_sha256": "482ff24c7c7227358e9b0ad0e1e7285aec455d465f54eeb2039f473b01d15883",
+      "role": "FEA",
+      "type190_records": 405743
+    },
+    "pdx-native-integer-leaves": {
+      "classification": "BOUNDED_STOCK_INTEGER_LEAVES_ONLY",
+      "full_pdx": false,
+      "native_read": false,
+      "receipt_sha256": "ac5bc4d6b992563fb3d40eb5411f3f1293fad8c90ef6798d90dc1da08496c01f",
+      "role": "PDX",
+      "totals": {
+        "actual_instruction_steps": 294508,
+        "all_thirds_controls": 72,
+        "boundary_ordinary_controls": 8,
+        "different_mode2_predecessor": 8,
+        "exact_mode3_negative": 8,
+        "exact_mode3_positive": 8,
+        "native_directory_comparisons": 205,
+        "native_passes_outside_neighbor_queries": 72,
+        "native_passes_wrapped_u32_keys": 64,
+        "negative_out_of_grid_neighbor_alias_in_grid": 8,
+        "original_point_controls": 16,
+        "projected_neighbor_queries": 1026,
+        "unclipped_neighbor_candidates": 0
+      }
+    },
+    "pdx-secondary-corpus": {
+      "classification": "ORIGINAL_SELECTED_ORDER_REPLAY_ONLY",
+      "full_pdx": false,
+      "native_read": false,
+      "receipt_sha256": "75df2ee2573f813426e530c2432ec418bcebcee30ed25b36fa4111643180d6d6",
+      "role": "PDX",
+      "totals": {
+        "byte_identical_replayed_directories": 70018,
+        "byte_identical_replayed_payload": 146191561,
+        "categories": 457,
+        "exact_span_divisions": 201,
+        "multi_city_xy_groups": 364372,
+        "name_lex_order_fail": 6927,
+        "order_controls": 55934,
+        "primary_only_exact": 408524,
+        "primary_rows": 2250854,
+        "projected_foreign_city_or_multiplicity": 5957,
+        "projected_identity_missing_secondary": 0,
+        "projected_many_city_pick": 0,
+        "projected_min_city_rule_fails": 12061,
+        "projected_one_city_pick": 376256,
+        "projected_primary_ambiguous_city": 376256,
+        "projected_primary_distinct": 1841034,
+        "projected_rows_missing_secondary": 0,
+        "projected_secondary_new_identity": 13355,
+        "secondary_buckets": 70018,
+        "secondary_only_exact": 19312,
+        "secondary_rows": 1861642,
+        "wire_lex_order_fail": 24406,
+        "xy_absent_secondary": 0,
+        "xy_multi_city_secondary_count": 65,
+        "xy_nonminimum_single_city": 10960
+      }
+    },
+    "road-ir": {
+      "classification": "READ_ONLY_SOURCE_ROAD_IR",
+      "full_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+      "logical_ir_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61",
+      "native_read": false,
+      "ordered_source_relations_bound": 1293,
+      "receipt_sha256": "5f416bc3025b23033578254382047939a401d7f9cb36119608b5d85231eaddd6",
+      "role": "MP0",
+      "wire_turn_restrictions_written": false
+    }
+  },
+  "held_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "no_held_resource_changed_or_added": true,
+  "release": "NO_GO",
+  "schema": "omega006-detached-component-receipts-v1",
+  "source_snapshot_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+}

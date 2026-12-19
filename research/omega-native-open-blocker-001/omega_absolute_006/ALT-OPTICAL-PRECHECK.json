@@ -1,0 +1,290 @@
+{
+  "genuine_handle": false,
+  "live_ce": false,
+  "native_cdfs_mount": false,
+  "qemu_c_leaves": {
+    "10.0.13": {
+      "cases": {
+        "stock_exact_current_page_zero": {
+          "asc": 36,
+          "callback": "error",
+          "cdb_hex": "5a0000000000000010000000",
+          "sense_key": 5
+        },
+        "supported_capabilities_current_short": {
+          "bytes": 16,
+          "callback": "reply",
+          "cdb_hex": "5a002a000000000010000000",
+          "response_hex": "001c7000000000002a143b0071602900"
+        },
+        "supported_capabilities_full_length": {
+          "bytes": 30,
+          "callback": "reply",
+          "cdb_hex": "5a002a00000000001e000000",
+          "response_hex": "001c7000000000002a143b007160290002c00002020002c0000000000000"
+        },
+        "supported_error_recovery_current": {
+          "bytes": 16,
+          "callback": "reply",
+          "cdb_hex": "5a0001000000000010000000",
+          "response_hex": "000e7000000000000106000500000000"
+        },
+        "unsupported_saved_error_recovery": {
+          "asc": 57,
+          "callback": "error",
+          "cdb_hex": "5a00c1000000000010000000",
+          "sense_key": 5
+        }
+      },
+      "check": "executed exact C leaf, callback recorder only; no QEMU guest/backend run",
+      "constants": {
+        "ASC_INV_FIELD_IN_CMD_PACKET": 36,
+        "ASC_SAVING_PARAMETERS_NOT_SUPPORTED": 57,
+        "ILLEGAL_REQUEST": 5,
+        "MODE_PAGE_AUDIO_CTL": 14,
+        "MODE_PAGE_CAPABILITIES": 42,
+        "MODE_PAGE_R_W_ERROR": 1
+      },
+      "ide_header_sha256": "d030c39f94c77b6408479bcdc64c7a61bc7abc47ff8fb4b0ff57953fb428e338",
+      "leaf_source_sha256": "224a2506ae27c1b9fb143cce32edba5dca76f044a612422a604e214f0cab6e12",
+      "opcode": 90,
+      "source_path": "hw/ide/atapi.c",
+      "source_pins": {
+        "hw/ide/atapi.c": "5d968e8c62877d8f0263a53bdcd8557e4ce1cd799a3f7bb95b1e1b3e0720d62e",
+        "include/scsi/constants.h": "58ed8e6c2e97d7ce2cf5d401a1547ce0c7a4d5142c3bf38db73003afcd14a9e0"
+      },
+      "upstream_git": "98f88efe8f07067667b8d9b1a5ce9551d34036c1",
+      "version": "10.0.13"
+    },
+    "11.2.0": {
+      "cases": {
+        "stock_exact_current_page_zero": {
+          "asc": 36,
+          "callback": "error",
+          "cdb_hex": "5a0000000000000010000000",
+          "sense_key": 5
+        },
+        "supported_capabilities_current_short": {
+          "bytes": 16,
+          "callback": "reply",
+          "cdb_hex": "5a002a000000000010000000",
+          "response_hex": "001c7000000000002a143b0071602900"
+        },
+        "supported_capabilities_full_length": {
+          "bytes": 30,
+          "callback": "reply",
+          "cdb_hex": "5a002a00000000001e000000",
+          "response_hex": "001c7000000000002a143b007160290002c00002020002c0000000000000"
+        },
+        "supported_error_recovery_current": {
+          "bytes": 16,
+          "callback": "reply",
+          "cdb_hex": "5a0001000000000010000000",
+          "response_hex": "000e7000000000000106000500000000"
+        },
+        "unsupported_saved_error_recovery": {
+          "asc": 57,
+          "callback": "error",
+          "cdb_hex": "5a00c1000000000010000000",
+          "sense_key": 5
+        }
+      },
+      "check": "executed exact C leaf, callback recorder only; no QEMU guest/backend run",
+      "constants": {
+        "ASC_INV_FIELD_IN_CMD_PACKET": 36,
+        "ASC_SAVING_PARAMETERS_NOT_SUPPORTED": 57,
+        "ILLEGAL_REQUEST": 5,
+        "MODE_PAGE_AUDIO_CTL": 14,
+        "MODE_PAGE_CAPABILITIES": 42,
+        "MODE_PAGE_R_W_ERROR": 1
+      },
+      "ide_header_sha256": "edf61789b847b3da2ee48cb6e62769d0df6b15fb9cd893a29cbb0994978f7777",
+      "leaf_source_sha256": "224a2506ae27c1b9fb143cce32edba5dca76f044a612422a604e214f0cab6e12",
+      "opcode": 90,
+      "source_path": "hw/ide/atapi.c",
+      "source_pins": {
+        "hw/ide/atapi.c": "1d181e85fbdc07eca02912ddf98c836bc556131d6021429baeaa11763203069f",
+        "include/scsi/constants.h": "bc53381c93a6589e1afbf8e62929701920743a38e01325badd64136e85c676a4"
+      },
+      "upstream_git": "88504569ca0b866453260fbc01f7990bbbf40b47",
+      "version": "11.2.0"
+    }
+  },
+  "release": "NO_GO",
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "scope": "Unchanged stock packet construction + separate upstream ATAPI C leaf test.\n\nThis is not an ATA transaction, QEMU system runtime, optical mount, or CE run.\nThe tiny C harness records what the exact selected upstream leaf asks to emit.",
+  "static_abi": {
+    "atapi_ioctl_dispatch": "0x92728a",
+    "atapi_packet_body": {
+      "instruction": "mov.l 0x9272f8,r0",
+      "long_literal": "0x9286d0",
+      "pc": "0x92728e"
+    },
+    "cdfs_drive": "ATA1:",
+    "cdfs_io_control": 13,
+    "driver_handle_observed": false,
+    "registers_live": false,
+    "stock_cdfs_callsite": [
+      {
+        "instruction": "mov #0x0,r7",
+        "pc": "0x87364e"
+      },
+      {
+        "instruction": "mov.l 0x87388c,r4",
+        "long_literal": "0x8712a8",
+        "pc": "0x873650"
+      },
+      {
+        "instruction": "jsr @r0",
+        "pc": "0x873656"
+      },
+      {
+        "instruction": "mov.l 0x87381c,r0",
+        "long_literal": "0x874a4c",
+        "pc": "0x87366c"
+      },
+      {
+        "instruction": "mov #0x3,r7",
+        "pc": "0x873672"
+      },
+      {
+        "instruction": "mov.l r2,@(0x18,r15)",
+        "pc": "0x873678"
+      },
+      {
+        "instruction": "mov #0x24,r6",
+        "pc": "0x87367a"
+      },
+      {
+        "instruction": "mov #0xd,r5",
+        "pc": "0x873680"
+      },
+      {
+        "instruction": "jsr @r0",
+        "pc": "0x873682"
+      },
+      {
+        "instruction": "mov.b @(r0,r15),r4",
+        "pc": "0x873690"
+      }
+    ],
+    "stock_classifier_70": "ordinary unknown branch, not data medium",
+    "stock_medium_type_classifier": [
+      {
+        "instruction": "mov.b @(r0,r15),r4",
+        "pc": "0x873690"
+      },
+      {
+        "instruction": "mov #0x7,r2",
+        "pc": "0x873694"
+      },
+      {
+        "instruction": "bt 0x8736ac",
+        "pc": "0x873698"
+      },
+      {
+        "instruction": "mov #0x71,r1",
+        "pc": "0x8736ac"
+      },
+      {
+        "instruction": "cmp/eq r4,r1",
+        "pc": "0x8736ae"
+      },
+      {
+        "instruction": "bt 0x8736e6",
+        "pc": "0x8736b0"
+      },
+      {
+        "instruction": "mov.l 0x873878,r4",
+        "long_literal": "0x871514",
+        "pc": "0x8736ec"
+      },
+      {
+        "instruction": "mov #0x1,r2",
+        "pc": "0x873706"
+      }
+    ],
+    "stock_mount_call_and_constant_return": [
+      {
+        "instruction": "mov.l 0x873948,r0",
+        "long_literal": "0x87362c",
+        "pc": "0x8738ee"
+      },
+      {
+        "instruction": "jsr @r0",
+        "pc": "0x8738f2"
+      },
+      {
+        "instruction": "mov.l r0,@r9",
+        "pc": "0x8738fa"
+      },
+      {
+        "instruction": "mov #0x1,r0",
+        "pc": "0x87391a"
+      }
+    ],
+    "stock_six_word_pio_loop": [
+      {
+        "instruction": "mov #0xc,r2",
+        "pc": "0x928d38"
+      },
+      {
+        "instruction": "cmp/gt r4,r2",
+        "pc": "0x928d3a"
+      },
+      {
+        "instruction": "mov.l @r1,r1",
+        "pc": "0x928d44"
+      },
+      {
+        "instruction": "mov.b @(r0,r10),r3",
+        "pc": "0x928d46"
+      },
+      {
+        "instruction": "mov.b @(r0,r10),r2",
+        "pc": "0x928d4a"
+      },
+      {
+        "instruction": "mov.w r3,@r1",
+        "pc": "0x928d54"
+      }
+    ]
+  },
+  "stock_native_packets": {
+    "mode_sense": {
+      "entry": "0x9286fa",
+      "expected_reply_bytes": 16,
+      "hardware_returns_substituted": false,
+      "issued_to_device": false,
+      "last_callsite": "0x928726",
+      "packet_hex": "5a0000000000000010000000",
+      "steps": 24,
+      "stop_before": "0x928bc8"
+    },
+    "request_sense": {
+      "entry": "0x927e0c",
+      "expected_reply_bytes": 18,
+      "hardware_returns_substituted": false,
+      "issued_to_device": false,
+      "last_callsite": "0x927e56",
+      "packet_hex": "030000001200000000000000",
+      "steps": 39,
+      "stop_before": "0x928bc8"
+    },
+    "test_unit_ready": {
+      "entry": "0x927a18",
+      "expected_reply_bytes": 0,
+      "hardware_returns_substituted": false,
+      "issued_to_device": false,
+      "last_callsite": "0x927a48",
+      "packet_hex": "000000000000000000000000",
+      "steps": 26,
+      "stop_before": "0x928bc8"
+    }
+  },
+  "stock_section_sha256": {
+    "atapi.dll": "a52650c741db321e77d92e654d4542a52719c145b3879fae8b73174cc88a808d",
+    "cdfs.dll": "b0587883ebb45028a9fc535a1d4caa1f9bc83c080b1771cd226e12d86929646d"
+  },
+  "vm_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+}

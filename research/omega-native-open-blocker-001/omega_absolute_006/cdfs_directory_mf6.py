@@ -205,7 +205,6 @@ class Leaves:
     def match_extent(self, query, name, record, offset):
         n = len(query)
         need(query.isascii() and 0 < n < 128 and len(name) < 128, "bounded ASCII query")
-        stamps = []
         def setup(v):
             v.put(QUERY, (query+"\0").encode("utf-16le"))
             v.put(NAME, (name+"\0").encode("utf-16le").ljust(256, b"\0"))
@@ -218,7 +217,7 @@ class Leaves:
                    setup=setup, abi=dict(r14=FR,r8=CUR,r10=n,r9=DEST,r11=NAME-0x28,
                                         r12=len(record),r13=PN), budget=3500,
                    # The miss leaves the ordinary-compare slice; log its PC only.
-                   observer=stamps.append, watch=((CUR, CUR+4, "cursor"),))
+                   )
         return self.extent_result(offset, record), self.v.steps
 
     def extent_result(self, offset, record):

@@ -1,0 +1,89 @@
+{
+  "atlas_surface_created": false,
+  "compared_versions": [
+    {
+      "board_source_sha256": "e67355e6f3dc82aa9435dd337c85ebf1222b2cc4f49aa46d3a6e4910abea45a7",
+      "cf_mmio_bytes": [
+        32,
+        4
+      ],
+      "cf_mmio_window_starts": [
+        335548416,
+        335546380
+      ],
+      "cf_step_shift": 1,
+      "commit": "98f88efe8f07067667b8d9b1a5ce9551d34036c1",
+      "fpga_mmio": [
+        67108864,
+        64
+      ],
+      "ide_mmio_source_sha256": "86d33c90ba81f6cf7fc5777433282afca77d3533a27461ddfcce4010726948ec",
+      "isolated_c_source_irq": {
+        "both_released": 0,
+        "cf_and_video": 14,
+        "cf_only": 14,
+        "masked_all": 0,
+        "only_wrong_mask_bit_0x40": 0,
+        "released_cf_keeps_video": 11,
+        "source_sha256": "b18668e7931d785f147f844bd108a274a82acf73b5e85a5a0629c06b74789d52"
+      },
+      "sm501_vram_mmio_and_regs": [
+        268435456,
+        333447168
+      ],
+      "version": "10.0.13"
+    },
+    {
+      "board_source_sha256": "8e39642dc3d9890863f07e986bfc128e28e4919f972976bab3fb95ba1961a752",
+      "cf_mmio_bytes": [
+        32,
+        4
+      ],
+      "cf_mmio_window_starts": [
+        335548416,
+        335546380
+      ],
+      "cf_step_shift": 1,
+      "commit": "88504569ca0b866453260fbc01f7990bbbf40b47",
+      "fpga_mmio": [
+        67108864,
+        64
+      ],
+      "ide_mmio_source_sha256": "14aafc6dfc257e78b2d4f8d5533245a93c42d6f27f1da5935909b63b573853dd",
+      "isolated_c_source_irq": {
+        "both_released": 0,
+        "cf_and_video": 14,
+        "cf_only": 14,
+        "masked_all": 0,
+        "only_wrong_mask_bit_0x40": 0,
+        "released_cf_keeps_video": 11,
+        "source_sha256": "b18668e7931d785f147f844bd108a274a82acf73b5e85a5a0629c06b74789d52"
+      },
+      "sm501_vram_mmio_and_regs": [
+        268435456,
+        333447168
+      ],
+      "version": "11.2.0"
+    }
+  ],
+  "direct_r2d_oem_mmio_compatible": false,
+  "full_emulator_run": false,
+  "guest_irq_observed": false,
+  "model_passes_w32a_gate": false,
+  "oem_evidence_sha256": "f1214f44de1a8c39ac6a3727535af7d2818d8842f91aa67e71d0fd293e3deb24",
+  "r2d_fpga_conflicts_with_stock_ddi_vram_start": true,
+  "release": "NO_GO",
+  "scope": "static board address comparison + isolated official R2D FPGA pure-C level leaf",
+  "stock_ddi_projected_physical_windows": [
+    83886080,
+    67108864
+  ],
+  "stock_ddi_static_sysintr": "0x00000011",
+  "stock_optical_event_key": "0x00000300",
+  "stock_optical_oem_source_index_site": "0x8c21422a",
+  "stock_optical_projected_physical_windows": [
+    335544320,
+    369098752
+  ],
+  "stock_optical_static_sysintr": "0x00000018"
+}

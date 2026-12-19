@@ -9,7 +9,7 @@ from pathlib import Path
 from capture_check import BASE, require
 
 FILENAME = "SHA256-MANIFEST.json"
-EXTENSIONS = {".py", ".md", ".json", ".txt", ".sh", ".s", ".S", ".c", ".h"}
+EXTENSIONS = {".py", ".md", ".json", ".txt", ".sh", ".s", ".S", ".c", ".h", ".log"}
 MAX_BYTES = 500_000
 
 

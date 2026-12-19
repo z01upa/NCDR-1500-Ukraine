@@ -1,0 +1,117 @@
+{
+  "command": "python -B -Werror -m unittest -v test_road_ir_mf6",
+  "integration": {
+    "actual_mf005_full_road_ir_clean_repeats": 2,
+    "actual_two_city_windows": 2,
+    "created_native_iso": false,
+    "exact_candidate_readbacks_equal": true,
+    "frozen_dated_source_only": true,
+    "older_mf002_rejected": true,
+    "rom_was_not_booted": true,
+    "synthetic_kryvyi_latitude_fixture": 1
+  },
+  "release": "NO_GO",
+  "schema": "omega006-road-compiler-tests-v1",
+  "software": {
+    "python": "3.12.16"
+  },
+  "test_count": 24,
+  "tests": [
+    {
+      "name": "test_01_independent_reader_verifies_source",
+      "result": "ok"
+    },
+    {
+      "name": "test_02_node_id_is_not_coordinate_identity",
+      "result": "ok"
+    },
+    {
+      "name": "test_03_retained_order_in_via_way",
+      "result": "ok"
+    },
+    {
+      "name": "test_04_multi_via_way_order",
+      "result": "ok"
+    },
+    {
+      "name": "test_05_repeated_closed_via_is_unresolved",
+      "result": "ok"
+    },
+    {
+      "name": "test_06_explicit_access_conflict_never_emits_path",
+      "result": "ok"
+    },
+    {
+      "name": "test_07_explicit_oneway_filters_only_local_orientation",
+      "result": "ok"
+    },
+    {
+      "name": "test_08_mode_exception_does_not_promote_access",
+      "result": "ok"
+    },
+    {
+      "name": "test_09_same_way_u_turn_holds_two_arms",
+      "result": "ok"
+    },
+    {
+      "name": "test_10_missing_via_not_guessed_from_coordinate",
+      "result": "ok"
+    },
+    {
+      "name": "test_11_no_silent_drop_missing_endpoint",
+      "result": "ok"
+    },
+    {
+      "name": "test_12_snapshot_order_does_not_change_geometry_digest",
+      "result": "ok"
+    },
+    {
+      "name": "test_13_two_builds_byte_identical_in_one_sqlite_version",
+      "result": "ok"
+    },
+    {
+      "name": "test_14_bad_checksum_withdraws_output",
+      "result": "ok"
+    },
+    {
+      "name": "test_15_declared_region_cuts_whole_occurrence",
+      "result": "ok"
+    },
+    {
+      "name": "test_16_existing_index_not_overwritten",
+      "result": "ok"
+    },
+    {
+      "name": "test_17_invalid_window_rejected",
+      "result": "ok"
+    },
+    {
+      "name": "test_18_suspicious_source_declarations_rejected",
+      "result": "ok"
+    },
+    {
+      "name": "test_19_duplicate_node_does_not_shadow_identity",
+      "result": "ok"
+    },
+    {
+      "name": "test_20_exact_integer_rounding",
+      "result": "ok"
+    },
+    {
+      "name": "test_21_only_evidence_of_explicit_tags",
+      "result": "ok"
+    },
+    {
+      "name": "test_22_wrong_sqlite_bytes_rejected",
+      "result": "ok"
+    },
+    {
+      "name": "test_23_oversized_file_rejected_with_no_output",
+      "result": "ok"
+    },
+    {
+      "name": "test_24_scope_not_claimed_current_car_use",
+      "result": "ok"
+    }
+  ]
+}

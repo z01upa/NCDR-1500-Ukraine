@@ -1,0 +1,231 @@
+{
+  "byte_equal_clean_compilations": true,
+  "byte_equal_independent_replays": true,
+  "compile_receipt": {
+    "base_commit": "8d6a884638d8426c2827a63d80ef1a1646106bfc",
+    "company_native_vehicle_encoding_proven": false,
+    "cut_not_clipped": true,
+    "eligible_source_direction_counts": {
+      "+": 9835,
+      "-": 6,
+      "?": 92883,
+      "B": 11929
+    },
+    "geometry_counts": {
+      "area_not_admitted": 225,
+      "class_not_admitted": 12891,
+      "coincident_distinct_nodes": 1,
+      "collapsed_on_1e5_grid": 125,
+      "two_typed_endpoints": 114653
+    },
+    "legal_or_current_access_proven": false,
+    "local_db_sha256": "1c5223df15e0d9ce329de2503cdfc8b31623e9d4146fb6afa49b4bd0d77c3ce1",
+    "logical_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61",
+    "native_route_or_iso_created": false,
+    "offline_only": true,
+    "release": "NO_GO",
+    "schema": "omega006-civil-road-ir-v1",
+    "source": {
+      "bytes": 91132112,
+      "osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "window_e7": null
+    },
+    "source_relation_bound_paths": 1293,
+    "source_relation_scopes": {
+      "conditional_or_exception_held": 1,
+      "generic_source_tag": 1443,
+      "mode_specific_unresolved": 1
+    },
+    "source_relation_states": {
+      "ambiguous_source_occurrences": 1,
+      "explicit_source_direction_or_access_conflict": 46,
+      "member_way_not_admitted": 13,
+      "no_contiguous_source_path": 6,
+      "unique_source_occurrence_path": 1293,
+      "unsupported_relation_roles": 86
+    },
+    "sqlite_version": "3.55.0",
+    "tables": {
+      "decision": {
+        "logical_sha256": "536b98c8d29329df1b91747eaf2d38164f8d54f83892ded59140153d9280d1d0",
+        "rows": 1445
+      },
+      "e": {
+        "logical_sha256": "6a5482a4398d0f355c7923b662e3baf980f9d0a91ced09eb7237443873f12028",
+        "rows": 127895
+      },
+      "member": {
+        "logical_sha256": "8f4d0c57397cf0979c699127f57067474649f37b918d89721188ef06c7cd1925",
+        "rows": 4250
+      },
+      "meta": {
+        "logical_sha256": "37effa2abc5cb0a42f7418d21855437db936c8124d96b7f74605e529b674968f",
+        "rows": 2
+      },
+      "n": {
+        "logical_sha256": "3ebcf58b5cf5adcfac982b8e69896eae5903b0af3459abfbb20c4cedba890232",
+        "rows": 475847
+      },
+      "port": {
+        "logical_sha256": "70fdac396382218b44033d46b30f6e5b94a7a99749956df6285739e1a6ca9e0e",
+        "rows": 229306
+      },
+      "r": {
+        "logical_sha256": "87625099d1a1528a63cf9bbed828cfe17f0b56cde48c326ffdcffd4ac8060f2a",
+        "rows": 1445
+      },
+      "seq": {
+        "logical_sha256": "b0337855121f4b3797bacd6b5578addb2cd6aa6fe3feed9f32c407e9a24a39fe",
+        "rows": 152088
+      },
+      "w": {
+        "logical_sha256": "152e5c53d6264b583daa9c5c32581c1acefa58490a912b81b22ee5486be4738a",
+        "rows": 24193
+      }
+    }
+  },
+  "fixtures": {
+    "kharkiv_window_actual": {
+      "fixture_not_a_city_boundary": true,
+      "geometry_counts": {
+        "area_not_admitted": 225,
+        "class_not_admitted": 12891,
+        "coincident_distinct_nodes": 1,
+        "collapsed_on_1e5_grid": 125,
+        "outside_two_endpoint_window": 22788,
+        "two_typed_endpoints": 91865
+      },
+      "independent_reader_edge_sha256": "60edb09c9cb702a15c78482e4a694e6fcd895faf3b9e46e42120fe60e298e8f1",
+      "logical_sha256": "6ca179372ed54c36a2f10eecdc87d6ebd7729df8c20387d80fe4f50fe24e86c6",
+      "source": {
+        "bytes": 91132112,
+        "osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+        "window_e7": [
+          361600000,
+          499250000,
+          363900000,
+          500750000
+        ]
+      },
+      "verified_graph_points": 183730
+    },
+    "kryvyi_latitude_synthetic": {
+      "fixture_not_a_city_boundary": true,
+      "geometry_counts": {
+        "class_not_admitted": 1,
+        "collapsed_on_1e5_grid": 1,
+        "missing_endpoints": 1,
+        "two_typed_endpoints": 16
+      },
+      "independent_reader_edge_sha256": "c2b3a707e7572223e1ee48e5c643f81af318fe1883f6b8ef229dbd3ce11e3ee9",
+      "logical_sha256": "73bf7e7e84745b30230a6fcdc1a383afeeb564bfe1144266e01f6e7398239bd4",
+      "source": {
+        "bytes": 5065,
+        "osm_sha256": "305330fe0587ea1a95bf699db6d2789f82c8e8ad0810b8263d058b384b861b9b",
+        "window_e7": null
+      },
+      "verified_graph_points": 32
+    },
+    "pisochyn_window_actual": {
+      "fixture_not_a_city_boundary": true,
+      "geometry_counts": {
+        "area_not_admitted": 225,
+        "class_not_admitted": 12891,
+        "coincident_distinct_nodes": 1,
+        "collapsed_on_1e5_grid": 125,
+        "outside_two_endpoint_window": 107248,
+        "two_typed_endpoints": 7405
+      },
+      "independent_reader_edge_sha256": "50ca1f051cd5566a404d7d94498577b4ad8a9be5d1c3069d0ab1d3ebd7903cb4",
+      "logical_sha256": "901590ff4037865e746ad83935e29991650d3416e5d41eb9677ffc74ecaa358b",
+      "source": {
+        "bytes": 91132112,
+        "osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+        "window_e7": [
+          360600000,
+          499100000,
+          361500000,
+          499850000
+        ]
+      },
+      "verified_graph_points": 14810
+    }
+  },
+  "independent_readback": {
+    "db_logical_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61",
+    "independent_writer_imported": false,
+    "mp0_binding": {
+      "counts_by_source_policy_and_highway_class": {
+        "two_typed_endpoints / living_street": 160,
+        "two_typed_endpoints / primary": 5408,
+        "two_typed_endpoints / primary_link": 873,
+        "two_typed_endpoints / residential": 30390,
+        "two_typed_endpoints / road": 13,
+        "two_typed_endpoints / secondary": 3302,
+        "two_typed_endpoints / secondary_link": 64,
+        "two_typed_endpoints / service": 63789,
+        "two_typed_endpoints / tertiary": 6175,
+        "two_typed_endpoints / tertiary_link": 182,
+        "two_typed_endpoints / trunk": 1046,
+        "two_typed_endpoints / trunk_link": 927,
+        "two_typed_endpoints / unclassified": 2324
+      },
+      "exact_full_mf005_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+      "frozen_crosswalk_sha256": "463a8f2d7713c3dcc02d99b97ab08c22c78786b79e3f979029498ded5556cee7",
+      "native_route_verified": false,
+      "new_s5_or_s7_written": false,
+      "occurrence_typed_binding_sha256": "1c980009b671131f24c9740e14eb490d9d142b467776b7c156510da856177737",
+      "original_source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "physical_s5_fingerprint": "3ffed9f778a29dd540ccd6e5fb9c6e6a0046a74726de4cfa3e5fd482c0729b47",
+      "relation_path_binding_sha256": "7a059a463587b557edb51eb01344bff0037227134bd127d7f71e760fcf0a8ad0",
+      "relation_path_projection": {
+        "all_occurrences_resolved_with_all_physical_copies": 1293,
+        "path_incident_to_interparcel_copy": 55
+      },
+      "unchanged_wire_graph_and_counts": {
+        "logical_s5": 114653,
+        "logical_s7": 43374,
+        "parcels": 82,
+        "physical_s5": 116090,
+        "physical_s7": 44204,
+        "reciprocal_pairs": 1437,
+        "reciprocal_s7": 830,
+        "source_heads": 106061
+      },
+      "wire_turn_restrictions_written": false
+    },
+    "native_acceptance_not_verified": true,
+    "readback": {
+      "edge_counts": {
+        "area_not_admitted": 225,
+        "class_not_admitted": 12891,
+        "coincident_distinct_nodes": 1,
+        "collapsed_on_1e5_grid": 125,
+        "two_typed_endpoints": 114653
+      },
+      "edge_sha256": "6a5482a4398d0f355c7923b662e3baf980f9d0a91ced09eb7237443873f12028",
+      "highway_ways": 24193,
+      "nodes": 475847,
+      "resolved_topological_witnesses": {
+        "via_node": 1290,
+        "via_way": 3
+      },
+      "restriction_relations": 1445,
+      "two_typed_source_endpoint_ports": 229306
+    },
+    "release": "NO_GO",
+    "schema": "omega006-road-ir-independent-readback-v1",
+    "source": {
+      "bytes": 91132112,
+      "osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "window_e7": null
+    }
+  },
+  "real_kryvyi_rih_data_available": false,
+  "release": "NO_GO",
+  "schema": "omega006-road-ir-reproducibility-v1",
+  "source_license_attribution": "OpenStreetMap contributors, ODbL 1.0",
+  "sqlite_binary_and_canonical_receipts_equal": true,
+  "two_clean_sqlite_sha256": "1c5223df15e0d9ce329de2503cdfc8b31623e9d4146fb6afa49b4bd0d77c3ce1",
+  "wrong_revision_rejected_in_exact_readback": true
+}

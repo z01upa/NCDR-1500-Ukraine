@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Explicit MF006 held FEA geometry plan",
+  "description": "Finite integer xy input in projected file coordinates. No values here authorize device use or define the OEM source style policy. Per-level subtype and mask pairs, unique IDs, exact source geometry, coordinate bounds, held output status and filesystem limits are also enforced by the writer.",
+  "type": "object",
+  "required": ["grids", "keys", "layers"],
+  "additionalProperties": false,
+  "properties": {
+    "grids": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "array",
+        "prefixItems": [{"type": "integer"}, {"type": "integer"}],
+        "items": {"type": "integer", "minimum": 1},
+        "minItems": 6,
+        "maxItems": 6
+      }
+    },
+    "keys": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        {"allOf": [{"$ref": "#/$defs/scales"}, {"minItems":4,"maxItems":4}]},
+        {"allOf": [{"$ref": "#/$defs/scales"}, {"minItems":3,"maxItems":3}]},
+        {"allOf": [{"$ref": "#/$defs/scales"}, {"minItems":2,"maxItems":2}]},
+        {"allOf": [{"$ref": "#/$defs/scales"}, {"minItems":4,"maxItems":4}]}
+      ]
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        {"type": "array", "maxItems": 0},
+        {"$ref": "#/$defs/coarse"},
+        {"$ref": "#/$defs/coarse"},
+        {"$ref": "#/$defs/coarse"}
+      ]
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "array",
+      "prefixItems": [
+        {"type":"integer","minimum":-17999999,"maximum":17999999},
+        {"type":"integer","minimum":-9000000,"maximum":9000000}
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "scales": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type":"integer","minimum":14,"maximum":2147483647}
+    },
+    "id": {"type": "string", "minLength": 1, "maxLength": 256},
+    "coarse": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1000000,
+      "contains": {"type":"object","properties":{"kind":{"const":"line190"}},"required":["kind"]},
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": ["id","kind","subtype","mask","parts"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"$ref":"#/$defs/id"},
+              "kind": {"const":"line190"},
+              "subtype": {"enum":[258,514,768,769,1024,1025]},
+              "mask": {"type":"integer","minimum":1,"maximum":15},
+              "parts": {
+                "type": "array", "minItems": 1, "maxItems": 16384,
+                "items": {
+                  "type": "array", "minItems": 2, "maxItems": 16384,
+                  "items": {"$ref": "#/$defs/point"}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["id","kind","mask","label","point"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"$ref": "#/$defs/id"},
+              "kind": {"const": "label195"},
+              "mask": {"type":"integer","minimum":1,"maximum":15},
+              "label": {"type":"string","minLength":1,"maxLength":34,"pattern":"^[ -~]+$"},
+              "point": {"$ref": "#/$defs/point"}
+            }
+          }
+        ]
+      }
+    }
+  }
+}
