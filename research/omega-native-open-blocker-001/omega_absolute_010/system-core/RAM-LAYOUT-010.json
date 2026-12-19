@@ -1,0 +1,349 @@
+{
+  "base_commit": "8768613593da0e81b8aa71d5d656eb06712d28c3",
+  "first_object_allocation_attempted": false,
+  "gates_passed": [],
+  "generated_thread_identity": false,
+  "negative_no_kdata_clear": {
+    "boundary": {
+      "address": "0x8d4f1b2c",
+      "bytes": 4,
+      "operation": "no_native_ram_producer",
+      "pc": "0x8c20afd6"
+    },
+    "cold_layout_page_discriminator_reads": [],
+    "completed": false,
+    "entry": "0x8c1f6f34",
+    "observed_native_stores": [],
+    "vm_steps": 5132
+  },
+  "negative_no_layout_producer": {
+    "boundary": null,
+    "cold_layout_page_discriminator_reads": [],
+    "completed": true,
+    "entry": "0x8c1f6f34",
+    "observed_native_stores": [],
+    "pair_after": [
+      "0x00000000",
+      "0x00000000"
+    ],
+    "vm_steps": 377
+  },
+  "oracle": {
+    "arena_cursor_top": "0x8fffd000",
+    "arena_management_bytes": 10752,
+    "arena_metadata_pages": 3,
+    "reserved_split_bytes": 1048576,
+    "romhdr_ram_end": "0x90000000",
+    "romhdr_ram_free": "0x8d4fe000",
+    "romhdr_ram_start": "0x8d4f0000",
+    "space_record_aux": "0x0d4ff000",
+    "space_record_end": "0x10000000",
+    "space_record_start": "0x0d5ff000"
+  },
+  "physical_or_live_storage": false,
+  "positive_controls": {
+    "0x00000000": {
+      "actual_allocator_initialization": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c1f6f34",
+        "observed_native_stores": [
+          [
+            "0x8c20aff2",
+            "0x8d4f8e84",
+            4,
+            "0x8fffd000"
+          ],
+          [
+            "0x8c20aff8",
+            "0x8d4f8e8c",
+            4,
+            "0x8fffd000"
+          ]
+        ],
+        "pair_after": [
+          "0x8fffd000",
+          "0x8fffd000"
+        ],
+        "vm_steps": 5190
+      },
+      "kdata_init": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c2159b0",
+        "observed_native_stores": [],
+        "vm_steps": 418
+      },
+      "native_layout": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [
+          [
+            "0x8c204a68",
+            "0xad4fe000",
+            4,
+            0
+          ]
+        ],
+        "completed": true,
+        "entry": "0x8c204a48",
+        "layout_native_oem_probe": "0x8c1f4528 (stock return 0, no host result)",
+        "native_layout_header_sha256": "d02cf9121696381fee778a0b46f72d667e70c637e73858a14bba812a6e726670",
+        "observed_native_stores": [
+          [
+            "0x8c204a62",
+            "0x8d4f9ff4",
+            4,
+            "0xad4fe000"
+          ],
+          [
+            "0x8c204d98",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204e3c",
+            "0x8d4f9f98",
+            4,
+            "0x00000001"
+          ]
+        ],
+        "space_record_words": [
+          "0x0d5ff000",
+          "0x10000000",
+          "0x0d4ff000"
+        ],
+        "vm_steps": 295
+      },
+      "romhdr": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c1f7638",
+        "observed_native_stores": [
+          [
+            "0x8c215a34",
+            "0x8d4f8e84",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a3a",
+            "0x8d4f8e8c",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a2a",
+            "0x8d4f9f3c",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a28",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a24",
+            "0x8d4f9ff4",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204946",
+            "0x8d4f9f3c",
+            4,
+            "0x90000000"
+          ]
+        ],
+        "vm_steps": 21773
+      },
+      "romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "warm_layout_reuse": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c204a48",
+        "observed_native_stores": [
+          [
+            "0x8c204a62",
+            "0x8d4f9ff4",
+            4,
+            "0xad4fe000"
+          ],
+          [
+            "0x8c204d98",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204e3c",
+            "0x8d4f9f98",
+            4,
+            "0x00000001"
+          ]
+        ],
+        "vm_steps": 148
+      }
+    },
+    "0x000000a5": {
+      "actual_allocator_initialization": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c1f6f34",
+        "observed_native_stores": [
+          [
+            "0x8c20aff2",
+            "0x8d4f8e84",
+            4,
+            "0x8fffd000"
+          ],
+          [
+            "0x8c20aff8",
+            "0x8d4f8e8c",
+            4,
+            "0x8fffd000"
+          ]
+        ],
+        "pair_after": [
+          "0x8fffd000",
+          "0x8fffd000"
+        ],
+        "vm_steps": 5190
+      },
+      "kdata_init": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c2159b0",
+        "observed_native_stores": [],
+        "vm_steps": 418
+      },
+      "native_layout": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [
+          [
+            "0x8c204a68",
+            "0xad4fe000",
+            4,
+            165
+          ]
+        ],
+        "completed": true,
+        "entry": "0x8c204a48",
+        "layout_native_oem_probe": "0x8c1f4528 (stock return 0, no host result)",
+        "native_layout_header_sha256": "d02cf9121696381fee778a0b46f72d667e70c637e73858a14bba812a6e726670",
+        "observed_native_stores": [
+          [
+            "0x8c204a62",
+            "0x8d4f9ff4",
+            4,
+            "0xad4fe000"
+          ],
+          [
+            "0x8c204d98",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204e3c",
+            "0x8d4f9f98",
+            4,
+            "0x00000001"
+          ]
+        ],
+        "space_record_words": [
+          "0x0d5ff000",
+          "0x10000000",
+          "0x0d4ff000"
+        ],
+        "vm_steps": 295
+      },
+      "romhdr": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c1f7638",
+        "observed_native_stores": [
+          [
+            "0x8c215a34",
+            "0x8d4f8e84",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a3a",
+            "0x8d4f8e8c",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a2a",
+            "0x8d4f9f3c",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a28",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c215a24",
+            "0x8d4f9ff4",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204946",
+            "0x8d4f9f3c",
+            4,
+            "0x90000000"
+          ]
+        ],
+        "vm_steps": 21773
+      },
+      "romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "warm_layout_reuse": {
+        "boundary": null,
+        "cold_layout_page_discriminator_reads": [],
+        "completed": true,
+        "entry": "0x8c204a48",
+        "observed_native_stores": [
+          [
+            "0x8c204a62",
+            "0x8d4f9ff4",
+            4,
+            "0xad4fe000"
+          ],
+          [
+            "0x8c204d98",
+            "0x8d4f9f98",
+            4,
+            "0x00000000"
+          ],
+          [
+            "0x8c204e3c",
+            "0x8d4f9f98",
+            4,
+            "0x00000001"
+          ]
+        ],
+        "vm_steps": 148
+      }
+    }
+  },
+  "release": "NO_GO",
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "schema": "omega010-ram-layout-component-v1",
+  "scope": "separate ABI slices with a continuing physical RAM image; no live OS or MMU model",
+  "w32a_registered": false
+}

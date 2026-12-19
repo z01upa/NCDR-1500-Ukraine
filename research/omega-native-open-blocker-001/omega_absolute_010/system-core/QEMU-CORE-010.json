@@ -1,0 +1,260 @@
+{
+  "actual_opened_file": false,
+  "base_commit": "8768613593da0e81b8aa71d5d656eb06712d28c3",
+  "gates_passed": [],
+  "kernel_session_cold_oem": false,
+  "negative_controls": {
+    "layout": {
+      "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "after_stock_arena": {
+        "pc": "0x8c1f6f78",
+        "r15": "0x8d4f17cc"
+      },
+      "cursor_and_limit": [
+        "0x00000000",
+        "0x00000000"
+      ],
+      "explicit_component_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0xa0000000"
+        },
+        {
+          "component_entry": "0xac1f7656",
+          "previous_pc": "0xac1f7640"
+        },
+        {
+          "component_entry": "0x8c1f51f8",
+          "previous_pc": "0xac1f767c"
+        }
+      ],
+      "native_cpu_translation": {
+        "PTEH_PTEL_TTB_MMUCR": [
+          "0x00005800",
+          "0x0d4f194a",
+          "0x8d4f18a0",
+          "0x00000001"
+        ],
+        "actual_kdata_helper_copy_bytes": 128,
+        "helper_sha256": "766a3717b006381ac8101a306b69da77b374fe80edd0208b78ed9d1a6a9f5af9",
+        "stop": {
+          "pc": "0xac1f767c",
+          "pr": "0xac1f767c",
+          "r15": "0xad4f17c4"
+        }
+      },
+      "pinned_pre_board_boot_prefix": {
+        "gbr": "0x8d4f1800",
+        "pc": "0xac1f7640",
+        "pr": "0xac1f7640",
+        "r15": "0xad4f17c4",
+        "sr": "0x70008000",
+        "vbr": "0x8c1f5180"
+      }
+    },
+    "mmu": {
+      "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "after_stock_arena": {
+        "pc": "0x8c1f6f78",
+        "r15": "0x8d4f17cc"
+      },
+      "cursor_and_limit": [
+        "0x8fffd000",
+        "0x8fffd000"
+      ],
+      "explicit_component_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0xa0000000"
+        },
+        {
+          "component_entry": "0xac1f7696",
+          "previous_pc": "0xac1f7640"
+        }
+      ],
+      "native_memory_layout": {
+        "gbr": "0xad4fe000",
+        "pc": "0xac1f769c"
+      },
+      "pinned_pre_board_boot_prefix": {
+        "gbr": "0x8d4f1800",
+        "pc": "0xac1f7640",
+        "pr": "0xac1f7640",
+        "r15": "0xad4f17c4",
+        "sr": "0x70008000",
+        "vbr": "0x8c1f5180"
+      },
+      "ram_space_record_words": [
+        "0x0d5ff000",
+        "0x10000000",
+        "0x0d4ff000"
+      ],
+      "stopped_before_untranslated_helper": {
+        "pc": "0x00005b90",
+        "pr": "0x8c20e26a",
+        "r4": "0x8d4f1ea8"
+      }
+    },
+    "none_enter_only": {
+      "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "explicit_component_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0xa0000000"
+        }
+      ],
+      "mmucr_saved_by_guest": "0x00000000",
+      "natural_platform_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "next_unexecuted": "PTEA read before board revision; not a supplied value",
+      "pinned_pre_board_boot_prefix": {
+        "gbr": "0x8d4f1800",
+        "pc": "0xac1f7640",
+        "pr": "0xac1f7640",
+        "r15": "0xad4f17c4",
+        "sr": "0x70008000",
+        "vbr": "0x8c1f5180"
+      }
+    }
+  },
+  "new_guest_evidence": {
+    "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+    "actual_scheduler_dispatch": {
+      "actual_store": {
+        "pc": "0x8c1f5448",
+        "r0": "0x0fffce7e",
+        "r14": "0x8fffce9c",
+        "r6": "0x8d4f1800"
+      },
+      "actual_worker": {
+        "pc": "0x8c1fcb20",
+        "r15": "0x8d4fb910",
+        "spc": "0x8c1fcb20",
+        "sr": "0x40008000"
+      },
+      "after_store": {
+        "pc": "0x8c1f544a",
+        "r0": "0x0fffce7e"
+      },
+      "same_kernel_process_no_user_process_yet": true,
+      "worker_prepared": {
+        "pc": "0x8c1f520e",
+        "r15": "0x8d4f17e0"
+      }
+    },
+    "after_stock_arena": {
+      "pc": "0x8c1f6f78",
+      "r15": "0x8d4f17cc"
+    },
+    "cursor_and_limit": [
+      "0x8fffd000",
+      "0x8fffd000"
+    ],
+    "explicit_component_entries": [
+      {
+        "component_entry": "0x8c1f51e0",
+        "previous_pc": "0xa0000000"
+      },
+      {
+        "component_entry": "0xac1f7656",
+        "previous_pc": "0xac1f7640"
+      },
+      {
+        "component_entry": "0xac1f7696",
+        "previous_pc": "0xac1f767c"
+      }
+    ],
+    "first_kernel_api_exception": {
+      "entry": {
+        "pc": "0x8c1f5280",
+        "pr": "0x8c208086",
+        "spc": "0xfffffd1f",
+        "sr": "0x70008000",
+        "ssr": "0x40008000",
+        "vbr": "0x8c1f5180"
+      },
+      "exception_code": "0x00000180",
+      "required_address_error": "0x000000e0",
+      "stock_dispatch_did_not_reach_success_path": true
+    },
+    "genuine_lock_and_tid_consumer": {
+      "after_native_constructor_words": [
+        "0x00000000",
+        "0x00000000",
+        "0x8fffcae4",
+        "0x00000000"
+      ],
+      "consumer_executed_guest_read_through_mmu": true,
+      "native_tid_read_after": {
+        "pc": "0x8c201c12",
+        "r0": "0x00005808",
+        "r6": "0x0fffce7e"
+      },
+      "native_tid_read_before": {
+        "pc": "0x8c201c10",
+        "pr": "0x8c1fe658",
+        "r0": "0x00005808",
+        "r4": "0x8d4fa860",
+        "r6": "0x00000000"
+      },
+      "not_a_w32h_handle_or_filesys_process": true,
+      "shared_rom_vm_lock": "0x8d4fa820"
+    },
+    "native_cpu_translation": {
+      "PTEH_PTEL_TTB_MMUCR": [
+        "0x00005800",
+        "0x0d4f194a",
+        "0x8d4f18a0",
+        "0x00000001"
+      ],
+      "actual_kdata_helper_copy_bytes": 128,
+      "helper_sha256": "766a3717b006381ac8101a306b69da77b374fe80edd0208b78ed9d1a6a9f5af9",
+      "stop": {
+        "pc": "0xac1f767c",
+        "pr": "0xac1f767c",
+        "r15": "0xad4f17c4"
+      }
+    },
+    "native_memory_layout": {
+      "gbr": "0xad4fe000",
+      "pc": "0xac1f769c"
+    },
+    "native_startup_objects": {
+      "allocated_from_real_arena": true,
+      "allocator_cursor": "0x8fffce7c",
+      "before_worker_start": {
+        "pc": "0x8c1f6f7e",
+        "r15": "0x8d4f17cc"
+      },
+      "process_id": "0x0fffcfe2",
+      "process_record": "0x8d4fba40",
+      "thread_id": "0x0fffce7e",
+      "thread_owns_native_process": true,
+      "thread_record": "0x8fffce9c"
+    },
+    "pinned_pre_board_boot_prefix": {
+      "gbr": "0x8d4f1800",
+      "pc": "0xac1f7640",
+      "pr": "0xac1f7640",
+      "r15": "0xad4f17c4",
+      "sr": "0x70008000",
+      "vbr": "0x8c1f5180"
+    },
+    "ram_space_record_words": [
+      "0x0d5ff000",
+      "0x10000000",
+      "0x0d4ff000"
+    ]
+  },
+  "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "release": "NO_GO",
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "schema": "omega010-qemu-core-v1",
+  "scope": "detached initialized R2D kernel component, no OEM continuation",
+  "w32a_registered": false
+}

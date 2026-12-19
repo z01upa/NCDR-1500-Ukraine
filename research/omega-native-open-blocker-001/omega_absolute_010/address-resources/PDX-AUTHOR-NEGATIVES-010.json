@@ -1,0 +1,30 @@
+{
+  "actual_009_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "actual_stale_mf002_mp0_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+  "immutable_resource_chain_009_sha256": "1290522d49e49c26b34a76b3e8e0d7bd347c3d6164028024ced9e8b50d9749e2",
+  "negative_controls": {
+    "aliased_capsule": {
+      "cause": "expected exact 009 H26 resource-chain",
+      "exit_code": 1,
+      "output_created": false
+    },
+    "other_valid_archive_as_h26_source": {
+      "cause": "not exact H26 source archive",
+      "exit_code": 1,
+      "output_created": false
+    },
+    "source_key_shard_changed": {
+      "cause": "unexpected frozen member SHA-256",
+      "exit_code": 1,
+      "output_created": false
+    },
+    "stale_mp0_same_graph_body": {
+      "cause": "unexpected frozen member SHA-256",
+      "exit_code": 1,
+      "output_created": false
+    }
+  },
+  "release": "NO_GO",
+  "same_graph_body": true,
+  "schema": "omega010-real-author-projection-negatives-v1"
+}

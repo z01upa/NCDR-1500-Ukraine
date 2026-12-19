@@ -1,0 +1,153 @@
+{
+  "actual_atlas_frame": false,
+  "addressed_rom": {
+    "image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "layout_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "nonempty_sections": 674,
+    "restored_sections_manifest_sha256": "28d16d1263eaef12020d708438ea5e19b13966ddaa2adcc6df7d8d1d21f2f595",
+    "rom_file_table_count": 619,
+    "rom_module_count": 154,
+    "section_descriptors": 676
+  },
+  "base": "8768613593da0e81b8aa71d5d656eb06712d28c3",
+  "ddstub_process_attach": {
+    "adapter_132": "0x1c62f48",
+    "all_dispatch_targets_in_unchanged_ddstub_code": true,
+    "createapiset_entry": "0x1fa8e8c",
+    "createapiset_returned_handle": false,
+    "entry": "0x1c614c8",
+    "inspected_dispatch_sha256": "6c98699d044c304713a4a93c6b54d69c4f992d9e92a36e298d40b153a332ceaf",
+    "inspected_signature_sha256": "4662541546b3213ac77823bde1f7cd5fd7180fc4751ff76c9f214eb84ab0c6ca",
+    "last": "0x1fa8e8e",
+    "methods": 140,
+    "native_module_writes": [],
+    "only_explicit_process_reason_no_module_handle": true,
+    "registerapiset_entry": "0x1fa9118",
+    "registerapiset_executed": false,
+    "service_name": "DDRW",
+    "steps": 29,
+    "stop": "external control transfer fffffdfd"
+  },
+  "ddstub_thread_reason_negative": {
+    "createapiset_entered": false,
+    "entry": "0x1c614c8",
+    "last": "0x1c61502",
+    "native_module_writes": [],
+    "only_explicit_process_reason_no_module_handle": true,
+    "status": 1,
+    "steps": 16,
+    "stop": null
+  },
+  "gate_promotions": [],
+  "gfx_direct_factory": {
+    "actual_original_clsid_sha256": "8b58fbf8ac7addafa3f10f1fc838b025c87147a7472622ebc8c5c256196975e6",
+    "actual_original_iid_sha256": "926ebed66f9eeb6365d7ab41c17b535d645423d1cdd750791e93cef33b251259",
+    "entry": "0x1371120",
+    "last": "0x1371134",
+    "native_module_writes": [],
+    "only_explicit_process_reason_no_module_handle": true,
+    "output_pointer_unwritten": true,
+    "steps": 11,
+    "stock_factory_slot": "0x139f6d8",
+    "stop": "unmapped operand 00000000/4 at 01371134"
+  },
+  "gfx_process_attach": {
+    "entry": "0x138b8d4",
+    "factory_slot_is_null": true,
+    "last": "0x1fa8cf6",
+    "mfc_entry": "0x1bac2cc",
+    "mfc_import_ordinal": 679,
+    "native_module_writes": [
+      {
+        "address": "0x1bc503c",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6c0",
+        "value": 0
+      },
+      {
+        "address": "0x1bc5040",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6c2",
+        "value": 0
+      },
+      {
+        "address": "0x1bc5040",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6d8",
+        "value": 4
+      },
+      {
+        "address": "0x1bc502c",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6dc",
+        "value": 0
+      },
+      {
+        "address": "0x1bc5030",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6e0",
+        "value": 1
+      },
+      {
+        "address": "0x1bc5034",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6e2",
+        "value": 0
+      },
+      {
+        "address": "0x1bc5038",
+        "bytes": 4,
+        "module": "mfcce212.dll",
+        "pc": "0x1bac6e4",
+        "value": 0
+      }
+    ],
+    "observed_r3_selector": 4,
+    "only_explicit_process_reason_no_module_handle": true,
+    "steps": 85,
+    "stop": "external control transfer fffffde3",
+    "tls_entry": "0x1fa8cf4",
+    "tls_export_ordinal": 520,
+    "unchanged_factory_slot": "0x139f6d8"
+  },
+  "gfx_thread_reason_negative": {
+    "entry": "0x138b8d4",
+    "last": "0x138b944",
+    "native_module_writes": [],
+    "only_explicit_process_reason_no_module_handle": true,
+    "process_init_reached": false,
+    "status": 1,
+    "steps": 44,
+    "stop": null,
+    "tls_entered": false
+  },
+  "live_com": false,
+  "live_context": false,
+  "native_surface": false,
+  "no_kdata_or_tls_seed": true,
+  "original_executable_sections_sha256": {
+    "coredll.dll": [
+      "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f"
+    ],
+    "ddstub.dll": [
+      "7f4da3ce841426e310190fc3807f372e76b89d7bb48a1c5882bfd5a96b6cc81c"
+    ],
+    "gfx.dll": [
+      "128d2c12121044a6f6c96d015175dc1c8585676ae415bc998db5ff407d18bcaa"
+    ],
+    "mfcce212.dll": [
+      "0465e62b66abcf72592395a34b1d00b478ba9a4dd2fd1850214f7c2c9ff0557f"
+    ],
+    "navigationrem.dll": [
+      "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9"
+    ]
+  },
+  "schema": "omega010-stock-gfx-tls-ddrw-boundaries-v1",
+  "status": "BLOCKER 001 / NO_GO"
+}
