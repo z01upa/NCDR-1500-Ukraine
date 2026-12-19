@@ -1,0 +1,89 @@
+{
+  "adjacent_non_self_pairs_absent_within_retained_source_ways": 69,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "candidate_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "caution_on_apparent_dead_ends": "absent source pair not assumed real, legal or encodable; source snapshot bounded",
+  "degree_1_has_another_adjacent_pair_in_retained_source_way_domain": 125,
+  "degrees_in_selected_undirected_source_graph": {
+    "1": 8887,
+    "2": 74141,
+    "3": 20048,
+    "4": 2935,
+    "5": 47,
+    "6": 3
+  },
+  "direction_and_restrictions_written": false,
+  "distinct_s5_nonlocality_flag_and_detail_patterns": 1,
+  "frozen_source_osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+  "interparcel_logical_counts_by_source_direction": {
+    "conditional_or_directional_unresolved": 0,
+    "direction_unspecified": 1113,
+    "explicit_both": 204,
+    "explicit_forward": 120,
+    "explicit_reverse": 0,
+    "junction_default_not_resolved": 0
+  },
+  "legal_access_or_current_status_established": false,
+  "native_route_or_turn_acceptance_established": false,
+  "native_writer_enabled": false,
+  "physical_word_counts_by_source_direction": {
+    "conditional_or_directional_unresolved": 9,
+    "direction_unspecified": 93918,
+    "explicit_both": 12133,
+    "explicit_forward": 9955,
+    "explicit_reverse": 6,
+    "junction_default_not_resolved": 69
+  },
+  "release": "NO_GO",
+  "s5_nonlocality_pattern_partition_by_source_direction": {
+    "conditional_or_directional_unresolved": {
+      "0000:0000ffff": 9
+    },
+    "direction_unspecified": {
+      "0000:0000ffff": 93918
+    },
+    "explicit_both": {
+      "0000:0000ffff": 12133
+    },
+    "explicit_forward": {
+      "0000:0000ffff": 9955
+    },
+    "explicit_reverse": {
+      "0000:0000ffff": 6
+    },
+    "junction_default_not_resolved": {
+      "0000:0000ffff": 69
+    }
+  },
+  "schema": "mf005-exact-source-transport-qualification-v1",
+  "source_explicit_access_counts": {
+    "explicit_no": 1048,
+    "explicit_yes": 532,
+    "other_value_not_resolved": 2605,
+    "unspecified": 110468
+  },
+  "source_explicit_direction_counts": {
+    "conditional_or_directional_unresolved": 9,
+    "direction_unspecified": 92805,
+    "explicit_both": 11929,
+    "explicit_forward": 9835,
+    "explicit_reverse": 6,
+    "junction_default_not_resolved": 69
+  },
+  "source_relation_kind": {
+    "no_class": 1037,
+    "only_class": 406,
+    "other_or_mode_specific": 1
+  },
+  "source_way_count": 22779,
+  "turn_relation_projection": {
+    "at_least_one_from_or_to_is_in_candidate": 1444,
+    "conditional_or_except_metadata": 1,
+    "multiple_legs_or_via_way_outside_simple_audit": 89,
+    "none_of_from_or_to_is_in_candidate": 1,
+    "simple_via_node_unambiguous_source_arms_only": 1336,
+    "simple_via_node_with_a_missing_candidate_leg": 18,
+    "simple_via_node_with_both_legs_touching_candidate": 1337
+  },
+  "turn_restriction_relation_count_snapshot": 1445
+}
