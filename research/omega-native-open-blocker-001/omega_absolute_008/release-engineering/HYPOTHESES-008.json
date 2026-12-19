@@ -1,0 +1,71 @@
+{
+  "schema": "omega008-hypotheses-v1",
+  "entries": [
+    {
+      "id": "CE-001",
+      "gate_ids": ["A01", "A02"],
+      "level": "laboratory",
+      "question": "Do a matching ROM oracle and a valid host-built probe ABI prove live W32A?",
+      "inputs": ["Pinned OMEGA 007 ROM directory and an independently verified fixture", "Host layout and synthetic probe observation"],
+      "result": "No guest executable or guest execution was observed; first 64 expected ROM bytes were not delivered by a genuine live handle.",
+      "disposition": "refuted",
+      "next_required_input": "A genuine cold-guest API-set create/register trace and same-session live file open, read/EOF/close/re-open witness with independently verified provenance.",
+      "evidence_ids": ["rom-preflight"]
+    },
+    {
+      "id": "CD-001",
+      "gate_ids": ["A03"],
+      "level": "laboratory",
+      "question": "Does a generic R2D optical backend accept the exact Siemens page-zero MODE SENSE(10) and prove stock media access?",
+      "inputs": ["Unmodified exact BeNeLux read-only image", "QEMU 10.0.13 R2D with CPU paused plus original command and a page-one control"],
+      "result": "Page zero returned sense 05/24/00; page one returned 16 bytes. The same read window survived virtual eject/re-insert. Native W32A, CDFS, stock application and stock decompression did not run.",
+      "disposition": "refuted",
+      "next_required_input": "A new standards/model hypothesis or independently documented device response, then genuine guest bus/filesystem execution tied to the same bytes.",
+      "evidence_ids": ["atapi-r2d"]
+    },
+    {
+      "id": "GFX-001",
+      "gate_ids": ["B02", "B03", "B04", "B05", "B06"],
+      "level": "component",
+      "question": "Does genuine DDI CPU output in a guarded caller buffer alone demonstrate a created stock surface, Atlas frame or CID display?",
+      "inputs": ["Stock alpha and rectangle routines and typed RGB565 buffers", "Unchanged CPU instruction paths and no-op/invalid format controls"],
+      "result": "Actual primitive pixels were written, but no stock surface, CID, or full Atlas frame was shown.",
+      "disposition": "refuted",
+      "next_required_input": "A real surface lifecycle and stock draw/present readback tied to exact decoded map inputs; a CID check requires its own physical witness.",
+      "evidence_ids": ["ddi-alpha", "ddi-fill"]
+    },
+    {
+      "id": "MAP-001",
+      "gate_ids": ["D05", "D06", "D07"],
+      "level": "laboratory",
+      "question": "Do two clean held regional compiles and a capacity lower bound by themselves produce a usable ISO or demonstrate a joined intercity graph?",
+      "inputs": ["Pinned OMEGA 007 held regional profile", "Independent 16-artifact readback", "Pinned smaller Kryvyi Rih rectangular tile profile"],
+      "result": "Byte-identical held runs support scoped regional reproducibility. The held set and tile have no verified native route, full joined graph, approved ISO or physical compatibility.",
+      "disposition": "refuted",
+      "next_required_input": "Pinned joined interregional inputs and a two-run topology readback; release path separately needs a verified full author resource set and its own acceptance and approval.",
+      "evidence_ids": ["factory-read", "tile-replay"]
+    },
+    {
+      "id": "PDX-001",
+      "gate_ids": ["C01", "C02", "D03"],
+      "level": "laboratory",
+      "question": "Is every projected PDX first trail an in-range physical S5 key across all eight original editions?",
+      "inputs": ["PDX and MP0 physical readbacks across eight pinned original editions", "Central-Europe held-out out-of-range trails"],
+      "result": "Forty-two out-of-range rows across the two projected directories of Central Europe remain. Numeric proximity, one-based key guesses and a nearby parcel are insufficient to remap them.",
+      "disposition": "refuted",
+      "next_required_input": "Verify the original consumer handling of those exact rows and produce a source-bound author address witness before emitting an address resource.",
+      "evidence_ids": ["pdx-holdout"]
+    },
+    {
+      "id": "HW-001",
+      "gate_ids": ["E01"],
+      "level": "laboratory",
+      "question": "Can a host layout receipt resolve the previous physical CD read error on the only original disc?",
+      "inputs": ["Read-only layout verification of archived originals", "Previous reported CD read error on BeNeLux"],
+      "result": "No. The archived byte layout does not establish the condition of the actual disc, drive, device, or on-screen media-read outcome.",
+      "disposition": "unresolved",
+      "next_required_input": "Separate user consent for a stationary original-only trial; record exact outcomes before inferring disc, drive, region or map causes.",
+      "evidence_ids": ["media-layout"]
+    }
+  ]
+}

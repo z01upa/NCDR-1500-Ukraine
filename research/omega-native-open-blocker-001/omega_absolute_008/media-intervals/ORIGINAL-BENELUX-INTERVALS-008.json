@@ -1,0 +1,107 @@
+{
+  "author_image_layout_approved": false,
+  "cdfs_or_live_w32a_observed": false,
+  "creates_iso": false,
+  "distinct_shared_file_extents": 113,
+  "exact_disjoint_sector_accounting": {
+    "joliet_directories": 8,
+    "path_tables": 4,
+    "primary_directories": 7,
+    "reserved_system_area": 16,
+    "shared_file_payload": 137206,
+    "unassigned": 5,
+    "volume_descriptors": 3
+  },
+  "joliet_path_table_copies": [
+    {
+      "copy": "L",
+      "path_table_bytes": 96,
+      "sectors": 1,
+      "start_sector": 24
+    },
+    {
+      "copy": "M",
+      "path_table_bytes": 96,
+      "sectors": 1,
+      "start_sector": 26
+    }
+  ],
+  "non_payload_sectors": 43,
+  "physical_disc_capacity_established": false,
+  "primary_and_joliet_directory_records": [
+    6,
+    6
+  ],
+  "primary_and_joliet_file_records": [
+    113,
+    113
+  ],
+  "primary_path_table_copies": [
+    {
+      "copy": "L",
+      "path_table_bytes": 76,
+      "sectors": 1,
+      "start_sector": 20
+    },
+    {
+      "copy": "M",
+      "path_table_bytes": 76,
+      "sectors": 1,
+      "start_sector": 22
+    }
+  ],
+  "release": "NO_GO",
+  "schema": "omega008-pinned-original-media-intervals-v1",
+  "sector_bytes": 2048,
+  "shared_nonempty_records_counted_once": true,
+  "source_sha256_before_and_after": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "unassigned_intervals": [
+    {
+      "all_zero": false,
+      "end_exclusive_sector": 20,
+      "matches_poweriso_text_then_zeros": true,
+      "nonzero_octets": 9,
+      "sectors": 1,
+      "sha256": "47410d107dfc3fc97613a38ec1c9fc3997e8f5d75ccbd6122de9db10d6facc8d",
+      "start_sector": 19
+    },
+    {
+      "all_zero": true,
+      "end_exclusive_sector": 22,
+      "matches_poweriso_text_then_zeros": false,
+      "nonzero_octets": 0,
+      "sectors": 1,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "start_sector": 21
+    },
+    {
+      "all_zero": true,
+      "end_exclusive_sector": 24,
+      "matches_poweriso_text_then_zeros": false,
+      "nonzero_octets": 0,
+      "sectors": 1,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "start_sector": 23
+    },
+    {
+      "all_zero": true,
+      "end_exclusive_sector": 26,
+      "matches_poweriso_text_then_zeros": false,
+      "nonzero_octets": 0,
+      "sectors": 1,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "start_sector": 25
+    },
+    {
+      "all_zero": true,
+      "end_exclusive_sector": 28,
+      "matches_poweriso_text_then_zeros": false,
+      "nonzero_octets": 0,
+      "sectors": 1,
+      "sha256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+      "start_sector": 27
+    }
+  ],
+  "volume_sectors": 137249,
+  "writes_media": false
+}

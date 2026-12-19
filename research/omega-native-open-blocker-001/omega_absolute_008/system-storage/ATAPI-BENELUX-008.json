@@ -1,0 +1,371 @@
+{
+  "backend_write_bytes": 0,
+  "base": "547ae45cc486e1aa4175e2dacd371287b5d22064",
+  "cdfs_mounted": false,
+  "guest_cpu_executed": false,
+  "iso_created": false,
+  "live_qemu_device": true,
+  "manufacturer_page_fabricated": false,
+  "media_bytes": 281085952,
+  "media_kind": "unmodified_benelux",
+  "media_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "mmio_atapi_ready": {
+    "bytes_received": 0,
+    "cdb_hex": "000000000000000000000000",
+    "error_register": 0,
+    "phase_bytes": [],
+    "reason": 3,
+    "status": 80
+  },
+  "mode_controls": {
+    "capability_lock_control": {
+      "allow": {
+        "bytes_received": 0,
+        "cdb_hex": "1e0000000000000000000000",
+        "error_register": 0,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 80
+      },
+      "changed_bit_mask": 2,
+      "changed_byte_offset": 14,
+      "locked": {
+        "bytes_received": 30,
+        "cdb_hex": "5a002a000000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          30
+        ],
+        "reason": 3,
+        "sha256": "9020f73454ef43f913ceef1f1c484fb0c62af9dde6976ef4ffc188c0ce3d641f",
+        "status": 80
+      },
+      "prevent": {
+        "bytes_received": 0,
+        "cdb_hex": "1e0000000100000000000000",
+        "error_register": 0,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 80
+      },
+      "unlocked_again": {
+        "bytes_received": 30,
+        "cdb_hex": "5a002a000000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          30
+        ],
+        "reason": 3,
+        "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+        "status": 80
+      }
+    },
+    "exact_stock_page00": {
+      "request_sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a0000000000000010000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    },
+    "page00_dbd": {
+      "request_sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a0800000000000010000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    },
+    "page01_changeable": {
+      "request_sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a0041000000000020000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    },
+    "page01_dbd": {
+      "parsed": {
+        "block_descriptor_length": 0,
+        "declared_total_bytes": 16,
+        "medium_type": 112,
+        "page_body": "000500000000",
+        "returned_page": 1
+      },
+      "result": {
+        "bytes_received": 16,
+        "cdb_hex": "5a0801000000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          16
+        ],
+        "reason": 3,
+        "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+        "status": 80
+      }
+    },
+    "page01_default": {
+      "request_sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a0081000000000020000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    },
+    "page01_full": {
+      "parsed": {
+        "block_descriptor_length": 0,
+        "declared_total_bytes": 16,
+        "medium_type": 112,
+        "page_body": "000500000000",
+        "returned_page": 1
+      },
+      "result": {
+        "bytes_received": 16,
+        "cdb_hex": "5a0001000000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          16
+        ],
+        "reason": 3,
+        "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+        "status": 80
+      }
+    },
+    "page01_only_header": {
+      "parsed": {
+        "block_descriptor_length": 0,
+        "declared_total_bytes": 16,
+        "medium_type": 112
+      },
+      "result": {
+        "bytes_received": 8,
+        "cdb_hex": "5a0001000000000008000000",
+        "error_register": 0,
+        "phase_bytes": [
+          8
+        ],
+        "reason": 3,
+        "sha256": "57dbc195ad614a6b0aa6575196e9e1876a0a599efea7a8aa09fcc4fd071f5ab2",
+        "status": 80
+      }
+    },
+    "page01_saved": {
+      "request_sense": {
+        "asc": 57,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a00c1000000000020000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    },
+    "page01_subpage1": {
+      "parsed": {
+        "block_descriptor_length": 0,
+        "declared_total_bytes": 16,
+        "medium_type": 112,
+        "page_body": "000500000000",
+        "returned_page": 1
+      },
+      "result": {
+        "bytes_received": 16,
+        "cdb_hex": "5a0001010000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          16
+        ],
+        "reason": 3,
+        "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+        "status": 80
+      }
+    },
+    "page2a_unlocked": {
+      "parsed": {
+        "block_descriptor_length": 0,
+        "declared_total_bytes": 30,
+        "medium_type": 112,
+        "page_body": "3b007160290002c00002020002c0000000000000",
+        "returned_page": 42
+      },
+      "result": {
+        "bytes_received": 30,
+        "cdb_hex": "5a002a000000000020000000",
+        "error_register": 0,
+        "phase_bytes": [
+          30
+        ],
+        "reason": 3,
+        "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+        "status": 80
+      }
+    },
+    "page3f_current": {
+      "request_sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      },
+      "result": {
+        "bytes_received": 0,
+        "cdb_hex": "5a003f000000000020000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      }
+    }
+  },
+  "pc_at_reset_before_after": "0xa0000000",
+  "phase": "virtual_hardware_no_cpu_execution",
+  "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "read_controls": {
+    "block_bytes": 2048,
+    "capacity": {
+      "bytes_received": 8,
+      "cdb_hex": "250000000000000000000000",
+      "error_register": 0,
+      "phase_bytes": [
+        8
+      ],
+      "reason": 3,
+      "sha256": "a5d41ff317f94398723bc4c3326d334ca64cf01e0c08af224c7a84364ff777b0",
+      "status": 80
+    },
+    "capacity_blocks": 137249,
+    "first_track": 1,
+    "leadout_lba": 137249,
+    "one_block_shift": {
+      "bytes_received": 4096,
+      "cdb_hex": "280000012ff2000002000000",
+      "error_register": 0,
+      "phase_bytes": [
+        4096
+      ],
+      "reason": 3,
+      "sha256": "67353b81132003a4a08f53cdaf054fa779ede1484e6930c8c48f3852122093fe",
+      "status": 80
+    },
+    "read10": {
+      "bytes_received": 4096,
+      "cdb_hex": "280000012ff1000002000000",
+      "error_register": 0,
+      "phase_bytes": [
+        4096
+      ],
+      "reason": 3,
+      "sha256": "3b696d872f2f5723fa638f65817a376c2867008ea6a2ea5cf59cfe1bccf8ed8a",
+      "status": 80
+    },
+    "read_cd_user_payload": {
+      "bytes_received": 4096,
+      "cdb_hex": "be0800012ff1000002100000",
+      "error_register": 0,
+      "phase_bytes": [
+        4096
+      ],
+      "reason": 3,
+      "sha256": "3b696d872f2f5723fa638f65817a376c2867008ea6a2ea5cf59cfe1bccf8ed8a",
+      "status": 80
+    },
+    "toc": {
+      "bytes_received": 20,
+      "cdb_hex": "430000000000000014000000",
+      "error_register": 0,
+      "phase_bytes": [
+        20
+      ],
+      "reason": 3,
+      "sha256": "6747dea783f26f2d78173a144c980e50f031aa5cfd798fd1fe36c3cef3989a1f",
+      "status": 80
+    }
+  },
+  "release": "NO_GO",
+  "schema": "mf008-real-qemu-r2d-atapi-mode-matrix-v1",
+  "siemens_executed": false,
+  "stock_file_handle_observed": false,
+  "system_acceptance": [],
+  "w32a_registered": false,
+  "windows_ce_boot": false
+}

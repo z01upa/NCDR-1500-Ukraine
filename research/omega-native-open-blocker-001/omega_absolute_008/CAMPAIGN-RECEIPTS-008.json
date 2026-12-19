@@ -1,0 +1,233 @@
+{
+  "observations": [
+    {
+      "id": "MF008-ADDRESS-BOUNDS",
+      "inputs": "16 діапазонів точного BeNeLux, S8 і S9, зростання і спадання, неправильна парність як негатив.",
+      "level": "component",
+      "next_run": "Окремо перевірити живий міжпарсельний вибір і фізичну позицію через справжню базу.",
+      "outcome": "32 випадки дали обрану наявну межу та точне S5; 16 неправильних парностей не дали межі. Нуль не адресується як успіх.",
+      "question": "Чи штатний локальний пошук правильно обробляє рівно одну межу S8/S9?",
+      "receipts": [
+        {
+          "bytes": 23082,
+          "path": "navigation/NATIVE-ADDRESS-ONE-SIDED.json",
+          "sha256": "5fc61cb5e4bda7f8ceeddd207173016c052c514c84417f036c06e77df17ad46c"
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "MF008-ATAPI-PAGE",
+      "inputs": "QEMU R2D 10.0.13, оригінальний BeNeLux, синтетичний носій і 256 скалярних входів незміненого класифікатора.",
+      "level": "component",
+      "next_run": "Перевірити документовано сумісну модель і справжній статус штатного відкриття, не підставляючи відповідь.",
+      "outcome": "Відповідь page 01 має 0x70; у незміненому класифікаторі це не гілка даних. READ(10) і READ CD на моделі повертають автентичні байти.",
+      "question": "Чи заміна коду MODE SENSE на 01 сама дає придатний для OEM CDFS носій?",
+      "receipts": [
+        {
+          "bytes": 9470,
+          "path": "system-storage/ATAPI-BENELUX-008.json",
+          "sha256": "975599100935b61a142c85af51626b000ab1e6e0faf7da4e0b62c291e23e851e"
+        },
+        {
+          "bytes": 9479,
+          "path": "system-storage/ATAPI-RAW-008.json",
+          "sha256": "e6e22a5b81fd394e74cd34f0bc60ad618e7d289985394d02cedc20acc715c01d"
+        },
+        {
+          "bytes": 5479,
+          "path": "system-storage/STOCK-STORAGE-008.json",
+          "sha256": "34fd2d8a1fa1fe1c4fa2c31d31ea7f62451d5e79d02f529d38286bf67318125c"
+        }
+      ],
+      "status": "refuted"
+    },
+    {
+      "id": "MF008-CITY-WIDE",
+      "inputs": "Точний PBF Geofabrik, великий прямокутник Кривого Рогу, дві чисті збірки і незалежний повторний читач.",
+      "level": "laboratory",
+      "next_run": "Перевірити більші окремі та міжрегіональні контури, не змішуючи геометричний граф із дорожніми дозволами.",
+      "outcome": "102 652 логічні / 103 642 фізичні S5. Відокремлений геометричний профіль розбив свідок понад 20 MiB на обмежені частини; не навігаційна карта.",
+      "question": "Чи працює відокремлений компілятор поза малою плиткою без переписування історичних обмежень?",
+      "receipts": [
+        {
+          "bytes": 216,
+          "path": "large-graph/LEGACY-INPUT-NEGATIVE.log",
+          "sha256": "7391b47cc47a2e1093e400541633ed7333daed60da72e0e65445245bde53dda2"
+        },
+        {
+          "bytes": 1975,
+          "path": "large-graph/kryvyi-rih.READBACK.json",
+          "sha256": "51ad28ef2a418f37150eba3649fc0cc661040f530e6f937503de2e3eac1815e2"
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "MF008-DDI-POLYGON",
+      "inputs": "Синтетичні контури, шість контрольних контурів точного BeNeLux, незмінені компоненти та незалежний попіксельний еталон.",
+      "level": "component",
+      "next_run": "Довести штатний виклик растрової гілки з реально ініціалізованою графічною поверхнею, потім наскрізний кадр.",
+      "outcome": "Штатний DDI записав 977 пікселів із шести оригінальних форм у відокремленому графічному буфері; байти збіглись. Перехід між стендами явний.",
+      "question": "Чи штатні процедури з оригінальною формою реально записують пікселі поза живим Atlas?",
+      "receipts": [
+        {
+          "bytes": 12562,
+          "path": "atlas/BNL-FEA-RGB565-008.json",
+          "sha256": "0eae5cb0123b73936e55749834d3959a86571e1068de9a5d73076b3536011e8c"
+        },
+        {
+          "bytes": 5207,
+          "path": "atlas/DDI-SPANS-008.json",
+          "sha256": "178b69934a738d6e42c621c740ed817f73a8f250fd9e8d519eb7a675629ee212"
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "MF008-GEOMETRY-IS-ROUTING",
+      "inputs": "Той самий пінований PBF і дорожні екстракти Кривого Рогу та Дніпра.",
+      "level": "laboratory",
+      "next_run": "Перед авторським маршрутним прийманням зберегти й перевірити умови доступу, перешкоди та повні зв'язки; окремо потрібен штатний рушій.",
+      "outcome": "Дніпро втрачає 2 842 теги barrier, 754 дотичні обмеження поворотів; після повернення метаданих 52 кандидати дуг відсіюються.",
+      "question": "Чи достатньо дорожньої геометрії без оригінальних тегів вузлів та зв'язків для перевірки маршруту?",
+      "receipts": [
+        {
+          "bytes": 2565,
+          "path": "navigation/COMPARATOR-TESTS.txt",
+          "sha256": "e71c8a65a802a9e8e51bb9776c1a41d6790e5137e0d7afc12ebcc4362b375888"
+        },
+        {
+          "bytes": 2496,
+          "path": "navigation/PBF-CONSTRAINT-AUDIT-DNIPRO.json",
+          "sha256": "366f2bf3cf7c9496d1e37f9a2c69d42a435f09c7fec51573ffa3794e73269593"
+        },
+        {
+          "bytes": 2393,
+          "path": "navigation/PBF-CONSTRAINT-AUDIT-KRYVYI-RIH.json",
+          "sha256": "09055d84ffd56a4909b38f8c139bcaf0f6b3917d14acf39aca84b0f857271db7"
+        }
+      ],
+      "status": "refuted"
+    },
+    {
+      "id": "MF008-GRAPH-KEY-TRANSFER",
+      "inputs": "Ідентичний пінований OSM знімок та 31 076 спільних вихідних входжень двох окремих відтворюваних геометричних капсул.",
+      "level": "laboratory",
+      "next_run": "Для об'єднаного графа переобчислити парселі, фізичні ключі та залежні ресурси і перевірити дорожні обмеження.",
+      "outcome": "Вхідні ідентичності й метрика збігаються, але всі 31 076 множин фізичних ключів відрізняються.",
+      "question": "Чи можна переносити фізичні S5-ключі на перекритті двох компіляцій?",
+      "receipts": [
+        {
+          "bytes": 458,
+          "path": "large-graph/OVERLAP-KEYS.json",
+          "sha256": "483ca6cd7a46a5f76e76cc37102cf997f35cf2aae11ccd479c3091fc8ce6dcf9"
+        },
+        {
+          "bytes": 1988,
+          "path": "large-graph/between-cities.READBACK.json",
+          "sha256": "11501d4af510df1fcaa48f2d750981b50e30d2aa23a85fce0d6776134a9c095a"
+        }
+      ],
+      "status": "refuted"
+    },
+    {
+      "id": "MF008-MEDIA-INTERVALS",
+      "inputs": "Два проходи незалежного читача точного BeNeLux; каталоги та path tables обох просторів імен.",
+      "level": "laboratory",
+      "next_run": "Відокремити інтервали, які читаються штатно, від простого існування у файловій системі.",
+      "outcome": "Інтервали спільних даних не перекриваються; рівно 43 сектори поза даними, з яких 5 не розподілені. Це не правило авторського носія.",
+      "question": "Чи можна незалежно встановити призначення фізичних інтервалів оригінального диска?",
+      "receipts": [
+        {
+          "bytes": 2810,
+          "path": "media-intervals/ORIGINAL-BENELUX-INTERVALS-008.json",
+          "sha256": "9bb94e809e1aad189acb2057ca8fc0c8c98bc498cd40852928d36e553444365c"
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "MF008-PDX-LOCK",
+      "inputs": "Реальна трійка PDX BeNeLux, штатне пакування, thunk і COREDLL #4.",
+      "level": "component",
+      "next_run": "Виконати ті самі справжні процедури після документовано коректної ініціалізації потоку та критичної секції.",
+      "outcome": "Після десяти інструкцій EnterCriticalSection потрібна справжня ідентичність потоку 0x5808; жодного результату синхронізації.",
+      "question": "Де фактично зупиняється незмінена процедура після пакування параметрів призначення?",
+      "receipts": [
+        {
+          "bytes": 1205,
+          "path": "address-resources/PDX-NATIVE-COMMAND-LOCK.json",
+          "sha256": "b35bcf7999a96be6db4637d556cbda407f03bebb94b95d75684fdde5a3f384e8"
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "MF008-PDX-NEAREST",
+      "inputs": "Чотири точні оригінальні видання, 530 009 недубльованих геометричних зіставлень і 84 штатні траси пакування.",
+      "level": "component",
+      "next_run": "Зіставити джерельну семантику під'їзду та встановити споживача запиту після живої перевірки БД.",
+      "outcome": "На відкладених даних знайдено контрприклади для центру, позиції і знака. Штатний код справді включає обидва селектори в запит.",
+      "question": "Чи можна універсально генерувати два класи PDX за найближчою точкою та знаком боку ламаної?",
+      "receipts": [
+        {
+          "bytes": 40960,
+          "path": "address-resources/PDX-NATIVE-COMMAND-INGRESS.json",
+          "sha256": "e17591e1c24dcdf34e00741d9207b86ca9a585cd7032902cb6231334068f51ff"
+        },
+        {
+          "bytes": 28592,
+          "path": "address-resources/PDX-TRAILER-GEOMETRY.json",
+          "sha256": "48ef50f3afcb7dc0b1a5b6ddb8bbc4be2d3ec9e6131a45602ebe8068f79a78f0"
+        }
+      ],
+      "status": "refuted"
+    },
+    {
+      "id": "MF008-PHYSICAL",
+      "inputs": "Є попереднє спостереження CD read error, але в 008 немає нового санкціонованого стаціонарного приймання.",
+      "level": "physical",
+      "next_run": "Виконати окремо погоджену стаціонарну перевірку лише на оригінальному носії за протоколом.",
+      "outcome": "Немає нової фізичної перевірки; моделі QEMU не пояснюють причини минулого фізичного повідомлення.",
+      "question": "Чи читатиме пристрій справний оригінальний BeNeLux і чи працюватиме авторський носій?",
+      "receipts": [
+        {
+          "bytes": 35612,
+          "path": "release-engineering/ACCEPTANCE-008.json",
+          "sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965"
+        },
+        {
+          "bytes": 6667,
+          "path": "release-engineering/PHYSICAL-ACCEPTANCE-008.uk.md",
+          "sha256": "c331c1760375d578d41a31f9a0cef7e93e50cbb2592308992854880cfebfadc7"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "MF008-W32A-LIVE",
+      "inputs": "Незмінені NK, COREDLL, FILESYS і точна копія ROM; справжній запис LK841_17.fnt.",
+      "level": "system",
+      "next_run": "Зафіксувати справжнє створення й реєстрацію W32A і системний стан, необхідний для штатного read у тому самому сеансі.",
+      "outcome": "Незмінений NK прочитав метадані, але префікс читання зупинився на слові блокування 0x8D4FA824; дескриптора немає.",
+      "question": "Чи доступне 64-байтове читання через штатний дескриптор CE?",
+      "receipts": [
+        {
+          "bytes": 35612,
+          "path": "release-engineering/ACCEPTANCE-008.json",
+          "sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965"
+        },
+        {
+          "bytes": 5479,
+          "path": "system-storage/STOCK-STORAGE-008.json",
+          "sha256": "34fd2d8a1fa1fe1c4fa2c31d31ea7f62451d5e79d02f529d38286bf67318125c"
+        }
+      ],
+      "status": "unresolved"
+    }
+  ],
+  "schema": "omega-008-campaign-receipts-v1",
+  "scope": "evidence provenance, not automatic adjudication or release permission",
+  "status": "BLOCKER 001 / NO_GO"
+}

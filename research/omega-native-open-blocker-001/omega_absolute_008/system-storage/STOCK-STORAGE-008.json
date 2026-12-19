@@ -1,0 +1,172 @@
+{
+  "acceptance_group_a_passed": [],
+  "actual_cdfs_mount_or_provider": false,
+  "base": "547ae45cc486e1aa4175e2dacd371287b5d22064",
+  "cdfs": {
+    "actual_data_branch_codes": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "all_classified": 256,
+    "all_results_sha256": "dd6801ed644efb33f902fb55bf1d2bedea15c46cb74e1e07627cdb5ff46e0c38",
+    "device_io_or_cdfs_volume_opened": false,
+    "driver_copies_reply_prefix_bytes": 3,
+    "ioctl_bool_tested_before_scalar_read": false,
+    "last_step_not_executed": "debug logging, then CloseHandle and potential PVD read",
+    "pins": {
+      "atapi.dll": "a52650c741db321e77d92e654d4542a52719c145b3879fae8b73174cc88a808d",
+      "cdfs.dll": "b0587883ebb45028a9fc535a1d4caa1f9bc83c080b1771cd226e12d86929646d"
+    },
+    "real_qemu_page01_medium_byte_as_offline_scalar": 112,
+    "scope": "component branch only, never feeding reply into a live driver",
+    "selected_cases": {
+      "0x0": {
+        "classification": "no_data_branch",
+        "message_address": "0x871330",
+        "steps": 13,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x1": {
+        "classification": "data_branch_before_logger",
+        "message_address": "0x871358",
+        "steps": 13,
+        "stop_before_logging": "0x8736dc"
+      },
+      "0x2": {
+        "classification": "no_data_branch",
+        "message_address": "0x87139c",
+        "steps": 13,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x3": {
+        "classification": "data_branch_before_logger",
+        "message_address": "0x8713bc",
+        "steps": 13,
+        "stop_before_logging": "0x8736dc"
+      },
+      "0x4": {
+        "classification": "no_data_branch",
+        "message_address": "0x871514",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x5": {
+        "classification": "data_branch_before_logger",
+        "message_address": "0x871404",
+        "steps": 13,
+        "stop_before_logging": "0x8736dc"
+      },
+      "0x6": {
+        "classification": "no_data_branch",
+        "message_address": "0x871444",
+        "steps": 13,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x7": {
+        "classification": "data_branch_before_logger",
+        "message_address": "0x871464",
+        "steps": 12,
+        "stop_before_logging": "0x8736dc"
+      },
+      "0x70": {
+        "classification": "no_data_branch",
+        "message_address": "0x871514",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x71": {
+        "classification": "no_data_branch",
+        "message_address": "0x8714ac",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x72": {
+        "classification": "no_data_branch",
+        "message_address": "0x871514",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0x8": {
+        "classification": "no_data_branch",
+        "message_address": "0x871514",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      },
+      "0xff": {
+        "classification": "no_data_branch",
+        "message_address": "0x871514",
+        "steps": 12,
+        "stop_before_logging": "0x8736ee"
+      }
+    },
+    "stock_cdfs_consumes_response_byte_offset": 2,
+    "stock_exact_page00_actual_response_bytes": 0,
+    "two_independent_data_positive_codes": [
+      1,
+      5
+    ]
+  },
+  "live_w32a_file_open_read": false,
+  "release": "NO_GO",
+  "rom": {
+    "actual_invalid_files_ordinal": {
+      "index": 619,
+      "output_unchanged": true,
+      "returned": 0,
+      "steps": 28
+    },
+    "actual_offline_nk_rom_metadata": {
+      "attributes": 71,
+      "entry": "0x8c20ab08",
+      "kernel_dispatch_table_index": 32,
+      "logical_size": 6663,
+      "metadata_output_bytes": 300,
+      "output_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+      "returned": 1,
+      "steps": 198
+    },
+    "file_handle_created": false,
+    "first_bytes_host_oracle_only": true,
+    "isolated_data_backend": {
+      "continued_positive_prefix": {
+        "first_unavailable_ram": "0x8d4fa824",
+        "last_pc": "0x8c201c0e",
+        "next_static_operand_current_tid": "0x5808",
+        "steps": 82
+      },
+      "entry": "0x8c20a8b0",
+      "eof_zero_remaining_before_shared_epilogue": "0x8c20a91a",
+      "kernel_dispatch_table_index": 33,
+      "kernel_map_or_probe_call_not_executed": "0x8c203100",
+      "last_stopped_instruction": "0x8c20a928",
+      "native_count_after_tail_clamp": 11,
+      "no_bytes_written": true,
+      "offset_past_eof_returned": 0,
+      "requested_bytes": 64,
+      "steps": 51
+    },
+    "logical_size": 6663,
+    "oracle_prefix_sha256": "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553",
+    "read_via_nominal_fs_api": false,
+    "rom_file": "LK841_17.fnt",
+    "rom_files_ordinal": 4,
+    "static_open_chain": {
+      "coredll_create_apihandle_ordinal": 636,
+      "filesys_internal_open": "0x1e734",
+      "filesys_rom_query_type": 2,
+      "global_w32h_api_handle": "0x2ae80",
+      "handle_builder_callsite": "0x1ee5c",
+      "not_hfsd_cdrom": true,
+      "rom_metadata_wrapper": "0x1217c",
+      "w32a_open_method_9": "0x124e8",
+      "w32h_read_slot2": "0x1f948",
+      "w32h_seek_slot5": "0x1fdd4",
+      "w32h_size_slot4": "0x1fd10"
+    }
+  },
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "schema": "mf008-stock-storage-component-boundaries-v1",
+  "w32a_registered": false
+}

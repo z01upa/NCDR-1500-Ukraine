@@ -1,0 +1,65 @@
+{
+  "any_route_executed": false,
+  "base_commit": "547ae45cc486e1aa4175e2dacd371287b5d22064",
+  "comparator_arc_census_recovered": {
+    "comparator_arcs": 1042,
+    "exclusions_by_reason": {
+      "no_explicit_car_permission": 14855,
+      "non_public_or_unknown_car_permission": 257,
+      "unresolved_restriction_or_geometry": 65,
+      "unsupported_highway": 7606
+    },
+    "osm_highway_ways": 22831,
+    "osm_nodes": 150374,
+    "osm_restriction_relations": 382,
+    "pre_turn_directed_arcs": 1042,
+    "quarantined_nodes": 3,
+    "quarantined_ways": 13,
+    "turns_by_reason": {
+      "no_available_relation_transition": 373,
+      "quarantined_unresolved_relations": 9
+    }
+  },
+  "comparator_arc_census_stripped": {
+    "comparator_arcs": 1042,
+    "exclusions_by_reason": {
+      "no_explicit_car_permission": 14855,
+      "non_public_or_unknown_car_permission": 257,
+      "unresolved_restriction_or_geometry": 65,
+      "unsupported_highway": 7606
+    },
+    "osm_highway_ways": 22831,
+    "osm_nodes": 150374,
+    "osm_restriction_relations": 0,
+    "pre_turn_directed_arcs": 1042,
+    "quarantined_nodes": 0,
+    "quarantined_ways": 0,
+    "turns_by_reason": {}
+  },
+  "in_memory_relation_projection_sha256": "31a694c766dd174f741b0ff39e172672b267e132074d897cb15c71e77273cf47",
+  "input_road_only_xml_sha256": "e141906e4c5aa10f2b3c0ed6b37b1727ad51280d71b0f3ad64ea60cd8cbb3abb",
+  "matched_PBF_nodes": 150374,
+  "matched_PBF_ways": 22831,
+  "native_siemens_execution": false,
+  "node_tag_census": {
+    "dropped_barrier_tags": 853,
+    "node_metadata_differs": 3615,
+    "original_blocked_node_admitted_by_node_only_check": 882
+  },
+  "pyosmium": "4.2.0",
+  "release": "BLOCKER 001 / NO_GO",
+  "restriction_relation_census": {
+    "all_direct_way_and_node_members_retained": 382,
+    "national_PBF_restriction_relations_examined": 37941,
+    "nested_PBF_restrictions": 3,
+    "nested_member_intersects_extract": 0,
+    "selected_node_member": 378,
+    "selected_way_member": 382
+  },
+  "reviewed_live_access": false,
+  "route_coverage_receipt_issued": false,
+  "schema": "mf008-road-only-source-constraint-audit-v1",
+  "scope": "original dated PBF direct node/way/restriction member comparison, no municipal boundary or road legality claim",
+  "selected_restriction_relation_count": 382,
+  "source_PBF_sha256": "f2f0c87351f550609dce2a6650121c912fd4cdcf798a02aeb74b97b783244b9c"
+}

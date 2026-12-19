@@ -1,0 +1,730 @@
+{
+  "base": "547ae45cc486e1aa4175e2dacd371287b5d22064",
+  "case_count": 48,
+  "db_colocation": false,
+  "full_address_lookup": false,
+  "helper_sha256": {
+    "genesis_001/regional_metadata.py": "bffd77213d97052f93916b3068ed1617daa407cd672fa3f15fa2fd570d13a954",
+    "h23_process/native_address.py": "b56af6203885fe282171f9c0044379b384b4214bf77d1e1d5a5a597c5792171f",
+    "one_road/s4_field_291.py": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+  },
+  "input_BeNeLux_ISO_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "input_MP0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "live_provider": false,
+  "native_local_controls": {
+    "8": [
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "e7990f54f3f362d716dd5f5c0fdf57a5df54ce80880fbe070a923066d316c493",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 61,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 61,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 211,
+          "decoder": 88,
+          "normalizer": 64
+        },
+        "parcel": 0,
+        "physical_S5": 6,
+        "row_sha256": "1a6356b267c99287f47dc66c8ce66406ce15949165d85aa5dcf7b0209fe5b8e9",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "d48aa9b3fb72a85aaf0c6ae5907cce7c4426ee51034c54a7f81b3b300a06e973",
+        "cases": [
+          {
+            "chooser_steps": 109,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 67,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 112,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 67,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 102,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "increasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 205,
+          "decoder": 82,
+          "normalizer": 64
+        },
+        "parcel": 1,
+        "physical_S5": 9,
+        "row_sha256": "871a8bda55387828fb4120388064d9107f53fd5f384c0b1809fbbf972c1d35db",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "706740491d34ef77aa169e3f7851de8aaeaf3bb7f4a1239919f980d2f3376c03",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 206,
+          "decoder": 87,
+          "normalizer": 64
+        },
+        "parcel": 2,
+        "physical_S5": 0,
+        "row_sha256": "d44f7f2f9cdf5742cb7ffc6c3a86e24153576d6a7d34a95057f97c8c2e7d9554",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "ae0ff47b86fc0a48b607d9bce69dc4646237039f1fa8d48d694cd8c6e401ac84",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 206,
+          "decoder": 87,
+          "normalizer": 64
+        },
+        "parcel": 3,
+        "physical_S5": 2,
+        "row_sha256": "024d4350821bbb791d1c82aebc1213150c6d0eb18b8b60f222b42d0a1ba69c97",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "fb9ce93ac320caae615a76350a2cd6d68f9a575e6cf21283e78b9f71c14f6479",
+        "cases": [
+          {
+            "chooser_steps": 107,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 110,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 100,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 208,
+          "decoder": 85,
+          "normalizer": 64
+        },
+        "parcel": 4,
+        "physical_S5": 28,
+        "row_sha256": "47fc791db1e2065e6771619d93656fc491de0b2df39326f3d8c8677a635dec78",
+        "wire_row_ordinal": 5
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "8245d1d78215920106f1cd46bd170de780fb43bb053718fea6936bb33c776306",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 206,
+          "decoder": 87,
+          "normalizer": 64
+        },
+        "parcel": 5,
+        "physical_S5": 0,
+        "row_sha256": "67336a0c0db0002cb7a2a0e81077539ecb948ecd99610beff02a5dba958d1167",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "dc8ba4a3ea7cd837c43635ed0ee93505bae3a8da7eed480a342e2c2138e98adb",
+        "cases": [
+          {
+            "chooser_steps": 105,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 63,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 108,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 63,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 98,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "increasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 208,
+          "decoder": 85,
+          "normalizer": 64
+        },
+        "parcel": 6,
+        "physical_S5": 6,
+        "row_sha256": "cf3c4bf1bb353a0a8513710c7d942624088afb54d15759b46ea08299e247657b",
+        "wire_row_ordinal": 1
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "6a390171fed8e75c69f247358a0a018de3232924b5508453b7dc75c771191f83",
+        "cases": [
+          {
+            "chooser_steps": 105,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 103,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 108,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 103,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 98,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S8",
+        "direction": "increasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 203,
+          "decoder": 84,
+          "normalizer": 64
+        },
+        "parcel": 8,
+        "physical_S5": 2,
+        "row_sha256": "82824707e6b3b38bd5c1b384a82fd1047ea4da6761864ef68601bfedcf4b4610",
+        "wire_row_ordinal": 3
+      }
+    ],
+    "9": [
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "d3748dd99f06665d5c5c3b4f09621e97fe694f6c8d9f0907950844ab3adc1e47",
+        "cases": [
+          {
+            "chooser_steps": 107,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 110,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 100,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 215,
+          "decoder": 92,
+          "normalizer": 71
+        },
+        "parcel": 2,
+        "physical_S5": 68,
+        "row_sha256": "d4bed7da3cda4e8b76e804f94ab4d00ea7bffb8ddc6edd6ca02354e0f5eb1fe1",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "ea8931e878e6a6548c6cafc9abe92bea6311c15b4f9741a379377f01d082cbf0",
+        "cases": [
+          {
+            "chooser_steps": 107,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 110,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 100,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 215,
+          "decoder": 92,
+          "normalizer": 71
+        },
+        "parcel": 47,
+        "physical_S5": 436,
+        "row_sha256": "bfd589c0b18fe67def6c1b29056c1740b86a251ab7dd8df4017e886bac6db6cd",
+        "wire_row_ordinal": 1
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "efef171c7da977cfc09fb01fa047e5e5cf72b938ac54d9c8ed5520a19957faf4",
+        "cases": [
+          {
+            "chooser_steps": 109,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 107,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 112,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 107,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 102,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "increasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 207,
+          "decoder": 88,
+          "normalizer": 71
+        },
+        "parcel": 76,
+        "physical_S5": 36,
+        "row_sha256": "53f5866ba0a70149529efee559cd5068d72f30c6adbd30e7b324930b122504bc",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "d0fa8bbb7640ab49a0babb2ac276257ff2042d407913474e7e2d9159d94cb1c7",
+        "cases": [
+          {
+            "chooser_steps": 107,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 105,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 110,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 105,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 100,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 210,
+          "decoder": 91,
+          "normalizer": 71
+        },
+        "parcel": 96,
+        "physical_S5": 21,
+        "row_sha256": "34ab7c0a61827b8f70385674f0486c1c1acc42cd749c8de51d4ec3bf96180a9b",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "a2a1707a8bd41e48b94c05a31d32d49f88ec73213bd33a3af4d5dd11cba407f9",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 101,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 213,
+          "decoder": 94,
+          "normalizer": 71
+        },
+        "parcel": 133,
+        "physical_S5": 415,
+        "row_sha256": "841413510021f04c2554da7a71789d23799990a9f3ff39faf4839b8ec85ee918",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "6c01784824e2d732a5db48ab21de6e62af1ee871a9496045eb93bea8ac548292",
+        "cases": [
+          {
+            "chooser_steps": 103,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 61,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 106,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 61,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 96,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 218,
+          "decoder": 95,
+          "normalizer": 71
+        },
+        "parcel": 168,
+        "physical_S5": 154,
+        "row_sha256": "364752f684d8b85b98e9d19a536dee86d5cddb6b2b8efb0e522ec21af069313b",
+        "wire_row_ordinal": 1
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "ab50efa2dfd71e86e3d14f25dff76cac13c3c3a4e66a4966c5b0e1aa0116726d",
+        "cases": [
+          {
+            "chooser_steps": 107,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 110,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 65,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 100,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "decreasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 215,
+          "decoder": 92,
+          "normalizer": 71
+        },
+        "parcel": 377,
+        "physical_S5": 103,
+        "row_sha256": "004d5880390d027dd6dce4d0b659d30188e40bef219ada77f9ab768818c9099b",
+        "wire_row_ordinal": 0
+      },
+      {
+        "S5_normalizer_steps": 115,
+        "S5_wire_sha256": "00a862168c9f6b2f9618eeb033f7acd915cfb9de2c1cb953ff98b10e5bd37ee2",
+        "cases": [
+          {
+            "chooser_steps": 109,
+            "fallback_steps": 13,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 67,
+            "kind": "only_upper",
+            "lower_present": false,
+            "upper_present": true
+          },
+          {
+            "chooser_steps": 112,
+            "fallback_steps": 10,
+            "follow_up_exact_S5": true,
+            "follow_up_steps": 67,
+            "kind": "only_lower",
+            "lower_present": true,
+            "upper_present": false
+          },
+          {
+            "chooser_steps": 102,
+            "fallback_leaf_returned_zero": true,
+            "fallback_steps": 10,
+            "kind": "wrong_parity",
+            "lower_present": false,
+            "upper_present": false
+          }
+        ],
+        "contained_variant": "S9",
+        "direction": "increasing",
+        "native_S5_length_matches_LE32": true,
+        "native_stage_steps": {
+          "collector": 212,
+          "decoder": 89,
+          "normalizer": 71
+        },
+        "parcel": 605,
+        "physical_S5": 59,
+        "row_sha256": "49179851daaa7c355f2b68b2b173bfc7a885830398037a5f34beed77437c0691",
+        "wire_row_ordinal": 1
+      }
+    ]
+  },
+  "native_route": false,
+  "normalization_and_leaf_only": true,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "mf008-native-address-one-sided-v1",
+  "set_destination": false,
+  "stock_NavigationRem_text_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9"
+}
