@@ -1,0 +1,262 @@
+{
+  "baseline_commit": "b24d1acd7240f3dbebb9877ef315a343fb6bf12f",
+  "case_order": [
+    "BeNeLux_CD_7184",
+    "exact_H26_control",
+    "exact_MF002_author"
+  ],
+  "cases": {
+    "BeNeLux_CD_7184": {
+      "file_open_executed": false,
+      "metadata": {
+        "plus32": "2.0.0",
+        "plus48": "BNL44423940.82",
+        "plus64": "4.4.3"
+      },
+      "native_branch": {
+        "comparison_output_on_exit": 1,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 377,
+        "observed_cut": "0xffb6cc",
+        "r0": 0,
+        "stock_version_succeeded": true,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          }
+        ]
+      },
+      "native_header_projection": {
+        "instructions_until_cut": 985,
+        "numeric_output_80_84_88_92": [
+          0,
+          7,
+          7766,
+          86787782
+        ],
+        "range": [
+          "0x10125b4",
+          "0x101267c"
+        ]
+      },
+      "native_map_acceptance": false,
+      "native_version_getter": {
+        "instructions_until_cut": 32,
+        "range": [
+          "0x10162fc",
+          "0x1016306"
+        ]
+      },
+      "physical_prefix_bytes_checked": 94,
+      "prefix_sha256": "cbce6eb12fddf8d17411534bb7e8e3a2c41f28864e6ea4fd3506c830dfde9bf8"
+    },
+    "exact_H26_control": {
+      "file_open_executed": false,
+      "metadata": {
+        "plus32": "",
+        "plus48": "",
+        "plus64": ""
+      },
+      "native_branch": {
+        "comparison_output_on_exit": 0,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 220,
+        "observed_cut": "0xffb6fa",
+        "r0": -1,
+        "stock_version_succeeded": false,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0x1017946",
+            "stage": "missing_first_dot_branch"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          },
+          {
+            "pc": "0xffb6be",
+            "stage": "reject_negative_status"
+          }
+        ]
+      },
+      "native_header_projection": {
+        "instructions_until_cut": 621,
+        "numeric_output_80_84_88_92": [
+          0,
+          0,
+          82,
+          0
+        ],
+        "range": [
+          "0x10125b4",
+          "0x101267c"
+        ]
+      },
+      "native_map_acceptance": false,
+      "native_version_getter": {
+        "instructions_until_cut": 24,
+        "range": [
+          "0x10162fc",
+          "0x1016306"
+        ]
+      },
+      "physical_prefix_bytes_checked": 94,
+      "prefix_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d"
+    },
+    "exact_MF002_author": {
+      "file_open_executed": false,
+      "metadata": {
+        "plus32": "",
+        "plus48": "",
+        "plus64": ""
+      },
+      "native_branch": {
+        "comparison_output_on_exit": 0,
+        "entry": "0xffb6a0",
+        "expected_family_initialized_by_stock": "4.4.",
+        "iterations_including_boundary": 220,
+        "observed_cut": "0xffb6fa",
+        "r0": -1,
+        "stock_version_succeeded": false,
+        "trace": [
+          {
+            "pc": "0xffb6b4",
+            "stage": "comparator_dispatch"
+          },
+          {
+            "pc": "0x101796c",
+            "stage": "comparator_entry"
+          },
+          {
+            "pc": "0x1017934",
+            "stage": "validate_two_dots"
+          },
+          {
+            "pc": "0x1017946",
+            "stage": "missing_first_dot_branch"
+          },
+          {
+            "pc": "0xffb6b8",
+            "stage": "comparator_return"
+          },
+          {
+            "pc": "0xffb6be",
+            "stage": "reject_negative_status"
+          }
+        ]
+      },
+      "native_header_projection": {
+        "instructions_until_cut": 621,
+        "numeric_output_80_84_88_92": [
+          0,
+          0,
+          82,
+          0
+        ],
+        "range": [
+          "0x10125b4",
+          "0x101267c"
+        ]
+      },
+      "native_map_acceptance": false,
+      "native_version_getter": {
+        "instructions_until_cut": 24,
+        "range": [
+          "0x10162fc",
+          "0x1016306"
+        ]
+      },
+      "physical_prefix_bytes_checked": 94,
+      "prefix_sha256": "e27a07e7980f3f5124c3b434a6e5fe9e3aef926df47005af9d8fcf4f207acf0d"
+    }
+  },
+  "cold_runtime_replay": {
+    "activation_wrapper": {
+      "completed_return": false,
+      "counter_after": 1,
+      "counter_before": 0,
+      "counter_writes": [
+        {
+          "pc": "0x00FFB5AA",
+          "value": 1
+        }
+      ],
+      "entry": "0xffb564",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "steps": 22,
+      "stopped_pc": "0xffc68a"
+    },
+    "actual_zone_fopen": {
+      "entry": "0x1054ec0",
+      "fopen": "0x1fc09e0",
+      "live_resource_read": false,
+      "missing_word": "0x5808",
+      "mode": "rb",
+      "pre_call_pc": "0x1054efc",
+      "pre_call_steps": 439,
+      "returned_FILE": false,
+      "steps": 531,
+      "stock_path": "\\CDROM\\db\\zone.cfg",
+      "stopped_pc": "0x1fa9a04"
+    },
+    "exact_previous_receipt_sha256": "e94a1f3e7507383f62a4bf08f9bdcd31c2b643d380d8859b65a8a831068b2d0d",
+    "tested_live_Data_Manager_rejection": false
+  },
+  "disk_created": false,
+  "first_live_rejection": "UNKNOWN_NOT_REACHED",
+  "inputs": {
+    "CD_7184_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "CD_7184_prefix114_sha256": "1e7d9036715acff77795ba0c8ce00de1301b10d4c74d819a0785e31f67f4d0c3",
+    "H26_mp0_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+    "MF002_mp0_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f"
+  },
+  "live_runtime_initialized": false,
+  "not_a_metric_regression": true,
+  "provider_hook_or_forged_service": false,
+  "release": "NO_GO",
+  "schema": "omega-mf003-native-map-header-branch-v1",
+  "separate_RM_ABC_original_control": {
+    "actual_read_count_observed": false,
+    "actual_readfile_executed": false,
+    "entry": "0xe1217c",
+    "iterations_including_boundary": 235,
+    "native_abbreviated_candidate": "4.4",
+    "native_abbreviated_reference": "4.4",
+    "native_local_success_flag": 1,
+    "native_strcmp": 0,
+    "original_cd_7184_length": 171,
+    "prefix_sha256": "9eab7460fa71524af753cf918bcea3b140f7b50563352faac71b8998f979b238",
+    "rm_full_return_observed": false,
+    "scope": "bounded stock post-read comparison; no media activation or return claim",
+    "stop_before_cleanup": "0xe12216"
+  },
+  "stock_code_modified": false
+}
