@@ -11,3 +11,12 @@ python -B public_manifest_009.py . --check
 ```
 
 Не містить ROM, карт, вихідних дорожніх витягів або ISO. Фізична перевірка не проводилась.
+
+## Шляхи відтворення нової роботи
+
+- [Єдиний лабораторний запуск, дві несумісні гілки та передача пари до Atlas](release-engineering/FULL-CHAIN-009.uk.md).
+- [Точні OSM-теги, обмеження та реєстр фізичних ключів конкретної збірки](road-semantics/OSM-SEMANTICS-009.uk.md).
+- [Вісім пов'язаних ресурсів H26](resource-chain/RESOURCE-CHAIN-009.uk.md), [контроль обмежень з адресними зв'язками](resource-turns/TURN-CROSSCHECK-009.uk.md).
+- [Файловий контекст і межі ядра](system-storage/STORAGE-009.uk.md), [PDX, адресні компоненти та зв'язок із фізичним графом](navigation/NAVIGATION-009.uk.md).
+- [Повний звіт про інтеграцію](RESULTS.uk.md) і [практичний протокол оригінального диска](release-engineering/PHYSICAL-009.uk.md).
+- [Штатні графічні компоненти та PNG-прогони](atlas/ATLAS-009.uk.md), [67 нових тестів](TEST-SUMMARY-009.json).

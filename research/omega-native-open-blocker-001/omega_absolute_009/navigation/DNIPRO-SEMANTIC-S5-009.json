@@ -1,0 +1,75 @@
+{
+  "base_commit": "bb77e78e59eed93179345b1d4cd2a11f5c69a387",
+  "host_real_route_computed": false,
+  "lab_profile": "dnipro",
+  "native_route_claimed": false,
+  "original_PBF_verification": {
+    "direct_incidence_minimum_verified": true,
+    "matched_exact_node_tags": 213405,
+    "matched_exact_way_tags_and_ordered_nodes": 40487,
+    "matched_restriction_tags_and_ordered_members": 754,
+    "road_access_today_verified": false
+  },
+  "physical_CAPSULE_sha256": "60d640babc116e5edebdf8689ec3cc98edc4b4b2086d65be1e4e1b637e5d93d2",
+  "physical_MP0_sha256": "1866bcc6c72cb1ae286cdf489ca04420532aebf09127d85ebaa6bf70926346b1",
+  "physical_geometry_readback": {
+    "decimal_digits": 65,
+    "h26_used": false,
+    "independent_readback": true,
+    "logical_edges": 136856,
+    "max_raw": 60188,
+    "max_stored": 27902,
+    "max_word": 7191,
+    "min_word": 2,
+    "mp0_sha256": "1866bcc6c72cb1ae286cdf489ca04420532aebf09127d85ebaa6bf70926346b1",
+    "parcels": 99,
+    "physical_s5": 138364,
+    "reciprocal_pairs": 1508,
+    "release": "NO_GO",
+    "source_sha256": "ebab4843549794e6c90782daa335ade64e933f551e0a5cf9f8244d362a77ae82"
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "road_xml_sha256": "ebab4843549794e6c90782daa335ade64e933f551e0a5cf9f8244d362a77ae82",
+  "route_coverage_approved": false,
+  "schema": "omega-009-semantic-s5-readonly-binding-v1",
+  "semantic_binding": {
+    "binding_sha256": "151c7ec37c89cff026f43c3552424acc5b40b14ecca5622818f0b2179ff76755",
+    "comparator": {
+      "comparator_arcs": 1745,
+      "exclusions_by_reason": {
+        "barrier_or_node_restriction_segments": 25,
+        "no_explicit_car_permission": 23130,
+        "non_public_or_unknown_car_permission": 515,
+        "unresolved_restriction_or_geometry": 370,
+        "unsupported_highway": 16314
+      },
+      "osm_highway_ways": 40487,
+      "osm_nodes": 213405,
+      "osm_restriction_relations": 754,
+      "pre_turn_directed_arcs": 1747,
+      "quarantined_nodes": 38,
+      "quarantined_ways": 75,
+      "turns_by_reason": {
+        "mapped_exact_via_node_relations": 5,
+        "no_available_relation_transition": 662,
+        "quarantined_unresolved_relations": 87
+      }
+    },
+    "coverage": {
+      "mapped_directed_physical_copies": 1783,
+      "mapped_eligible_directed_occurrences": 1745,
+      "no_incoming_reference_rules": 2,
+      "no_mapped_pairs": 2,
+      "no_suppressed_unmapped_targets": 0,
+      "only_incoming_reference_rules": 3,
+      "only_mapped_incoming_with_no_eligible_exit": 2,
+      "only_mapped_pairs": 1,
+      "only_suppressed_unmapped_targets": 0
+    },
+    "graph_physical_rows_examined": 138364,
+    "physical_orientation_is_end0_or_end1_not_implicit_osm_way_order": true,
+    "transition_binding_sha256": "15139bd92960a9a730aa50224f75886b028325e1ffaad0064f5722bd73562599"
+  },
+  "semantic_xml_sha256": "ca091e819ee3ea9e052e9fffeb4aa2391014ccf19420b1e92550bcf736e7c6de",
+  "siemens_semantics_encoded": false
+}

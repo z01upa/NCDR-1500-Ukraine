@@ -1,0 +1,27 @@
+{
+  "controls": {
+    "older_same_body_mp0": {
+      "outer_receipt_rehashed": true,
+      "reason": "BLOCKED (NO_GO): exact MP0 lineage/token/body scope differs",
+      "substitute_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f"
+    },
+    "older_same_graph_fea": {
+      "outer_receipt_rehashed": true,
+      "reason": "BLOCKED (NO_GO): wrong FEA variant",
+      "substitute_sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8"
+    },
+    "rehashed_wrong_physical_key": {
+      "changed_sha256": "4f4d315ebd429435ab9e6c3ce289924b3a6514e524076f5d7b71633e6923ff88",
+      "outer_receipt_rehashed": true,
+      "reason": "BLOCKED (NO_GO): exact source, wire, graph, address or private key shard does not reproduce"
+    },
+    "same_tree_as_both_builds": {
+      "reason": "BLOCKED (NO_GO): not two byte-identical unaliased capsules"
+    }
+  },
+  "created_production_media": false,
+  "graph_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "original_was_unchanged": true,
+  "release": "NO_GO",
+  "schema": "omega009-exact-chain-negative-v1"
+}

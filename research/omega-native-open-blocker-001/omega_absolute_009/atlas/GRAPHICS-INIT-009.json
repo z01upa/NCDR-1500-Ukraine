@@ -1,0 +1,166 @@
+{
+  "actual_gwes_ddi": {
+    "abi_bytes": 108,
+    "actual_callback_targets": [
+      "0x5bdbc",
+      "0x5bdd8",
+      "0x5be6c",
+      "0x5be90",
+      "0x5bf88",
+      "0x5a70c",
+      "0x5a748",
+      "0x5a6d4",
+      "0x5bfb4",
+      "0x5bf28",
+      "0x5bf70",
+      "0x5bf4c",
+      "0x5c1a8"
+    ],
+    "actual_callback_write_pcs": [
+      "0x969d1e",
+      "0x969d24",
+      "0x969d2a",
+      "0x969d30",
+      "0x969d36",
+      "0x969d3c",
+      "0x969d42",
+      "0x969d48",
+      "0x969d4e",
+      "0x969d54",
+      "0x969d5a",
+      "0x969d60",
+      "0x969d66"
+    ],
+    "callback_destinations": [
+      "0x975a24",
+      "0x975a20",
+      "0x975a1c",
+      "0x975a18",
+      "0x975a14",
+      "0x975a10",
+      "0x975a0c",
+      "0x975a08",
+      "0x975a04",
+      "0x975a00",
+      "0x9759fc",
+      "0x9759f8",
+      "0x9759f4"
+    ],
+    "exact_table_sha256": "8401d2d0b2f1f9ff74849a24e5a0036fefece1ca24f98e8286dc7500c8fcac8d",
+    "expected_return_buffer_guards_untouched": true,
+    "input_version": "0x20001",
+    "output_entries": [
+      "0x96a5c4",
+      "0x969e44",
+      "0x969e8c",
+      "0x969e70",
+      "0x969ec8",
+      "0x969f2c",
+      "0x96a360",
+      "0x96c488",
+      "0x96a0ac",
+      "0x96a6a8",
+      "0x96a7a4",
+      "0x968d24",
+      "0x96a708",
+      "0x96a75c",
+      "0x96a04c",
+      "0x969f70",
+      "0x969f58",
+      "0x96a504",
+      "0x96d864",
+      "0x9621bc",
+      "0x96d934",
+      "0x969de4",
+      "0x969dfc",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x969e14"
+    ],
+    "post_return_pc": "0x41bf8",
+    "returned_executable_slots": 24,
+    "returned_status": 1,
+    "steps": 171,
+    "stock_call": "0x41bf4",
+    "stock_entry": "0x962160",
+    "unused_slots": 3
+  },
+  "base": "bb77e78e59eed93179345b1d4cd2a11f5c69a387",
+  "driver_mode_continuation": {
+    "actual_mode_entry": "0x96a504",
+    "continuous_same_gwes_drv_enable_chain": true,
+    "first_mode_dispatch": "0x41c08",
+    "last_pc": "0x1fa9a04",
+    "steps": 246,
+    "stock_state_seeded": false,
+    "stop": "unmapped operand 00005808/4 at 01fa9a04"
+  },
+  "exact_mapped_text_sha256": {
+    "coredll.dll": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+    "ddi.dll": "4f7a30013b292ed999c4b3fbf04d4b23a225136d57a2446fc84e0e1f1a63cbec",
+    "gfx.dll": "128d2c12121044a6f6c96d015175dc1c8585676ae415bc998db5ff407d18bcaa",
+    "gwes.exe": "d2f76ed8ade53e3161b684e2ae456f41a60b51496b123ca40db6157fc95a1536",
+    "navigationrem.dll": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+    "ole32.dll": "5655a02b9461f3532ecbe7a38dad704785af9d645bdf5d296043b136b55e37b1"
+  },
+  "graphics_object_created": false,
+  "native_atlas_frame": false,
+  "native_surface": false,
+  "negative": [
+    {
+      "callback_writes_before_validation": 13,
+      "extent": 108,
+      "status": 0,
+      "steps": 53,
+      "untouched_return_table": true,
+      "version": 131072
+    },
+    {
+      "callback_writes_before_validation": 13,
+      "extent": 104,
+      "status": 0,
+      "steps": 56,
+      "untouched_return_table": true,
+      "version": 131073
+    }
+  ],
+  "no_ddi_caps_relabelled_as_display": true,
+  "no_firmware_patch": true,
+  "no_service_responses_supplied": true,
+  "registered_ddrw": false,
+  "rom_sha256": {
+    "image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "layout_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "nonempty_sections": 674,
+    "restored_sections_manifest_sha256": "28d16d1263eaef12020d708438ea5e19b13966ddaa2adcc6df7d8d1d21f2f595",
+    "rom_file_table_count": 619,
+    "rom_module_count": 154,
+    "section_descriptors": 676
+  },
+  "schema": "mf9-native-graphics-driver-handshake-v1",
+  "separate_stock_ole_call": {
+    "actual_registry_ingress": {
+      "call_return": "0x1e8260a",
+      "entry": "0x1fbade8",
+      "key": "CLSID\\{90B1E679-E2BF-11D3-B8A8-0050DA37323E}\\InprocServer32",
+      "ordinal": 461,
+      "root": "0x80000000",
+      "symbol": "RegOpenKeyExW"
+    },
+    "atlas_original_class_inputs": [
+      "0x10c7378",
+      "0x10c7368"
+    ],
+    "genuine_entry": "0x1e82760",
+    "last_pc": "0x1fbadea",
+    "real_object_created": false,
+    "steps": 1241,
+    "stop": "external control transfer ffffd5d3"
+  },
+  "status": "BLOCKER 001 / NO_GO",
+  "stock_surface_publication_sites": [
+    "0x101c364",
+    "0x101c36a"
+  ]
+}

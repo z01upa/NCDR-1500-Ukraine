@@ -1,0 +1,346 @@
+{
+  "actual_cold_ce_boot": false,
+  "base_commit": "bb77e78e59eed93179345b1d4cd2a11f5c69a387",
+  "boot_dependencies": {
+    "arena_bounds_static": {
+      "cursor_store_pc": "0x8c20aff2",
+      "limit_store_pc": "0x8c20aff8",
+      "memory_layout_stage": "0x8c204a48",
+      "page_arena_constructor": "0x8c20af30",
+      "storage": "0x8d4f8e84/0x8d4f8e8c"
+    },
+    "current_tid_client_word": "0x00005808",
+    "current_tid_kernel_word": "0x8d4f1808",
+    "current_tid_writer": "0x8c1f5448",
+    "kernel_cold_order_static": [
+      {
+        "from": "0x8c1f520a",
+        "meaning": "initial dispatcher/process constructors",
+        "to": "0x8c1f6f34"
+      },
+      {
+        "from": "0x8c1f6f7a",
+        "meaning": "first process record and object allocation",
+        "to": "0x8c2018bc"
+      },
+      {
+        "from": "0x8c1f6f80",
+        "meaning": "initial worker setup, with routine pointer passed onward",
+        "to": "0x8c2019c4"
+      },
+      {
+        "from": "0x8c201a28",
+        "meaning": "first worker routine address, not a direct JSR",
+        "to": "0x8c1fcb20"
+      },
+      {
+        "from": "0x8c1fcb28",
+        "meaning": "boot synchronization object constructors",
+        "to": "0x8c1f6fd4"
+      },
+      {
+        "from": "0x8c1f705a",
+        "meaning": "shared buffer/virtual allocator lock constructor",
+        "to": "0x8c201be0"
+      },
+      {
+        "from": "0x8c1fcc0c",
+        "meaning": "spawn worker whose entry is 0x8c1fd888",
+        "to": "0x8c1fbd3c"
+      },
+      {
+        "from": "0x8c1fd906",
+        "meaning": "proposed FILESYS worker entry 0x8c1fce64",
+        "to": "0x8c1fbd3c"
+      }
+    ],
+    "lock_address": "0x8d4fa820",
+    "lock_constructor": "0x8c201be0",
+    "public_thunks": {
+      "CreateAPISet": {
+        "backend": "0x8c1f92d4",
+        "exported": "0x01fa8e8c",
+        "ordinal": 559,
+        "table_index": 2
+      },
+      "InitializeCriticalSection": {
+        "backend": "0x8c1fe568",
+        "exported": "0x01fa99ac",
+        "ordinal": 2,
+        "table_index": 78
+      },
+      "VirtualAlloc": {
+        "backend": "0x8c2020a8",
+        "exported": "0x01fa8d44",
+        "ordinal": 524,
+        "table_index": 3
+      }
+    },
+    "shared_lock_consumer_addresses": [
+      "0x8c2020f8",
+      "0x8c203136"
+    ]
+  },
+  "boot_execution": {
+    "actual_lock_constructor_prefix": {
+      "boundary": {
+        "bytes": 2,
+        "kind": "instruction_fetch",
+        "missing_read": "0x00005b90",
+        "pc": "0x00005b90"
+      },
+      "cold_zero_bytes_and_object_handle_are_distinct": true,
+      "entry": "0x8c1f7056",
+      "lock_handle_store_reached": false,
+      "reached_primary_slot78_backend": true,
+      "steps": 52
+    },
+    "actual_native_kdata_helper_copy": {
+      "bytes": 128,
+      "copy_sha256": "766a3717b006381ac8101a306b69da77b374fe80edd0208b78ed9d1a6a9f5af9",
+      "destination": "0x8d4f1b80",
+      "real_mmu_started": false,
+      "source": "0x8c1f5980",
+      "steps": 113
+    },
+    "first_process_constructor_prefix": {
+      "allocated_object_or_launched_process": false,
+      "boundary": {
+        "arena_cursor_and_limit": [
+          "0x8d4f8e84",
+          "0x8d4f8e8c"
+        ],
+        "following_allocation_attempted": false,
+        "kind": "prerequisite_stop_before_allocator_reads",
+        "pc": "0x8c20b224",
+        "values_after_copy_only": [
+          0,
+          0
+        ]
+      },
+      "entry": "0x8c2018bc",
+      "initial_static_record_field_20": 1,
+      "published_to": "0x8d4f1890",
+      "static_record_address": "0x8d4fba40",
+      "steps": 66
+    },
+    "isolated_original_allocator_prefixes": {
+      "after_native_init_early_worker": {
+        "attempted_process_or_thread_creation": false,
+        "boundary": {
+          "bytes": 4,
+          "kind": "data_read",
+          "missing_read": "0x00005808",
+          "pc": "0x8c201c10"
+        },
+        "entry": "0x8c1fd8f4",
+        "reached_real_allocator": true,
+        "steps": 84
+      },
+      "after_native_init_filesys_worker": {
+        "attempted_process_or_thread_creation": false,
+        "boundary": {
+          "bytes": 4,
+          "kind": "data_read",
+          "missing_read": "0x00005808",
+          "pc": "0x8c201c10"
+        },
+        "entry": "0x8c1fd900",
+        "reached_real_allocator": true,
+        "steps": 83
+      },
+      "without_init_early_worker": {
+        "attempted_process_or_thread_creation": false,
+        "boundary": {
+          "bytes": 4,
+          "kind": "data_read",
+          "missing_read": "0x8d4fba4c",
+          "pc": "0x8c1fbd5a"
+        },
+        "entry": "0x8c1fd8f4",
+        "reached_real_allocator": false,
+        "steps": 21
+      },
+      "without_init_filesys_worker": {
+        "attempted_process_or_thread_creation": false,
+        "boundary": {
+          "bytes": 4,
+          "kind": "data_read",
+          "missing_read": "0x8d4fba4c",
+          "pc": "0x8c1fbd5a"
+        },
+        "entry": "0x8c1fd900",
+        "reached_real_allocator": false,
+        "steps": 20
+      }
+    },
+    "live_tid": false,
+    "live_w32a": false,
+    "lock_constructor_with_only_copied_helper_projection": {
+      "boundary": {
+        "arena_cursor_and_limit": [
+          "0x8d4f8e84",
+          "0x8d4f8e8c"
+        ],
+        "following_allocation_attempted": false,
+        "kind": "prerequisite_stop_before_allocator_reads",
+        "pc": "0x8c20b224",
+        "values_after_copy_only": [
+          0,
+          0
+        ]
+      },
+      "entry": "0x8c1f7056",
+      "executed_low_kdata_helper": true,
+      "lock_handle_store_reached": false,
+      "steps": 72
+    },
+    "prepared_memory_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+    "stock_romhdr_caller_continuity": {
+      "boundary": {
+        "bytes": 4,
+        "kind": "data_read",
+        "missing_read": "0xff000010",
+        "pc": "0x8c1f3ed0"
+      },
+      "entry": "0x8c1f7638",
+      "reached_rom_init": true,
+      "steps": 21794
+    }
+  },
+  "cdfs_mounted": false,
+  "detached_name_selection": {
+    "cases": {
+      "2:DEFAULT.FDF": {
+        "loader_cold_nls_reads": 22,
+        "matched": true,
+        "native_metadata_sha256": "bdc418dbe4d6b850b11d73edf3d39ef93847568b2f4ddd930e7593badf95e54a",
+        "next_stock_enumeration_index": null,
+        "nk_metadata_steps": 188,
+        "output_sha256": "0cd738472a006d14de7ab87f7770d11e9ff0dfdca07e0dafb90d9f1d59ebd4f1",
+        "steps": 712,
+        "type_ordinal_pair": [
+          33,
+          2
+        ]
+      },
+      "2:default.fd": {
+        "loader_cold_nls_reads": 0,
+        "matched": false,
+        "native_metadata_sha256": "bdc418dbe4d6b850b11d73edf3d39ef93847568b2f4ddd930e7593badf95e54a",
+        "next_stock_enumeration_index": 3,
+        "nk_metadata_steps": 188,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 91,
+        "type_ordinal_pair": null
+      },
+      "2:default.fdf": {
+        "loader_cold_nls_reads": 22,
+        "matched": true,
+        "native_metadata_sha256": "bdc418dbe4d6b850b11d73edf3d39ef93847568b2f4ddd930e7593badf95e54a",
+        "next_stock_enumeration_index": null,
+        "nk_metadata_steps": 188,
+        "output_sha256": "0cd738472a006d14de7ab87f7770d11e9ff0dfdca07e0dafb90d9f1d59ebd4f1",
+        "steps": 682,
+        "type_ordinal_pair": [
+          33,
+          2
+        ]
+      },
+      "2:default.fdf1": {
+        "loader_cold_nls_reads": 0,
+        "matched": false,
+        "native_metadata_sha256": "bdc418dbe4d6b850b11d73edf3d39ef93847568b2f4ddd930e7593badf95e54a",
+        "next_stock_enumeration_index": 3,
+        "nk_metadata_steps": 188,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 91,
+        "type_ordinal_pair": null
+      },
+      "2:default.fdz": {
+        "loader_cold_nls_reads": 22,
+        "matched": false,
+        "native_metadata_sha256": "bdc418dbe4d6b850b11d73edf3d39ef93847568b2f4ddd930e7593badf95e54a",
+        "next_stock_enumeration_index": 3,
+        "nk_metadata_steps": 188,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 677,
+        "type_ordinal_pair": null
+      },
+      "4:LK841_17.fn": {
+        "loader_cold_nls_reads": 0,
+        "matched": false,
+        "native_metadata_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+        "next_stock_enumeration_index": 5,
+        "nk_metadata_steps": 198,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 96,
+        "type_ordinal_pair": null
+      },
+      "4:LK841_17.fnt": {
+        "loader_cold_nls_reads": 24,
+        "matched": true,
+        "native_metadata_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+        "next_stock_enumeration_index": null,
+        "nk_metadata_steps": 198,
+        "output_sha256": "4d9b5f1a2dcfae15a7182ae3cfcaf2b0d9c2294eb7e8c86b1f9dd49b065d4f48",
+        "steps": 721,
+        "type_ordinal_pair": [
+          33,
+          4
+        ]
+      },
+      "4:LK841_17.fnt1": {
+        "loader_cold_nls_reads": 0,
+        "matched": false,
+        "native_metadata_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+        "next_stock_enumeration_index": 5,
+        "nk_metadata_steps": 198,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 96,
+        "type_ordinal_pair": null
+      },
+      "4:LK841_17.fnz": {
+        "loader_cold_nls_reads": 24,
+        "matched": false,
+        "native_metadata_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+        "next_stock_enumeration_index": 5,
+        "nk_metadata_steps": 198,
+        "output_sha256": "b12d7f19ef41511dad76b52309860aa4fb12f10bc769634dae3618918c252925",
+        "steps": 716,
+        "type_ordinal_pair": null
+      },
+      "4:lk841_17.FNT": {
+        "loader_cold_nls_reads": 24,
+        "matched": true,
+        "native_metadata_sha256": "c11322a7f2e8683e9ece7f392593522161593bc54445b89d544e03b332122fb2",
+        "next_stock_enumeration_index": null,
+        "nk_metadata_steps": 198,
+        "output_sha256": "4d9b5f1a2dcfae15a7182ae3cfcaf2b0d9c2294eb7e8c86b1f9dd49b065d4f48",
+        "steps": 724,
+        "type_ordinal_pair": [
+          33,
+          4
+        ]
+      }
+    },
+    "file_handle_observed": false,
+    "hooked_exports": false,
+    "nls_context": "original O32 initial loader data; no live locale setup",
+    "operands": "ASCII basename and its character count, not a full CreateFileW path",
+    "scope": "detached native NK metadata then unmodified FILESYS local selector and COREDLL leaves",
+    "storage_descriptor_offsets": {
+      "ordinal": 14,
+      "type": 12
+    }
+  },
+  "live_rom_bytes": false,
+  "physical_test": false,
+  "provided_external_state": false,
+  "real_w32h_handle": false,
+  "release": "NO_GO",
+  "rom_map_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+  "rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "schema": "omega009-native-storage-chain-v1",
+  "system_apis_registered": false
+}
