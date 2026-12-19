@@ -1,0 +1,169 @@
+{
+  "authentic_DB_representation": false,
+  "commondata_text_sha256": "a74e6c9c9c39b11e10bb51f15516726592f23f5d09a59a287bc4185c079e4ec7",
+  "destination_assignment_executed": false,
+  "exact_next_missing": "A provider-backed LocationComposer result with a genuine DB representation and active matching navigation DB identity.",
+  "getlocation": {
+    "co_position": {
+      "bound_code": "0x015a44fc",
+      "call": "0x00fef8e2",
+      "iat": "0x010d7360",
+      "pointer_word": "0x00fefb50"
+    },
+    "db_representation_coordinate_and_tag": [
+      {
+        "bound_code": "0x015a4660",
+        "call": "0x00fef9e4",
+        "iat": "0x010d72b4",
+        "index_formula_for_i": "11 + 6*i",
+        "pointer_word": "0x00fefb7c"
+      },
+      {
+        "bound_code": "0x015a4660",
+        "call": "0x00fef9fc",
+        "iat": "0x010d72b4",
+        "index_formula_for_i": "12 + 6*i",
+        "pointer_word": "0x00fefb7c"
+      },
+      {
+        "bound_code": "0x015a4660",
+        "call": "0x00fefa14",
+        "iat": "0x010d72b4",
+        "index_formula_for_i": "13 + 6*i",
+        "pointer_word": "0x00fefb7c"
+      }
+    ],
+    "db_representation_size": {
+      "bound_code": "0x015a45b4",
+      "call": "0x00fef6f4",
+      "header_words": 8,
+      "iat": "0x010d72bc",
+      "per_slot_words": 6,
+      "pointer_word": "0x00fef868"
+    },
+    "entry": "0x00fef598",
+    "identity_source": {
+      "call": "0x00fef8f6",
+      "getter": "0x00ff4a0c",
+      "reads_at": "0x00ff4a10",
+      "slot": 0,
+      "state_offset": 1904
+    },
+    "initialized_guard": {
+      "context_offset": 3512,
+      "refused_raw_value": 3,
+      "test_pc": "0x00fef5f0"
+    },
+    "label": "CLCLocationComposer::GetLocation",
+    "local_position_slot": {
+      "base": 1904,
+      "context_view_delta": 1352,
+      "count_at": 1932,
+      "xy_tag_at": 2032
+    },
+    "worker_guard": {
+      "accepted_value": 0,
+      "context_offset": 16,
+      "test_pc": "0x00fef62e"
+    }
+  },
+  "manoeuvres": false,
+  "navigation_data_sha256": "f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3",
+  "navigation_text_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+  "next_witness": "From one accepted and live stock session, trace the actual DB representation identity, six-word slot fields, successful assignment of its destination copy, StartRoute reread, and attributable route and maneuver records.",
+  "release": "NO_GO",
+  "route_calculated": false,
+  "scope": "native static source-to-consumer prerequisites, not runtime acceptance",
+  "setdestination": {
+    "assignment": {
+      "call": "0x00fdc628",
+      "destination_field": 1184,
+      "destination_ready_flag": 1188,
+      "routine": "0x00fd5ef8",
+      "verified_assignment": {
+        "bound_code": "0x015a424c",
+        "iat": "0x010d731c",
+        "pointer_word": "0x00fd5f1c"
+      }
+    },
+    "colocation_construct": {
+      "bound_code": "0x015a4214",
+      "call": "0x00fdc4a6",
+      "iat": "0x010d72f4",
+      "pointer_word": "0x00fdc5b8"
+    },
+    "context_flag_before_validation": 924,
+    "entry": "0x00fdc468",
+    "label": "CNaviBase::SetDestination",
+    "media_context_status": {
+      "call": "0x00fdc556",
+      "routine": "0x00fd7734"
+    },
+    "validator": {
+      "call": "0x00fdc61a",
+      "routine": "0x00fd63b0"
+    }
+  },
+  "start_route_executed": false,
+  "startroute": {
+    "database_check": {
+      "call": "0x00fdd65a",
+      "routine": "0x00fd3ccc"
+    },
+    "destination_copy": {
+      "call": "0x00fdd6de",
+      "destination_field": 1184,
+      "destination_ready_flag": 1188,
+      "routine": "0x00fd5f48"
+    },
+    "entry": "0x00fdd52c",
+    "label": "CNaviBase::StartRoute",
+    "repeats_representation_validation": {
+      "call": "0x00fdd6ec",
+      "routine": "0x00fd63b0"
+    },
+    "route_request_branch": {
+      "call": "0x00fdd824",
+      "routine": "0x00fd4ba4"
+    }
+  },
+  "validated_representation": {
+    "entry": "0x00fd63b0",
+    "matching_representation_key": {
+      "current_context_field": 1268,
+      "index": 0,
+      "predicates": [
+        "context key not -1",
+        "value equals current context key"
+      ],
+      "read_call": "0x00fd63da",
+      "reader": {
+        "bound_code": "0x015a43ac",
+        "iat": "0x010d7364",
+        "pointer_word": "0x00fd6410"
+      }
+    },
+    "per_group": {
+      "count_index": 7,
+      "nominal_selector_interval": [
+        0,
+        7
+      ],
+      "start": 8,
+      "stride": 6,
+      "tested_indexes_relative_to_group": [
+        1,
+        2
+      ]
+    },
+    "size": {
+      "call": "0x00fd63c4",
+      "predicate": "strictly positive, then enough for the header and every declared six-word group",
+      "reader": {
+        "bound_code": "0x015a4360",
+        "iat": "0x010d7314",
+        "pointer_word": "0x00fd6408"
+      }
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "DB_CoLocation": false,
+  "SetDestination": false,
+  "base_commit": "b24d1acd7240f3dbebb9877ef315a343fb6bf12f",
+  "controls": [
+    {
+      "candidate_keys_sha256": "f92e7cf78709139f0f164e2354928ce6a2e22250d71a58e07de715b3c8642880",
+      "candidate_sha256": "9d30399bb5258399b030240b1306b5422b0b142bc7bda9995e33886403f168cf",
+      "city": "KHARKIV",
+      "geometry_to_position_slot": {
+        "actual_vertex_count": 2,
+        "edge": "0x00027015",
+        "geometry_metric_chords": [
+          21
+        ],
+        "geometry_sha256": "9bd4fbe46c64bd6b4deeac038bbc2e54fa9648ba2f02c3f12db8cd744d33ea7a",
+        "geometry_steps": 103,
+        "half_of_stored_length_used": 11,
+        "native_live_position": false,
+        "native_xy_steps": 635,
+        "point_is_first_vertex": false,
+        "point_slot": {
+          "exact_12_byte_write_sha256": "478b44a812e49e8a20aedbcfb75d230c8fd3835fb52b195a104bd84250714de5",
+          "index": 0,
+          "invalid_read_zero": false,
+          "stock_steps": [
+            30,
+            16,
+            17,
+            17
+          ],
+          "written_offset": 2032
+        },
+        "prior": 0,
+        "query_zero_class": 4,
+        "stored_length": 22,
+        "stored_length_is_sentinel": false,
+        "zero_class_native_steps": 5
+      },
+      "host_lookup": {
+        "city": 0,
+        "city_record_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+        "city_tree_depth": 1,
+        "rd": 1106,
+        "rd_row_sha256": "8c6654a01d484fe584f7fb7015e4c5d1dd1fc00c49697fa948fbb9cd08c71281",
+        "rl_ordinal": 1106,
+        "road_tree_depth": 5
+      },
+      "matched": 48,
+      "matched_parcels": 2,
+      "native_abi_steps": {
+        "candidate_enrichment": 3674,
+        "geometry_normalization": 677010,
+        "s7_collection": 12182,
+        "s7_normalization": 34842
+      },
+      "positive_house_query_negative": {
+        "exact": false,
+        "query": 125,
+        "selected_key": null,
+        "steps": 4566
+      },
+      "reversed_parcel_order_control": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x00050013",
+        "steps": 18
+      },
+      "road": "KOSMICHNA",
+      "scope": "author S7 only, no house",
+      "selected": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x00027015",
+        "steps": 18
+      },
+      "spatial": {
+        "catalogue_parcels": 82,
+        "emitted_parcels": [
+          39,
+          80
+        ],
+        "mp0_rectangles_native": 82,
+        "ordered_bytes_sha256": "490902c863fdf9222a8a4a486423be4539c8e91e88ee0ed8cf059bb1befc3c71",
+        "query_rect_sha256": "8f9b8a6456df5b47ac226e3f88f7e0fdbfb8646c39b6a3b3d20f1ca7f22c5966",
+        "steps": 7256
+      },
+      "stock_position_and_db_arguments": {
+        "db_representation_arguments": [
+          {
+            "argument_sha256": "359f1fb9838f320f90f55c4befd7cc6ce4ad2f41aa0897437f714731b43e75b1",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9e4",
+            "index": 11,
+            "setter_entered": false,
+            "stock_steps": 25
+          },
+          {
+            "argument_sha256": "72d082679bbadb80eba129f7726aaf1bc7f3cae5a71fcd06dfa9611fc24fc984",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9fc",
+            "index": 12,
+            "setter_entered": false,
+            "stock_steps": 26
+          },
+          {
+            "argument_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+            "called_target": "0x015a4660",
+            "caller": "0x00fefa14",
+            "index": 13,
+            "setter_entered": false,
+            "stock_steps": 26
+          }
+        ],
+        "independent_local_cuts": true,
+        "position_arguments": {
+          "argument_registers": [
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "argument_sha256": "478b44a812e49e8a20aedbcfb75d230c8fd3835fb52b195a104bd84250714de5",
+          "called_target": "0x015a44fc",
+          "caller": "0x00fef8e2",
+          "setter_entered": false,
+          "stock_steps": 66
+        },
+        "slots_created_by_live_location_composer": false
+      }
+    },
+    {
+      "candidate_keys_sha256": "81a169d571c04d812645564cb5c5f396391e3f2d7d33e39d38bdd4643cd70b07",
+      "candidate_sha256": "136d5f7c9ad47edae90c71f2c6d3708814538063f55475479aa537a1e079088f",
+      "city": "KHARKIV",
+      "geometry_to_position_slot": {
+        "actual_vertex_count": 2,
+        "edge": "0x0000402f",
+        "geometry_metric_chords": [
+          217
+        ],
+        "geometry_sha256": "f791eba75c1a4347f9b6669c2aeb984ec2f9fe04636287c62fcdcf6db512b450",
+        "geometry_steps": 103,
+        "half_of_stored_length_used": 108,
+        "native_live_position": false,
+        "native_xy_steps": 662,
+        "point_is_first_vertex": false,
+        "point_slot": {
+          "exact_12_byte_write_sha256": "452e8ba91d8fb711176b15e2597be794c08002a039e36e51ef579c0a8ef74af0",
+          "index": 0,
+          "invalid_read_zero": false,
+          "stock_steps": [
+            30,
+            16,
+            17,
+            17
+          ],
+          "written_offset": 2032
+        },
+        "prior": 0,
+        "query_zero_class": 4,
+        "stored_length": 217,
+        "stored_length_is_sentinel": false,
+        "zero_class_native_steps": 5
+      },
+      "host_lookup": {
+        "city": 0,
+        "city_record_sha256": "1657916e7d4ab5f059fcbd65f8cf391bcd9945f35130b48e6d7e0053c96500ca",
+        "city_tree_depth": 1,
+        "rd": 1175,
+        "rd_row_sha256": "918e6c7f840ab47696b9168f90f5c67477e0a29b1e1dea617c4740e35e58e113",
+        "rl_ordinal": 1175,
+        "road_tree_depth": 4
+      },
+      "matched": 68,
+      "matched_parcels": 4,
+      "native_abi_steps": {
+        "candidate_enrichment": 5220,
+        "geometry_normalization": 980387,
+        "s7_collection": 23091,
+        "s7_normalization": 70995
+      },
+      "positive_house_query_negative": {
+        "exact": false,
+        "query": 125,
+        "selected_key": null,
+        "steps": 6466
+      },
+      "reversed_parcel_order_control": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x0002b02f",
+        "steps": 18
+      },
+      "road": "KULTURY",
+      "scope": "author S7 only, no house",
+      "selected": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x0000402f",
+        "steps": 18
+      },
+      "spatial": {
+        "catalogue_parcels": 82,
+        "emitted_parcels": [
+          4,
+          39,
+          80,
+          81,
+          43
+        ],
+        "mp0_rectangles_native": 82,
+        "ordered_bytes_sha256": "042765ed94d83a4b27549593046173c5a040d9214adef0ec98ebe2ef023ad0f5",
+        "query_rect_sha256": "e69a7116b420488527395a6f14b785c2e85f7134918670d9d9ade8d4c25f1b27",
+        "steps": 7986
+      },
+      "stock_position_and_db_arguments": {
+        "db_representation_arguments": [
+          {
+            "argument_sha256": "dea5d8d606806d9323be3f9b86867f5aa609863031fc78802c82cfd994885bbc",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9e4",
+            "index": 11,
+            "setter_entered": false,
+            "stock_steps": 25
+          },
+          {
+            "argument_sha256": "0babbc208584034ea3d8d42f5bdddefa99a7c3a9d3ac102c7fbbe21d71de0880",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9fc",
+            "index": 12,
+            "setter_entered": false,
+            "stock_steps": 26
+          },
+          {
+            "argument_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+            "called_target": "0x015a4660",
+            "caller": "0x00fefa14",
+            "index": 13,
+            "setter_entered": false,
+            "stock_steps": 26
+          }
+        ],
+        "independent_local_cuts": true,
+        "position_arguments": {
+          "argument_registers": [
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "argument_sha256": "452e8ba91d8fb711176b15e2597be794c08002a039e36e51ef579c0a8ef74af0",
+          "called_target": "0x015a44fc",
+          "caller": "0x00fef8e2",
+          "setter_entered": false,
+          "stock_steps": 66
+        },
+        "slots_created_by_live_location_composer": false
+      }
+    },
+    {
+      "candidate_keys_sha256": "9e52812f8464b6284b5bafb44dfec39a7408c9798821c7c56d405e2b5cf4181f",
+      "candidate_sha256": "a9b0d49eb997823767ff7ab5f913b36cbf71874305246ce9df4236548cdfc4db",
+      "city": "PISOCHYN",
+      "geometry_to_position_slot": {
+        "actual_vertex_count": 2,
+        "edge": "0x0000f350",
+        "geometry_metric_chords": [
+          159
+        ],
+        "geometry_sha256": "b3384069002b396980adf32ee5ed54e49608c8e550cbb288dcde2138072c7c8a",
+        "geometry_steps": 103,
+        "half_of_stored_length_used": 80,
+        "native_live_position": false,
+        "native_xy_steps": 656,
+        "point_is_first_vertex": false,
+        "point_slot": {
+          "exact_12_byte_write_sha256": "3b24b86dd18ce680b15da1ea120337be1a94a8d2500017161cd5583ee2a6ec42",
+          "index": 0,
+          "invalid_read_zero": false,
+          "stock_steps": [
+            30,
+            16,
+            17,
+            17
+          ],
+          "written_offset": 2032
+        },
+        "prior": 0,
+        "query_zero_class": 4,
+        "stored_length": 160,
+        "stored_length_is_sentinel": false,
+        "zero_class_native_steps": 5
+      },
+      "host_lookup": {
+        "city": 1,
+        "city_record_sha256": "c8289040ed527227e39f068b0b5d538e4a0be3d8308ed49fb2a233527e91d099",
+        "city_tree_depth": 1,
+        "rd": 2817,
+        "rd_row_sha256": "f469c92bbda8b178f430207364aeb14891d739c07b994514ab7bbd9784d2a659",
+        "rl_ordinal": 2817,
+        "road_tree_depth": 3
+      },
+      "matched": 50,
+      "matched_parcels": 2,
+      "native_abi_steps": {
+        "candidate_enrichment": 3826,
+        "geometry_normalization": 590729,
+        "s7_collection": 19620,
+        "s7_normalization": 62292
+      },
+      "positive_house_query_negative": {
+        "exact": false,
+        "query": 125,
+        "selected_key": null,
+        "steps": 4756
+      },
+      "reversed_parcel_order_control": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x0001f030",
+        "steps": 18
+      },
+      "road": "KULTURY",
+      "scope": "author S7 only, no house",
+      "selected": {
+        "exact": true,
+        "query": 0,
+        "selected_key": "0x0000f350",
+        "steps": 18
+      },
+      "spatial": {
+        "catalogue_parcels": 82,
+        "emitted_parcels": [
+          15,
+          31
+        ],
+        "mp0_rectangles_native": 82,
+        "ordered_bytes_sha256": "e2e7bce96e4a7d319b88a0da278bc74bcc51cf40eedd6c45d97bc2f6298d0271",
+        "query_rect_sha256": "02ab50d8b453cd8f5a0410e10a85cb03634e7718c808b070ce568293564f8d3b",
+        "steps": 5112
+      },
+      "stock_position_and_db_arguments": {
+        "db_representation_arguments": [
+          {
+            "argument_sha256": "f51d9b1a8c5cca6e2dc18384a295b52485e91992928d70da2fed9c35eac090c5",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9e4",
+            "index": 11,
+            "setter_entered": false,
+            "stock_steps": 25
+          },
+          {
+            "argument_sha256": "8074274a78aa0780334c99ee10d3e1ba597c9e122389b0205c51b6b30a7ca330",
+            "called_target": "0x015a4660",
+            "caller": "0x00fef9fc",
+            "index": 12,
+            "setter_entered": false,
+            "stock_steps": 26
+          },
+          {
+            "argument_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+            "called_target": "0x015a4660",
+            "caller": "0x00fefa14",
+            "index": 13,
+            "setter_entered": false,
+            "stock_steps": 26
+          }
+        ],
+        "independent_local_cuts": true,
+        "position_arguments": {
+          "argument_registers": [
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "argument_sha256": "3b24b86dd18ce680b15da1ea120337be1a94a8d2500017161cd5583ee2a6ec42",
+          "called_target": "0x015a44fc",
+          "caller": "0x00fef8e2",
+          "setter_entered": false,
+          "stock_steps": 66
+        },
+        "slots_created_by_live_location_composer": false
+      }
+    }
+  ],
+  "install_iso": false,
+  "live_GetLocation": false,
+  "manoeuvres": false,
+  "mp0_after_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+  "mp0_before_sha256": "824ec2a50abba48c3657e8c894bba4d16c3dcb765140dad8b2298c7e0130b642",
+  "native_city_street_public_api": false,
+  "original_h26_getlocation_arguments": {
+    "db_representation_arguments": [
+      {
+        "argument_sha256": "359f1fb9838f320f90f55c4befd7cc6ce4ad2f41aa0897437f714731b43e75b1",
+        "called_target": "0x015a4660",
+        "caller": "0x00fef9e4",
+        "index": 11,
+        "setter_entered": false,
+        "stock_steps": 25
+      },
+      {
+        "argument_sha256": "c9171f9cfade0c9c3129bcf0c013ae250416acfb1a2fd15d7995c411e152e9ff",
+        "called_target": "0x015a4660",
+        "caller": "0x00fef9fc",
+        "index": 12,
+        "setter_entered": false,
+        "stock_steps": 26
+      },
+      {
+        "argument_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "called_target": "0x015a4660",
+        "caller": "0x00fefa14",
+        "index": 13,
+        "setter_entered": false,
+        "stock_steps": 26
+      }
+    ],
+    "independent_local_cuts": true,
+    "position_arguments": {
+      "argument_registers": [
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "argument_sha256": "a2a88f2d9e213e6ad2dcb541ac93716dc7bc92a748697e6a0083914db83113c5",
+      "called_target": "0x015a44fc",
+      "caller": "0x00fef8e2",
+      "setter_entered": false,
+      "stock_steps": 66
+    },
+    "slots_created_by_live_location_composer": false
+  },
+  "original_h26_kosmichna_slot": {
+    "actual_vertex_count": 2,
+    "edge": "0x00027015",
+    "geometry_metric_chords": [
+      21
+    ],
+    "geometry_sha256": "9bd4fbe46c64bd6b4deeac038bbc2e54fa9648ba2f02c3f12db8cd744d33ea7a",
+    "geometry_steps": 103,
+    "half_of_stored_length_used": 0,
+    "native_live_position": false,
+    "native_xy_steps": 635,
+    "point_is_first_vertex": true,
+    "point_slot": {
+      "exact_12_byte_write_sha256": "a2a88f2d9e213e6ad2dcb541ac93716dc7bc92a748697e6a0083914db83113c5",
+      "index": 0,
+      "invalid_read_zero": false,
+      "stock_steps": [
+        30,
+        16,
+        17,
+        17
+      ],
+      "written_offset": 2032
+    },
+    "prior": 0,
+    "query_zero_class": 4,
+    "stored_length": 1,
+    "stored_length_is_sentinel": true,
+    "zero_class_native_steps": 5
+  },
+  "physical_s7_count": 44204,
+  "provider_opened": false,
+  "rd_sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108",
+  "release": "NO_GO",
+  "routes": false,
+  "s7_wire_sha256": "43b646c4d235ed6327a8f76c98947af3b2dce3fbeb844fdcf5b0a4ff309da4f9",
+  "scope": "pinned MF002 host city/street lookup plus unchanged native RD/S7/position leaves",
+  "source": "isolated routines; host file reads, decompression, query selection, and handoffs",
+  "transaction_manifest_sha256": "da83ee8195e3510ac8f374c09edd9a07cd355c036c3f589c86c69cbb80afd1ad",
+  "unknown_city_negative": {
+    "city_tree_depth": 0,
+    "missing": "city"
+  },
+  "wrong_city_negative": {
+    "city": 1,
+    "city_record_sha256": "c8289040ed527227e39f068b0b5d538e4a0be3d8308ed49fb2a233527e91d099",
+    "city_tree_depth": 1,
+    "missing": "street",
+    "road_tree_depth": 2
+  }
+}
