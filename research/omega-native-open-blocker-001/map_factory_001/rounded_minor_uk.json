@@ -1,0 +1,62 @@
+{
+  "N_axes": {
+    "semi_major_m": 6378137.0,
+    "semi_minor_m": 6356752.3,
+    "survey_foot_m": 0.3048006096012192
+  },
+  "author_curves_not_qualified": true,
+  "axis_feasible_interval_conditional_lower_inclusive_upper_exclusive": {
+    "a_m_given_b": [
+      [
+        6378136.964312163,
+        [
+          3565,
+          417,
+          1014
+        ]
+      ],
+      [
+        6378137.033745703,
+        [
+          7980,
+          497,
+          531
+        ]
+      ]
+    ],
+    "b_m_given_a": [
+      [
+        6356752.264964294,
+        [
+          7214,
+          471,
+          168
+        ]
+      ],
+      [
+        6356752.303202421,
+        [
+          635,
+          426,
+          131
+        ]
+      ]
+    ]
+  },
+  "conditional_interval_is_approximate_float64": true,
+  "counted": {
+    "all_records": 4833470,
+    "exact": 2137060,
+    "lower_half_slack_1e_minus_7": 0,
+    "straight": 2137060,
+    "upper_half_slack_1e_minus_7": 1
+  },
+  "first_errors": [],
+  "iso_sha256": "295d5c512eaba4dc8650abe24077bb3281fa0c15d7fd9ddb8f9d7ffa3d5263fb",
+  "label": "CD_7188",
+  "member_sha256": "5af3e6d52e4125d99a3e01113a97764ab333418373db3eddc27a5eb77f72ebbf",
+  "native_acceptance": false,
+  "parcels": 11586,
+  "release": "NO_GO",
+  "scope": "independent host replay after refinement, not blind fit/qualification"
+}

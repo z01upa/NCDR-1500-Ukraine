@@ -1,0 +1,131 @@
+{
+  "edition": "BNL",
+  "media_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "mp0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "purpose": "bound changes to same decoded topology; does not prove omitted vertices or OEM scale elsewhere",
+  "result": [
+    {
+      "all_decoded_steps_fit_int16": true,
+      "all_vertices_perturbed_up_to_one_grid_unit_each_axis_interval": [
+        573,
+        613
+      ],
+      "chords": [
+        {
+          "base": 363.9761385011407,
+          "lower_q": 354,
+          "raw_error_bound": 10.312749283659373,
+          "upper_q": 374
+        },
+        {
+          "base": 229.05326674248266,
+          "lower_q": 219,
+          "raw_error_bound": 10.31271000412255,
+          "upper_q": 239
+        }
+      ],
+      "excludes_rounding_only": false,
+      "flags": 33561,
+      "max_abs_decoded_step": [
+        75,
+        88
+      ],
+      "parcel": 37,
+      "predicted": 593,
+      "s5": 8,
+      "stored": 595,
+      "target_ordinate_unit": 1e-05,
+      "vertices": 3
+    },
+    {
+      "all_decoded_steps_fit_int16": true,
+      "all_vertices_perturbed_up_to_one_grid_unit_each_axis_interval": [
+        523,
+        564
+      ],
+      "chords": [
+        {
+          "base": 254.1313240275301,
+          "lower_q": 244,
+          "raw_error_bound": 10.312768246247579,
+          "upper_q": 264
+        },
+        {
+          "base": 289.28767442842906,
+          "lower_q": 279,
+          "raw_error_bound": 10.312742511314836,
+          "upper_q": 300
+        }
+      ],
+      "excludes_rounding_only": false,
+      "flags": 33561,
+      "max_abs_decoded_step": [
+        103,
+        68
+      ],
+      "parcel": 37,
+      "predicted": 543,
+      "s5": 161,
+      "stored": 546,
+      "target_ordinate_unit": 1e-05,
+      "vertices": 3
+    },
+    {
+      "all_decoded_steps_fit_int16": false,
+      "all_vertices_perturbed_up_to_one_grid_unit_each_axis_interval": [
+        736671,
+        736794
+      ],
+      "chords": [
+        {
+          "base": 3437.5170767198474,
+          "lower_q": 3427,
+          "raw_error_bound": 10.31317120943413,
+          "upper_q": 3448
+        },
+        {
+          "base": 3057.6575590096436,
+          "lower_q": 3047,
+          "raw_error_bound": 10.313242999474841,
+          "upper_q": 3068
+        },
+        {
+          "base": 103522.02879197068,
+          "lower_q": 103512,
+          "raw_error_bound": 10.334636100100441,
+          "upper_q": 103532
+        },
+        {
+          "base": 112331.01107327137,
+          "lower_q": 112321,
+          "raw_error_bound": 10.332293640145041,
+          "upper_q": 112341
+        },
+        {
+          "base": 114625.99731997,
+          "lower_q": 114616,
+          "raw_error_bound": 10.326201083622838,
+          "upper_q": 114636
+        },
+        {
+          "base": 399758.8708731139,
+          "lower_q": 399748,
+          "raw_error_bound": 10.409338721666677,
+          "upper_q": 399769
+        }
+      ],
+      "excludes_rounding_only": true,
+      "flags": 37705,
+      "max_abs_decoded_step": [
+        142047,
+        27518
+      ],
+      "parcel": 3409,
+      "predicted": 736734,
+      "s5": 1,
+      "stored": 446027,
+      "target_ordinate_unit": 1e-05,
+      "vertices": 7
+    }
+  ]
+}
