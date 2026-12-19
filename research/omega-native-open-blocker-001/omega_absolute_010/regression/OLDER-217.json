@@ -1,0 +1,57 @@
+{
+  "addressed_rom_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "archive_sha256": "65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039",
+  "base": "8d6a884638d8426c2827a63d80ef1a1646106bfc",
+  "distinct_tests_per_run": 217,
+  "frozen_manifests": {
+    "map_factory_003": {
+      "manifest_sha256": "eba98d85e30248b7709b841340fb967d1a0a4106b2c9eb6681604b2f306ed438",
+      "members": 53
+    },
+    "map_factory_004": {
+      "manifest_sha256": "9dc7825d49cec52b6d09c2f727eeea0eb71c537b97a8d848578135096d9a3b5d",
+      "members": 42
+    },
+    "omega_absolute_005": {
+      "manifest_sha256": "5ae2604d331e91216493a2113e4da65bfd734d7fb49001aa18a8db336a4c2f20",
+      "members": 80
+    }
+  },
+  "native_acceptance_claim": false,
+  "release": "NO_GO",
+  "replays": [
+    {
+      "builder_receipts": [
+        "fb79b38f635a2ba3a690be61f4a66b3dce7671c6c5839d4f06607a8d9790c2c8",
+        "c439fbe1c604dcf5c1bc530e08246f2a2b0a7dead377ec2ef146e95a869e74d2"
+      ],
+      "hash_seed": 881,
+      "outputs": {
+        "MF004-FEA-FORMAT-FIELDS-ONLY.NON_DRIVABLE.fealab": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8",
+        "MF005.NON_DRIVABLE.MP0.lab": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+      },
+      "tests": {
+        "map_factory_003": 50,
+        "map_factory_004": 52,
+        "omega_absolute_005": 115
+      }
+    },
+    {
+      "builder_receipts": [
+        "fb79b38f635a2ba3a690be61f4a66b3dce7671c6c5839d4f06607a8d9790c2c8",
+        "c439fbe1c604dcf5c1bc530e08246f2a2b0a7dead377ec2ef146e95a869e74d2"
+      ],
+      "hash_seed": 1223,
+      "outputs": {
+        "MF004-FEA-FORMAT-FIELDS-ONLY.NON_DRIVABLE.fealab": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8",
+        "MF005.NON_DRIVABLE.MP0.lab": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+      },
+      "tests": {
+        "map_factory_003": 50,
+        "map_factory_004": 52,
+        "omega_absolute_005": 115
+      }
+    }
+  ],
+  "scope": "offline/regression"
+}
