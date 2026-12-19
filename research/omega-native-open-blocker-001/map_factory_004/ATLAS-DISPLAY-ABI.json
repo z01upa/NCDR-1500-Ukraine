@@ -1,0 +1,72 @@
+{
+  "changes_to_rom": false,
+  "ddi_enable": {
+    "entry": "0x962160",
+    "observed": {
+      "as_written_by_gwes": {
+        "callback_global_writes": 13,
+        "caller_output_sha256": "8401d2d0b2f1f9ff74849a24e5a0036fefece1ca24f98e8286dc7500c8fcac8d",
+        "dispatch_words_written": 27,
+        "native_return": 1,
+        "steps": 125
+      },
+      "incompatible_version": {
+        "callback_global_writes": 13,
+        "caller_output_sha256": "01dadd4d99767f490049ae2cbcb00085c86aee140b1de3050e8db4bdeb8f010c",
+        "dispatch_words_written": 0,
+        "native_return": 0,
+        "steps": 53
+      },
+      "short_dispatch_size": {
+        "callback_global_writes": 13,
+        "caller_output_sha256": "01dadd4d99767f490049ae2cbcb00085c86aee140b1de3050e8db4bdeb8f010c",
+        "dispatch_words_written": 0,
+        "native_return": 0,
+        "steps": 56
+      }
+    }
+  },
+  "directdraw_surface_created": false,
+  "first_frame": false,
+  "gwes_booted": false,
+  "gwes_pack": {
+    "actual_module_loader_called": false,
+    "before_drvenable_dispatch": "0x41bf4",
+    "callback_words": 13,
+    "callbacks_sha256": "879312019e906c1f3cb727ec8d32557bfdef00434e0199650fdbc7d1a9db6e0f",
+    "dispatch_bytes": 108,
+    "entry": "0x41b9a",
+    "steps": 46,
+    "version": 131073
+  },
+  "native_backend_draw": false,
+  "next_stock_callback": {
+    "actual_native_allocation_returned": false,
+    "driver_kind_argument": 123,
+    "entry": "0x96a504",
+    "expected_dispatch_offset": "0x44",
+    "gpe_created": false,
+    "gwes_callsite": "0x41c08",
+    "halt": "unmapped operand 00005808/4 at 01fa9a04",
+    "output_arguments_null": true,
+    "pc": "0x1fa9a04",
+    "source_memory": [
+      {
+        "address": "0x971504",
+        "pc": "0x00962180",
+        "value": "0x0"
+      },
+      {
+        "address": "0x971004",
+        "pc": "0x00969AFE",
+        "value": "0x1fa307c"
+      }
+    ],
+    "state": "cold_unlaunched_module",
+    "steps": 67
+  },
+  "release": "NO_GO",
+  "schema": "mf004-stock-display-abi-bound-v1",
+  "scope": "native GWES argument block, detached original DDI ABI handshake and separate cold stock DDI callback",
+  "systems_substituted": false
+}
