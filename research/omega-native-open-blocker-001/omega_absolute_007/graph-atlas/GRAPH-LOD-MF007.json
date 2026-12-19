@@ -1,0 +1,570 @@
+{
+  "any_navigation_permission": false,
+  "artifacts": {
+    "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+      "bytes": 1577462,
+      "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    "GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+      "bytes": 221668,
+      "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+    }
+  },
+  "candidate_context_sha256": "395455f0ead4e2e1cdc66e8a43b417613d8695fff9b7f01ba24ef248e402ee85",
+  "detailed_l0_uses_same_full_mp0_graph": true,
+  "fea_writer": {
+    "bytes": 221668,
+    "evidence_scope": "bounded explicit source line/label geometry, no native provider/frame",
+    "level_selectors": [
+      0,
+      190,
+      190,
+      190
+    ],
+    "levels": [
+      {
+        "cell_count": 9,
+        "occupied_cells": 0
+      },
+      {
+        "cell_count": 6,
+        "exact_collinear_vertices_removed": 671,
+        "explicit_pen_up_markers": 3392,
+        "material_fragments": 8515,
+        "occupied_cells": 5,
+        "rounded_point_only_fragments": 0,
+        "source_line_records": 8473,
+        "type190_encoded_rows": 5123
+      },
+      {
+        "cell_count": 1,
+        "exact_collinear_vertices_removed": 453,
+        "explicit_pen_up_markers": 2242,
+        "material_fragments": 5232,
+        "occupied_cells": 1,
+        "rounded_point_only_fragments": 0,
+        "source_line_records": 5232,
+        "type190_encoded_rows": 2990
+      },
+      {
+        "cell_count": 1,
+        "exact_collinear_vertices_removed": 185,
+        "explicit_pen_up_markers": 1384,
+        "material_fragments": 3217,
+        "occupied_cells": 1,
+        "rounded_point_only_fragments": 0,
+        "source_line_records": 3217,
+        "type190_encoded_rows": 1833
+      }
+    ],
+    "schema": "mf6-held-fea-lod-v1",
+    "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119",
+    "status": "BLOCKER 001 / NO_GO",
+    "zlib_runtime": "1.4"
+  },
+  "h26_archive_sha256": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36",
+  "immutable_binding": {
+    "coordinate_only_graph_joins_created": 0,
+    "crosswalk_archive_sha256": "463a8f2d7713c3dcc02d99b97ab08c22c78786b79e3f979029498ded5556cee7",
+    "distinct_typed_source_heads_same_wire_xy": 148,
+    "frozen_rd_and_s7_unchanged": true,
+    "immutable_counts": {
+      "logical_s5": 114653,
+      "logical_s7": 43374,
+      "parcels": 82,
+      "physical_s5": 116090,
+      "physical_s7": 44204,
+      "reciprocal_pairs": 1437,
+      "reciprocal_s7": 830,
+      "source_heads": 106061
+    },
+    "physical_s5_fingerprint": "3ffed9f778a29dd540ccd6e5fb9c6e6a0046a74726de4cfa3e5fd482c0729b47",
+    "source_classes": {
+      "living_street": 160,
+      "primary": 5408,
+      "primary_link": 873,
+      "residential": 30390,
+      "road": 13,
+      "secondary": 3302,
+      "secondary_link": 64,
+      "service": 63789,
+      "tertiary": 6175,
+      "tertiary_link": 182,
+      "trunk": 1046,
+      "trunk_link": 927,
+      "unclassified": 2324
+    },
+    "typed_provenance_sha256": "a2f905bf5c73fa57e1f1f34493d70f46ebcb20bd88985ae67c572db820e91462",
+    "unchanged_body_sha256": "69201188e6ee4469332452197b8ed89aed29bedff08b5d816732ea58ebf15094",
+    "unchanged_candidate_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+  },
+  "independent_fea_wire": {
+    "array_sha256": "2109e4f91a87c18ed85c151450c6e556d7fe280388197634358ac163378d2a22",
+    "canonical_directed_stroke_multiplicity_exact": true,
+    "checked_cells": 17,
+    "checked_records": 9946,
+    "decoded_directed_strokes": 16964,
+    "duplicate_geometry_multiplicity_preserved": 0,
+    "physical_draw_or_route_verified": false,
+    "rectangle_clipper_not_writer": true,
+    "schema": "omega007-independent-graph-lod-on-wire-v1",
+    "source_accounting": {
+      "1": {
+        "admitted_occurrences": 17977,
+        "chain_sizes": {
+          "1": 4480,
+          "10": 25,
+          "11": 20,
+          "12": 10,
+          "13": 14,
+          "14": 9,
+          "15": 7,
+          "16": 7,
+          "17": 8,
+          "18": 1,
+          "19": 6,
+          "2": 2204,
+          "20": 8,
+          "22": 4,
+          "24": 4,
+          "25": 3,
+          "26": 1,
+          "27": 1,
+          "3": 773,
+          "30": 1,
+          "31": 1,
+          "32": 7,
+          "4": 377,
+          "5": 201,
+          "6": 121,
+          "7": 90,
+          "8": 49,
+          "9": 41
+        },
+        "directed_source_key_sha256": "65eae9ec5b30d5cf3c4fe1740241ac525199d24ad387b55485328eb698d5b305",
+        "retained_chains": 8473,
+        "rounded_point_only": 0,
+        "seam_aligned_material_intervals": 0
+      },
+      "2": {
+        "admitted_occurrences": 11556,
+        "chain_sizes": {
+          "1": 2702,
+          "10": 18,
+          "11": 15,
+          "12": 7,
+          "13": 8,
+          "14": 6,
+          "15": 4,
+          "16": 5,
+          "17": 6,
+          "18": 1,
+          "19": 4,
+          "2": 1374,
+          "20": 6,
+          "22": 4,
+          "24": 3,
+          "25": 3,
+          "26": 1,
+          "27": 1,
+          "3": 484,
+          "30": 1,
+          "31": 1,
+          "32": 6,
+          "4": 231,
+          "5": 139,
+          "6": 81,
+          "7": 61,
+          "8": 32,
+          "9": 28
+        },
+        "directed_source_key_sha256": "a90c4d17ccee4b76965a9d490d0c5519526d4c63c0de3ae31d45e93f9fc293c2",
+        "retained_chains": 5232,
+        "rounded_point_only": 0,
+        "seam_aligned_material_intervals": 0
+      },
+      "3": {
+        "admitted_occurrences": 6454,
+        "chain_sizes": {
+          "1": 1709,
+          "10": 9,
+          "11": 8,
+          "12": 3,
+          "13": 3,
+          "14": 3,
+          "16": 1,
+          "17": 2,
+          "19": 1,
+          "2": 849,
+          "20": 3,
+          "22": 2,
+          "3": 310,
+          "31": 1,
+          "4": 142,
+          "5": 73,
+          "6": 40,
+          "7": 31,
+          "8": 15,
+          "9": 12
+        },
+        "directed_source_key_sha256": "57eef9097e2fec58689ed83b419db344cbc1fc38a42c40dcc0d1c988f4708695",
+        "retained_chains": 3217,
+        "rounded_point_only": 0,
+        "seam_aligned_material_intervals": 0
+      }
+    },
+    "status": "NO_GO",
+    "wire": {
+      "all_record_bytes_consumed": true,
+      "independent_binary_readback": true,
+      "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119",
+      "totals": [
+        {
+          "empty": 9
+        },
+        {
+          "empty": 1,
+          "kind_190": 5123,
+          "line_runs": 8515,
+          "observed_markers": 3392,
+          "raw": 1,
+          "zlib": 4
+        },
+        {
+          "kind_190": 2990,
+          "line_runs": 5232,
+          "observed_markers": 2242,
+          "zlib": 1
+        },
+        {
+          "kind_190": 1833,
+          "line_runs": 3217,
+          "observed_markers": 1384,
+          "zlib": 1
+        }
+      ]
+    }
+  },
+  "iso_created": false,
+  "live_provider_or_frame": false,
+  "lod": {
+    "1": {
+      "render_chains": 8473,
+      "source_class_occurrences": {
+        "primary": 5408,
+        "primary_link": 873,
+        "secondary": 3302,
+        "secondary_link": 64,
+        "tertiary": 6175,
+        "tertiary_link": 182,
+        "trunk": 1046,
+        "trunk_link": 927
+      },
+      "source_occurrences": 17977,
+      "typed_chain_break_reasons": {
+        "bounded_chain_size": 6,
+        "new_typed_way": 2764,
+        "occurrence_gap_or_typed_endpoint_change": 5,
+        "other_source_incidence": 4208,
+        "protected_source_node_or_turn": 1479,
+        "source_class_or_rd_boundary": 10
+      }
+    },
+    "2": {
+      "render_chains": 5232,
+      "source_class_occurrences": {
+        "primary": 5408,
+        "primary_link": 873,
+        "secondary": 3302,
+        "trunk": 1046,
+        "trunk_link": 927
+      },
+      "source_occurrences": 11556,
+      "typed_chain_break_reasons": {
+        "bounded_chain_size": 5,
+        "new_typed_way": 1974,
+        "occurrence_gap_or_typed_endpoint_change": 1,
+        "other_source_incidence": 2230,
+        "protected_source_node_or_turn": 1014,
+        "source_class_or_rd_boundary": 7
+      }
+    },
+    "3": {
+      "render_chains": 3217,
+      "source_class_occurrences": {
+        "primary": 5408,
+        "trunk": 1046
+      },
+      "source_occurrences": 6454,
+      "typed_chain_break_reasons": {
+        "new_typed_way": 1264,
+        "occurrence_gap_or_typed_endpoint_change": 1,
+        "other_source_incidence": 1367,
+        "protected_source_node_or_turn": 579,
+        "source_class_or_rd_boundary": 5
+      }
+    }
+  },
+  "mf002_archive_sha256": "65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039",
+  "mp0_authored_token_written": false,
+  "native_oem_style_semantics_known": false,
+  "observed_original_spacing_not_an_oem_signoff": [
+    [
+      16000,
+      8000
+    ],
+    [
+      20000,
+      15000
+    ],
+    [
+      100000,
+      75000
+    ],
+    [
+      400000,
+      200000
+    ]
+  ],
+  "policy": {
+    "coarsest_visible_level": {
+      "living_street": 0,
+      "motorway": 3,
+      "motorway_link": 2,
+      "primary": 3,
+      "primary_link": 2,
+      "residential": 0,
+      "road": 0,
+      "secondary": 2,
+      "secondary_link": 1,
+      "service": 0,
+      "tertiary": 1,
+      "tertiary_link": 1,
+      "trunk": 3,
+      "trunk_link": 2,
+      "unclassified": 0
+    },
+    "max_chain_edges": 32,
+    "role": "offline_preview_not_navteq_classification",
+    "schema": "omega007-explicit-host-visual-road-profile-v1",
+    "seam_owner": "east_north_lab_only",
+    "style_by_level": [
+      [
+        1025,
+        7
+      ],
+      [
+        1025,
+        3
+      ],
+      [
+        1025,
+        3
+      ]
+    ]
+  },
+  "policy_sha256": "8a135cccadcea8fbff96ed96eb861f8622b9c5851467315de93b181f1cec7bab",
+  "reproducibility": {
+    "different_clean_python_hash_seeds": [
+      17,
+      347
+    ],
+    "native_scope": "local code slices on actual held FEA; no file provider, drawing or pixels",
+    "native_summary_sha256": "c0efc7887e71108ce4a30b63d84849e54216c74282461692b4c7ab318a8e25f0",
+    "read_back_pair_without_invoking_writer": {
+      "binary_writer_called": false,
+      "independent_rectangle_and_binary_readback": true,
+      "live_acceptance_claimed": false,
+      "readback_records": 9946,
+      "readback_strokes": 16964,
+      "reopened_artifacts": {
+        "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+          "bytes": 1577462,
+          "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        },
+        "GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+          "bytes": 221668,
+          "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+        }
+      },
+      "schema": "omega007-reopened-graph-lod-readback-v1",
+      "source_index_logical_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61",
+      "source_osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "source_release": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+      "status": "BLOCKER 001 / NO_GO",
+      "unchanged_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    "receipt_sha256_before_summary": "7ba008dec810349ab1a9155248c4692b4cb746f2a608a087db309f26d810c292",
+    "two_native_output_replays_identical": true,
+    "two_separately_compiled_complete_pairs_identical": true
+  },
+  "scale_visibility": [
+    {
+      "level": 1,
+      "routed_scale_keys": [
+        1000,
+        2000,
+        5000
+      ],
+      "visible_scale_keys": [
+        1000,
+        2000,
+        5000
+      ]
+    },
+    {
+      "level": 2,
+      "routed_scale_keys": [
+        10000,
+        20000
+      ],
+      "visible_scale_keys": [
+        10000,
+        20000
+      ]
+    },
+    {
+      "level": 3,
+      "routed_scale_keys": [
+        50000,
+        100000,
+        200000,
+        500000
+      ],
+      "visible_scale_keys": [
+        50000,
+        100000
+      ]
+    }
+  ],
+  "schema": "omega007-integrated-pinned-graph-and-typed-lod-v1",
+  "source_index_logical_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61",
+  "source_osm_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+  "source_release": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "status": "BLOCKER 001 / NO_GO",
+  "structured_negative": {
+    "altered_fea_still_passes_006_independent_structure": true,
+    "altered_receipt_digests_updated": true,
+    "changed_descriptor_key": {
+      "deliberately_unapproved_lab_key": 1100,
+      "old_scale": 1000
+    },
+    "reason": "binary scale keys differ",
+    "reopen_output_empty": true,
+    "same_exact_mp0": true
+  },
+  "tests": {
+    "cases": [
+      {
+        "name": "test_01_topological_chain_stays_exact",
+        "status": "ok"
+      },
+      {
+        "name": "test_02_other_source_junction_breaks_even_if_hidden",
+        "status": "ok"
+      },
+      {
+        "name": "test_03_protected_node_terminates_a_chain",
+        "status": "ok"
+      },
+      {
+        "name": "test_04_rd_boundary_terminates_a_chain",
+        "status": "ok"
+      },
+      {
+        "name": "test_05_same_coordinate_does_not_join_ids",
+        "status": "ok"
+      },
+      {
+        "name": "test_06_class_membership_is_nested_and_l0_graph",
+        "status": "ok"
+      },
+      {
+        "name": "test_07_unknown_class_requires_policy_review",
+        "status": "ok"
+      },
+      {
+        "name": "test_08_disallowed_mask_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_09_no_silent_scale_promotion",
+        "status": "ok"
+      },
+      {
+        "name": "test_10_independent_exact_corner_traversal",
+        "status": "ok"
+      },
+      {
+        "name": "test_11_seam_aligned_line_single_east_owner",
+        "status": "ok"
+      },
+      {
+        "name": "test_12_reversed_order_keeps_cut_coordinate",
+        "status": "ok"
+      },
+      {
+        "name": "test_13_point_only_rounded_interval_not_invented",
+        "status": "ok"
+      },
+      {
+        "name": "test_14_backtracking_is_not_reduced",
+        "status": "ok"
+      },
+      {
+        "name": "test_15_negative_rounding_ties",
+        "status": "ok"
+      },
+      {
+        "name": "test_16_canonical_input_order_not_mapping_structure",
+        "status": "ok"
+      },
+      {
+        "name": "test_17_input_source_keys_cannot_be_relabelled",
+        "status": "ok"
+      },
+      {
+        "name": "test_18_chain_may_not_cross_protected_original_node",
+        "status": "ok"
+      },
+      {
+        "name": "test_19_unlicensed_synthetic_connector_rejected_by_oracle",
+        "status": "ok"
+      },
+      {
+        "name": "test_20_hidden_source_edge_cannot_leak_to_coarse_level",
+        "status": "ok"
+      },
+      {
+        "name": "test_21_omitted_noncollinear_edge_rejected_by_oracle",
+        "status": "ok"
+      },
+      {
+        "name": "test_22_wrong_fea_even_when_independently_structural_is_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_23_same_geometry_retains_two_provenanced_strokes",
+        "status": "ok"
+      },
+      {
+        "name": "test_24_wrong_topological_continuity_from_coordinate_pair_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_25_feature_line_must_be_in_grid",
+        "status": "ok"
+      },
+      {
+        "name": "test_26_clipper_strictly_positive_span_no_touch_record",
+        "status": "ok"
+      },
+      {
+        "name": "test_27_full_graph_does_not_need_all_roads_in_all_levels",
+        "status": "ok"
+      }
+    ],
+    "command": "MF007_REPO=<pinned-checkout> python -B -Werror -m unittest -v test_graph_lod_mf7",
+    "test_count": 27
+  }
+}

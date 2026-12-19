@@ -1,0 +1,186 @@
+{
+  "atlas_frame": false,
+  "baseline": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "benchmark": "authored cold R2D full-system QEMU, genuine guest SM501 draws",
+  "binutils": "GNU assembler (GNU Binutils for Debian) 2.44",
+  "cases": {
+    "fallback_raster": {
+      "destination_pitch_pixels": 16,
+      "guest_observations": {
+        "crt_ctrl": "0x305",
+        "device_id": "0x50100a0",
+        "display_addr": "0x1000",
+        "done": "0x5637464d",
+        "op_ctrl_readback": "0x10000"
+      },
+      "pixels": {
+        "center_in_rect": [
+          0,
+          252,
+          0
+        ],
+        "distinct": 3,
+        "height": 12,
+        "rgb_sha256": "8a2adb08f0a996e4fbdf725e8312c12b22944d10fa4d5636585f55b8e6e121dd",
+        "top_left": [
+          248,
+          252,
+          248
+        ],
+        "width": 16
+      },
+      "program_bytes": 204,
+      "program_sha256": "e70a9e171f1e8fed473a8a50360777ea810efdc2d7ea9b11ecb9d7161734f2ea",
+      "raw_vm_and_frame_match_host_oracle": true,
+      "reset_pc": "0xa0000000",
+      "start_written": "0x80010000",
+      "vram0_sha256": "32e1608949cef0e500b933cb0ca8f0e2307f1c144afbbc055feb8caea1cfe945",
+      "vram1_sha256": "5b63596f462aa71593a26fe39aa920eebff7959615510cf614d09ec47f39b8ab",
+      "x_pixman_override": 0
+    },
+    "present_raster": {
+      "destination_pitch_pixels": 16,
+      "guest_observations": {
+        "crt_ctrl": "0x305",
+        "device_id": "0x50100a0",
+        "display_addr": "0x1000",
+        "done": "0x5637464d",
+        "op_ctrl_readback": "0x10000"
+      },
+      "pixels": {
+        "center_in_rect": [
+          0,
+          252,
+          0
+        ],
+        "distinct": 3,
+        "height": 12,
+        "rgb_sha256": "8a2adb08f0a996e4fbdf725e8312c12b22944d10fa4d5636585f55b8e6e121dd",
+        "top_left": [
+          248,
+          252,
+          248
+        ],
+        "width": 16
+      },
+      "program_bytes": 204,
+      "program_sha256": "e70a9e171f1e8fed473a8a50360777ea810efdc2d7ea9b11ecb9d7161734f2ea",
+      "raw_vm_and_frame_match_host_oracle": true,
+      "reset_pc": "0xa0000000",
+      "start_written": "0x80010000",
+      "vram0_sha256": "32e1608949cef0e500b933cb0ca8f0e2307f1c144afbbc055feb8caea1cfe945",
+      "vram1_sha256": "5b63596f462aa71593a26fe39aa920eebff7959615510cf614d09ec47f39b8ab",
+      "x_pixman_override": null
+    },
+    "selection_is_other_buffer": {
+      "destination_pitch_pixels": 16,
+      "guest_observations": {
+        "crt_ctrl": "0x305",
+        "device_id": "0x50100a0",
+        "display_addr": "0x2000",
+        "done": "0x5637464d",
+        "op_ctrl_readback": "0x10000"
+      },
+      "pixels": {
+        "center_in_rect": [
+          248,
+          252,
+          0
+        ],
+        "distinct": 1,
+        "height": 12,
+        "rgb_sha256": "e0ad737205f029305dad833353dea704bf0a55866fe9b7945b75132376de861e",
+        "top_left": [
+          248,
+          252,
+          0
+        ],
+        "width": 16
+      },
+      "program_bytes": 204,
+      "program_sha256": "9eef9e8741d62829471a77f70cf6e8074a8d211530bd98cc2891506b27865d09",
+      "raw_vm_and_frame_match_host_oracle": true,
+      "reset_pc": "0xa0000000",
+      "start_written": "0x80010000",
+      "vram0_sha256": "32e1608949cef0e500b933cb0ca8f0e2307f1c144afbbc055feb8caea1cfe945",
+      "vram1_sha256": "5b63596f462aa71593a26fe39aa920eebff7959615510cf614d09ec47f39b8ab",
+      "x_pixman_override": null
+    },
+    "without_start_bit": {
+      "destination_pitch_pixels": 16,
+      "guest_observations": {
+        "crt_ctrl": "0x305",
+        "device_id": "0x50100a0",
+        "display_addr": "0x1000",
+        "done": "0x5637464d",
+        "op_ctrl_readback": "0x10000"
+      },
+      "pixels": {
+        "center_in_rect": [
+          0,
+          0,
+          248
+        ],
+        "distinct": 2,
+        "height": 12,
+        "rgb_sha256": "9e8359a397e7039a810e9387c021caef1f4dafa3dca4ba8d167b0e8811c68eab",
+        "top_left": [
+          248,
+          252,
+          248
+        ],
+        "width": 16
+      },
+      "program_bytes": 204,
+      "program_sha256": "92170e88fbcbf1799cfabb25ca70e34d295a0e0c60d588e0495888371631f242",
+      "raw_vm_and_frame_match_host_oracle": true,
+      "reset_pc": "0xa0000000",
+      "start_written": "0x10000",
+      "vram0_sha256": "77d0821573951f47c464385b461fcbc4b089e41ea9618ce1b4c0b3ae75d3511c",
+      "vram1_sha256": "5b63596f462aa71593a26fe39aa920eebff7959615510cf614d09ec47f39b8ab",
+      "x_pixman_override": null
+    },
+    "zero_pitch_rejected": {
+      "destination_pitch_pixels": 0,
+      "guest_observations": {
+        "crt_ctrl": "0x305",
+        "device_id": "0x50100a0",
+        "display_addr": "0x1000",
+        "done": "0x5637464d",
+        "op_ctrl_readback": "0x10000"
+      },
+      "pixels": {
+        "center_in_rect": [
+          0,
+          0,
+          248
+        ],
+        "distinct": 2,
+        "height": 12,
+        "rgb_sha256": "9e8359a397e7039a810e9387c021caef1f4dafa3dca4ba8d167b0e8811c68eab",
+        "top_left": [
+          248,
+          252,
+          248
+        ],
+        "width": 16
+      },
+      "program_bytes": 204,
+      "program_sha256": "37177e25e99f16bb8a452f18f5016f217985bcd3271449b91c29f3a54e9f9536",
+      "raw_vm_and_frame_match_host_oracle": true,
+      "reset_pc": "0xa0000000",
+      "start_written": "0x80010000",
+      "vram0_sha256": "77d0821573951f47c464385b461fcbc4b089e41ea9618ce1b4c0b3ae75d3511c",
+      "vram1_sha256": "5b63596f462aa71593a26fe39aa920eebff7959615510cf614d09ec47f39b8ab",
+      "x_pixman_override": null
+    }
+  },
+  "iso_created": false,
+  "oem_pixels_observed": false,
+  "opened_oem_image": false,
+  "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "qmp_helper_sha256": "7e0dd5f65e8572e1a9ff1f3c50f39ae4386e27c4afe449a39f16103b35ce4191",
+  "release": "NO_GO",
+  "system_service_registered": false
+}

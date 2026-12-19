@@ -1,0 +1,90 @@
+{
+  "accounting_quantum_bytes": 2048,
+  "capacity_scenarios": [
+    {
+      "assumed_bytes": 3579904,
+      "assumed_quanta": 1748,
+      "difference_vs_held_lower_bound_quanta": -1,
+      "result": "LESS_THAN_ALREADY_HELD_ROUNDED_PAYLOAD"
+    },
+    {
+      "assumed_bytes": 3581952,
+      "assumed_quanta": 1749,
+      "difference_vs_held_lower_bound_quanta": 0,
+      "result": "NO_FINAL_FIT_CLAIM_MISSING_INPUTS_OR_OVERHEAD"
+    }
+  ],
+  "disc_layout_or_iso_generated": false,
+  "final_fit_known": false,
+  "including_filesystem_overhead": false,
+  "known_held_payload_bytes": 3571380,
+  "known_held_quantized_lower_bound": 1749,
+  "missing_target_roles": [
+    "IL",
+    "IOF",
+    "PDX",
+    "ZONE.CFG"
+  ],
+  "no_sector_locations_assigned": true,
+  "quantum_assumption": "each held artifact rounded separately; no filesystem allocation or physical geometry",
+  "release": "NO_GO",
+  "rows": [
+    {
+      "bytes": 69,
+      "role": "CL",
+      "rounded_accounting_quanta": 1,
+      "rounding_gap_bytes": 1979,
+      "source_sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+    },
+    {
+      "bytes": 59,
+      "role": "CT",
+      "rounded_accounting_quanta": 1,
+      "rounding_gap_bytes": 1989,
+      "source_sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+    },
+    {
+      "bytes": 75,
+      "role": "CTY",
+      "rounded_accounting_quanta": 1,
+      "rounding_gap_bytes": 1973,
+      "source_sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+    },
+    {
+      "bytes": 1750731,
+      "role": "FEA",
+      "rounded_accounting_quanta": 855,
+      "rounding_gap_bytes": 309,
+      "source_sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8"
+    },
+    {
+      "bytes": 1577462,
+      "role": "MP0",
+      "rounded_accounting_quanta": 771,
+      "rounding_gap_bytes": 1546,
+      "source_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    {
+      "bytes": 178654,
+      "role": "RD",
+      "rounded_accounting_quanta": 88,
+      "rounding_gap_bytes": 1570,
+      "source_sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+    },
+    {
+      "bytes": 28018,
+      "role": "RL",
+      "rounded_accounting_quanta": 14,
+      "rounding_gap_bytes": 654,
+      "source_sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+    },
+    {
+      "bytes": 36312,
+      "role": "RT",
+      "rounded_accounting_quanta": 18,
+      "rounding_gap_bytes": 552,
+      "source_sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+    }
+  ],
+  "schema": "omega007-capacity-lower-bound-v1"
+}

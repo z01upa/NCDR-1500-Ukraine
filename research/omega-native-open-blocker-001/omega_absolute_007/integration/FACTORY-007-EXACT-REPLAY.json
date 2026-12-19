@@ -1,0 +1,261 @@
+{
+  "base_commit": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "exact_006_registry": {
+    "bytes": 13308,
+    "path": "mf006-replay.NON_DRIVABLE/LAB-RESOURCE-REGISTRY.json",
+    "sha256": "714196373b54634b6f43f8580294ccf588892e059882736d4581edac4527e29d"
+  },
+  "held_resource_roles": 8,
+  "missing_target_payloads": 4,
+  "native_resources_accepted_here": 0,
+  "profile": "mf005-held-h26-replay",
+  "regression_inventory_sha256": "a0cbf01f82083490f45d4041893a12693a2ee2c52d14a3ebad1ca39d49a8b027",
+  "release_scope": "OFFLINE_AUTHORED_PROTOTYPE_ONLY",
+  "safety": {
+    "acceptance_gates_upgraded_here": false,
+    "blocker_001": "OPEN",
+    "disc_structure_authored": false,
+    "drivable": false,
+    "firmware_modified": false,
+    "installable": false,
+    "iso_created": false,
+    "iso_writer_available": false,
+    "native_acceptance_observed": false,
+    "oem_identifier_written": false,
+    "release": "NO_GO"
+  },
+  "schema": "omega007-typed-lab-factory-v1",
+  "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+  "target_roles_inventoried": 12,
+  "top_level_receipts": {
+    "DETACHED-OBSERVATIONS.json": {
+      "bytes": 3190,
+      "path": "DETACHED-OBSERVATIONS.json",
+      "sha256": "fc3722308cb5b24423abb37312405daed2e2fed6856bf65b9514576a5d9bb636"
+    },
+    "FROZEN-REFERENCE-AUDIT.json": {
+      "bytes": 2670,
+      "path": "FROZEN-REFERENCE-AUDIT.json",
+      "sha256": "a0cbf01f82083490f45d4041893a12693a2ee2c52d14a3ebad1ca39d49a8b027"
+    },
+    "MEDIA-CAPACITY-PREFLIGHT.json": {
+      "bytes": 2692,
+      "path": "MEDIA-CAPACITY-PREFLIGHT.json",
+      "sha256": "cb85152a5ba0830c145d9503fcb661290c8f53be9365d25c6cf06d1438d7f8c7"
+    },
+    "MF006-INDEPENDENT-READBACK.json": {
+      "bytes": 2870,
+      "path": "MF006-INDEPENDENT-READBACK.json",
+      "sha256": "ce665d29f46cfed6ce2af8b528e505360e1901bf401d20cb39c0cb2c9054c2d4"
+    }
+  },
+  "transaction_context_sha256": "7611aed9513a1ce5870578d8d34467d9576bae9bbf6aa65ec63eb1aee064cb11",
+  "typed_resources": {
+    "CL": {
+      "artifact": {
+        "bytes": 69,
+        "path": "mf006-replay.NON_DRIVABLE/held/CL.NON_DRIVABLE.lab",
+        "sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+      },
+      "blocked_at": "held city names and typing only; no active native lookup witness",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "823fa1c6047e15d0e94e17e778f4742d3067732ddd6065746a8a30e9e6500bcb",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-0c704f7313e69ee4d7f8d25772fbf6002f506ab897b2373e40a3ae80a1c87b15"
+    },
+    "CT": {
+      "artifact": {
+        "bytes": 59,
+        "path": "mf006-replay.NON_DRIVABLE/held/CT.NON_DRIVABLE.lab",
+        "sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+      },
+      "blocked_at": "held city lookup only; no active native lookup witness",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "fd4f78416d4e0c31617b017846af38a43dfca469f8f03740b36496839f7d550b",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-a952f461b26fca050b57377a9a479fabf5698690b3f493f38786dbbcb02f169f"
+    },
+    "CTY": {
+      "artifact": {
+        "bytes": 75,
+        "path": "mf006-replay.NON_DRIVABLE/held/CTY.NON_DRIVABLE.lab",
+        "sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+      },
+      "blocked_at": "held city namespace only; region registration unresolved",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        7,
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "3be2a9cd4f098b8bb59be83e38138432599d47c90dcc4ccfa12e6832809e7a46",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-fcca66032147e8f3e1b36edde9cd8fb571393105ae5cf41b7119c1bb74c77947"
+    },
+    "FEA": {
+      "artifact": {
+        "bytes": 1750731,
+        "path": "mf006-replay.NON_DRIVABLE/held/FEA.NON_DRIVABLE.lab",
+        "sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8"
+      },
+      "blocked_at": "retained 006 binary; new style/vector probes remain separate; no Atlas pixel witness",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        6,
+        8
+      ],
+      "native_acceptance": false,
+      "record_sha256": "2f97ee4db52cc7beee51ec0d20a66032aae9904864f039d6a2246751a0abb229",
+      "separated_evidence": [
+        "fea-author-closed-cells",
+        "fea-ownership-corpus",
+        "stock-ddi-cpu-observation",
+        "stock-q2-command-observation",
+        "typed-graph-lod-candidate"
+      ],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-f1d0ea4f76d8c95bf4eb9d77fe583ee6f0ef3ab11f1b9118158def4f834d18bd"
+    },
+    "IL": {
+      "artifact": null,
+      "blocked_at": "complete authored callable intersection list not verified",
+      "held_binary_present": false,
+      "historical_acceptance_gates": [
+        9,
+        10
+      ],
+      "native_acceptance": false,
+      "record_sha256": "e25ec09827ede6003082932823e7b2d3280b434aa81e0c56ae274690a8d025c3",
+      "separated_evidence": [],
+      "state": "no_author_resource_or_native_witness",
+      "upstream_inventory_id": null
+    },
+    "IOF": {
+      "artifact": null,
+      "blocked_at": "complete authored global intersection linkage not verified",
+      "held_binary_present": false,
+      "historical_acceptance_gates": [
+        9,
+        10
+      ],
+      "native_acceptance": false,
+      "record_sha256": "6cad70d20a4417950e9bac59e5da25abe48c926d54c3ab57181476a7c165e85a",
+      "separated_evidence": [],
+      "state": "no_author_resource_or_native_witness",
+      "upstream_inventory_id": null
+    },
+    "MP0": {
+      "artifact": {
+        "bytes": 1577462,
+        "path": "mf006-replay.NON_DRIVABLE/held/MP0.NON_DRIVABLE.lab",
+        "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+      },
+      "blocked_at": "full graph and metric words checked offline; regional identity and genuine stock open unresolved",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        6,
+        7
+      ],
+      "native_acceptance": false,
+      "record_sha256": "bc15fbfd263808048ac6ba152b9c57cc38bc49b548e2ccf7bf5f568c8f2c63a8",
+      "separated_evidence": [
+        "road-ir"
+      ],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-3d30195ea8f9f9e5bdd8d94bc6953982624c17c8111fe57e21036ab14b345eca"
+    },
+    "PDX": {
+      "artifact": null,
+      "blocked_at": "bounded primary/secondary replay only; authored section construction and complete resource missing",
+      "held_binary_present": false,
+      "historical_acceptance_gates": [
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "4b538e463991c613545d3d5df7c5cf985e129b5b402c9c67bc6540f226aefd8e",
+      "separated_evidence": [
+        "author-pdx-s5-binding",
+        "pdx-native-integer-leaves",
+        "pdx-secondary-corpus"
+      ],
+      "state": "quarantined_or_bounded_evidence_no_complete_resource",
+      "upstream_inventory_id": null
+    },
+    "RD": {
+      "artifact": {
+        "bytes": 178654,
+        "path": "mf006-replay.NON_DRIVABLE/held/RD.NON_DRIVABLE.lab",
+        "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+      },
+      "blocked_at": "typed city and S7 associations checked offline; live destination unresolved",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        9,
+        10
+      ],
+      "native_acceptance": false,
+      "record_sha256": "6a22d74a27377b6fe8c9ff51408e5da075dabd5e722f6c1a6ba2b5e321866c65",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-c21fd080372cf7d512ea1b836c03a5010c23ca34e858a7b8fb3826ee91b24f1a"
+    },
+    "RL": {
+      "artifact": {
+        "bytes": 28018,
+        "path": "mf006-replay.NON_DRIVABLE/held/RL.NON_DRIVABLE.lab",
+        "sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+      },
+      "blocked_at": "held street labels only; live search unresolved",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "85d2fc7e9b0dfbbeeb2f98773ff076b59cbc05e5225451e2bccb4e04190ea4c2",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-f0098780117207c0a4b0f2d28b6b03b15ba7a34eac29e3a6d845c615598a6dc6"
+    },
+    "RT": {
+      "artifact": {
+        "bytes": 36312,
+        "path": "mf006-replay.NON_DRIVABLE/held/RT.NON_DRIVABLE.lab",
+        "sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+      },
+      "blocked_at": "typed lookup offsets checked offline; live street search unresolved",
+      "held_binary_present": true,
+      "historical_acceptance_gates": [
+        9
+      ],
+      "native_acceptance": false,
+      "record_sha256": "a18c81467d7470c3cee27ace8bd25038b2849443b34ffeef4c4c97a1e5099a16",
+      "separated_evidence": [],
+      "state": "held_unchanged_binary_no_native_acceptance",
+      "upstream_inventory_id": "obs-5e5a670bf393e59f4cd0f85277a78ec9bdbd8578a6565866409b1a51609c0f85"
+    },
+    "ZONE.CFG": {
+      "artifact": null,
+      "blocked_at": "authorized new edition or compatible authored region activation not demonstrated",
+      "held_binary_present": false,
+      "historical_acceptance_gates": [
+        7
+      ],
+      "native_acceptance": false,
+      "record_sha256": "320c03355a292bc364a3af86290be7a00496dc1684c504ececed01f50dfd241e",
+      "separated_evidence": [],
+      "state": "no_author_resource_or_native_witness",
+      "upstream_inventory_id": null
+    }
+  }
+}

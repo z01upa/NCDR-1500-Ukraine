@@ -1,0 +1,187 @@
+{
+  "actual_sh4_pc_before_after": "0xa0000000",
+  "atlas_frame": false,
+  "author_admitted": false,
+  "backend_read_floor_verified": true,
+  "backend_write_bytes": 0,
+  "baseline": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "cached_or_injected_bytes": false,
+  "cpu_executed": false,
+  "ejected": {
+    "is_inserted": false,
+    "read_only": null,
+    "tray_open": true
+  },
+  "empty_sense": {
+    "asc": 58,
+    "ascq": 0,
+    "bytes_received": 18,
+    "cdb_hex": "030000001200000000000000",
+    "error_register": 0,
+    "key": 2,
+    "phase_bytes": [
+      18
+    ],
+    "reason": 3,
+    "status": 80
+  },
+  "empty_test_unit_ready": {
+    "bytes_received": 0,
+    "cdb_hex": "000000000000000000000000",
+    "error_register": 32,
+    "phase_bytes": [],
+    "reason": 3,
+    "status": 65
+  },
+  "evidence_class": "virtual_device_qtest_not_oem_or_fs_read",
+  "genuine_atapi_mode_controls": {
+    "actual_sense": {
+      "asc": 36,
+      "ascq": 0,
+      "bytes_received": 18,
+      "cdb_hex": "030000001200000000000000",
+      "error_register": 0,
+      "key": 5,
+      "phase_bytes": [
+        18
+      ],
+      "reason": 3,
+      "status": 80
+    },
+    "actual_supported_medium_type": 112,
+    "independent_supported": {
+      "bytes_received": 16,
+      "cdb_hex": "5a0001000000000010000000",
+      "error_register": 0,
+      "phase_bytes": [
+        16
+      ],
+      "reason": 3,
+      "status": 80
+    },
+    "stock_exact": {
+      "bytes_received": 0,
+      "cdb_hex": "5a0000000000000010000000",
+      "error_register": 80,
+      "phase_bytes": [],
+      "reason": 3,
+      "status": 65
+    }
+  },
+  "initial_read": {
+    "bytes_received": 14336,
+    "cdb_hex": "280000012ff1000007000000",
+    "error_register": 0,
+    "host_logical_bytes": 21578,
+    "p80_independent_host_inflate_sha256": "d0d078360f124fd9d583db7b7ba3eb70e6c6822e5781032130757cd564c053c9",
+    "p80_stored_sha256": "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c",
+    "phase_bytes": [
+      14336
+    ],
+    "reason": 3,
+    "status": 80,
+    "whole_window_sha256": "b895418025443442d00cc7084a4f7c0aae2f75caf34b9b08bc7182eaeded13b8"
+  },
+  "initial_ready": {
+    "bytes_received": 0,
+    "cdb_hex": "000000000000000000000000",
+    "error_register": 0,
+    "phase_bytes": [],
+    "reason": 3,
+    "status": 80
+  },
+  "initially_inserted": {
+    "is_inserted": true,
+    "read_only": true,
+    "tray_open": false
+  },
+  "iso_created": false,
+  "live_w32a": false,
+  "native_file_read": false,
+  "native_inflate": false,
+  "opened_original_read_only": true,
+  "original_sha256_before_and_after": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "read_after_reinsert": {
+    "bytes_received": 14336,
+    "cdb_hex": "280000012ff1000007000000",
+    "error_register": 0,
+    "host_logical_bytes": 21578,
+    "p80_independent_host_inflate_sha256": "d0d078360f124fd9d583db7b7ba3eb70e6c6822e5781032130757cd564c053c9",
+    "p80_stored_sha256": "eeb1718fa726253866a3f5d50b7ce999b9bcfd2f02fd978053ecf6a24126dc2c",
+    "phase_bytes": [
+      14336
+    ],
+    "reason": 3,
+    "status": 80,
+    "whole_window_sha256": "b895418025443442d00cc7084a4f7c0aae2f75caf34b9b08bc7182eaeded13b8"
+  },
+  "readiness_after_reinsert": [
+    {
+      "failed_ready": {
+        "bytes_received": 0,
+        "cdb_hex": "000000000000000000000000",
+        "error_register": 32,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      },
+      "sense": {
+        "asc": 58,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 2,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      }
+    },
+    {
+      "failed_ready": {
+        "bytes_received": 0,
+        "cdb_hex": "000000000000000000000000",
+        "error_register": 96,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      },
+      "sense": {
+        "asc": 40,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 6,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      }
+    },
+    {
+      "ready": {
+        "bytes_received": 0,
+        "cdb_hex": "000000000000000000000000",
+        "error_register": 0,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 80
+      }
+    }
+  ],
+  "reinserted": {
+    "is_inserted": true,
+    "read_only": true,
+    "tray_open": false
+  },
+  "release": "NO_GO",
+  "schema": "mf007-qemu-r2d-live-atapi-control-v1",
+  "scope": "single real QEMU process, CPU paused, actual original optical backend",
+  "siemens_code_started": false,
+  "taskfile_signature": "0xeb14"
+}

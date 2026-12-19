@@ -1,0 +1,100 @@
+{
+  "accepted_gate_01": false,
+  "addressed_image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "base": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "guest_executable_built": false,
+  "guest_execution_observed": false,
+  "layout": {
+    "bytes": 352,
+    "first_fault_at": 24,
+    "phase_at": 20,
+    "sample_bytes": 92,
+    "sample_payload_at": 28,
+    "samples_at": 76
+  },
+  "live_filesys_w32a_registration": false,
+  "native_rom_bytes_observed": false,
+  "negative_basename_absent_in_frozen_rom_tables_only": true,
+  "negative_path": "\\Windows\\__OMEGA_007_ABSENT_9A371EDB__.FNT",
+  "release": "NO_GO",
+  "rom_directory_counts": {
+    "files": 619,
+    "modules": 154
+  },
+  "schema": "omega-007-rom-probe-offline-receipt-v1",
+  "scope": "offline_reference_and_synthetic_abi",
+  "source_manifest_sha256": {
+    "rom_probe_abi.h": "0ec93580d14dbd7796a8250c77d635e70f7535a0dc561176e4d6c5ca70363950",
+    "rom_probe_layout.c": "eb5b120bde0683c9af252c6c32cfb322f2143504a3ce43d01ea96e74f0e36cc8",
+    "rom_probe_observation.py": "df79ecfca4c862d89c07dbc69ce549aa6eb0f3bfa20393c426b055b366d7a10a",
+    "rom_probe_receipt.py": "7d62f694f8649ae5e5fa9f504e5af866723f9c2ed9d7a765aa6a88ba1c4f6c45",
+    "rom_probe_wince.c": "b00f2f487ab19652c53a1b1b4a462a6850384908f5226c7d00c54f057843f10b",
+    "test_rom_probe_observation.py": "9f0d59e47179c4b0a75cb550db2d307728632c7a16f8f9280f2d3d763e1df8f8"
+  },
+  "stock_reference_sha256": "c986cfd437d6254257a47baff290e4e8d1282e56c4a7f2c181d6dd965776b57f",
+  "synthetic_probe_receipt": {
+    "accepted_gate_01": false,
+    "app_contract_and_bytes_match": true,
+    "authenticated_native_session": false,
+    "base": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+    "cleanup": {
+      "rom_close_attempted": true,
+      "rom_close_succeeded": true
+    },
+    "confirmed_call_prefix": [
+      "rom_path_attributes",
+      "createfile_rom",
+      "file_size",
+      "seek_head",
+      "read_head",
+      "seek_tail",
+      "read_tail",
+      "seek_eof",
+      "read_eof",
+      "close_rom",
+      "missing_path_open"
+    ],
+    "first_mismatching_byte_control": null,
+    "first_unmet_probe_step": null,
+    "observation_complete": true,
+    "observations": [
+      {
+        "actual": 64,
+        "matches": true,
+        "offset": 0,
+        "requested": 64,
+        "sha256": "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553"
+      },
+      {
+        "actual": 11,
+        "matches": true,
+        "offset": 6652,
+        "requested": 64,
+        "sha256": "88bd9ec36fc9614d44e4b596234fe70c50daf9f8e10faf4ea328e1afa5253477"
+      },
+      {
+        "actual": 0,
+        "matches": true,
+        "offset": 6663,
+        "requested": 64,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "operator_claimed_w32a_marker": false,
+    "phase": "complete",
+    "recorded_errors": {
+      "attributes_error": 0,
+      "close_error": 0,
+      "missing_error": 2,
+      "open_error": 0,
+      "size_error": 0
+    },
+    "release": "NO_GO",
+    "schema": "omega-007-rom-observation-review-v1",
+    "scope": "synthetic",
+    "source_path": "\\Windows\\LK841_17.fnt",
+    "state": "synthetic_control_only",
+    "stock_reference_receipt_sha256": "c986cfd437d6254257a47baff290e4e8d1282e56c4a7f2c181d6dd965776b57f"
+  },
+  "two_host_build_reports_equal": true
+}

@@ -1,0 +1,78 @@
+{
+  "acceptance_gates_closed_here": [],
+  "graph_scope": {
+    "cty_sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836",
+    "fea_sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8",
+    "mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+    "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+  },
+  "held_resource_changes": 0,
+  "legacy_receipt_inventory": {
+    "fea-author-closed-cells": {
+      "role": "FEA",
+      "scope": "AUTHOR_CANDIDATES_QUARANTINED",
+      "sha256": "65bbed50845f29786a9ffb763b6286a56b5522b61c4e570ce01840ddf33f9da9"
+    },
+    "fea-ownership-corpus": {
+      "role": "FEA",
+      "scope": "ORIGINAL_GEOMETRY_CORPUS_ONLY",
+      "sha256": "482ff24c7c7227358e9b0ad0e1e7285aec455d465f54eeb2039f473b01d15883"
+    },
+    "pdx-native-integer-leaves": {
+      "role": "PDX",
+      "scope": "BOUNDED_STOCK_INTEGER_LEAVES_ONLY",
+      "sha256": "ac5bc4d6b992563fb3d40eb5411f3f1293fad8c90ef6798d90dc1da08496c01f"
+    },
+    "pdx-secondary-corpus": {
+      "role": "PDX",
+      "scope": "ORIGINAL_SELECTED_ORDER_REPLAY_ONLY",
+      "sha256": "75df2ee2573f813426e530c2432ec418bcebcee30ed25b36fa4111643180d6d6"
+    },
+    "road-ir": {
+      "role": "MP0",
+      "scope": "READ_ONLY_SOURCE_ROAD_IR",
+      "sha256": "5f416bc3025b23033578254382047939a401d7f9cb36119608b5d85231eaddd6"
+    }
+  },
+  "release": "NO_GO",
+  "reviewed_new_observations": {
+    "author-pdx-s5-binding": {
+      "no_native_gate_claim": true,
+      "role": "PDX",
+      "scope": "TYPED_AUTHOR_EDGE_REFERENCE_FRAGMENT_ONLY_NO_POI_ROWS",
+      "sha256": "717e3a13b8bc95111daee369217fb095324169d5e3d2805d0247a8d75d46f838"
+    },
+    "original-media-host-reconciliation": {
+      "no_native_gate_claim": true,
+      "role": "MEDIA_SCOPE",
+      "scope": "EIGHT_EXACT_ORIGINALS_HOST_CROSSCHECK_ONLY_NOT_CDFS",
+      "sha256": "55331ffde3039dcd9378f7fcccbf6bbb3573d8f2f4b7fab21364a152724e7b66"
+    },
+    "rom-w32a-offline-probe": {
+      "no_native_gate_claim": true,
+      "role": "SYSTEM_SCOPE",
+      "scope": "OFFLINE_EXACT_ROM_REFERENCE_AND_SYNTHETIC_ABI_ONLY_NO_W32A",
+      "sha256": "d0b28b0a539f330dfe0d6595a902f4dc5635c7499982e9f41c89e96ca6f6eb18"
+    },
+    "stock-ddi-cpu-observation": {
+      "no_native_gate_claim": true,
+      "role": "FEA",
+      "scope": "STOCK_CPU_WRITES_TO_CALLER_BUFFER_ONLY_NOT_ATLAS",
+      "sha256": "795561bbb8edfe319a031fcdf24649a50cb10de695f763f7a2efa89e209a3de1"
+    },
+    "stock-q2-command-observation": {
+      "no_native_gate_claim": true,
+      "role": "FEA",
+      "scope": "EXACT_ORIGINAL_AND_DETACHED_FEA_COMMAND_BYTES_ONLY_NO_Q2_PIXELS",
+      "sha256": "60876853683496347b1e90f64c832f4d29eb76641b1aa5b90272ecb82db23e1d"
+    },
+    "typed-graph-lod-candidate": {
+      "no_native_gate_claim": true,
+      "role": "FEA",
+      "scope": "SEPARATE_AUTHOR_LOD_CANDIDATE_BOUND_TO_HELD_MP0_NOT_STAGED_HERE",
+      "sha256": "e6e454bdd0ad7a72c6b00080992e22c55027b4ac442a3ac2dd0bcb1288d1b412"
+    }
+  },
+  "schema": "omega007-detached-observations-v1",
+  "upstream_packet_sha256": "582f152c23d5214ebf0cfb7235ce4a8f0af6f5fc50b95f9b7c8c79375f478bdd"
+}

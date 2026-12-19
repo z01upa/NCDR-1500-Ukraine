@@ -1,0 +1,50 @@
+{
+  "actual_oem_handoff_proved": false,
+  "baseline": "2875b66de35029b05fa3d7714e6a9797087bbc90",
+  "candidate_handoff_from_previous": "0x8C1F0004",
+  "execution": "live QEMU monitor map with CPU paused at reset",
+  "existing_oem_transport_has_reset_bytes": false,
+  "native_gate_advanced": false,
+  "oem_iso_opened": false,
+  "oem_started": false,
+  "physical_map": {
+    "ide-mmio.1": {
+      "first": "0x14001000",
+      "kind": "i/o",
+      "last": "0x1400101f"
+    },
+    "ide-mmio.2": {
+      "first": "0x1400080c",
+      "kind": "i/o",
+      "last": "0x1400080f"
+    },
+    "r2d-fpga": {
+      "first": "0x4000000",
+      "kind": "i/o",
+      "last": "0x400003f"
+    },
+    "r2d.flash": {
+      "first": "0x0",
+      "kind": "romd",
+      "last": "0xffffff"
+    },
+    "sm501.local": {
+      "first": "0x10000000",
+      "kind": "ram",
+      "last": "0x107fffff"
+    },
+    "sm501.mmio": {
+      "first": "0x13e00000",
+      "kind": "i/o",
+      "last": "0x13ffffff"
+    }
+  },
+  "pinned_previous_oem_mapping_sha256": "e2ad277a331eefe8a5889de779b3ca9b2f879f6b7caef7361a598b58547468c1",
+  "pinned_previous_oem_reset_sha256": "467049b9d00a2a7734ad9d6b6063516d8a592561f4a43e38ebff623c85b14a04",
+  "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "release": "NO_GO",
+  "reset_pc": "0xa0000000",
+  "stock_ddi_vram_at_r2d_fpga": true,
+  "stock_optical_windows_match_r2d": false,
+  "stock_ready_mapping_observed": false
+}

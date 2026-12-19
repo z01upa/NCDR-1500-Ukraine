@@ -1,0 +1,50 @@
+{
+  "detached_evidence_sha256": null,
+  "detached_pdx_primary": false,
+  "held_binaries": 1,
+  "independent_artifacts_checked": 3,
+  "installable": false,
+  "profile": "osm-straight-mp0-detached",
+  "registry_sha256": "03fa22ce35af76e3fa82a466855e6254ec0252ba5dc4567104d8fd0618cafed5",
+  "release": "NO_GO",
+  "roles_checked": 23,
+  "schema": "omega006-independent-registry-readback-v1",
+  "two_distinct_clean_builds_byte_identical": true,
+  "verification": {
+    "access_direction_turns_or_native_route_certified": false,
+    "bbox_e7": [
+      361080000,
+      499570000,
+      361240000,
+      499670000
+    ],
+    "metric_readback": {
+      "decimal_digits": 65,
+      "h26_used": false,
+      "independent_readback": true,
+      "logical_edges": 402,
+      "max_raw": 824,
+      "max_stored": 406,
+      "max_word": 876,
+      "min_word": 2,
+      "mp0_sha256": "c5e880ff26f8ed2bd036c9d66e9841a9cb493b9549e3318185a044e140a3080a",
+      "parcels": 22,
+      "physical_s5": 443,
+      "reciprocal_pairs": 41,
+      "release": "NO_GO",
+      "source_sha256": "327a892af5ba941705285144b8ebf56ae432963e6cd79a0c139935ddbfd711af"
+    },
+    "private_witness_sha256": "d4800953018156dcafc58c93da07a6d8aca8f7b129a73b6d04874713b0e12bf1",
+    "release": "NO_GO",
+    "schema": "omega006-straight-independent-readback-v1",
+    "source_completeness": {
+      "excluded_by_reason": {
+        "ambiguous_quantization": 3,
+        "outside_bbox": 247
+      },
+      "ignored_nonroad_or_area_ways": 308,
+      "independently_retained": 402,
+      "transit_directions_or_access_not_inferred": true
+    }
+  }
+}

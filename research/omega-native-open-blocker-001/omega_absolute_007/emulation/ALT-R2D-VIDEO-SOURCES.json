@@ -1,0 +1,60 @@
+{
+  "baseline_boundary_sha256": "e2ad277a331eefe8a5889de779b3ca9b2f879f6b7caef7361a598b58547468c1",
+  "direct_stock_atlas_supported": false,
+  "executable_11_2_verified": false,
+  "operand_model_target": "R2D SM501",
+  "release": "NO_GO",
+  "releases": {
+    "10.0.13": {
+      "files": {
+        "commit": "98f88efe8f07067667b8d9b1a5ce9551d34036c1",
+        "hw/display/sm501.c": "7218f9c4907d3ae39e6a8b4c432e7c630afaa9568e26ee2b6664ae4552083464",
+        "hw/sh4/r2d.c": "e67355e6f3dc82aa9435dd337c85ebf1222b2cc4f49aa46d3a6e4910abea45a7"
+      },
+      "matching_leaf_pins": {
+        "local_rectangle_fill": "87325d3ce7e20e4903f9ae31ba516cabae2648bc08d03371d8851c9d3f61157c",
+        "rgb565_draw_line": "7a8569e6429abcfe48a4750314be3663165b813142a0e935fc164064592577ba",
+        "scanout_projection": "2388e567ce592534bfb2edc8b508b5d83fb0fdd6796e50308d4a4e94fa2eb805"
+      },
+      "offsets": {
+        "SM501_2D_ENGINE": "0x100000",
+        "SM501_DC": "0x80000",
+        "SM501_DC_CRT_CONTROL": "0x200",
+        "SM501_DC_CRT_FB_ADDR": "0x204",
+        "SM501_DC_CRT_H_TOT": "0x20c",
+        "SM501_DC_CRT_V_TOT": "0x214"
+      },
+      "r2d_fpga_physical": "0x04000000",
+      "r2d_mmio_physical": "0x13e00000",
+      "r2d_vram_physical": "0x10000000"
+    },
+    "11.2.0": {
+      "files": {
+        "commit": "88504569ca0b866453260fbc01f7990bbbf40b47",
+        "hw/display/sm501.c": "b591683172d1a6abe4102ae91146e1f66b99ca1ca2abeba6a178ee33d32d6b1c",
+        "hw/sh4/r2d.c": "8e39642dc3d9890863f07e986bfc128e28e4919f972976bab3fb95ba1961a752"
+      },
+      "matching_leaf_pins": {
+        "local_rectangle_fill": "87325d3ce7e20e4903f9ae31ba516cabae2648bc08d03371d8851c9d3f61157c",
+        "rgb565_draw_line": "7a8569e6429abcfe48a4750314be3663165b813142a0e935fc164064592577ba",
+        "scanout_projection": "2388e567ce592534bfb2edc8b508b5d83fb0fdd6796e50308d4a4e94fa2eb805"
+      },
+      "offsets": {
+        "SM501_2D_ENGINE": "0x100000",
+        "SM501_DC": "0x80000",
+        "SM501_DC_CRT_CONTROL": "0x200",
+        "SM501_DC_CRT_FB_ADDR": "0x204",
+        "SM501_DC_CRT_H_TOT": "0x20c",
+        "SM501_DC_CRT_V_TOT": "0x214"
+      },
+      "r2d_fpga_physical": "0x04000000",
+      "r2d_mmio_physical": "0x13e00000",
+      "r2d_vram_physical": "0x10000000"
+    }
+  },
+  "source_only": true,
+  "stock_ddi_windows": [
+    83886080,
+    67108864
+  ]
+}
