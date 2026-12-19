@@ -23,7 +23,7 @@
 (R) — пінований checkout із кампанією, (P) — цей каталог, (Z) — локальний точний архів `MAP-FACTORY-002-H26-FULL-TRANSACTION.zip` із SHA-256 `65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039`. Для локальної штатної перевірки потрібні власні точні BeNeLux CD_7184 і відновлені незмінені модулі ROM (див. [GENESIS 001](../genesis_001/REPLAY.uk.md)), PyPcode 3.3.3. Створити нові окремі вихідні каталоги `A` та `B`. Жодних комерційних образів, бінарних артефактів чи приватних джерельних записів у публікації немає.
 
 ```sh
-P="$R/research/omega-native-open-blocker-001/map_factory_005"
+P="$R/research/omega-native-open-blocker-001/omega_absolute_005"
 F="MF005.NON_DRIVABLE.MP0.lab"
 ORG="$P/../map_factory_002/H26.MAP-FACTORY-002.NON_DRIVABLE.MP0.lab"
 PYTHONHASHSEED=313 python -B "$P/mp0_full_candidate.py" build --repo "$R" --output "$A/$F" >"$A/build.json"
