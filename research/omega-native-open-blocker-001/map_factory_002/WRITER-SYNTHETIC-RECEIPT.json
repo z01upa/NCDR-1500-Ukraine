@@ -1,0 +1,144 @@
+{
+  "_note": "Integer grid, not road or address data.",
+  "checks": {
+    "all_s7_bytes_and_all_physical_keys_unchanged": true,
+    "candidate_max_word": 65,
+    "candidate_min_word": 2,
+    "candidate_word_2_count": 1,
+    "candidate_word_3_count": 2,
+    "compression_zlib_runtime": "1.4",
+    "evidence_by_physical_copy": {
+      "BELOW_ORIGINAL_WORD_FLOOR_2_OR_3_LOCAL_STOCK_READER_ONLY": 3,
+      "MF001_EMPIRICAL_STRAIGHT_RULE_APPLIED_TO_EXACT_AUTHORED_XY": 2
+    },
+    "independent_raw_byte_inverse_for_every_parcel": true,
+    "independent_s5_words_read_back": 5,
+    "input_plus90": 0,
+    "layout_only_changes": [
+      "S5+10 LE32",
+      "physical descriptor offset/stored size",
+      "physical data extent at +90 only if it was nonzero"
+    ],
+    "max_raw_bytes": 131,
+    "max_stored_bytes": 86,
+    "min_raw_headroom": 65404,
+    "mp0_plus64_unchanged": true,
+    "output_plus90": 0,
+    "packed_overflow_count": 0,
+    "parcel_descriptor_summary_sha256": "27db70588e1d13f7ed1ced147b9cdb639d0515052ac680c0eceb553c2aeb8be2",
+    "raw_fallback_parcels": 0,
+    "raw_overflow_count": 0,
+    "stored_size_changes": 3
+  },
+  "crosswalk_sha256": "9096b42d96c367d8a87bae5e1ee75df59b5f0e78aba6bf0a4387fba09f43bae5",
+  "drivable": false,
+  "input_sha256": "c58f0aadd059348049ab8040b0333fe8b8ea7a4b90780d56d20b742dd47e80ac",
+  "installable": false,
+  "keys": [
+    {
+      "flags": 32,
+      "key": "0x00000000",
+      "ordinal": 0,
+      "parcel": 0,
+      "word": 3,
+      "xy": [
+        [
+          1000,
+          4500000
+        ],
+        [
+          1001,
+          4500000
+        ]
+      ]
+    },
+    {
+      "flags": 8224,
+      "key": "0x00000001",
+      "ordinal": 1,
+      "parcel": 0,
+      "word": 65,
+      "xy": [
+        [
+          1001,
+          4500000
+        ],
+        [
+          1026,
+          4500001
+        ]
+      ]
+    },
+    {
+      "flags": 4128,
+      "key": "0x00001000",
+      "ordinal": 0,
+      "parcel": 1,
+      "word": 65,
+      "xy": [
+        [
+          1001,
+          4500000
+        ],
+        [
+          1026,
+          4500001
+        ]
+      ]
+    },
+    {
+      "flags": 32,
+      "key": "0x00001001",
+      "ordinal": 1,
+      "parcel": 1,
+      "word": 3,
+      "xy": [
+        [
+          1026,
+          4500001
+        ],
+        [
+          1027,
+          4500001
+        ]
+      ]
+    },
+    {
+      "flags": 32,
+      "key": "0x00002000",
+      "ordinal": 0,
+      "parcel": 2,
+      "word": 2,
+      "xy": [
+        [
+          2000,
+          5000000
+        ],
+        [
+          2001,
+          5000000
+        ]
+      ]
+    }
+  ],
+  "native_accepted": false,
+  "new_words": [
+    3,
+    65,
+    65,
+    3,
+    2
+  ],
+  "old_words": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "output_sha256": "38173def964133f438ff33eeb216576af5583917bdd7b17794362a5702fd1a68",
+  "release": "NO_GO",
+  "scope": "SYNTHETIC_WRITER_INDEPENDENT_READBACK_CONTROL_NOT_H26_NOT_OEM",
+  "source_preflight_sha256": "23abe5bafd30fe85ff9d9744541a7cd6cb6ebbf3f4a8f21df7cf88cf96514143",
+  "source_sha256": "3363a7821052e2a539f8617ec2a029f01cb3744169ebca467a458ed4541833c0"
+}
