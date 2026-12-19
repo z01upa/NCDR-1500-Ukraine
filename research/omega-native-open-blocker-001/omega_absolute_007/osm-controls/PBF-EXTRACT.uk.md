@@ -21,3 +21,26 @@ PYTHONHASHSEED=29 OSMIUM_POOL_THREADS=2 python -B osm_pbf_sparse_007.py \
   --sha256 f2f0c87351f550609dce2a6650121c912fd4cdcf798a02aeb74b97b783244b9c \
   --output "$RUN/extract-29" | cmp - osm-controls/PBF-ROAD-EXTRACT.json
 ```
+
+Дві чисті вибірки (`PYTHONHASHSEED=29` і `97`) дали однакові байти всіх трьох XML і квитанції. Пінований старий профіль компіляції відхилив 18 223 588-байтний прямокутник Кривого Рогу на ліміті входу 16 MiB. Проміжна південна вибірка пройшла читання джерела, але була відхилена під час стадії ліміту запису окремого артефакта 20 MiB. Ліміти не змінювалися; це не обмеження формату Siemens.
+
+Для [окремого меншого прямокутника Кривого Рогу](PBF-KRYVYI-RIH-TILE-SOURCE.json) дві чисті компіляції дали однаковий вимкнений MP0 на **22 240 логічних входжень / 22 489 фізичних S5**; незалежний читач перевірив увесь файл, 16 парселів і 249 взаємних копій. За межами залишено 1 146 входжень, ще 21 неоднозначне квантування відхилено. Немає підтвердження напрямків, доступу, поворотів, робочих адрес або маршруту. Повні великі прямокутники лишаються лише вихідними дорожніми XML.
+
+```sh
+python -B osm_pbf_sparse_007.py --source "$RUN/extract-29/kryvyi-rih.roads.osm" \
+ --regions osm-controls/PBF-KRYVYI-RIH-TILE.json \
+ --sha256 e141906e4c5aa10f2b3c0ed6b37b1727ad51280d71b0f3ad64ea60cd8cbb3abb \
+ --output "$RUN/tile-input" | cmp - osm-controls/PBF-KRYVYI-RIH-TILE-SOURCE.json
+V6="$REPO/research/omega-native-open-blocker-001/omega_absolute_006"
+CFG=osm-controls/PBF-KRYVYI-RIH-TILE-CONFIG.json
+SRC="$RUN/tile-input/kryvyi-rih-pbf-quarter.roads.osm"
+for seed in 239 487; do
+ PYTHONHASHSEED="$seed" python -B "$V6/map_factory_006.py" --repo "$REPO" \
+   --config "$CFG" --osm "$SRC" --output "$RUN/tile-$seed.NON_DRIVABLE"
+done
+python -B "$V6/registry_readback.py" --repo "$REPO" --config "$CFG" --osm "$SRC" \
+ --output "$RUN/tile-239.NON_DRIVABLE" --second "$RUN/tile-487.NON_DRIVABLE" \
+ | cmp - osm-controls/PBF-KRYVYI-RIH-TILE-READBACK.json
+```
+
+Фасад 007 незалежно повторив цей більший контроль з `PYTHONHASHSEED=325` і `619`; [квитанція](PBF-KRYVYI-RIH-TILE-FACTORY-007.json) перевірила дві повні капсули, 9 артефактів і 12 ролей. Для відтворення замінити крок побудови на `python -B integration/map_factory_007.py build` із тими самими `--repo`, `--config`, `--osm` та свіжим `--output`; потім виконати `verify` з двома каталогами `--output` і `--second`.
