@@ -1,0 +1,89 @@
+{
+  "alloc_returned": false,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "cases": {
+    "earlier_opaque_boot_worker": {
+      "call": "0x8C1FD8FC",
+      "caller_r5_zero": true,
+      "caller_r6": 1,
+      "delay_slot_instruction_address": "0x8C1FBD5C",
+      "entry": "0x8C1FD8F4",
+      "executed_pcs_sha256": "d7e199f79349cd3a57532039f1c19f322cf21614869eefe776fd7061a45c5b00",
+      "halted_unit_count": 21,
+      "helper": "0x8C1FBD3C",
+      "missing_read_address": "0x8D4FBA4C",
+      "missing_read_width": 4,
+      "preallocation_target": "0x8C2020A8",
+      "proposed_allocation_flags": "0x00202000",
+      "proposed_protection": 1,
+      "proposed_virtual_alloc_size": 65536,
+      "read_boundary_pc": "0x8C1FBD5A",
+      "stack_bytes_written": 20,
+      "target_executed": false,
+      "worker_entry": "0x8C1FB2D0"
+    },
+    "filesys_boot_worker": {
+      "call": "0x8C1FD906",
+      "caller_r5_zero": true,
+      "caller_r6": 3,
+      "delay_slot_instruction_address": "0x8C1FBD5C",
+      "entry": "0x8C1FD900",
+      "executed_pcs_sha256": "fee24c6bc69185409f9efaef702f8068d7dd2d6e2a8f9519d5bced478ed64ae6",
+      "halted_unit_count": 20,
+      "helper": "0x8C1FBD3C",
+      "missing_read_address": "0x8D4FBA4C",
+      "missing_read_width": 4,
+      "preallocation_target": "0x8C2020A8",
+      "proposed_allocation_flags": "0x00202000",
+      "proposed_protection": 1,
+      "proposed_virtual_alloc_size": 65536,
+      "read_boundary_pc": "0x8C1FBD5A",
+      "stack_bytes_written": 20,
+      "target_executed": false,
+      "worker_entry": "0x8C1FCE64"
+    }
+  },
+  "filesys_started": false,
+  "hooks_or_system_response_injection": false,
+  "identity_publication_static_only": {
+    "client_alias": "0x00005808",
+    "crt_consumer": "0x01FA9A04",
+    "live_value_observed": false,
+    "p1_destination": "0x8D4F1808",
+    "publisher": "0x8C1F5448",
+    "scheduler_selection_target": "0x8C1FB744",
+    "thread_object_relative_source": "0x0000003C",
+    "tlb_instruction": "0x8C1F5622"
+  },
+  "inputs": {
+    "addressed_image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "coredll_text_sha256": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+    "nk_text_sha256": "ff5d38464459792fda08ea3a7dc128316758823a90412abe13a7dcb0ddfefcf1",
+    "pypcode": "3.3.3",
+    "restored_rom_map_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "vm_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8"
+  },
+  "media_read": false,
+  "observed_scope": "isolated stock pre-allocation instructions only",
+  "pinned_allocator": {
+    "backend": "0x8C2020A8",
+    "kernel_dispatch_slot": 3,
+    "name": "VirtualAlloc",
+    "public_ordinal": 524,
+    "public_va": "0x01FA8D44"
+  },
+  "provider_opened": false,
+  "release": "NO_GO",
+  "schema": "mf005-nk-boot-thread-prerequisites-v1",
+  "stock_initializer_copy_description": {
+    "copied_bytes": 737,
+    "destination": "0x8D4F1C00",
+    "initialized_bytes": 49124,
+    "initializer_executed_in_this_experiment": false,
+    "initializer_state_supplied": false,
+    "missing_operand_in_recorded_zero_tail": true,
+    "source": "0x8C2173C0"
+  },
+  "thread_created": false,
+  "w32a_registered": false
+}

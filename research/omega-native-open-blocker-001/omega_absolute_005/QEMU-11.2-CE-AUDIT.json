@@ -1,0 +1,104 @@
+{
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "coredll_createfilew_observed": false,
+  "live_w32a": false,
+  "long_reads": {
+    "BCR1": {
+      "dedicated_case": true,
+      "line": 218
+    },
+    "INTEVT": {
+      "dedicated_case": true,
+      "line": 245
+    },
+    "MMUCR": {
+      "dedicated_case": true,
+      "line": 231
+    },
+    "PTEA": {
+      "dedicated_case": false,
+      "default_error_and_abort": true
+    },
+    "PTEH": {
+      "dedicated_case": true,
+      "line": 233
+    },
+    "PTEL": {
+      "dedicated_case": true,
+      "line": 235
+    }
+  },
+  "long_writes": {
+    "BCR1": {
+      "dedicated_case": true,
+      "line": 340
+    },
+    "MMUCR": {
+      "dedicated_case": true,
+      "line": 370
+    },
+    "PTEA": {
+      "dedicated_case": true,
+      "line": 386
+    },
+    "PTEH": {
+      "dedicated_case": true,
+      "line": 376
+    },
+    "PTEL": {
+      "dedicated_case": true,
+      "line": 383
+    }
+  },
+  "r2d_static": {
+    "equivalence_to_ncdr_optical_controller_proven": false,
+    "kernel_parameter_uses_r2d_linux_boot_vector": true,
+    "on_board_cf_control": "0x1400080C",
+    "on_board_cf_data": "0x14001000",
+    "on_board_cf_interrupt": "CF_IDE",
+    "physical_nk_1k_context_page_in_declared_sdram": true,
+    "r2d_sdram_size": 67108864,
+    "r2d_sdram_start": 201326592
+  },
+  "release": "NO_GO",
+  "reviewed_tag": "v11.2.0",
+  "schema": "mf005-qemu-11.2.0-ce-source-audit-v1",
+  "sh4_binary_built_or_run": false,
+  "sh7750_source_byte_equal_to_genesis_v11_1_3": true,
+  "siemens_reset_handoff_known": false,
+  "sources": {
+    "Kconfig": {
+      "sha256": "659c3a31ab435e9a384b14d653ffd72fa7d69e5d55ab4ea108b591761c0977b4",
+      "upstream": "https://github.com/qemu/qemu/blob/88504569ca0b866453260fbc01f7990bbbf40b47/hw/sh4/Kconfig"
+    },
+    "VERSION": {
+      "sha256": "3526d874c7f95a2f3dd35c980afbd2fe166f1a181bf3ec02f101df8a9ec0d8ca",
+      "upstream": "https://github.com/qemu/qemu/blob/88504569ca0b866453260fbc01f7990bbbf40b47/VERSION"
+    },
+    "r2d.c": {
+      "sha256": "8e39642dc3d9890863f07e986bfc128e28e4919f972976bab3fb95ba1961a752",
+      "upstream": "https://github.com/qemu/qemu/blob/88504569ca0b866453260fbc01f7990bbbf40b47/hw/sh4/r2d.c"
+    },
+    "sh7750.c": {
+      "sha256": "d69060de8c42da410142414476e4330bbdb46bdef28a621b38249aa30af820d4",
+      "upstream": "https://github.com/qemu/qemu/blob/88504569ca0b866453260fbc01f7990bbbf40b47/hw/sh4/sh7750.c"
+    }
+  },
+  "supported_environment_scope": "source inspection; no execution or vendor board model",
+  "upstream_commit": "88504569ca0b866453260fbc01f7990bbbf40b47",
+  "upstream_release": "https://www.qemu.org/2026/12/18/qemu-11-2-0/",
+  "word_writes": {
+    "BCR2": {
+      "dedicated_case": true,
+      "line": 287
+    },
+    "WTCNT": {
+      "dedicated_case": false,
+      "default_error_and_abort": true
+    },
+    "WTCSR": {
+      "dedicated_case": false,
+      "default_error_and_abort": true
+    }
+  }
+}
