@@ -1,0 +1,2417 @@
+{
+  "actual_allocation_completed": false,
+  "archived_cold_pre_read_fea_boundary": {
+    "attained_live_runtime": false,
+    "default_header_offsets": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "entry": "0x1016ef8",
+    "header_checks_reached": false,
+    "missing_thread_context_address": "0x5808",
+    "read_completed": false,
+    "steps": 63,
+    "stop": "0x00ffc68a"
+  },
+  "authored_allocator_cold_timer_boundary": {
+    "allocated_memory_returned": false,
+    "allocator_wrapper_entered": true,
+    "before_return_to_caller": true,
+    "faked_timer_value": false,
+    "final_native_instruction": "0x01fa8da6",
+    "iterations_including_unresolved_boundary": 217,
+    "native_method": "COREDLL.GetTickCount",
+    "native_system_thunk": "0x01fa8da4",
+    "unresolved_kernel_token": "0xfffffde7"
+  },
+  "authored_descriptor_allocation_boundary": {
+    "actual_size_argument": 304,
+    "allocation_executed": false,
+    "call_pc": "0x1016f58",
+    "instructions": 186,
+    "observed_descriptor_count": 4,
+    "stopped_before": "0x101eef8"
+  },
+  "authored_descriptors_and_scale_selector": {
+    "authored_stock_format_fields": {
+      "projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "f8584ab8c39caaff9447ce356d295294c8805005124f0eaed7675d7f37d1dd68",
+        "wire_sha256": "d23128765b142a9faa4806bd499aa035d6dd63ceeca2f4d01af7f583c670f6c2"
+      },
+      "selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      }
+    },
+    "mf002_disabled": {
+      "projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "07342ef222a633b343cf88c1c63ccb4d372ba02ae7af11d80afe87c34adefeb2",
+        "wire_sha256": "ff9fddacd89be6603bda8294d552b3189d8aacb1e0f570c1b15e47f2352da232"
+      },
+      "selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "valid_mappings": 0
+      }
+    },
+    "mf003_scale_only": {
+      "projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "f8584ab8c39caaff9447ce356d295294c8805005124f0eaed7675d7f37d1dd68",
+        "wire_sha256": "d23128765b142a9faa4806bd499aa035d6dd63ceeca2f4d01af7f583c670f6c2"
+      },
+      "selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      }
+    }
+  },
+  "authored_header_controls": {
+    "authored_after_magic_tail_memory_only": {
+      "branch_status_writes": [],
+      "comparison_steps": 178,
+      "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+      "header_input_sha256": "f1b1658647ac68709e3dd9bf57f6a8b2bba7a7ad536d8a046e30c9ae7fb47e7e",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 590,
+      "stop_before": "0x1016f4a",
+      "table_allocation": false
+    },
+    "authored_format_major_missing": {
+      "branch_status_writes": [
+        [
+          "0x01016F46",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 172,
+      "decision": "MAJOR_FIELD_MISMATCH",
+      "header_input_sha256": "a20d7fbc5ccd5c4a0a35442691bce026a5b92a2cbc959c33a31b102c83e7982d",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64
+      ],
+      "projection_steps": 551,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "authored_format_major_other": {
+      "branch_status_writes": [
+        [
+          "0x01016F46",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 180,
+      "decision": "MAJOR_FIELD_MISMATCH",
+      "header_input_sha256": "e273f5ddd1b5eaf17f95822327665cb0e32b37d1f405c980dbf07c4f1718f239",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 577,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "authored_magic_last_byte_other": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 152,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "2ebc408cdc692703cf5ab1536c17ae89a7d1e513713d22bb13b6e85bc7dd1e42",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "projection_steps": 577,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "authored_magic_missing": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "cfdbe27314a5043c68c40ec563aad7d732711153e2a7543e87e37666c7c86062",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 435,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "authored_minor_different_memory_only": {
+      "branch_status_writes": [],
+      "comparison_steps": 178,
+      "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+      "header_input_sha256": "fc29b782e7ffa35d2e72593768da1f5d2c2d843da11e548680f33322d7e583e5",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 607,
+      "stop_before": "0x1016f4a",
+      "table_allocation": false
+    },
+    "authored_stock_format_fields": {
+      "branch_status_writes": [],
+      "comparison_steps": 178,
+      "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+      "header_input_sha256": "9e6db62b43d6a7e1c0ebfe84ce27ae14f1f68bf4cf36a2ad32353172ec7edea8",
+      "observed_caller_header_read_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        64,
+        65
+      ],
+      "projection_steps": 577,
+      "stop_before": "0x1016f4a",
+      "table_allocation": false
+    },
+    "mf002_disabled": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "f0fb5d94ed86a723bdd4ef13ce1a3bd92ef9c05e600bce58ab532f400d496c0a",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 409,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "mf003_scale_only": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "f0fb5d94ed86a723bdd4ef13ce1a3bd92ef9c05e600bce58ab532f400d496c0a",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 409,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    }
+  },
+  "base": "6c00268ea6423cbab9f8a1bbf7aee814f4fbdb47",
+  "editions": {
+    "7178": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "0d5c10a0f73cd2793b5d7d192c585d90116662a87e25407c39543f5f7adf2902",
+        "wire_sha256": "ec790bb8a639922241e06b125aa328cac1d60ace1243a04bf76fe4271dd74ddd"
+      },
+      "fea_bytes": 62004961,
+      "fea_sha256": "52bac334db6d9a8afe15f310f0e93a698b33e51be2933913a350d2f6fd768f6e",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "6018955b273fb83966e38937f7b5eb84c37072b5e16fb21f62c5335774800811",
+      "mode3_structure": {
+        "catalogue_sha256": "f113cec13f78d18fb61fca16a1affc88b31b77a242c8725b5df907e0a0b6e1d7",
+        "declared_catalogue_maxima": [
+          62848,
+          41186
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          62848,
+          41186
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 371936,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 49360,
+            "maximal_physical": 22673,
+            "nonempty_cells": 84292,
+            "payload_end": 34399765
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 481361,
+            "directory_end": 35829295,
+            "directory_rows": 142953,
+            "directory_start": 34399765,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 62848,
+            "maximal_physical": 41108,
+            "nonempty_cells": 40265,
+            "payload_end": 58848259
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 39750,
+            "directory_end": 58905889,
+            "directory_rows": 5763,
+            "directory_start": 58848259,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 60176,
+            "maximal_physical": 41186,
+            "nonempty_cells": 2066,
+            "payload_end": 61328741
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7993,
+            "directory_end": 61334471,
+            "directory_rows": 573,
+            "directory_start": 61328741,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 45616,
+            "maximal_physical": 23288,
+            "nonempty_cells": 231,
+            "payload_end": 62004961
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "309f957261e5964f2cbe1b51183b6b53b803b38acab91cd23a71b18d413a677a",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7182": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "c8b32849524141e22bcb326b4e7758f4da12072d05a8591a9b158926c64b234e",
+        "wire_sha256": "0ed0b79714076b7d5adf3afca13d808beba57d03b4eaca54cbf1fde173991833"
+      },
+      "fea_bytes": 58589846,
+      "fea_sha256": "828b525d54f968714ba043f872c62f00c5b7451c5a4255e3077e48a635a4a176",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "7e12d7e15ea10bcd82391eb4367f0e6a9861cdc200557c8d80fa099fdae83a28",
+      "mode3_structure": {
+        "catalogue_sha256": "f6692c8981f9d9332af515e06be7a74c10cbd51f7cea7e905b28568388d66906",
+        "declared_catalogue_maxima": [
+          112952,
+          68426
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          112952,
+          68426
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 303586,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 92580,
+            "maximal_physical": 41880,
+            "nonempty_cells": 85673,
+            "payload_end": 29370381
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 726915,
+            "directory_end": 30799911,
+            "directory_rows": 142953,
+            "directory_start": 29370381,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 112952,
+            "maximal_physical": 68426,
+            "nonempty_cells": 40651,
+            "payload_end": 55566560
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 38549,
+            "directory_end": 55624190,
+            "directory_rows": 5763,
+            "directory_start": 55566560,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 41404,
+            "maximal_physical": 26911,
+            "nonempty_cells": 2066,
+            "payload_end": 57932971
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7731,
+            "directory_end": 57938701,
+            "directory_rows": 573,
+            "directory_start": 57932971,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 43620,
+            "maximal_physical": 20932,
+            "nonempty_cells": 231,
+            "payload_end": 58589846
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "d15915f2749c4ef9f56bfd0b775db41b303cec53bcc4cfc315ce67834e871a2b",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7183": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "173b8af10623d177c13dafa53533c864e900588bc0347c66d83741ef5157f541",
+        "wire_sha256": "4443e295b8907bda3adec2c1b23c5a5912b388f95549f8295e433d663410d7f0"
+      },
+      "fea_bytes": 80448427,
+      "fea_sha256": "619beaf54396dba8fdfb96645b43336b3ad8262bb6021c393a5a215422bcb2b4",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "f905ec9bbb96dd6c8d7701d394aadc180f04604a5f1c801d976229387fccbbb6",
+      "mode3_structure": {
+        "catalogue_sha256": "397f0e5fd318ffd7ad692a127e09587ddc732c6b0eceeec7947cb23fbeecff41",
+        "declared_catalogue_maxima": [
+          76972,
+          51695
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          76972,
+          51695
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 481017,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 53672,
+            "maximal_physical": 34110,
+            "nonempty_cells": 85252,
+            "payload_end": 47551350
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 546360,
+            "directory_end": 48980880,
+            "directory_rows": 142953,
+            "directory_start": 47551350,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 76972,
+            "maximal_physical": 51695,
+            "nonempty_cells": 40545,
+            "payload_end": 76755702
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 62811,
+            "directory_end": 76813332,
+            "directory_rows": 5763,
+            "directory_start": 76755702,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 71448,
+            "maximal_physical": 42629,
+            "nonempty_cells": 2066,
+            "payload_end": 79763911
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 8391,
+            "directory_end": 79769641,
+            "directory_rows": 573,
+            "directory_start": 79763911,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 37836,
+            "maximal_physical": 22584,
+            "nonempty_cells": 231,
+            "payload_end": 80448427
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "bb685c6e4246e853baf6df33ed88435a6f4d5c5430e745dbd9565f930714e4d6",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7184": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "a4c4e7dcf3b4bbcd8db04f4f8fceeb659f9d7ef2f58525fd7b94f74259d63fca",
+        "wire_sha256": "5444e1b9ec3bb405baabff43cd811afec39298253a83646b570472e677691d23"
+      },
+      "fea_bytes": 37683255,
+      "fea_sha256": "dd2f2c4e33c8d74dfd16b759b6280076176e2b9b3e2c2535f30761850d75508b",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+      "mode3_structure": {
+        "catalogue_sha256": "a2eb1d98c2271670c3a2aa3660e12265c2ccdf0983e2bb759895dde57c6f60a3",
+        "declared_catalogue_maxima": [
+          69352,
+          42804
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          69352,
+          42804
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 221740,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 54808,
+            "maximal_physical": 34088,
+            "nonempty_cells": 82132,
+            "payload_end": 22274758
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 221761,
+            "directory_end": 23704288,
+            "directory_rows": 142953,
+            "directory_start": 22274758,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 63884,
+            "maximal_physical": 39973,
+            "nonempty_cells": 39674,
+            "payload_end": 34905864
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 42630,
+            "directory_end": 34963494,
+            "directory_rows": 5763,
+            "directory_start": 34905864,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 69352,
+            "maximal_physical": 42804,
+            "nonempty_cells": 2066,
+            "payload_end": 37043952
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7602,
+            "directory_end": 37049682,
+            "directory_rows": 573,
+            "directory_start": 37043952,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 39840,
+            "maximal_physical": 20854,
+            "nonempty_cells": 231,
+            "payload_end": 37683255
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "e15075365c0c1fb865ecf3e1b45e065f9b625fa8f55bbdf4030e26ea59ea573f",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7185": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "7fd8b931736ccc0bf41ee0ba4449568ee5a44382ae4536d2fefb4ea67bfa3810",
+        "wire_sha256": "93b88014f3cc0aafaa699004aa47afbad93115aded657b70695beac306cb5f5e"
+      },
+      "fea_bytes": 49271198,
+      "fea_sha256": "fd69b583d6ca43b39bc2bb4e2d24abf56f468fcb6ad4f9acfa5c9a1bc2922068",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "ac013b7717698b96147b6c339ef7d75ae61738be0d366a5bd9baf5f8f22ab119",
+      "mode3_structure": {
+        "catalogue_sha256": "ea228bc2844c8d31a34477656ff24cf9f04aea5146c88a0aacd5516dbf3ee186",
+        "declared_catalogue_maxima": [
+          76956,
+          51750
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          76956,
+          51750
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 288134,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 53044,
+            "maximal_physical": 25787,
+            "nonempty_cells": 83593,
+            "payload_end": 27580222
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 356287,
+            "directory_end": 29009752,
+            "directory_rows": 142953,
+            "directory_start": 27580222,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 76956,
+            "maximal_physical": 51750,
+            "nonempty_cells": 40108,
+            "payload_end": 46241079
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 46846,
+            "directory_end": 46298709,
+            "directory_rows": 5763,
+            "directory_start": 46241079,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 70904,
+            "maximal_physical": 42360,
+            "nonempty_cells": 2066,
+            "payload_end": 48616553
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7759,
+            "directory_end": 48622283,
+            "directory_rows": 573,
+            "directory_start": 48616553,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 38704,
+            "maximal_physical": 20010,
+            "nonempty_cells": 231,
+            "payload_end": 49271198
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "2edfea8199db0d34d68cd1eda71d134ae7e8cc86b310ffa0bbd8410781c75ff2",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7186": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "e07a5709ebc8acf354fed4c768869e021daa0103bc64df15d3794db535d96772",
+        "wire_sha256": "b28fd557595a9ac08ac988615dff14c9c003c1882cc13577ea373959b1a81882"
+      },
+      "fea_bytes": 65801872,
+      "fea_sha256": "b9ca0477e74c4bd28c6c1671fe90a6bf661905e986ca0bfce2846e6e4deb9f3b",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "58859ac41d4668cc5bb93cbe007881f3ac2bc1a11177ce8f52648c0ce64a996c",
+      "mode3_structure": {
+        "catalogue_sha256": "77a2b627fc88cd92c652409e67c6dfbe74ffdfa9c551349f1d513d1331428c1a",
+        "declared_catalogue_maxima": [
+          56176,
+          30727
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          56176,
+          30727
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 317054,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 56176,
+            "maximal_physical": 21311,
+            "nonempty_cells": 93514,
+            "payload_end": 40665793
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 388150,
+            "directory_end": 42095323,
+            "directory_rows": 142953,
+            "directory_start": 40665793,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 46540,
+            "maximal_physical": 30727,
+            "nonempty_cells": 43459,
+            "payload_end": 62509228
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 47663,
+            "directory_end": 62566858,
+            "directory_rows": 5763,
+            "directory_start": 62509228,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 26668,
+            "maximal_physical": 17539,
+            "nonempty_cells": 2087,
+            "payload_end": 65076981
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 9900,
+            "directory_end": 65082711,
+            "directory_rows": 573,
+            "directory_start": 65076981,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 47004,
+            "maximal_physical": 21495,
+            "nonempty_cells": 231,
+            "payload_end": 65801872
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "53e922fa27a6d019e3c90196ee75a0b6ddb2b7d3d8bc4d01b3002447555d918b",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7187": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "93b733cfa191b1d9090fb671576b7a1f6f3c63e8d060ca9e8fc1da902b17abea",
+        "wire_sha256": "017b6c18b877ae1e7fa954fc3124e5dd62b025b5d393241577ea359adda41697"
+      },
+      "fea_bytes": 54321345,
+      "fea_sha256": "caf10fd29db16dec81af3437cf9bdab03997c214218b14bd3f60fb1974853e2e",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "9618e4f43a4954a69084075e26429bf5aa999b77c40b3c4ad1a0dd970683e2e7",
+      "mode3_structure": {
+        "catalogue_sha256": "2315efcc5855b246122305b6d11863ce55ec1ed50b12fcba7c16ff2d306699b7",
+        "declared_catalogue_maxima": [
+          94568,
+          61372
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          94568,
+          61372
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 278132,
+            "directory_end": 4787274,
+            "directory_rows": 478687,
+            "directory_start": 404,
+            "grid": [
+              663,
+              722
+            ],
+            "level": 0,
+            "maximal_logical": 54024,
+            "maximal_physical": 25394,
+            "nonempty_cells": 99875,
+            "payload_end": 31204341
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 449191,
+            "directory_end": 33248701,
+            "directory_rows": 204436,
+            "directory_start": 31204341,
+            "grid": [
+              531,
+              385
+            ],
+            "level": 1,
+            "maximal_logical": 94568,
+            "maximal_physical": 61372,
+            "nonempty_cells": 46836,
+            "payload_end": 51506156
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 37938,
+            "directory_end": 51588556,
+            "directory_rows": 8240,
+            "directory_start": 51506156,
+            "grid": [
+              107,
+              77
+            ],
+            "level": 2,
+            "maximal_logical": 22124,
+            "maximal_physical": 16255,
+            "nonempty_cells": 2340,
+            "payload_end": 53654455
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7962,
+            "directory_end": 53662295,
+            "directory_rows": 784,
+            "directory_start": 53654455,
+            "grid": [
+              27,
+              29
+            ],
+            "level": 3,
+            "maximal_logical": 42616,
+            "maximal_physical": 19184,
+            "nonempty_cells": 265,
+            "payload_end": 54321345
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "a0ebc443d10c2a8f78cc5d545b11a03cd8989c703ac2bb4840fc1c11c9dd611c",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    },
+    "7188": {
+      "allocator_cold_timer_boundary": {
+        "allocated_memory_returned": false,
+        "allocator_wrapper_entered": true,
+        "before_return_to_caller": true,
+        "faked_timer_value": false,
+        "final_native_instruction": "0x01fa8da6",
+        "iterations_including_unresolved_boundary": 217,
+        "native_method": "COREDLL.GetTickCount",
+        "native_system_thunk": "0x01fa8da4",
+        "unresolved_kernel_token": "0xfffffde7"
+      },
+      "common_prefix_92_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+      "descriptor_allocation_boundary": {
+        "actual_size_argument": 304,
+        "allocation_executed": false,
+        "call_pc": "0x1016f58",
+        "instructions": 186,
+        "observed_descriptor_count": 4,
+        "stopped_before": "0x101eef8"
+      },
+      "descriptor_projection": {
+        "allocation_executed": false,
+        "exact_independent_projection": true,
+        "file_read_executed": false,
+        "instructions": 1621,
+        "native_BE32_to_LE32_stores": 76,
+        "native_input_bytes_read": 304,
+        "projected_sha256": "bc5a691c287b769af52dfb75bc05ab64e4e3506f6137153a022715884fcdfdeb",
+        "wire_sha256": "bc40971f93c9b219a3d3de632c217e2734c63b2addb3ec9b87c656123c055968"
+      },
+      "fea_bytes": 41251450,
+      "fea_sha256": "c4bc7da2ac0ab3f1a4fda64b4a5876c4bdf5456bd607f152c1f42a0f6c47961e",
+      "header": {
+        "branch_status_writes": [],
+        "comparison_steps": 178,
+        "decision": "BOTH_LOCAL_CHECKS_PASSED_NOT_ALLOCATED",
+        "header_input_sha256": "d70aeeaff528f151fd603d85308f84d80a547d22064d0b452be877959e79b4a5",
+        "observed_caller_header_read_offsets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          64,
+          65
+        ],
+        "projection_steps": 890,
+        "stop_before": "0x1016f4a",
+        "table_allocation": false
+      },
+      "iso_sha256": "295d5c512eaba4dc8650abe24077bb3281fa0c15d7fd9ddb8f9d7ffa3d5263fb",
+      "mode3_structure": {
+        "catalogue_sha256": "a4bce88b1ba7e2745a60f8852bee5d327150d48effd1eec68071be283c53c162",
+        "declared_catalogue_maxima": [
+          64588,
+          43914
+        ],
+        "descriptor_count": 4,
+        "descriptor_stride": 76,
+        "independent_catalogue_maxima": [
+          64588,
+          43914
+        ],
+        "levels": [
+          {
+            "active_scale_keys": [
+              50,
+              100,
+              200,
+              500
+            ],
+            "declared_feature_rows": 229747,
+            "directory_end": 3349514,
+            "directory_rows": 334911,
+            "directory_start": 404,
+            "grid": [
+              535,
+              626
+            ],
+            "level": 0,
+            "maximal_logical": 49360,
+            "maximal_physical": 22017,
+            "nonempty_cells": 84180,
+            "payload_end": 23427483
+          },
+          {
+            "active_scale_keys": [
+              1000,
+              2000,
+              5000
+            ],
+            "declared_feature_rows": 278623,
+            "directory_end": 24857013,
+            "directory_rows": 142953,
+            "directory_start": 23427483,
+            "grid": [
+              428,
+              334
+            ],
+            "level": 1,
+            "maximal_logical": 64588,
+            "maximal_physical": 43914,
+            "nonempty_cells": 40166,
+            "payload_end": 38438395
+          },
+          {
+            "active_scale_keys": [
+              10000,
+              20000
+            ],
+            "declared_feature_rows": 36529,
+            "directory_end": 38496025,
+            "directory_rows": 5763,
+            "directory_start": 38438395,
+            "grid": [
+              86,
+              67
+            ],
+            "level": 2,
+            "maximal_logical": 37568,
+            "maximal_physical": 25882,
+            "nonempty_cells": 2066,
+            "payload_end": 40607695
+          },
+          {
+            "active_scale_keys": [
+              50000,
+              100000,
+              200000,
+              500000
+            ],
+            "declared_feature_rows": 7674,
+            "directory_end": 40613425,
+            "directory_rows": 573,
+            "directory_start": 40607695,
+            "grid": [
+              22,
+              26
+            ],
+            "level": 3,
+            "maximal_logical": 38756,
+            "maximal_physical": 19953,
+            "nonempty_cells": 231,
+            "payload_end": 41251450
+          }
+        ],
+        "mode3_descriptor_start": 100,
+        "payload_sha256": "1d0ef54aca0d332a4ae2cf90b9a6a9292f7e4d7162fd9a995be963a04e961419",
+        "verified_contiguous_to_eof": true
+      },
+      "native_scale_selector": {
+        "independent_allocator_or_open_executed": false,
+        "input": "stock descriptor projection in caller buffer",
+        "profiles": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "valid_mappings": 39
+      },
+      "observed_format_version": "08.40"
+    }
+  },
+  "engine": "3.3.3",
+  "installable": false,
+  "magic_and_major_from_immutable_comparison_literals": {
+    "determinant": "direct format magic & major byte comparisons only; no payload, digest or authenticity verification at these two branches",
+    "entire_acceptance_chain_assessed": false,
+    "magic_ROM_location": "0x10c02f0",
+    "magic_compare_pc": "0x1016f26",
+    "magic_fixed_count": 13,
+    "major_ROM_location": "0x10c0300",
+    "major_compare_pc": "0x1016f3c",
+    "major_fixed_count": 2
+  },
+  "native_frame": false,
+  "native_mode3_descriptor_projection_executed": true,
+  "native_post_read_header_predicates_executed": true,
+  "native_procedure_behavior_faked": false,
+  "native_resource_open": false,
+  "original_concatenated_prefix_hash": "03f492cada223a85be69bfc2f7dc4d0f2467dbbaebafd3f257e1f65ebb3c2b90",
+  "original_distinct_prefixes_92": 1,
+  "provider_or_file_read_executed": false,
+  "region_registration": false,
+  "release": "NO_GO",
+  "schema": "mf004-fea-pinned-stock-local-format-probe-v1",
+  "writer": {
+    "base": "6c00268ea6423cbab9f8a1bbf7aee814f4fbdb47",
+    "bytes": 1750731,
+    "descriptors_catalogues_and_payload_unchanged_since_mf003": true,
+    "emitted_fields": {
+      "fixed_format_literals_from_stock_comparator_only": true,
+      "format_magic_offsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "format_major_offsets": [
+        64,
+        65
+      ]
+    },
+    "file": "MF004-FEA-FORMAT-FIELDS-ONLY.NON_DRIVABLE.fealab",
+    "header_from_oem_file": false,
+    "inputs_sha256": {
+      "MF002_archive": "65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039",
+      "addressed_ROM": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+      "authored_FEA": "941b99c321d788caa78709790bb93cd1deef668b7cf322aec6d77648d072940d",
+      "regenerated_MF003_scale_only": "b48a9a4b2ddb55fcab395ec822c7c1e79b21f7accd5b43bcf7980e5e8e15b37f"
+    },
+    "installable": false,
+    "native_header_predicates_tested_by_this_command": false,
+    "native_resource_open": false,
+    "physical_differing_offsets_vs_mf002": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      64,
+      65,
+      143,
+      147,
+      151,
+      154,
+      155,
+      218,
+      219,
+      222,
+      223,
+      226,
+      227,
+      294,
+      295,
+      298,
+      299,
+      370,
+      371,
+      373,
+      374,
+      375,
+      377,
+      378,
+      379,
+      381,
+      382,
+      383
+    ],
+    "physical_differing_offsets_vs_mf003": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      64,
+      65
+    ],
+    "regions_or_OEM_identity_written": false,
+    "release": "NO_GO",
+    "renderer_executed": false,
+    "retained_scale_overlay_differing_offsets": [
+      143,
+      147,
+      151,
+      154,
+      155,
+      218,
+      219,
+      222,
+      223,
+      226,
+      227,
+      294,
+      295,
+      298,
+      299,
+      370,
+      371,
+      373,
+      374,
+      375,
+      377,
+      378,
+      379,
+      381,
+      382,
+      383
+    ],
+    "schema": "mf004-fea-detached-fields-v1",
+    "sha256": "eecf41157a40f9e2d410ba57b5536fbf913c31feaa1f75dd2234fd52db9710f8",
+    "structure": {
+      "catalogue_sha256": "75962740351078e4f032389193f5a1178cb443b64e10b7f944e7f302a4685eb6",
+      "declared_catalogue_maxima": [
+        16560,
+        4880
+      ],
+      "descriptor_count": 4,
+      "descriptor_stride": 76,
+      "independent_catalogue_maxima": [
+        16560,
+        4880
+      ],
+      "levels": [
+        {
+          "active_scale_keys": [
+            50,
+            100,
+            200,
+            500
+          ],
+          "declared_feature_rows": 114653,
+          "directory_end": 38484,
+          "directory_rows": 3808,
+          "directory_start": 404,
+          "grid": [
+            81,
+            47
+          ],
+          "level": 0,
+          "maximal_logical": 16560,
+          "maximal_physical": 4880,
+          "nonempty_cells": 1785,
+          "payload_end": 1199343
+        },
+        {
+          "active_scale_keys": [
+            1000,
+            2000,
+            5000
+          ],
+          "declared_feature_rows": 17977,
+          "directory_end": 1237423,
+          "directory_rows": 3808,
+          "directory_start": 1199343,
+          "grid": [
+            81,
+            47
+          ],
+          "level": 1,
+          "maximal_logical": 6210,
+          "maximal_physical": 1928,
+          "nonempty_cells": 1006,
+          "payload_end": 1453694
+        },
+        {
+          "active_scale_keys": [
+            10000,
+            20000
+          ],
+          "declared_feature_rows": 10518,
+          "directory_end": 1491774,
+          "directory_rows": 3808,
+          "directory_start": 1453694,
+          "grid": [
+            81,
+            47
+          ],
+          "level": 2,
+          "maximal_logical": 6000,
+          "maximal_physical": 1824,
+          "nonempty_cells": 692,
+          "payload_end": 1620871
+        },
+        {
+          "active_scale_keys": [
+            50000,
+            100000,
+            200000,
+            500000
+          ],
+          "declared_feature_rows": 7476,
+          "directory_end": 1658951,
+          "directory_rows": 3808,
+          "directory_start": 1620871,
+          "grid": [
+            81,
+            47
+          ],
+          "level": 3,
+          "maximal_logical": 5760,
+          "maximal_physical": 1748,
+          "nonempty_cells": 502,
+          "payload_end": 1750731
+        }
+      ],
+      "mode3_descriptor_start": 100,
+      "payload_sha256": "696cc055678c8d8a9c26bb7d61c5e668a35476e4b84adfe7cb36e5a6bd4e4e28",
+      "verified_contiguous_to_eof": true
+    },
+    "unknown_or_unchecked_metadata_written": false
+  }
+}
