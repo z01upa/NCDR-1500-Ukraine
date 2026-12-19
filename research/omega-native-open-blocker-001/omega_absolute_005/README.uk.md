@@ -18,3 +18,12 @@ python -B -m unittest -v test_readiness test_stage_held
 Для тесту справжніх байтів `OMEGA005_TEST_INPUTS` приймає JSON-масив із трьома локальними шляхами в тому самому порядку. Два окремі запуски дали ідентичні вісім файлів і маніфести. Власні зчитувачі та повторні збирання не видаються за живе приймання.
 
 [Висновки шести напрямів](RESULTS.uk.md) · [поточні GATE 0–12](READINESS.json) · [SHA-256](SHA256-MANIFEST.json).
+
+## Квитанції та відтворення за напрямами
+
+- [Windows CE](CE-NATIVE-EXECUTION.uk.md)
+- [Повний MP0](MP0-FULL-MF005.uk.md) і [геометрія S10 та дорожні обмеження](MP0-S10-TRANSPORT.uk.md)
+- [FEA та Atlas](ATLAS-FEA-MF005.uk.md)
+- [Первинні групи PDX](MF005-PDX-PRIMARY.uk.md) і [контроль адрес S8](MF005-S8-SOURCE-SCREEN.uk.md)
+- [Штатні маршрутні підпроцедури](NATIVE-ROUTING-MF005.uk.md)
+- [Інтеграція, ISO й регресії](MF005-INTEGRATION.uk.md) та [майбутній стаціонарний фізичний тест](PHYSICAL-TEST-PROTOCOL.uk.md)

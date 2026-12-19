@@ -1,0 +1,119 @@
+{
+  "artifact_hashes_checked": 10,
+  "base": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "gates": [
+    {
+      "gate": 0,
+      "missing": [
+        "verified_baseline",
+        "reproducible_regression"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 1,
+      "missing": [
+        "original_live_open",
+        "original_live_readback"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 2,
+      "missing": [
+        "author_live_mp0",
+        "author_live_fea"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 3,
+      "missing": [
+        "author_live_registration"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 4,
+      "missing": [
+        "author_atlas_kharkiv_frame",
+        "author_atlas_pisochyn_frame"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 5,
+      "missing": [
+        "author_live_city_search",
+        "author_live_street_search",
+        "author_live_house_search"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 6,
+      "missing": [
+        "author_live_destination_binding"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 7,
+      "missing": [
+        "author_live_urban_route"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 8,
+      "missing": [
+        "author_live_manoeuvres",
+        "author_live_voice"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 9,
+      "missing": [
+        "author_live_intercity_route"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 10,
+      "missing": [
+        "mastered_installable_iso"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 11,
+      "missing": [
+        "independent_physical_trial"
+      ],
+      "status": "pending_evidence"
+    },
+    {
+      "gate": 12,
+      "missing": [
+        "universal_clean_builds",
+        "independent_multi_region_validation"
+      ],
+      "status": "pending_evidence"
+    }
+  ],
+  "note": "Verified file identity only; independent native/physical review still required.",
+  "release": "NO_GO",
+  "supporting_observations": [
+    "held_payload_transaction",
+    "independent_held_readback",
+    "local_atlas_vector_controls",
+    "local_ce_boot_prefix",
+    "local_destination_storage",
+    "local_full_mp0_version",
+    "local_junction_costs",
+    "local_pdx_directory_and_rows",
+    "regression_tree_and_prior_tests",
+    "two_iso_file_readers"
+  ]
+}

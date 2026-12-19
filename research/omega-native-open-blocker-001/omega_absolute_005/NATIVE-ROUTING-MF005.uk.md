@@ -22,12 +22,19 @@
 
 Це доводить контракт конкретних операцій із позицією, але не успішний `SetDestination`. Перший незалежний наскрізний контроль має отримати реальний CoLocation у живому процесі, перенести справжню ідентичність відкритої БД та ребра і спостерігати, як штатний розрахунок маршруту створює вихідний маршрут та записи маневрів. Підміна об’єктів, стану потоку або результату розрахунку не є контролем. Результат не встановлює GATE 5–8.
 
+## Кути запису маневру: числовий контракт
+
+Усі шість перевірених значень тут синтетичні; жоден маршрут чи маневр у штатному сеансі не створено.
+
+- Експорти CommonData та штатні IAT прив’язують два поля 24-байтового запису `GetSingleManoeuvre` до **Angle** та **NextAngle**, не до відстаней. Виходи з `+8` і `+12` проходять логічний зсув на один біт вправо перед викликами відповідних сеттерів. Для першого читання перевірено фактичне множення індексу на 24, межу кількості й адресу джерельного слова. Два негативні індекси (`count` і `0xffffffff`) відведено до гілки відмови ще до читання вказівника на записи.
+- Незмінені операції сховища та читання CommonData дають збіг у полях `+0x38` і `+0x3c`. У двох перевірених локальних гілках nmicore точне значення `999` переходить в аргумент `-1`; сусідні `998` і `1000` цієї гілки не активують. Не робиться висновок про фізичну одиницю кута, його допустимий інтервал або про наявність голосового повідомлення.
+
 ## Відтворення
 
 Потрібні Python 3.12 (без `-O`), PyPcode 3.3.3 з підтримкою SH-4, checkout бази, оригінальні ISO BeNeLux і Scandinavia у режимі читання, а також уже наявні секції незмінених модулів ROM (по файлу `section_N.bin` в директорії назви модуля). Вхідні ISO, ресурси і виконувані секції не додаються до репозиторію. Хеші ISO/MP0 та проміжних даних є у квитанціях; скрипти перевіряють фіксовані хеші вхідних матеріалів.
 
 Запуск із директорії цього документа:
- 
+
 ```sh
 python -B -m unittest -v
 PYTHONHASHSEED=131 python -B native_junction.py "$BASE_REPO" "$ROM_SECTIONS" "$BNL_ISO" --scandinavia "$SC_ISO" >/tmp/junction-a.json
@@ -38,10 +45,15 @@ PYTHONHASHSEED=131 python -B native_colocation_storage.py "$BASE_REPO" "$ROM_SEC
 PYTHONHASHSEED=719 python -B native_colocation_storage.py "$BASE_REPO" "$ROM_SECTIONS" "$BNL_ISO" >/tmp/colocation-b.json
 cmp /tmp/colocation-a.json /tmp/colocation-b.json
 cmp /tmp/colocation-a.json NATIVE-COLOCATION-STORAGE.json
-sha256sum NATIVE-JUNCTION-COSTS.json NATIVE-COLOCATION-STORAGE.json
+PYTHONHASHSEED=131 python -B native_maneuver_angles.py "$BASE_REPO" "$ROM_SECTIONS" >/tmp/angles-a.json
+PYTHONHASHSEED=719 python -B native_maneuver_angles.py "$BASE_REPO" "$ROM_SECTIONS" >/tmp/angles-b.json
+cmp /tmp/angles-a.json /tmp/angles-b.json
+cmp /tmp/angles-a.json NATIVE-MANEUVER-ANGLES.json
+sha256sum NATIVE-JUNCTION-COSTS.json NATIVE-COLOCATION-STORAGE.json NATIVE-MANEUVER-ANGLES.json
 ```
 
-Кожну квитанцію двічі відтворено окремими процесами з різним `PYTHONHASHSEED`; байти однакові. Це повтори експериментів, не дві компіляції карт. Десять тестів незалежної числової моделі та правил доказовості пройшли. Квитанції SHA-256:
+Кожну квитанцію двічі відтворено окремими процесами з різним `PYTHONHASHSEED`; байти однакові. Це повтори експериментів, не дві компіляції карт. Одинадцять тестів незалежної числової моделі та правил доказовості пройшли. Квитанції SHA-256:
 
 - `NATIVE-JUNCTION-COSTS.json`: `c91b966f068a1da05e74294f58c468f96a0e27c0d3673de12619b838d8d4aa9c`
 - `NATIVE-COLOCATION-STORAGE.json`: `f5f3b4411c2eed21d2f09faeee7546921bf8e34179782c0ad2f34c0890740890`
+- `NATIVE-MANEUVER-ANGLES.json`: `bc8da612b6ad9f11e6382a17b426905bdc4fec4326410c6ab34ffcb072ed7e75`

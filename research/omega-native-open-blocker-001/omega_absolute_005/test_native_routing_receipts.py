@@ -109,6 +109,18 @@ class PublishedReceiptTests(unittest.TestCase):
         self.assertIs(c["stock_route"], False)
         self.assertEqual(c["release"], "NO_GO")
 
+    def test_angle_contract_is_not_a_maneuver_claim(self):
+        c = self.read("NATIVE-MANEUVER-ANGLES.json")
+        self.assertEqual([f["route_record_offset"] for f in c["exported_angle_contract"]], [8, 12])
+        self.assertEqual([[x["numeric_abi_value"] for x in r["angles"]] for r in c["analogs"]],
+                         [[0, 999], [999, 998], [1000, 0x7fffffff]])
+        for r in c["analogs"]:
+            for a in r["angles"]:
+                self.assertIs(a["nmi_replaces_exact_999_with_minus_1"], a["numeric_abi_value"] == 999)
+        self.assertEqual([n["unsigned_index"] for n in c["unsigned_count_negatives"]], [3, 0xffffffff])
+        self.assertFalse(c["angle_unit_or_vehicle_path_proved"])
+        self.assertFalse(c["stock_route"] or c["voice"] or c["real_route_instance"])
+
 
 if __name__ == "__main__":
     unittest.main()

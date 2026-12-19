@@ -1,0 +1,136 @@
+{
+  "actual_process_start": false,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "event_name": "NaviMainServerEvent",
+  "event_name_pointer": "0x00012408",
+  "hooks_or_system_response_injection": false,
+  "inputs": {
+    "address_map_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+    "addressed_image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+    "interpreter_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+    "pypcode": "3.3.3"
+  },
+  "isolated_launch_has_no_loader_process_state": true,
+  "negative_no_mfc_native_body": {
+    "external_target": "0x01B818DC",
+    "stopped_before_target": true,
+    "units": 73
+  },
+  "observations": {
+    "linker_e32_startup": {
+      "com_initialized": false,
+      "entry": "0x00011E24",
+      "event_created": false,
+      "executed_modules": [
+        "coredll.dll",
+        "memmgr.dll",
+        "mfcce212.dll",
+        "navimain.exe"
+      ],
+      "executed_pcs_sha256": "0d67f2d24567789f7e281ae882df12e08cd3326e33fac9d083da4d5659905d05",
+      "explicit_pre_read_trace_matches": true,
+      "failed_read_address": "0x00005808",
+      "failed_read_pc": "0x01FA9A04",
+      "failed_read_width": 4,
+      "provider_opened": false,
+      "reached_landmarks": [
+        "0x00011CD4",
+        "0x00011040",
+        "0x00011000",
+        "0x01B818DC"
+      ],
+      "units": 214
+    },
+    "local_app_body_only": {
+      "com_initialized": false,
+      "entry": "0x000113F8",
+      "event_created": false,
+      "executed_modules": [
+        "mfcce212.dll",
+        "navimain.exe"
+      ],
+      "executed_pcs_sha256": "20fc6e8029ed3f73e6d1c3e0e8222297c05b22922d0cac757d4fe51cc9669cb1",
+      "explicit_pre_read_trace_matches": true,
+      "failed_read_address": "0x0000580C",
+      "failed_read_pc": "0x0001145E",
+      "failed_read_width": 4,
+      "provider_opened": false,
+      "reached_landmarks": [
+        "0x01B81374"
+      ],
+      "units": 88
+    },
+    "local_event_name_constructor_only": {
+      "com_initialized": false,
+      "entry": "0x000110A8",
+      "event_created": false,
+      "executed_modules": [
+        "coredll.dll",
+        "memmgr.dll",
+        "mfcce212.dll",
+        "navimain.exe"
+      ],
+      "executed_pcs_sha256": "db130d77a973811cdbd0bf4045a3e97ea2a6c147d20fa53836e12dd6c0ad5da0",
+      "explicit_pre_read_trace_matches": true,
+      "failed_read_address": "0x00005808",
+      "failed_read_pc": "0x01FA9A04",
+      "failed_read_width": 4,
+      "provider_opened": false,
+      "reached_landmarks": [
+        "0x01B818DC"
+      ],
+      "units": 206
+    }
+  },
+  "physical_media_read": false,
+  "release": "NO_GO",
+  "schema": "mf005-navimain-cold-lifecycle-v1",
+  "startup_constructors": [
+    "0x00011040",
+    "0x00011094",
+    "0x000110E8",
+    "0x0001113C",
+    "0x00011190",
+    "0x000111E4",
+    "0x00011238"
+  ],
+  "static_app_body": "0x000113F8",
+  "static_only_app_path": [
+    {
+      "executed": false,
+      "export": "0x01FA8E34",
+      "name": "CreateFileMappingW",
+      "pc": "0x000114BE",
+      "slot": "0x00013028"
+    },
+    {
+      "executed": false,
+      "export": "0x01FA8E5C",
+      "name": "MapViewOfFile",
+      "pc": "0x000114D2",
+      "slot": "0x00013020"
+    },
+    {
+      "executed": false,
+      "export": "0x01FA8B98",
+      "name": "CreateEventW",
+      "pc": "0x00011612",
+      "slot": "0x00013034"
+    },
+    {
+      "executed": false,
+      "export": "0x01FA8B90",
+      "name": "EventModify",
+      "pc": "0x0001161C",
+      "slot": "0x00013024"
+    },
+    {
+      "executed": false,
+      "export": "0x01E81F90",
+      "name": "CoInitializeEx",
+      "pc": "0x0001169C",
+      "slot": "0x000130A8"
+    }
+  ],
+  "w32a_registered": false
+}

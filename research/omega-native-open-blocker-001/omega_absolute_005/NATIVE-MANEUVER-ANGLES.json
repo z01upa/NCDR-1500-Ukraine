@@ -1,0 +1,116 @@
+{
+  "analogs": [
+    {
+      "angles": [
+        {
+          "came_from_record_offset": 8,
+          "consumer_steps": 4,
+          "input_word": 0,
+          "nmi_replaces_exact_999_with_minus_1": false,
+          "numeric_abi_value": 0,
+          "stock_projection_steps": 15
+        },
+        {
+          "came_from_record_offset": 12,
+          "consumer_steps": 8,
+          "input_word": 1999,
+          "nmi_replaces_exact_999_with_minus_1": true,
+          "numeric_abi_value": 999,
+          "stock_projection_steps": 9
+        }
+      ],
+      "synthetic_record_index": 0
+    },
+    {
+      "angles": [
+        {
+          "came_from_record_offset": 8,
+          "consumer_steps": 8,
+          "input_word": 1998,
+          "nmi_replaces_exact_999_with_minus_1": true,
+          "numeric_abi_value": 999,
+          "stock_projection_steps": 15
+        },
+        {
+          "came_from_record_offset": 12,
+          "consumer_steps": 4,
+          "input_word": 1997,
+          "nmi_replaces_exact_999_with_minus_1": false,
+          "numeric_abi_value": 998,
+          "stock_projection_steps": 9
+        }
+      ],
+      "synthetic_record_index": 1
+    },
+    {
+      "angles": [
+        {
+          "came_from_record_offset": 8,
+          "consumer_steps": 4,
+          "input_word": 2000,
+          "nmi_replaces_exact_999_with_minus_1": false,
+          "numeric_abi_value": 1000,
+          "stock_projection_steps": 15
+        },
+        {
+          "came_from_record_offset": 12,
+          "consumer_steps": 4,
+          "input_word": 4294967295,
+          "nmi_replaces_exact_999_with_minus_1": false,
+          "numeric_abi_value": 2147483647,
+          "stock_projection_steps": 9
+        }
+      ],
+      "synthetic_record_index": 2
+    }
+  ],
+  "angle_unit_or_vehicle_path_proved": false,
+  "base_commit": "a3089824ad20ced023a7b29e815beea52d4ed284",
+  "exported_angle_contract": [
+    {
+      "commondata_storage_offset": 56,
+      "exported_getter": "?GetAngle@CoManeuver@@QBAJXZ",
+      "exported_setter": "?SetAngle@CoManeuver@@QAAXJ@Z",
+      "get_address": "0x015a6f5c",
+      "nmi_comparator_start": "0x00f9e88e",
+      "route_record_offset": 8,
+      "set_address": "0x015a713c"
+    },
+    {
+      "commondata_storage_offset": 60,
+      "exported_getter": "?GetNextAngle@CoManeuver@@QBAJXZ",
+      "exported_setter": "?SetNextAngle@CoManeuver@@QAAXJ@Z",
+      "get_address": "0x015a6f70",
+      "nmi_comparator_start": "0x00f9e9d4",
+      "route_record_offset": 12,
+      "set_address": "0x015a7160"
+    }
+  ],
+  "real_route_instance": false,
+  "release": "NO_GO",
+  "schema": "mf005-native-maneuver-angle-slices-v1",
+  "scope": "stock read/shift/store/getter/consumer cuts on synthetic scalar ABI only",
+  "stock_route": false,
+  "stock_section_fingerprints": {
+    "CommonData.dll:0": "a74e6c9c9c39b11e10bb51f15516726592f23f5d09a59a287bc4185c079e4ec7",
+    "CommonData.dll:1": "16c34809fe16074b0e6e76be1d45fa78fc17ab8f0fce97f8f3371f1a4ee76a1e",
+    "NavigationRem.dll:0": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9",
+    "NavigationRem.dll:2": "f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3",
+    "nmicore_ce.dll:0": "759c2aaf78bffb5f1237216ed893d3f75f5775d644c531ff383c3eaea6075ebf",
+    "nmicore_ce.dll:2": "5fbaf3459c60ededada4ea9a1188c1ed6a2e760a45179e2f4ba0dc111386bc51"
+  },
+  "system_service_return_substituted": false,
+  "unsigned_count_negatives": [
+    {
+      "branch_before_record_pointer": true,
+      "instruction_steps": 4,
+      "unsigned_index": 3
+    },
+    {
+      "branch_before_record_pointer": true,
+      "instruction_steps": 4,
+      "unsigned_index": 4294967295
+    }
+  ],
+  "voice": false
+}
