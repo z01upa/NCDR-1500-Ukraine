@@ -30,8 +30,8 @@ BASE="$ROOT008/research/omega-native-open-blocker-001/omega_absolute_008"
 FRESH=(--lane semantic --repo "$ROOT008" --repo-007 "$ROOT007"
        --pbf "$PBF" --road-xml "$ROAD_XML"
        --config "$BASE/large-graph/kryvyi-rih.config.json")
-OSMIUM_POOL_THREADS=2 PYTHONHASHSEED=29 python -B map_factory_009.py build "${FRESH[@]}" --output "$OUT/road.NON_DRIVABLE"
-OSMIUM_POOL_THREADS=2 PYTHONHASHSEED=223 python -B map_factory_009.py verify "${FRESH[@]}" --output "$OUT/road.NON_DRIVABLE"
+OSMIUM_POOL_THREADS=1 PYTHONHASHSEED=29 python -B map_factory_009.py build "${FRESH[@]}" --output "$OUT/road.NON_DRIVABLE"
+OSMIUM_POOL_THREADS=1 PYTHONHASHSEED=223 python -B map_factory_009.py verify "${FRESH[@]}" --output "$OUT/road.NON_DRIVABLE"
 rc=0
 python -B map_factory_009.py release-guard --output "$OUT/road.NON_DRIVABLE" || rc=$?
 test "$rc" -eq 3
@@ -62,3 +62,5 @@ PYTHONHASHSEED=223 python -B "$ATLAS_TOOL" "$ROOT008" "$DECODED" "$MODULES" \
   > "$OUT/component-replay.json"
 sha256sum "$OUT/component-replay.json" "$OUT/cpu-plane-private.png"
 ~~~
+
+Друга чиста збірка Кривого Рогу повторила всі **36** файлів побайтово, включно з повним приватним реєстром фізичних ключів. Позитивний [незалежний подвійний readback](FULL-CHAIN-SEMANTIC-REPLAY-009.json) і [штатна для капсули відмова випуску](SEMANTIC-RELEASE-GUARD-009.json) окремі. H26 повторив 42 файли. 16 модульних тестів не рахуються як приймання чи як доведення живого рушія.
