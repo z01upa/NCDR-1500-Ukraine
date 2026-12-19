@@ -1,0 +1,58 @@
+{
+  "base": "8768613593da0e81b8aa71d5d656eb06712d28c3",
+  "checks": [
+    {
+      "byte_identical": true,
+      "receipt": "system-core/RAM-LAYOUT-010.json",
+      "scope": "RAM layout two initial fillings",
+      "sha256": "8130e556885f30e0c0086ed4513cc9d41a655e59df88303e470d1f5289474ab2"
+    },
+    {
+      "byte_identical": true,
+      "receipt": "system-core/QEMU-CORE-010.json",
+      "scope": "stock QEMU first thread & kernel boundary",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+    },
+    {
+      "byte_identical": true,
+      "receipt": "atlas-storage/ATLAS-BENELUX-OPTICAL-010.json",
+      "scope": "genuine BeNeLux optical to FEA and native raster",
+      "sha256": "0b0739d1c0faf0024572136e4c5fcb2b5c584780f8c0370541f112ab3f930aa0"
+    },
+    {
+      "byte_identical": true,
+      "receipt": "mp0-s10/S10-READBACK-010.json",
+      "scope": "S10 independent full readback",
+      "sha256": "ffe0c4a22032e5915724d30f6847e1274a3cae546bb7fd3568878cda553358a3"
+    },
+    {
+      "byte_identical": true,
+      "receipt": "mp0-s10/S10-NATIVE-SIZE-010.json",
+      "scope": "S10 stock size-stratified component calibration",
+      "sha256": "6ce792ec13503a7669b354b4881e439226dd90ebf3e47c7d8331dc2609897096"
+    },
+    {
+      "byte_identical": true,
+      "receipt": "navigation/NATIVE-NAVIGATION-010.json",
+      "scope": "five original address chains, turn folds, author hold",
+      "sha256": "5cfb7176d6d2b61aa97dfbd392eecb1df2a143ca061b00a84c383c9182169389"
+    },
+    {
+      "edition": 7184,
+      "matching_edition_record": true,
+      "matching_record_in": "address-resources/PDX-GLOBAL-REBUILD-010.json",
+      "scope": "Whole 7184 PDX",
+      "standalone_receipt_sha256": "7f56fb384e1dfb383aa3252d4245f0622a420573976fe2706eff210150b9d631"
+    },
+    {
+      "edition": 7184,
+      "matching_edition_record": true,
+      "matching_record_in": "address-resources/IOF-IL-GLOBAL-REBUILD-010.json",
+      "scope": "Whole 7184 IOF & IL",
+      "standalone_receipt_sha256": "ac04980a5c2db757f94ddf054c182643cc37d4cdd920a63c292d694d9e518077"
+    }
+  ],
+  "live_or_physical_acceptance": false,
+  "schema": "omega010-coordinator-independent-checks-v1",
+  "separate_runs_only": true
+}

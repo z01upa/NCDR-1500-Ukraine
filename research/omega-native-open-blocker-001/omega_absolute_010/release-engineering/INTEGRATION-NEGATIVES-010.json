@@ -1,0 +1,36 @@
+{
+  "actual_s10_replaces_h26_mp0": {
+    "actual_stderr": "OMEGA 010 HOLD: H26 membership or bytes differ",
+    "exit": 2,
+    "report_emitted": false
+  },
+  "archive_role_swap": {
+    "actual_stderr": "OMEGA 010 HOLD: wrong pinned input: MAP-FACTORY-002-H26-FULL-TRANSACTION.zip",
+    "exit": 2,
+    "report_emitted": false
+  },
+  "no_release": {
+    "exit": 3,
+    "output_directory_created": false,
+    "response": {
+      "installable": false,
+      "media_created": false,
+      "release": "BLOCKER 001 / NO_GO"
+    }
+  },
+  "schema": "omega010-integrated-negative-controls-v1",
+  "superseded_tool_source_control": {
+    "campaign": {
+      "actual_stderr": "OMEGA 010 HOLD: component receipt/code drift: atlas-storage/atlas_pipeline_010.py",
+      "both_drafts_refused": true,
+      "credited_as_functional_success": false,
+      "report_emitted": false
+    },
+    "final": {
+      "actual_stderr": "OMEGA 010 HOLD: component receipt/code drift: atlas-storage/atlas_pipeline_010.py",
+      "both_drafts_refused": true,
+      "credited_as_functional_success": false,
+      "report_emitted": false
+    }
+  }
+}

@@ -13,3 +13,14 @@ python -B public_manifest_010.py . --check
 ~~~
 
 [Квитанція та тестові журнали](regression/): двічі по 590, нуль пропусків. У `REGRESSION-590.log` кожен блок має ім'я й розмір оригінального журналу; SHA-256 блоку наведено в `REGRESSION-590.json`. Шість окремих журналів відтворення давніших кампаній та `OLDER-217.json` додаються окремо.
+
+## Компоненти та точні команди
+
+- [Повний підсумок, стани 12 ресурсів і критерії приймання](RESULTS.uk.md).
+- [Системне ядро й блокер до FILESYS](system-core/SYSTEM-CORE-010.uk.md).
+- [Оптичне читання оригіналу, FEA, DDI й графічна ініціалізація](atlas-storage/ATLAS-STORAGE-010.uk.md).
+- [Оригінальна адреса, фізичний S5, позиція та локальний фільтр](navigation/NAVIGATION-010.uk.md).
+- [Відокремлений компілятор S10](mp0-s10/S10-MP0-010.uk.md) і [контроль вартості](mp0-s10-cost/S10-COST-BOUNDARY-010.uk.md).
+- [Відтворення PDX, IOF/IL та авторські кандидати H26](address-resources/ADDRESS-RESOURCES-010.uk.md).
+- [Єдина команда інтеграції](release-engineering/FULL-CHAIN-010.uk.md) і [окремий протокол фізичного приймання](release-engineering/PHYSICAL-010.uk.md).
+- [Незалежні повтори](INDEPENDENT-REPLAYS-010.json), [нові тести](regression/TEST-SUMMARY-010.json) та [маніфест](SHA256-MANIFEST.json).
