@@ -199,14 +199,14 @@ def summarize(roads, incidence, seam, heads_xy):
 
 
 def run(archive_path, readback_path):
+    with archive_path.open("rb") as f:
+        from hashlib import file_digest
+        need(file_digest(f,"sha256").hexdigest()==PINS["archive"], "wrong MF002 archive/mixed inputs")
     parent = readback_path.resolve()
     need(parent.name=="map_factory_002" and (parent/"h26_metric_readback.py").is_file(),
          "missing immutable MF002 independent reader")
     sys.path.insert(0,str(parent))
     from h26_metric_readback import parse_mp0, strict_json
-    with archive_path.open("rb") as f:
-        from hashlib import file_digest
-        need(file_digest(f,"sha256").hexdigest()==PINS["archive"], "wrong MF002 archive/mixed inputs")
     with ZipFile(archive_path) as z:
         need(len(z.namelist())==len(set(z.namelist())), "ambiguous archive member")
         resources = {key:z.read(ROOT+member) for key,member in MEMBERS.items()}
