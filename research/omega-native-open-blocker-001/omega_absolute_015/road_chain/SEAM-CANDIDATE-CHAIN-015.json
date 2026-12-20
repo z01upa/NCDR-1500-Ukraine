@@ -1,0 +1,103 @@
+{
+  "H26_or_original_used": false,
+  "base_commit": "7ca5eeff19c899cbe3550819282d80dbee7473d6",
+  "controls": [
+    {
+      "first": {
+        "has_partial_candidate": true,
+        "slot": 1,
+        "source_S5": "0x3001",
+        "stock_exclusion_mask": 5,
+        "stock_gate_passed": true,
+        "stock_record_sha256": "f8c093a63653797e486ea28bc7f8d18251e9e0ef6624349650dda1679ffa6880",
+        "unresolved_far_key": "0xfffffffe"
+      },
+      "foreign_peer_handoff_performed_by_private_reader": true,
+      "incoming_leg_sha256": "61e32d29dac2a908bdcc2e2d88fde7f9852cfda20b6a18a9cc3c04f2e0d8d315",
+      "layout": 0,
+      "native_negative_controls": {
+        "at_receiver_pair": {
+          "has_partial_candidate": false,
+          "slot": 0,
+          "stock_exclusion_mask": 5,
+          "stock_gate_passed": false
+        },
+        "at_source_pair": {
+          "has_partial_candidate": false,
+          "slot": 2,
+          "stock_exclusion_mask": 5,
+          "stock_gate_passed": false
+        },
+        "before_handoff_missing_marker": {
+          "cleared_bit": "0x200",
+          "has_partial_candidate": false,
+          "slot": 1,
+          "stock_exclusion_mask": 7,
+          "stock_gate_passed": false
+        }
+      },
+      "receiver_exact_typed_bytes_sha256": "9f26d23cf72cc547b6a26e469aafe285758e40f3cee965ae9e1dbabc636c43dd",
+      "second": {
+        "far_local_S4": "0x9003",
+        "has_partial_candidate": true,
+        "slot": 1,
+        "stock_exclusion_mask": 5,
+        "stock_gate_passed": true,
+        "stock_record_sha256": "b6ba80809734ebf0f223d829ca6480fa5e0b6f817faea3ddf07547249e87d860",
+        "target_S5": "0x9002"
+      }
+    },
+    {
+      "first": {
+        "has_partial_candidate": true,
+        "slot": 1,
+        "source_S5": "0x3001",
+        "stock_exclusion_mask": 5,
+        "stock_gate_passed": true,
+        "stock_record_sha256": "f8c093a63653797e486ea28bc7f8d18251e9e0ef6624349650dda1679ffa6880",
+        "unresolved_far_key": "0xfffffffe"
+      },
+      "foreign_peer_handoff_performed_by_private_reader": true,
+      "incoming_leg_sha256": "619e555325c6480cbb13cda21fcb1ad70fd2badba9c2b5f69b8ac48236e5f727",
+      "layout": 1,
+      "native_negative_controls": {
+        "at_receiver_pair": {
+          "has_partial_candidate": false,
+          "slot": 2,
+          "stock_exclusion_mask": 5,
+          "stock_gate_passed": false
+        },
+        "at_source_pair": {
+          "has_partial_candidate": false,
+          "slot": 0,
+          "stock_exclusion_mask": 5,
+          "stock_gate_passed": false
+        },
+        "before_handoff_missing_marker": {
+          "cleared_bit": "0x200",
+          "has_partial_candidate": false,
+          "slot": 1,
+          "stock_exclusion_mask": 7,
+          "stock_gate_passed": false
+        }
+      },
+      "receiver_exact_typed_bytes_sha256": "9f26d23cf72cc547b6a26e469aafe285758e40f3cee965ae9e1dbabc636c43dd",
+      "second": {
+        "far_local_S4": "0x9003",
+        "has_partial_candidate": true,
+        "slot": 1,
+        "stock_exclusion_mask": 5,
+        "stock_gate_passed": true,
+        "stock_record_sha256": "b6ba80809734ebf0f223d829ca6480fa5e0b6f817faea3ddf07547249e87d860",
+        "target_S5": "0x9002"
+      }
+    }
+  ],
+  "graph_sha256": "4283c11d1cdc22fac94b1aff27bd208ec708e079b595a9377c6b54dbe30b9938",
+  "iso_written": false,
+  "live_route_proven": false,
+  "native_provider_or_full_route_executed": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega015-detached-author-seam-candidate-chain-v1",
+  "traffic_permission_proven": false
+}

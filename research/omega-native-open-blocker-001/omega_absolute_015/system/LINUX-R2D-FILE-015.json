@@ -1,0 +1,498 @@
+{
+  "actual_linux_guest": true,
+  "all_linux_reads_exact": true,
+  "base_commit": "7ca5eeff19c899cbe3550819282d80dbee7473d6",
+  "cross_process_shared_file_position": true,
+  "fork_private_byte_isolated": true,
+  "fresh_emulator_runs": 4,
+  "gates_promoted": [],
+  "historical_evidence_not_replayed": {
+    "006/ROM-REFERENCE.json": {
+      "scope": "host reference bytes, not native reading",
+      "sha256": "c986cfd437d6254257a47baff290e4e8d1282e56c4a7f2c181d6dd965776b57f"
+    },
+    "008/system-storage/STORAGE-008.uk.md": {
+      "scope": "bounded metadata and registration obstacles",
+      "sha256": "ceb66f4503ad78b38e91c4027103620f4e4b9a2d4d529ee0b6bac38c4857b09f"
+    },
+    "009/system-storage/STORAGE-009.uk.md": {
+      "scope": "ROMHDR and local name lookup, not a handle",
+      "sha256": "0b7850b8dd7a926b295f8197ba1d7ca37bd6b41ae078bfa2e093adcaa26cc63c"
+    },
+    "010/system-core/QEMU-CORE-010.json": {
+      "scope": "last detached NK process/thread and TID, no FILESYS",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+    },
+    "011/sh4/SH4-CONFORMANCE-011.json": {
+      "scope": "separate MAC.L discrepancy",
+      "sha256": "89bde6c912783487a477c83952d2df5c93b014dde9fe387210d9936955dc5b1a"
+    },
+    "012/sh4/MACW-BACKPORTS-012.json": {
+      "scope": "separate MAC.W/reset observations",
+      "sha256": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7"
+    },
+    "013/sh4/FPU-COMPARISON-013.json": {
+      "scope": "authored FPU, no OEM system startup",
+      "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a"
+    },
+    "014/sh4/SH4-CONTEXT-COMPARISON-014.json": {
+      "scope": "authored cooperative context, no kernel scheduling",
+      "sha256": "5372d045f1ff1b529e156c3a233830412eedea880de4dd498bb0d41096c042ea"
+    },
+    "014/storage/OPTICAL-MEDIA-GENERATION-014.json": {
+      "scope": "authored optical transport, no system VFS",
+      "sha256": "7949393a1474bb98713f82e22051802fc294295b1e6f15c5b805b5ce9f69c14a"
+    }
+  },
+  "kernel_sha256": "29d9b2aba604a0f53a5dc3b5d0f2b8e35d497de1129f8ee5139eb6fdf0db692f",
+  "linux_ordinary_vfs": true,
+  "live_ce_run": false,
+  "live_w32a": false,
+  "native_rom_bytes": 0,
+  "positive_author_file_bytes": 6663,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega015-linux-r2d-regular-file-lifecycle-v1",
+  "source_sha256": {
+    "linux_guest_015.c": "ad220d2df724cc56d630108844807ad0ce9cb54db4196e64e6de9bfeaee961be",
+    "linux_guest_015_start.S": "e9d878281f6f8879769ff32f25283008e356586a4b17fec32afa47597e870323",
+    "linux_r2d_file_015.py": "5c1627ee9cf1b937811e4a783522eaa8c139acba987835a89fcf91f52e95d686"
+  },
+  "unconfirmed": [
+    "root cause of historical Windows CE stop",
+    "OEM startup",
+    "FILESYS",
+    "W32A",
+    "genuine OEM descriptor and ROM file bytes",
+    "CDFS",
+    "Data Manager",
+    "Atlas",
+    "live route",
+    "physical"
+  ],
+  "versions": {
+    "qemu-10.0.13": {
+      "changed_payload_offsets": {
+        "child_boundary": [
+          6
+        ],
+        "full": [
+          4096
+        ]
+      },
+      "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "runs": {
+        "changed_byte4096": {
+          "authored_init_elf_sha256": "232bb7391db9f7b22473a5f2fede751ebbc4980cac2f76b2848362ea5983af0f",
+          "authored_initramfs_sha256": "3ee633dd2ecf63855feb205ec7d78528b3de0560e32fbfc066ba76a9fd963049",
+          "fixture_sha256": "20554eace00d3341c3c6db0834673209b9fd00492da1dff44f919d437cb16387",
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "observations": [
+            {
+              "event": "linux_init",
+              "value": 1
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "first64"
+            },
+            {
+              "payload_sha256": "0d5c47b018e9b6a938ca1bdffd65032c5315249b27770cf90aafd3f3517be16c",
+              "signed_read_result": 17,
+              "starting_offset": 64,
+              "window": "dup_shared"
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "independent64"
+            },
+            {
+              "event": "child_private_byte",
+              "value": 109
+            },
+            {
+              "payload_sha256": "2014591436615d7390eb188187ef6b7ed38b1537fe292f51b0e374ed5ea26df2",
+              "signed_read_result": 24,
+              "starting_offset": 4090,
+              "window": "child_boundary"
+            },
+            {
+              "event": "parent_observed_fork_position",
+              "value": 4114
+            },
+            {
+              "event": "parent_private_byte",
+              "value": 35
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_before_reopen"
+            },
+            {
+              "payload_sha256": "20554eace00d3341c3c6db0834673209b9fd00492da1dff44f919d437cb16387",
+              "signed_read_result": 6663,
+              "starting_offset": 0,
+              "window": "full"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "full_eof"
+            },
+            {
+              "event": "missing_file",
+              "value": -2
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "reopen64"
+            },
+            {
+              "payload_sha256": "8e20946e64357f01846a162475ab49fc36b7ffee80df3d36bc67ab2a310780ec",
+              "signed_read_result": 11,
+              "starting_offset": 6652,
+              "window": "short_tail"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "tail_eof"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_after_reopen"
+            },
+            {
+              "event": "all_observations_complete",
+              "value": 1
+            }
+          ]
+        },
+        "positive": {
+          "authored_init_elf_sha256": "232bb7391db9f7b22473a5f2fede751ebbc4980cac2f76b2848362ea5983af0f",
+          "authored_initramfs_sha256": "4b081f2293b8f2a70eb80e053063eb0e0caeb421b469a14a03d5b3fac9750bad",
+          "fixture_sha256": "471ee98a3f976fce673d3b746a5e4b440558af9c9096aad65f0d4ec148e66884",
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "observations": [
+            {
+              "event": "linux_init",
+              "value": 1
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "first64"
+            },
+            {
+              "payload_sha256": "0d5c47b018e9b6a938ca1bdffd65032c5315249b27770cf90aafd3f3517be16c",
+              "signed_read_result": 17,
+              "starting_offset": 64,
+              "window": "dup_shared"
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "independent64"
+            },
+            {
+              "event": "child_private_byte",
+              "value": 109
+            },
+            {
+              "payload_sha256": "b646918e756b524767027f19d1237e9a44ceedb25da9e101e0bddce5cba0c9c0",
+              "signed_read_result": 24,
+              "starting_offset": 4090,
+              "window": "child_boundary"
+            },
+            {
+              "event": "parent_observed_fork_position",
+              "value": 4114
+            },
+            {
+              "event": "parent_private_byte",
+              "value": 35
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_before_reopen"
+            },
+            {
+              "payload_sha256": "471ee98a3f976fce673d3b746a5e4b440558af9c9096aad65f0d4ec148e66884",
+              "signed_read_result": 6663,
+              "starting_offset": 0,
+              "window": "full"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "full_eof"
+            },
+            {
+              "event": "missing_file",
+              "value": -2
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "reopen64"
+            },
+            {
+              "payload_sha256": "8e20946e64357f01846a162475ab49fc36b7ffee80df3d36bc67ab2a310780ec",
+              "signed_read_result": 11,
+              "starting_offset": 6652,
+              "window": "short_tail"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "tail_eof"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_after_reopen"
+            },
+            {
+              "event": "all_observations_complete",
+              "value": 1
+            }
+          ]
+        }
+      },
+      "version_string": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+    },
+    "qemu-11.1.4": {
+      "changed_payload_offsets": {
+        "child_boundary": [
+          6
+        ],
+        "full": [
+          4096
+        ]
+      },
+      "qemu_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "runs": {
+        "changed_byte4096": {
+          "authored_init_elf_sha256": "232bb7391db9f7b22473a5f2fede751ebbc4980cac2f76b2848362ea5983af0f",
+          "authored_initramfs_sha256": "3ee633dd2ecf63855feb205ec7d78528b3de0560e32fbfc066ba76a9fd963049",
+          "fixture_sha256": "20554eace00d3341c3c6db0834673209b9fd00492da1dff44f919d437cb16387",
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "observations": [
+            {
+              "event": "linux_init",
+              "value": 1
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "first64"
+            },
+            {
+              "payload_sha256": "0d5c47b018e9b6a938ca1bdffd65032c5315249b27770cf90aafd3f3517be16c",
+              "signed_read_result": 17,
+              "starting_offset": 64,
+              "window": "dup_shared"
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "independent64"
+            },
+            {
+              "event": "child_private_byte",
+              "value": 109
+            },
+            {
+              "payload_sha256": "2014591436615d7390eb188187ef6b7ed38b1537fe292f51b0e374ed5ea26df2",
+              "signed_read_result": 24,
+              "starting_offset": 4090,
+              "window": "child_boundary"
+            },
+            {
+              "event": "parent_observed_fork_position",
+              "value": 4114
+            },
+            {
+              "event": "parent_private_byte",
+              "value": 35
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_before_reopen"
+            },
+            {
+              "payload_sha256": "20554eace00d3341c3c6db0834673209b9fd00492da1dff44f919d437cb16387",
+              "signed_read_result": 6663,
+              "starting_offset": 0,
+              "window": "full"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "full_eof"
+            },
+            {
+              "event": "missing_file",
+              "value": -2
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "reopen64"
+            },
+            {
+              "payload_sha256": "8e20946e64357f01846a162475ab49fc36b7ffee80df3d36bc67ab2a310780ec",
+              "signed_read_result": 11,
+              "starting_offset": 6652,
+              "window": "short_tail"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "tail_eof"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_after_reopen"
+            },
+            {
+              "event": "all_observations_complete",
+              "value": 1
+            }
+          ]
+        },
+        "positive": {
+          "authored_init_elf_sha256": "232bb7391db9f7b22473a5f2fede751ebbc4980cac2f76b2848362ea5983af0f",
+          "authored_initramfs_sha256": "4b081f2293b8f2a70eb80e053063eb0e0caeb421b469a14a03d5b3fac9750bad",
+          "fixture_sha256": "471ee98a3f976fce673d3b746a5e4b440558af9c9096aad65f0d4ec148e66884",
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "observations": [
+            {
+              "event": "linux_init",
+              "value": 1
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "first64"
+            },
+            {
+              "payload_sha256": "0d5c47b018e9b6a938ca1bdffd65032c5315249b27770cf90aafd3f3517be16c",
+              "signed_read_result": 17,
+              "starting_offset": 64,
+              "window": "dup_shared"
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "independent64"
+            },
+            {
+              "event": "child_private_byte",
+              "value": 109
+            },
+            {
+              "payload_sha256": "b646918e756b524767027f19d1237e9a44ceedb25da9e101e0bddce5cba0c9c0",
+              "signed_read_result": 24,
+              "starting_offset": 4090,
+              "window": "child_boundary"
+            },
+            {
+              "event": "parent_observed_fork_position",
+              "value": 4114
+            },
+            {
+              "event": "parent_private_byte",
+              "value": 35
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_before_reopen"
+            },
+            {
+              "payload_sha256": "471ee98a3f976fce673d3b746a5e4b440558af9c9096aad65f0d4ec148e66884",
+              "signed_read_result": 6663,
+              "starting_offset": 0,
+              "window": "full"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "full_eof"
+            },
+            {
+              "event": "missing_file",
+              "value": -2
+            },
+            {
+              "payload_sha256": "b75a6c86c791ecd9c0660c905b8b43b2be65b645ac6d96168c2cc0cbe001b36b",
+              "signed_read_result": 64,
+              "starting_offset": 0,
+              "window": "reopen64"
+            },
+            {
+              "payload_sha256": "8e20946e64357f01846a162475ab49fc36b7ffee80df3d36bc67ab2a310780ec",
+              "signed_read_result": 11,
+              "starting_offset": 6652,
+              "window": "short_tail"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": 0,
+              "starting_offset": 6663,
+              "window": "tail_eof"
+            },
+            {
+              "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "signed_read_result": -9,
+              "starting_offset": 0,
+              "window": "closed_after_reopen"
+            },
+            {
+              "event": "all_observations_complete",
+              "value": 1
+            }
+          ]
+        }
+      },
+      "version_string": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)"
+    }
+  }
+}

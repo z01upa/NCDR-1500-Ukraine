@@ -1,0 +1,25 @@
+{
+  "cases": {
+    "changed_byte4096": {
+      "fixture_sha256": "20554eace00d3341c3c6db0834673209b9fd00492da1dff44f919d437cb16387",
+      "matched_host_observations": 16,
+      "matched_stock_qemu_versions": [
+        "qemu-10.0.13",
+        "qemu-11.1.4"
+      ]
+    },
+    "positive": {
+      "fixture_sha256": "471ee98a3f976fce673d3b746a5e4b440558af9c9096aad65f0d4ec148e66884",
+      "matched_host_observations": 16,
+      "matched_stock_qemu_versions": [
+        "qemu-10.0.13",
+        "qemu-11.1.4"
+      ]
+    }
+  },
+  "frozen_vm_receipt_sha256": "aee78e4a4fdaf2375cff1863cc3dcf2ce24ae2c8232e16484c40e1aa6f35a5bd",
+  "gates_promoted": [],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega015-host-posix-lifecycle-differential-v1",
+  "scope": "actual independent Linux host process and file operations on author fixture; not OEM"
+}

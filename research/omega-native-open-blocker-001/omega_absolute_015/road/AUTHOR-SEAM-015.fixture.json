@@ -1,0 +1,28 @@
+{
+  "scope": "FICTIONAL PAIRED DECODED PARCELS; NON_DRIVABLE",
+  "nodes": [
+    ["WEST", "A", 502000, 806000, 0],
+    ["JOIN", "A", 502110, 806003, -1],
+    ["PEER_BLUE", "B", 502320, 806009, -3],
+    ["PEER_RED", "B", 502320, 806009, -2],
+    ["BLUE_END", "B", 502470, 806046, 0],
+    ["BLUE_ALT", "B", 502480, 806063, 0],
+    ["RED_END", "B", 502490, 805943, 4]
+  ],
+  "edges": [
+    ["FEED", "WEST", "JOIN", 4, 0],
+    ["BLUE", "JOIN", "PEER_BLUE", 5, 3],
+    ["RED", "JOIN", "PEER_RED", 5, 3],
+    ["BLUE_GO", "PEER_BLUE", "BLUE_END", 7, 1],
+    ["BLUE_OTHER", "PEER_BLUE", "BLUE_ALT", 4, 0],
+    ["RED_GO", "PEER_RED", "RED_END", 4, 0]
+  ],
+  "definition": {
+    "A": [3, ["FEED", "BLUE", "RED"], ["RED", "BLUE", "FEED"]],
+    "B": [9, ["RED", "BLUE_GO", "BLUE_OTHER", "BLUE", "RED_GO"], ["RED_GO", "BLUE", "BLUE_OTHER", "BLUE_GO", "RED"]]
+  },
+  "local_exclusions": [
+    ["FICTIONAL_NOTICE_A", "JOIN", "FEED", "RED"],
+    ["FICTIONAL_NOTICE_B", "PEER_BLUE", "BLUE", "BLUE_GO"]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "H26_or_original_used": false,
+  "base_commit": "7ca5eeff19c899cbe3550819282d80dbee7473d6",
+  "graph_sha256": "4283c11d1cdc22fac94b1aff27bd208ec708e079b595a9377c6b54dbe30b9938",
+  "iso_written": false,
+  "live_provider_resolved": false,
+  "native_route_proven": false,
+  "new_gates_promoted": [],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega015-directional-seam-veto-v1",
+  "scope": "fictional control; missing marker veto, not proof of native permission",
+  "totals": {
+    "dispatches": 144,
+    "per_slot_tests": 312,
+    "sentinel_checks": 24,
+    "typed_matches": 72
+  },
+  "traffic_permission_proven": false,
+  "variants": [
+    {
+      "barred_departure": "A",
+      "fresh_page_sha256": {
+        "A": "99016501cc75457f0ef2d2dae31a502e02ed023b6fbd1d0ae3506d2d3c34f75e",
+        "B": "1918058cc8e37e9977ab38dd2c7355a758635a73b0a011f115858252997d3c4f"
+      },
+      "layout": 0,
+      "new_forward_vetoes": [
+        [
+          "JOIN",
+          "FEED",
+          "BLUE"
+        ],
+        [
+          "JOIN",
+          "RED",
+          "BLUE"
+        ]
+      ],
+      "one_copy_change_refused": true,
+      "removed_flag": "0x200",
+      "reverse_dispatch_unchanged": true
+    },
+    {
+      "barred_departure": "B",
+      "fresh_page_sha256": {
+        "A": "36a04b3202dc20bdf29d2f7c848a8e919396e7b6bcf5e13f84b5f165498c92ca",
+        "B": "3295755e19136b5e244a864c91e386f9b74012c6d788d1d0831908f58ed389fb"
+      },
+      "layout": 0,
+      "new_forward_vetoes": [
+        [
+          "PEER_BLUE",
+          "BLUE_GO",
+          "BLUE"
+        ],
+        [
+          "PEER_BLUE",
+          "BLUE_OTHER",
+          "BLUE"
+        ]
+      ],
+      "one_copy_change_refused": true,
+      "removed_flag": "0x100",
+      "reverse_dispatch_unchanged": true
+    },
+    {
+      "barred_departure": "A",
+      "fresh_page_sha256": {
+        "A": "92f8136a86f7ee225722b83e8c50b8e8f8b645a91e8ff204889eddef36d54ec7",
+        "B": "96e87c03bd6ecfaed668cad18dd06a44b335bd002d71e0a2ecd163e1b98add77"
+      },
+      "layout": 1,
+      "new_forward_vetoes": [
+        [
+          "JOIN",
+          "FEED",
+          "BLUE"
+        ],
+        [
+          "JOIN",
+          "RED",
+          "BLUE"
+        ]
+      ],
+      "one_copy_change_refused": true,
+      "removed_flag": "0x200",
+      "reverse_dispatch_unchanged": true
+    },
+    {
+      "barred_departure": "B",
+      "fresh_page_sha256": {
+        "A": "035ac80a80c05cd2129644809e939d1938927e4d1ea2c4e8e12fbaf606dbec03",
+        "B": "5306c2594ab8146ff82a785b18bf2bac8504f3a52dfac4dea926237bca230412"
+      },
+      "layout": 1,
+      "new_forward_vetoes": [
+        [
+          "PEER_BLUE",
+          "BLUE_GO",
+          "BLUE"
+        ],
+        [
+          "PEER_BLUE",
+          "BLUE_OTHER",
+          "BLUE"
+        ]
+      ],
+      "one_copy_change_refused": true,
+      "removed_flag": "0x100",
+      "reverse_dispatch_unchanged": true
+    }
+  ]
+}

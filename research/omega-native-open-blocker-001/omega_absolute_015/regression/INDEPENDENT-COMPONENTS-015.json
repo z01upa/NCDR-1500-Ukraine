@@ -1,0 +1,65 @@
+{
+  "held_release_guard_exit": 3,
+  "held_strict_mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "master": {
+    "actual_directory_diff_identical": true,
+    "bytes": 23542862,
+    "files": 68,
+    "report_sha256": "9afb4bb2bb0777ea607c55d39e9a5bb0526f8de1c9d7820dbd4f7cb639d04091",
+    "seeds": [
+      223,
+      661
+    ],
+    "strict_H26_matches_independent_root_rebuild": true
+  },
+  "reports": {
+    "actual-handoffs": "ec8517f3becb1c8c0124ff924e72e9c5f6db583142f0062fbe979dc7fab63ea4",
+    "atlas-context": "3d131cc4aadb306af82d5a6c380fd16b6aa4620ecd8aa7725283afd40f48ed1c",
+    "atlas-final": "9b65c685ad0d9c0497e5f6e5bdb47a1500bc23dcfe1a02ccd84f94e10c4735d1",
+    "res": "57f98c0adf9c025354dd939f3d241e037b29b749e09ae735d5053aa105055b71",
+    "road": "8f2686c600fe3cbeebd557f6fe65a46f98c45570d903a7462ffba18935a08ac8",
+    "road-chain": "74be7c38d3b47fc9cea5da621e4d7a7a6c0d63e988a9350da832ced92030bd72",
+    "road-direction": "3da6215b8f043857b3c2fb807782054d5aef8c00a0413bbd6fd5dfc42e6b9b22",
+    "route": "4ea3696735f5741cf902199e321bf0542e2f286d03fb03586aabfd2f137631e5",
+    "route-fraction": "b619bfab4a807cd6d39aa4113f1c86f684cfad2ab36cb005651fa8d077189651",
+    "system-final": "aee78e4a4fdaf2375cff1863cc3dcf2ce24ae2c8232e16484c40e1aa6f35a5bd",
+    "system-posix": "30a606a1a53faf51f1cfc712bd180da56ca27a0b7cd8a87246473cc6ab5ea261"
+  },
+  "scope": "actual independent component replay; not native acceptance",
+  "seed": 983,
+  "unit_tests": {
+    "lanes": {
+      "atlas": {
+        "log_sha256": "86f298043dba94e4071705c3ec8da205938ce274bb1d55ee4d963a8d9c53a4ec",
+        "passed": true,
+        "tests": 10
+      },
+      "integration": {
+        "log_sha256": "3ca771cee8e878c84e9282496513e071d968e5880c03f49579a7190fac619e2d",
+        "passed": true,
+        "tests": 20
+      },
+      "navigation": {
+        "log_sha256": "7bcf7e3d90181e4857bd81aac1f617e72b85847c6759ababcd8a1e227dc1666f",
+        "passed": true,
+        "tests": 10
+      },
+      "resources": {
+        "log_sha256": "05ba5012e9cf100e384d5644c1e61615eaa074c31e66e3b9fadeb805538f2699",
+        "passed": true,
+        "tests": 11
+      },
+      "road": {
+        "log_sha256": "0663c2d2e60c844a15f0c765892f2c99a54de19e41cc7f5451904fb2736f1e4e",
+        "passed": true,
+        "tests": 16
+      },
+      "system": {
+        "log_sha256": "fb30c27a1ac603ca42c1cb4fba5b2e4a5aefeb85cf908f7482a1334e8c22a562",
+        "passed": true,
+        "tests": 9
+      }
+    },
+    "total": 76
+  }
+}

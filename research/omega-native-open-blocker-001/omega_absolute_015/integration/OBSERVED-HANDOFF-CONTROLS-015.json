@@ -1,0 +1,230 @@
+{
+  "corner_queries": [
+    {
+      "binding": "corner-owner",
+      "directed_rows": [
+        [
+          2,
+          126978,
+          "COPPER"
+        ],
+        [
+          1,
+          192514,
+          "BIRCH ROAD"
+        ]
+      ],
+      "label_edition_sha256": "ec56e5e0e59deccfc2dbedf3dc967eb85055aa7da69a27e3c47f36ec163c83eb",
+      "owner": 0,
+      "release": "BLOCKER 001 / NO_GO",
+      "source_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6"
+    },
+    {
+      "binding": "corner-owner",
+      "directed_rows": [
+        [
+          3,
+          192514,
+          "DIRECTORY NAME FITS THIS ROAD TABLE SECONDARY"
+        ],
+        [
+          0,
+          126978,
+          "ASPEN STREET"
+        ]
+      ],
+      "label_edition_sha256": "ec56e5e0e59deccfc2dbedf3dc967eb85055aa7da69a27e3c47f36ec163c83eb",
+      "owner": 1,
+      "release": "BLOCKER 001 / NO_GO",
+      "source_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6"
+    },
+    {
+      "binding": "corner-owner",
+      "directed_rows": [
+        [
+          1,
+          192514,
+          "BIRCH ROAD"
+        ],
+        [
+          3,
+          126978,
+          "DIRECTORY NAME FITS THIS ROAD TABLE SECONDARY"
+        ]
+      ],
+      "label_edition_sha256": "ec56e5e0e59deccfc2dbedf3dc967eb85055aa7da69a27e3c47f36ec163c83eb",
+      "owner": 2,
+      "release": "BLOCKER 001 / NO_GO",
+      "source_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6"
+    },
+    {
+      "binding": "corner-owner",
+      "directed_rows": [
+        [
+          2,
+          192514,
+          "COPPER"
+        ],
+        [
+          0,
+          126978,
+          "ASPEN STREET"
+        ]
+      ],
+      "label_edition_sha256": "ec56e5e0e59deccfc2dbedf3dc967eb85055aa7da69a27e3c47f36ec163c83eb",
+      "owner": 3,
+      "release": "BLOCKER 001 / NO_GO",
+      "source_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6"
+    }
+  ],
+  "exact_typed_seam_queries": [
+    {
+      "binding": "road-seam",
+      "live_provider_resolved": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "road_permission_proven": false,
+      "signed_foreign_tag": -3,
+      "source": {
+        "edge": 1,
+        "foreign_ordinal": 0,
+        "local_head": 1,
+        "local_side": 0,
+        "parcel": 3
+      },
+      "source_page_sha256": "d0b2c8e6fb00903434f3b31bb40e7bdfa1c314c83e95a3665a92f512809b3296",
+      "target": {
+        "edge": 3,
+        "foreign_ordinal": 0,
+        "local_head": 0,
+        "local_side": 1,
+        "parcel": 9
+      },
+      "target_page_sha256": "b2394b08c1f8f8a8867215d1514ec51a7d02e6fc3cdeb779b728ffabdeb9965c"
+    },
+    {
+      "binding": "road-seam",
+      "live_provider_resolved": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "road_permission_proven": false,
+      "signed_foreign_tag": -1,
+      "source": {
+        "edge": 3,
+        "foreign_ordinal": 0,
+        "local_head": 0,
+        "local_side": 1,
+        "parcel": 9
+      },
+      "source_page_sha256": "b2394b08c1f8f8a8867215d1514ec51a7d02e6fc3cdeb779b728ffabdeb9965c",
+      "target": {
+        "edge": 1,
+        "foreign_ordinal": 0,
+        "local_head": 1,
+        "local_side": 0,
+        "parcel": 3
+      },
+      "target_page_sha256": "d0b2c8e6fb00903434f3b31bb40e7bdfa1c314c83e95a3665a92f512809b3296"
+    },
+    {
+      "binding": "road-seam",
+      "live_provider_resolved": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "road_permission_proven": false,
+      "signed_foreign_tag": -2,
+      "source": {
+        "edge": 2,
+        "foreign_ordinal": 1,
+        "local_head": 1,
+        "local_side": 0,
+        "parcel": 3
+      },
+      "source_page_sha256": "d0b2c8e6fb00903434f3b31bb40e7bdfa1c314c83e95a3665a92f512809b3296",
+      "target": {
+        "edge": 0,
+        "foreign_ordinal": 0,
+        "local_head": 1,
+        "local_side": 1,
+        "parcel": 9
+      },
+      "target_page_sha256": "b2394b08c1f8f8a8867215d1514ec51a7d02e6fc3cdeb779b728ffabdeb9965c"
+    },
+    {
+      "binding": "road-seam",
+      "live_provider_resolved": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "road_permission_proven": false,
+      "signed_foreign_tag": -1,
+      "source": {
+        "edge": 0,
+        "foreign_ordinal": 0,
+        "local_head": 1,
+        "local_side": 1,
+        "parcel": 9
+      },
+      "source_page_sha256": "b2394b08c1f8f8a8867215d1514ec51a7d02e6fc3cdeb779b728ffabdeb9965c",
+      "target": {
+        "edge": 2,
+        "foreign_ordinal": 1,
+        "local_head": 1,
+        "local_side": 0,
+        "parcel": 3
+      },
+      "target_page_sha256": "d0b2c8e6fb00903434f3b31bb40e7bdfa1c314c83e95a3665a92f512809b3296"
+    }
+  ],
+  "foreign_corner_label_edition": {
+    "exit": 2,
+    "why": "exact corner graph and label revision required; no cross-edition or implied direction"
+  },
+  "mutated_physical_zip1_rejected": {
+    "exit": 2,
+    "why": "actual held stage inventory changed: resources"
+  },
+  "recomputed_original_source": {
+    "composed_atlas_and_route": false,
+    "files": {
+      "FEA": {
+        "bytes": 37683255,
+        "lba": 20914,
+        "sha256": "dd2f2c4e33c8d74dfd16b759b6280076176e2b9b3e2c2535f30761850d75508b"
+      },
+      "MP0": {
+        "bytes": 87005344,
+        "lba": 68685,
+        "sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a"
+      }
+    },
+    "namespace_extents_equal": true,
+    "namespaces": [
+      "Joliet",
+      "Primary"
+    ],
+    "original_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "resource_original_used_only_as_header_witness": false,
+    "same_live_session": false,
+    "same_read_only_disc": true
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "release_guard_exit": 3,
+  "strict_h26_as_fictional_seam": {
+    "exit": 2,
+    "why": "two exact seam page identities, local side and signed foreign tag required"
+  },
+  "wrong_signed_seam_refusals": {
+    "ABLUE": {
+      "exit": 2,
+      "why": "wrong ordinal, side or signed far tag for exact seam"
+    },
+    "ARED": {
+      "exit": 2,
+      "why": "wrong ordinal, side or signed far tag for exact seam"
+    },
+    "BBLUE": {
+      "exit": 2,
+      "why": "wrong ordinal, side or signed far tag for exact seam"
+    },
+    "BRED": {
+      "exit": 2,
+      "why": "wrong ordinal, side or signed far tag for exact seam"
+    }
+  }
+}
