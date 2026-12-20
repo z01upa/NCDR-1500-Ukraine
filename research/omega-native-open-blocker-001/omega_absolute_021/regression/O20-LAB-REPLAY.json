@@ -1,0 +1,631 @@
+{
+  "base19": "26a78bd6ee778a40bc06dcc0321feec9a4462370",
+  "gates_promoted": [],
+  "iso_created": false,
+  "legacy_byte_regression": {
+    "bridges": {
+      "byte_identical_stage_members": 60,
+      "changed_stage_members": [
+        "factory/MAP-FACTORY-V1-LAB.json"
+      ],
+      "same_typed_route_and_resource_results": true
+    },
+    "classic": {
+      "byte_identical_stage_members": 70,
+      "changed_stage_members": [
+        "factory/MAP-FACTORY-V1-LAB.json"
+      ],
+      "same_typed_route_and_resource_results": true
+    },
+    "terrace2": {
+      "byte_identical_stage_members": 64,
+      "changed_stage_members": [
+        "factory/MAP-FACTORY-V1-LAB.json"
+      ],
+      "same_typed_route_and_resource_results": true
+    },
+    "terrace3": {
+      "byte_identical_stage_members": 66,
+      "changed_stage_members": [
+        "factory/MAP-FACTORY-V1-LAB.json"
+      ],
+      "same_typed_route_and_resource_results": true
+    },
+    "terrace4": {
+      "byte_identical_stage_members": 68,
+      "changed_stage_members": [
+        "factory/MAP-FACTORY-V1-LAB.json"
+      ],
+      "same_typed_route_and_resource_results": true
+    }
+  },
+  "profiles": {
+    "switchback-2": {
+      "clean_twins": {
+        "added_stages": [],
+        "after_files": 66,
+        "before_files": 66,
+        "different_stages": [],
+        "from": "cb2074d87491ae9a945347fa55c70eb99f9c6c6b8d25d38d3d35b415597cf52a",
+        "from_profile": "switchback-2",
+        "identical": true,
+        "identical_bytes": 303559,
+        "identical_stage_count": 11,
+        "removed_stages": [],
+        "status": "BLOCKER 001 / NO_GO",
+        "to": "cb2074d87491ae9a945347fa55c70eb99f9c6c6b8d25d38d3d35b415597cf52a",
+        "to_profile": "switchback-2"
+      },
+      "directed_typed_routes": {
+        "END_DOOR→END_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        },
+        "END_DOOR→START_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 1168
+        },
+        "START_DOOR→END_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 1548
+        },
+        "START_DOOR→START_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        }
+      },
+      "failed_build_preserved_active_generation": true,
+      "independent_byte_inventory_sha256": "a5eb7a0f87840976b423aa7dad640e4aa90c6023ca4b23f8a76ec1a0e092ace6",
+      "layout_proofs": {
+        "a": {
+          "edition_sha256": "d8cba637b8e5ec53f15cbd48b1870610c417eb1061324f087d34406e14ebe95e",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "e77ec32c449510edab8ce59caff37b32c1130caa4eca3e03092a2d33de32c964",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-2",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 15,
+          "roles": {
+            "CL": {
+              "bytes": 151,
+              "sha256": "dc74762cc64c1dee48d13d58412a404f18f810954b0f629ebe63ea5d17bbc08f"
+            },
+            "CT": {
+              "bytes": 133,
+              "sha256": "e307ae5d9ad518502e0dcf4c305ee854ff8912ec88a571364cc53ecbbf2b0658"
+            },
+            "CTY": {
+              "bytes": 150,
+              "sha256": "06606c7edb9053e07525f9bd8d231e24b275b35d49308287b9dcf12546b1fee0"
+            },
+            "FEA": {
+              "bytes": 1759,
+              "sha256": "04fc6c8bb26d53550ba9ed9d1aaef27731668c2453116f602a759493d76bf5b1"
+            },
+            "IL": {
+              "bytes": 225,
+              "sha256": "b19b2cdd8cd63c7dd3c4c95b75527d71bbb91e7a4ceda60567697185b0a90e82"
+            },
+            "IOF": {
+              "bytes": 140,
+              "sha256": "66d915db41236cf11c8f796bc068ed0a307e0399b101e3ff28a70d19c8b5e4f6"
+            },
+            "MP0": {
+              "bytes": 546,
+              "sha256": "c7d00f7d22041cb5d3819e5e72fa6583dd9a954636870271f62c2c59fc97945c"
+            },
+            "PDX": {
+              "bytes": 295,
+              "sha256": "8f59cc44d7041f8a359470a1c4c5889aa926379a8d452b810b9a9c798e280891"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "b91b2a2521fe6b8e57371c1f590c169ca477d381ed66cf87d1c4ae03a5613d49"
+            },
+            "RL": {
+              "bytes": 194,
+              "sha256": "8bc401741cc27a042d78c41ce4e68c09a488d059d52d5e965daf1969d5e18aaa"
+            },
+            "RT": {
+              "bytes": 203,
+              "sha256": "e95306a7e78a4548dd8320beacc0113fb5b0e78e5a83e9f5a0a8ef2184fce3d1"
+            },
+            "TYP": {
+              "bytes": 173,
+              "sha256": "53166ad08de8ca102f306bf7a97bb5443d0916a22564c7f157844c13161d1453"
+            }
+          },
+          "type195_titles": 8
+        },
+        "b": {
+          "edition_sha256": "42f2061d10f4e5d786520b3d53ed9783adb6cd6f327494e7a451f998370ee34d",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "e77ec32c449510edab8ce59caff37b32c1130caa4eca3e03092a2d33de32c964",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-2",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 15,
+          "roles": {
+            "CL": {
+              "bytes": 149,
+              "sha256": "c0dcc85027619a9c843e1bb863aa70529dde4ff9473471236fc3ac6854dca3a9"
+            },
+            "CT": {
+              "bytes": 132,
+              "sha256": "f135e196d32b1b1f63437611a7676d0dd7fdb485f4169c3c19034bb14da33020"
+            },
+            "CTY": {
+              "bytes": 150,
+              "sha256": "2b34f61840f0340ac871bb1b3a985692b5d9ff51c5bdd2bdaaf7aefd96f4c3eb"
+            },
+            "FEA": {
+              "bytes": 1759,
+              "sha256": "04fc6c8bb26d53550ba9ed9d1aaef27731668c2453116f602a759493d76bf5b1"
+            },
+            "IL": {
+              "bytes": 226,
+              "sha256": "19318055f69a4cefd6e4435c794355a4e72414320be74fe15fcbdbb40f0b8144"
+            },
+            "IOF": {
+              "bytes": 139,
+              "sha256": "7f21ac5123be6311405b02644ee78fcda0ebb93859f578e5792ad389dc3e5382"
+            },
+            "MP0": {
+              "bytes": 548,
+              "sha256": "90fbaae969a2baf9cba661b331f245637661dc047e27783dbc890faae1d79eff"
+            },
+            "PDX": {
+              "bytes": 297,
+              "sha256": "75caf8138ff7c072f2f1440b223bc4de0ac826a18e51394d203b7b22d71e7d25"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "578481553db0154ce732a2690dddd1c95aef0d820796536080110e528fe59da3"
+            },
+            "RL": {
+              "bytes": 194,
+              "sha256": "d68215f178acb792249f65b64eda5f576a3aed02e5be551c79814da60cf8b330"
+            },
+            "RT": {
+              "bytes": 202,
+              "sha256": "9c7e2cfa96637f7740c05b6290727670270545d9ad04480b5b4ef5415253fe2a"
+            },
+            "TYP": {
+              "bytes": 173,
+              "sha256": "46aebd42b271236636509ebc61f4e28e15ac9f6b0b8b6b287ff0680ac2ea5ff4"
+            }
+          },
+          "type195_titles": 8
+        }
+      },
+      "manifest_sha256": "cb2074d87491ae9a945347fa55c70eb99f9c6c6b8d25d38d3d35b415597cf52a",
+      "native": false,
+      "no_op_rebuilt_stages": [],
+      "omitted_roles": [
+        "ZONE.CFG"
+      ],
+      "physical": false,
+      "remapped_fea_rows": 74,
+      "v1_0_refusal": "refused: no reviewed stable label anchor per RD",
+      "v1_1_ambiguous_label_refusal": "refused: ambiguous short label in this edition"
+    },
+    "switchback-3": {
+      "clean_twins": {
+        "added_stages": [],
+        "after_files": 68,
+        "before_files": 68,
+        "different_stages": [],
+        "from": "15bd620050516e3a9664dfec7eb72592fa1252832eba41c463638976c47aaed2",
+        "from_profile": "switchback-3",
+        "identical": true,
+        "identical_bytes": 356546,
+        "identical_stage_count": 11,
+        "removed_stages": [],
+        "status": "BLOCKER 001 / NO_GO",
+        "to": "15bd620050516e3a9664dfec7eb72592fa1252832eba41c463638976c47aaed2",
+        "to_profile": "switchback-3"
+      },
+      "directed_typed_routes": {
+        "END_DOOR→END_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        },
+        "END_DOOR→START_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 2044
+        },
+        "START_DOOR→END_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 2424
+        },
+        "START_DOOR→START_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        }
+      },
+      "failed_build_preserved_active_generation": true,
+      "independent_byte_inventory_sha256": "49ef4e93720e71d3c6b3ad473dab60a6c5ba6ee23d00dcc6cd578687b391786c",
+      "layout_proofs": {
+        "a": {
+          "edition_sha256": "9580e0f9923a411447731f4a6c4773ab77e0c75a7efdbe5024e4eb6cd73758e4",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "74e56a9663a84d393d42f7b0c76b9b63754fca955eea246c5625f734688453c9",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-3",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 22,
+          "roles": {
+            "CL": {
+              "bytes": 149,
+              "sha256": "47ee6b3094db8109d3132ddac2fb5adffab71516d29f3e5f2e2bbee3ea9ce8e0"
+            },
+            "CT": {
+              "bytes": 132,
+              "sha256": "32d59ce379f31619e46a29edb8b075d955a4f83246090bdefc7e59acbf06fdbd"
+            },
+            "CTY": {
+              "bytes": 150,
+              "sha256": "fb413bd8fafd4ba0fd2e3b5ebe7a5817666221d15155d2ec4a9a838a664dd1cb"
+            },
+            "FEA": {
+              "bytes": 2079,
+              "sha256": "0a23b8386f1ae24801355431661c9c6533a67df62c4ce04acfd3595cf7f0e83f"
+            },
+            "IL": {
+              "bytes": 225,
+              "sha256": "de1465db57302382a583ea630d6659fdbd406530001529b6ead732d1fab68430"
+            },
+            "IOF": {
+              "bytes": 139,
+              "sha256": "2034ff7f7746bffa093da5b757626c2c461904081c60b4cef820bffd37cb74f5"
+            },
+            "MP0": {
+              "bytes": 733,
+              "sha256": "925da6753a119bbf4d65229bb6a21ca7574f51b09d437d7766585a736e1d5ad5"
+            },
+            "PDX": {
+              "bytes": 297,
+              "sha256": "6f32820ba2651b8ac3ec626eeff5f02ec8e72e30c1262164e591e55769261da5"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "d64e4b49a0a88674304487527e3367226f462166b8ab084d858dcb6daf575f47"
+            },
+            "RL": {
+              "bytes": 196,
+              "sha256": "821367e10ae12c5ccdd6d0683595379e80441d30289ddbeef7b3ad7612f1f395"
+            },
+            "RT": {
+              "bytes": 204,
+              "sha256": "0f8a19bd3b65a169af97831ac5df278f539af67c025716aec5fe0e8f3d62a1fb"
+            },
+            "TYP": {
+              "bytes": 174,
+              "sha256": "7d03fbca3ea34d2c094486ef3166efdab5352210a1821144027baca7b2248cdb"
+            }
+          },
+          "type195_titles": 8
+        },
+        "b": {
+          "edition_sha256": "adcafc0e5597737aa6776e2084a1855db4036cf99636e6c0ad3a0d06828d64bf",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "74e56a9663a84d393d42f7b0c76b9b63754fca955eea246c5625f734688453c9",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-3",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 22,
+          "roles": {
+            "CL": {
+              "bytes": 150,
+              "sha256": "8c99fc0fc5e091689906f6374dda1dac3dd5d5f562e30e4dcd5d9bead306b43d"
+            },
+            "CT": {
+              "bytes": 132,
+              "sha256": "721b67acd0a428741ef62b200e55967d1631e06012e128e471b645ed92085bd4"
+            },
+            "CTY": {
+              "bytes": 150,
+              "sha256": "205c51cae1ad420b923761e574c379230ddf9630aadbb8aa0e68369c767978ba"
+            },
+            "FEA": {
+              "bytes": 2079,
+              "sha256": "0a23b8386f1ae24801355431661c9c6533a67df62c4ce04acfd3595cf7f0e83f"
+            },
+            "IL": {
+              "bytes": 227,
+              "sha256": "aa97a94e3c7d61532fb3fda4c64fb645239679e915fe836fc05b78498188413a"
+            },
+            "IOF": {
+              "bytes": 139,
+              "sha256": "e290429db5124530a05e13167eab20e4bde0f3dabcfb5869328cf3e855ffe938"
+            },
+            "MP0": {
+              "bytes": 739,
+              "sha256": "11c0dfcc7db9739dfb492b3edd772c4bdd563b624e5a65bba847536c276dcbb0"
+            },
+            "PDX": {
+              "bytes": 300,
+              "sha256": "3dedadc97ddf02f25075448a7a422163cdf7fb83b10b9579841c5645efae7197"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "4e602cd34c9dccbcb6c943e3a43df32be2fc9bdcde7bc1003c2a9e11c183ded2"
+            },
+            "RL": {
+              "bytes": 196,
+              "sha256": "b23931099fbf7093bcda69174569ef52e957cf1aa1cd32876292fa26049136ba"
+            },
+            "RT": {
+              "bytes": 204,
+              "sha256": "e6738bfefecad27bc446ed675fd6a0481ca2aa19953ab47290ee4c6d77761752"
+            },
+            "TYP": {
+              "bytes": 173,
+              "sha256": "5764b8649ed1c15e5331573f525de5b0bec41e6d3cb6cae4f50af4b80126e68f"
+            }
+          },
+          "type195_titles": 8
+        }
+      },
+      "manifest_sha256": "15bd620050516e3a9664dfec7eb72592fa1252832eba41c463638976c47aaed2",
+      "native": false,
+      "no_op_rebuilt_stages": [],
+      "omitted_roles": [
+        "ZONE.CFG"
+      ],
+      "physical": false,
+      "remapped_fea_rows": 95,
+      "v1_0_refusal": "refused: no reviewed stable label anchor per RD",
+      "v1_1_ambiguous_label_refusal": "refused: ambiguous short label in this edition"
+    },
+    "switchback-4": {
+      "clean_twins": {
+        "added_stages": [],
+        "after_files": 70,
+        "before_files": 70,
+        "different_stages": [],
+        "from": "7443c159855024d17b8b69dd91fa4455635c620a06342511864882b6ae1cc0dc",
+        "from_profile": "switchback-4",
+        "identical": true,
+        "identical_bytes": 413008,
+        "identical_stage_count": 11,
+        "removed_stages": [],
+        "status": "BLOCKER 001 / NO_GO",
+        "to": "7443c159855024d17b8b69dd91fa4455635c620a06342511864882b6ae1cc0dc",
+        "to_profile": "switchback-4"
+      },
+      "directed_typed_routes": {
+        "END_DOOR→END_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        },
+        "END_DOOR→START_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 2920
+        },
+        "START_DOOR→END_DOOR": {
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "stored_metric_units": 3300
+        },
+        "START_DOOR→START_DOOR": {
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "stored_metric_units": 0
+        }
+      },
+      "failed_build_preserved_active_generation": true,
+      "independent_byte_inventory_sha256": "6084129a27d52a33f870cb6962a3810d6bd5b88bfb88f77e23e3686963ee23c0",
+      "layout_proofs": {
+        "a": {
+          "edition_sha256": "be41ac46832a79399e01ece904ddfe222e0c32b63bba7d9d76b791ca1f7872ea",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "d67df8ec73a4e57c56862593205cf38523d74570be2cd70207b21ab1c6456156",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-4",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 29,
+          "roles": {
+            "CL": {
+              "bytes": 150,
+              "sha256": "3777641b7e0ab13f0880f15179351933c1e12d15de44996927210adc96867363"
+            },
+            "CT": {
+              "bytes": 132,
+              "sha256": "e0ad22c1bb78f828a68fa178c5b57b4ab621520a7a038e04f6676d049c4dc28f"
+            },
+            "CTY": {
+              "bytes": 150,
+              "sha256": "8358f791049076e8d241732308d060cdec610797b51710c9c35988c53df27c03"
+            },
+            "FEA": {
+              "bytes": 2420,
+              "sha256": "2f133ca748bc7554b16b8344ec5b70ceaf5ae00d826e7209bca524a5852beb70"
+            },
+            "IL": {
+              "bytes": 225,
+              "sha256": "69f4aa0e0a002e635ebf31398036c5ce099770e482d66c07781e53e38827766e"
+            },
+            "IOF": {
+              "bytes": 139,
+              "sha256": "0f16bb91e4b186b2bcabe24bfe45c193eeabce7843533644102d31d679b455cf"
+            },
+            "MP0": {
+              "bytes": 930,
+              "sha256": "991d39f91ba7f71847356059e472a376e6e8adcc4354717be76d770ca6769596"
+            },
+            "PDX": {
+              "bytes": 296,
+              "sha256": "9a7694e78be2e3808be8b82fe3d04b5a7aaeb05a6f6b24028f72bef701a0811c"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "b1a25d9a379ec69803097663c5942ec1684690e426eb2e4ac93900e84ad5aba6"
+            },
+            "RL": {
+              "bytes": 195,
+              "sha256": "280f98978e9577416739571848f940c0046b8b4f2ebf7009242123c81fe820bc"
+            },
+            "RT": {
+              "bytes": 203,
+              "sha256": "1bf3d440f924ed3f1034708f73233568b824ab5dbe4ecb9293b5472cdf66aa97"
+            },
+            "TYP": {
+              "bytes": 173,
+              "sha256": "2dd29ec76f17b20599aff7161e32c6f942296364e3523d67ae4a24bf36a0f499"
+            }
+          },
+          "type195_titles": 8
+        },
+        "b": {
+          "edition_sha256": "1e13cbb92477e3a69a0f3caae659d1b1ea8b898d844ad1dcd2b77272476fdf11",
+          "exact_s8": 2,
+          "full_host_frame_200000_sha256": "d67df8ec73a4e57c56862593205cf38523d74570be2cd70207b21ab1c6456156",
+          "grid": {
+            "omitted_RD_labels": [],
+            "pitch": 256,
+            "profile": "switchback-4",
+            "schema": "omega020-switchback-anchor-grid-v1",
+            "selected_phase_xy": [
+              0,
+              1
+            ],
+            "zero_phase_missing": [
+              "LAB RETURN"
+            ]
+          },
+          "physical_s5": 29,
+          "roles": {
+            "CL": {
+              "bytes": 151,
+              "sha256": "4cbeb06c47f9632ed126dff5fad11ee95fbdf2e2835903b0fec2bbeb99abdca7"
+            },
+            "CT": {
+              "bytes": 133,
+              "sha256": "56af28c53c7e6770fa3d577b033f44db36ef9d96c92c3a25618bde176b58bc42"
+            },
+            "CTY": {
+              "bytes": 151,
+              "sha256": "6295c4d45bbc6852d5fc84d99653f031df3c50f4ded1609bd3dd053e2f8343a7"
+            },
+            "FEA": {
+              "bytes": 2420,
+              "sha256": "2f133ca748bc7554b16b8344ec5b70ceaf5ae00d826e7209bca524a5852beb70"
+            },
+            "IL": {
+              "bytes": 227,
+              "sha256": "7f75471991ce5075ab404569520e6956a9df30ebcea945cac2ef88d96c1b289e"
+            },
+            "IOF": {
+              "bytes": 140,
+              "sha256": "786e68a393c397d717e5a0024c8f7685995b6756bf2140072b0512a00ba51570"
+            },
+            "MP0": {
+              "bytes": 941,
+              "sha256": "e51552686f95d3eb5fe82599bc2bc59cc5027b5b2f9b28d12b1fb6ca7ebbcd6d"
+            },
+            "PDX": {
+              "bytes": 298,
+              "sha256": "734fdd16a4a5ad187fe0e299450f95a3bce902d8d89123d6ad9617bae23676d0"
+            },
+            "RD": {
+              "bytes": 574,
+              "sha256": "513dec9ec7876f502fea5aa80a28463bf23af46fa465185db714f546bb6706a9"
+            },
+            "RL": {
+              "bytes": 195,
+              "sha256": "58eca99a2d277642816e2c19e848796ccda35b9253e4b25b5456e4da4e6651b9"
+            },
+            "RT": {
+              "bytes": 204,
+              "sha256": "4c2acd69842a757e5079e4d61e01ea3f4784b1d6b912aca80103f714ef6e3bdb"
+            },
+            "TYP": {
+              "bytes": 173,
+              "sha256": "4dbe3de4c43cb3188ee75914b64abfe8e39c53454cbea5b879921b585bc127ea"
+            }
+          },
+          "type195_titles": 8
+        }
+      },
+      "manifest_sha256": "7443c159855024d17b8b69dd91fa4455635c620a06342511864882b6ae1cc0dc",
+      "native": false,
+      "no_op_rebuilt_stages": [],
+      "omitted_roles": [
+        "ZONE.CFG"
+      ],
+      "physical": false,
+      "remapped_fea_rows": 116,
+      "v1_0_refusal": "refused: no reviewed stable label anchor per RD",
+      "v1_1_ambiguous_label_refusal": "refused: ambiguous short label in this edition"
+    }
+  },
+  "release_guard": {
+    "installable_media_permitted": false,
+    "new_native_gates": [],
+    "runtime_blockers": {
+      "filesystem": "No same-session live W32A identity, handle and readback of all 6,663 ROM bytes.",
+      "graphics": "No OEM graphics surface, Atlas frame or CID acceptance.",
+      "map": "Fictional source only, ZONE.CFG unresolved; unsupported road policies held.",
+      "navigation": "No live SetDestination, RouteCalculation, final cost, time or maneuvers.",
+      "physical": "No verified stationary hardware test. Release medium is prohibited.",
+      "platform": "No independently verified compatible OEM platform reset and live Windows CE.",
+      "storage": "No OEM CDFS mount and Data Manager activation of original resources."
+    },
+    "status": "BLOCKER 001 / NO_GO",
+    "version": "1.1.0-LAB"
+  },
+  "release_guard_exit": 3,
+  "schema": "omega020-switchback-replay-v1",
+  "scope": "authored-fictional-not-for-driving",
+  "status": "BLOCKER 001 / NO_GO",
+  "version": "1.1.0-LAB"
+}

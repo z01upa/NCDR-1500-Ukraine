@@ -1,0 +1,3198 @@
+{
+  "accepted_gates": [],
+  "historical_zone_dependency": {
+    "abc_separate_lookup_role": true,
+    "cold_defaults": {
+      "ABC": 4,
+      "CL": 1,
+      "CT": 1,
+      "CTY": 4,
+      "IL": 4,
+      "IOF": 4,
+      "PDX": 1,
+      "RD": 4,
+      "RL": 1,
+      "RT": 1
+    },
+    "control_receipts": {
+      "7178": {
+        "exact_zone_sha256": "f88cd8b575601315d07c05dc5e4dc503c6f8095843518502975ecdeb95567dbe",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7182": {
+        "exact_zone_sha256": "770fb21e392d71c253794ddecd2c730f8a4664242585329612f9b8b76b9d5dba",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7183": {
+        "exact_zone_sha256": "ee65d3aed977d35413ce2f52902736e74804251cfa0632ff6195cf24583e0b3d",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7184": {
+        "exact_zone_sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7185": {
+        "exact_zone_sha256": "c4fe1c1de8e76f0224c0fd7d7ef03062389975502bfa13478cbc40dcd7691a21",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7186": {
+        "exact_zone_sha256": "30f129b52aa5566c36fd45216d45466a35638c3be084f8d4e5d402998ffb8e4b",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7187": {
+        "exact_zone_sha256": "3a42c4840b697b604e624ccdf5f4685bbc2abe8b3b3e5063597f3e3e50ff05fa",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      },
+      "7188": {
+        "exact_zone_sha256": "b36089f66f433bed8cf7d70497ef2fe678a5a8fb0161427fef182cedcefd52f4",
+        "original_prefix_extent": 77,
+        "post_read_stores": 10,
+        "selector_differences": [
+          "CTY",
+          "IL",
+          "IOF"
+        ]
+      }
+    },
+    "original_default_drop_in_disproved_by_offline_path_join": true,
+    "original_modes": {
+      "ABC": 4,
+      "CL": 1,
+      "CT": 1,
+      "CTY": 1,
+      "IL": 1,
+      "IOF": 1,
+      "PDX": 1,
+      "RD": 4,
+      "RL": 1,
+      "RT": 1
+    },
+    "service_disc_not_regional_acceptance": true,
+    "stock_scope": "historical isolated post-read mode store control, no read/open events"
+  },
+  "iso_created": false,
+  "live_provider": false,
+  "original_ordinary_zone": {
+    "accepted_gates": [],
+    "author_zone_emitted": false,
+    "descriptor": {
+      "db_lookup_stem_used": true,
+      "display_area_text_same_as_path_stem_on_this_disc": true,
+      "display_area_used_as_lookup_stem": false
+    },
+    "file_selector_roles": {
+      "ABC": {
+        "bytes": 171,
+        "mode": 4,
+        "transport": "DIRECT",
+        "type": 28
+      },
+      "CL": {
+        "bytes": 571219,
+        "logical_extent": 1447386,
+        "mode": 1,
+        "physical_page_count": 472,
+        "transport": "ZIP1",
+        "type": 19
+      },
+      "CT": {
+        "bytes": 285346,
+        "logical_extent": 805822,
+        "mode": 1,
+        "physical_page_count": 263,
+        "transport": "ZIP1",
+        "type": 20
+      },
+      "CTY": {
+        "bytes": 950864,
+        "logical_extent": 5788120,
+        "mode": 1,
+        "physical_page_count": 1885,
+        "transport": "ZIP1",
+        "type": 3
+      },
+      "IL": {
+        "bytes": 5052964,
+        "logical_extent": 13996166,
+        "mode": 1,
+        "physical_page_count": 4557,
+        "transport": "ZIP1",
+        "type": 20
+      },
+      "IOF": {
+        "bytes": 800398,
+        "logical_extent": 3646852,
+        "mode": 1,
+        "physical_page_count": 1188,
+        "transport": "ZIP1",
+        "type": 21
+      },
+      "PDX": {
+        "bytes": 9113776,
+        "logical_extent": 20216777,
+        "mode": 1,
+        "physical_page_count": 6581,
+        "transport": "ZIP1",
+        "type": 26
+      },
+      "RD": {
+        "bytes": 36467674,
+        "mode": 4,
+        "transport": "DIRECT",
+        "type": 4
+      },
+      "RL": {
+        "bytes": 17411490,
+        "logical_extent": 77800714,
+        "mode": 1,
+        "physical_page_count": 25326,
+        "transport": "ZIP1",
+        "type": 21
+      },
+      "RT": {
+        "bytes": 13788056,
+        "logical_extent": 42241380,
+        "mode": 1,
+        "physical_page_count": 13751,
+        "transport": "ZIP1",
+        "type": 22
+      }
+    },
+    "iso_created": false,
+    "live_file_absence_tested": false,
+    "media_namespaces_agree": true,
+    "oem_live_optional_unproven": true,
+    "ordinary_consumer_ABC_not_one_of_12_named_targets": true,
+    "original_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "original_zone_sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+    "outside_NaviDB_mode_vector_file_controls": {
+      "FEA": {
+        "bytes": 37683255,
+        "transport": "DIRECT",
+        "type": 0
+      },
+      "MP0": {
+        "bytes": 87005344,
+        "transport": "DIRECT",
+        "type": 7
+      }
+    },
+    "physical_issued": false,
+    "physical_matches": 10,
+    "release_without_zone_demonstrated": false,
+    "schema": "omega019-zone-ordinary-file-dependency-v1",
+    "scope": "offline original, bounded real media prefix plus pinned post-read state only",
+    "selector_window": 77,
+    "separator_relative_to_start": 27,
+    "short_case_is_not_missing_file_evidence": true,
+    "short_post_read_after_stock_state_can_appear_compatible": true,
+    "short_post_read_cold_would_select_unavailable_names": [
+      "CTY",
+      "IL",
+      "IOF"
+    ],
+    "status": "BLOCKER 001 / NO_GO"
+  },
+  "profiles": {
+    "BRIDGES": {
+      "addresses_rebound": 2,
+      "bounded_prior_negative": false,
+      "detached_OEM_components": {},
+      "foreign_members_rejected": 16,
+      "layouts": {
+        "A": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": false,
+            "owners_held": {
+              "EAST_BEND": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 4
+              },
+              "ELM_BRIDGE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 4
+              },
+              "GOAL_ROAD": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              },
+              "PRIVATE_SPUR": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              },
+              "SUMMIT_ROAD": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 3
+              },
+              "UPPER_LANE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_DISTINCT_TYPED_NEIGHBORS",
+                "typed_neighbor_candidates": 0
+              },
+              "WEST_BEND": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 3
+              },
+              "WEST_LANE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              }
+            }
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC",
+              "IL",
+              "IOF"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 7,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 1
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 1
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "84e9cdc02584a618f94077d7df7080237eba8a8cba8350e652b5ff2dc3bd4c78",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 7,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "165be43d724bbb14a2dee83f3af6e2f35ce217dbef556554e944b9cd28fbbfcc",
+            "container_sha256": "84e9cdc02584a618f94077d7df7080237eba8a8cba8350e652b5ff2dc3bd4c78",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "85217b02d3684c48e1984aa23fbf192bf707978a5900efc9c96ad00b0978384b",
+            "explicit_ildirections": 0,
+            "files": {
+              "CL": {
+                "bytes": 143,
+                "logical_sha256": "f3830d2be36d50725b30374399bae5e6f0fa4b105d9449af7a240e0f072b9070",
+                "sha256": "7360dd6abd541897fa1f84eec6c5809c0b9c087e6ce71bd9027c06147a3e4047"
+              },
+              "CT": {
+                "bytes": 132,
+                "logical_sha256": "053a28b60b0918d610bf9cc4d4f69a49ef4a58eeb988ae3d92877a9edccde207",
+                "sha256": "479205144d89648cd6cd49ad233d35588829427a9964b9901c5f1ca7dfc38026"
+              },
+              "CTY": {
+                "bytes": 143,
+                "logical_sha256": "679716a0f90874df8d9833b663c02a503568c700d507a45d4e8e4e2ce08f90ad",
+                "sha256": "64f5dfe5f365edc8b8e18c49eb4c980d1515060ffee6b4d6e6663d5db9c69e18"
+              },
+              "PDX": {
+                "bytes": 294,
+                "logical_sha256": "e3ee6cd79016ce2a3eafc4d0307996177aa9311a5234a07465d3f1098e07ffa8",
+                "sha256": "9dc9fd82dca640d530cd9d8bc6b9f2a25c9426f8e6ee81cb1d8787d969c0b63a"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "6ed33ff756bcc87a820f4d1170862c2505430256c0646a73c247248a1bd39cd3",
+                "sha256": "6ed33ff756bcc87a820f4d1170862c2505430256c0646a73c247248a1bd39cd3"
+              },
+              "RL": {
+                "bytes": 201,
+                "logical_sha256": "b4847843e202728efe5fe165fa2dd70b2116a5f78be7a10f43dd5c6f72f214db",
+                "sha256": "5d13131050847a583facf760bf4bf0572260d7c33139059552273fe6fba0b471"
+              },
+              "RT": {
+                "bytes": 193,
+                "logical_sha256": "d4904a38597274a9d22b27e615ca1cd28824fd46912e13788b9659f096f82b2d",
+                "sha256": "4367070b773bba534cb963da1fc330799581edd87d4844e59717adfe0313e210"
+              },
+              "TYP": {
+                "bytes": 150,
+                "logical_sha256": "ea7319e713683fe5009f9665bc040e740b849c147aaec28b98c6a225c3f8bb99",
+                "sha256": "89d15874ece25362da70a842d851c17c875bd89958db712a873aea64a01e25d2"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 2,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "02c19d03b43a7d24dede6a1545b840e19e136cf6d3b6840745e21f3abb9cb10e",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "HELD_NO_EXPLICIT_OWNER_DOMAIN",
+              "IOF": "HELD_NO_EXPLICIT_OWNER_DOMAIN",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "85217b02d3684c48e1984aa23fbf192bf707978a5900efc9c96ad00b0978384b",
+              "files": {
+                "CL": {
+                  "bytes": 143,
+                  "logical_bytes": 182,
+                  "logical_sha256": "f3830d2be36d50725b30374399bae5e6f0fa4b105d9449af7a240e0f072b9070",
+                  "sha256": "7360dd6abd541897fa1f84eec6c5809c0b9c087e6ce71bd9027c06147a3e4047",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 132,
+                  "logical_bytes": 136,
+                  "logical_sha256": "053a28b60b0918d610bf9cc4d4f69a49ef4a58eeb988ae3d92877a9edccde207",
+                  "sha256": "479205144d89648cd6cd49ad233d35588829427a9964b9901c5f1ca7dfc38026",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 201,
+                  "logical_bytes": 582,
+                  "logical_sha256": "b4847843e202728efe5fe165fa2dd70b2116a5f78be7a10f43dd5c6f72f214db",
+                  "sha256": "5d13131050847a583facf760bf4bf0572260d7c33139059552273fe6fba0b471",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 193,
+                  "logical_bytes": 328,
+                  "logical_sha256": "d4904a38597274a9d22b27e615ca1cd28824fd46912e13788b9659f096f82b2d",
+                  "sha256": "4367070b773bba534cb963da1fc330799581edd87d4844e59717adfe0313e210",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "679716a0f90874df8d9833b663c02a503568c700d507a45d4e8e4e2ce08f90ad",
+                "RD": "6ed33ff756bcc87a820f4d1170862c2505430256c0646a73c247248a1bd39cd3",
+                "TYP": "ea7319e713683fe5009f9665bc040e740b849c147aaec28b98c6a225c3f8bb99"
+              },
+              "iso_created": false,
+              "physical_named_S7": 10,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "02c19d03b43a7d24dede6a1545b840e19e136cf6d3b6840745e21f3abb9cb10e",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 74,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 1
+          }
+        },
+        "B": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": false,
+            "owners_held": {
+              "EAST_BEND": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 4
+              },
+              "ELM_BRIDGE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 4
+              },
+              "GOAL_ROAD": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              },
+              "PRIVATE_SPUR": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              },
+              "SUMMIT_ROAD": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 3
+              },
+              "UPPER_LANE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_DISTINCT_TYPED_NEIGHBORS",
+                "typed_neighbor_candidates": 0
+              },
+              "WEST_BEND": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 3
+              },
+              "WEST_LANE": {
+                "explicit_directions": 0,
+                "reason": "NO_TWO_EXPLICIT_DIRECTIONS",
+                "typed_neighbor_candidates": 2
+              }
+            }
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC",
+              "IL",
+              "IOF"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 7,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 1
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 1
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "94a5bd7c80b51f7e81309fdc8e7706a42f9d6380fc0276408c00123996dd31d6",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 7,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "165be43d724bbb14a2dee83f3af6e2f35ce217dbef556554e944b9cd28fbbfcc",
+            "container_sha256": "94a5bd7c80b51f7e81309fdc8e7706a42f9d6380fc0276408c00123996dd31d6",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "145116d30e4ce8c90b8cdbc0703534b325618bf9d3e771213b4e619a10a08001",
+            "explicit_ildirections": 0,
+            "files": {
+              "CL": {
+                "bytes": 144,
+                "logical_sha256": "b46148ebf9b2eeaf9a0c75d3fd92eed619beb5df0e7206e2d895afddb9376011",
+                "sha256": "82c0867136513fa0f8c2ee6656b9051268fcaa80ae9351c3dd5c12bd3e5203d3"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "82a04507c8188f70568520ab9b995cd42de5603b10a4900387d24d5f402b25fc",
+                "sha256": "87816aff400f27e8c38b9778efd758d94f72c28da7584676e4405703a1490d47"
+              },
+              "CTY": {
+                "bytes": 144,
+                "logical_sha256": "b528fc221b7a580cd6779f4ac387487a84d628747a44f68bdd632abbba612bce",
+                "sha256": "49be320d19b84d65133ebd9f8cfb1be12b5a423237408f53d30c2617ae6f2dbf"
+              },
+              "PDX": {
+                "bytes": 295,
+                "logical_sha256": "d873287a710031e9f25927f8f02647949574616a8168abd9aa7b685e2a6d5a44",
+                "sha256": "57ec1d84ce803cd961932766b8cbb89dab17f2e66d9b4223863c23a5ecde5cfd"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "09742e63bfa56e556835343e3981f4457373bfc09cfbde2c7e9bb9dc1af3fa01",
+                "sha256": "09742e63bfa56e556835343e3981f4457373bfc09cfbde2c7e9bb9dc1af3fa01"
+              },
+              "RL": {
+                "bytes": 201,
+                "logical_sha256": "f95210fa97bbe3b455070f3bbff06e259dba052fada850b3802053589ecf5d4f",
+                "sha256": "b1cffccdc92bd50430aaf0c5f2763b851dfd2610f818620223f1162051e7f560"
+              },
+              "RT": {
+                "bytes": 193,
+                "logical_sha256": "1f894cce7e8bc1f470a7ed68121213aba0b967156638498191ee73aa274b06a2",
+                "sha256": "f89e1ba7d78637cf6add95193b16f322265e63312fac0a154f71a5224aacfe4a"
+              },
+              "TYP": {
+                "bytes": 150,
+                "logical_sha256": "fbe04f36634ceff7820728bcc77c9484050474250f13693bf44e59e2daff8028",
+                "sha256": "1e55e6ae56a6d4c3e86700b794815717233c8a85cd24b9f80d09ad2128ad8f62"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 2,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "4f994d293ebc53b732b05481a1f2f7c06cacadbbb1099b61799aae400a8c1845",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "HELD_NO_EXPLICIT_OWNER_DOMAIN",
+              "IOF": "HELD_NO_EXPLICIT_OWNER_DOMAIN",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "145116d30e4ce8c90b8cdbc0703534b325618bf9d3e771213b4e619a10a08001",
+              "files": {
+                "CL": {
+                  "bytes": 144,
+                  "logical_bytes": 182,
+                  "logical_sha256": "b46148ebf9b2eeaf9a0c75d3fd92eed619beb5df0e7206e2d895afddb9376011",
+                  "sha256": "82c0867136513fa0f8c2ee6656b9051268fcaa80ae9351c3dd5c12bd3e5203d3",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "82a04507c8188f70568520ab9b995cd42de5603b10a4900387d24d5f402b25fc",
+                  "sha256": "87816aff400f27e8c38b9778efd758d94f72c28da7584676e4405703a1490d47",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 201,
+                  "logical_bytes": 582,
+                  "logical_sha256": "f95210fa97bbe3b455070f3bbff06e259dba052fada850b3802053589ecf5d4f",
+                  "sha256": "b1cffccdc92bd50430aaf0c5f2763b851dfd2610f818620223f1162051e7f560",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 193,
+                  "logical_bytes": 328,
+                  "logical_sha256": "1f894cce7e8bc1f470a7ed68121213aba0b967156638498191ee73aa274b06a2",
+                  "sha256": "f89e1ba7d78637cf6add95193b16f322265e63312fac0a154f71a5224aacfe4a",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "b528fc221b7a580cd6779f4ac387487a84d628747a44f68bdd632abbba612bce",
+                "RD": "09742e63bfa56e556835343e3981f4457373bfc09cfbde2c7e9bb9dc1af3fa01",
+                "TYP": "fbe04f36634ceff7820728bcc77c9484050474250f13693bf44e59e2daff8028"
+              },
+              "iso_created": false,
+              "physical_named_S7": 10,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "4f994d293ebc53b732b05481a1f2f7c06cacadbbb1099b61799aae400a8c1845",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 74,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 1
+          }
+        }
+      },
+      "ordinary_bytes_equal_prior": true,
+      "semantic_sha256": "4b0fd271035ba1379efe4122a958569ed4f2d52a9b34da2ccfa24e175dfae6fe"
+    },
+    "TERRACE-12": {
+      "addresses_rebound": 1,
+      "bounded_prior_negative": false,
+      "detached_OEM_components": {},
+      "foreign_members_rejected": 20,
+      "layouts": {
+        "A": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "c8ce83cb17073d796256b7de4d0e3772e6af326a0f0a755a7cb1caba7fa813f3",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "7dfb75b9e6a379d36a5dace22ae8147ebb985c5016f64c69cde37535e11527e1",
+            "container_sha256": "c8ce83cb17073d796256b7de4d0e3772e6af326a0f0a755a7cb1caba7fa813f3",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "de0ed1002f94b661380323167cda67a949bff3c7ad1e97044fdb3844b32b6261",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "d8f3c31665c9322cacc1002cab56bd576cc75e84a9d484a96e82db308c5cb5f4",
+                "sha256": "e5fafeddf4f3ac821b6fa97ebff09ca5e7736be661c252af919eed2ee3495f9b"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "e27201472d34c6547e4294d0797ffa93d35ca8bea2b86e3f31b94768e2ad05c4",
+                "sha256": "6a16f0363cdef2a23160f4166a0170baccca3fe3f88e52e5172b288cf2a7e821"
+              },
+              "CTY": {
+                "bytes": 151,
+                "logical_sha256": "89fe620eddaa8f5759c1326eb9abd832022bd317cf13b19f4ecc83b50d8631ef",
+                "sha256": "b960bec6928b939ef70672ebbeac40d4006ad18ca20070aa35aa8f2536536832"
+              },
+              "IL": {
+                "bytes": 228,
+                "logical_sha256": "041a45344c298dfb6983937d75ccba991a66497832db5c96eee1f2cd12707999",
+                "sha256": "e161aaba65529f3dded4bb8f713d89e07a51b74e892c56b47d22323f52a8d467"
+              },
+              "IOF": {
+                "bytes": 140,
+                "logical_sha256": "109761d87dae65d843c0c8d7cb341732775a819827f10500f66e95260ef958d3",
+                "sha256": "a5f1fa19cd75236413e1bbe8eaa1b6817878e6e8551f541b5080e7889120ef05"
+              },
+              "PDX": {
+                "bytes": 299,
+                "logical_sha256": "448158ba89c137e73f227a12e6bb94ea6ad2d9112b29280ff2e31323ab10241f",
+                "sha256": "29f236d34065f6e190bfad5f0a2bf11a123777f7489bc9f9a5a3b4f13619faee"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "79aea04d5a3a9e4e2e2b6a4bb5ceae6d1254db4a1d9633d37e710ceef48f6f71",
+                "sha256": "79aea04d5a3a9e4e2e2b6a4bb5ceae6d1254db4a1d9633d37e710ceef48f6f71"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "50cf64c2b2675673b74916b37c75b465c678005f64a77f532b0a8c4d7264688a",
+                "sha256": "e145e81deaca545aaacb980140e9b20f953f8906962e81b4aa5a4f7e98948082"
+              },
+              "RT": {
+                "bytes": 204,
+                "logical_sha256": "1d44a7f6d98eeb606f5d4d8545c5b8a0ff21073bd6a8e07ab3cbea02a54346d3",
+                "sha256": "986581b523db552c9b6c4cc17fd2a14e44c51cb596494b4e079826d260104c09"
+              },
+              "TYP": {
+                "bytes": 174,
+                "logical_sha256": "99c47ca27bb22dbf26c770557458abcebfe04f92d3a6ba911f6dad7fa597f1db",
+                "sha256": "ec47563fd386e4fadd74be21d2ba0a8e8be8cf216003cc5b7746c2a0f3b7c4dd"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 12,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "80b90c69313dc6afe779f6ef2189bf29fc278a66d36766fdb5954edfc81156ee",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "de0ed1002f94b661380323167cda67a949bff3c7ad1e97044fdb3844b32b6261",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "d8f3c31665c9322cacc1002cab56bd576cc75e84a9d484a96e82db308c5cb5f4",
+                  "sha256": "e5fafeddf4f3ac821b6fa97ebff09ca5e7736be661c252af919eed2ee3495f9b",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "e27201472d34c6547e4294d0797ffa93d35ca8bea2b86e3f31b94768e2ad05c4",
+                  "sha256": "6a16f0363cdef2a23160f4166a0170baccca3fe3f88e52e5172b288cf2a7e821",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "50cf64c2b2675673b74916b37c75b465c678005f64a77f532b0a8c4d7264688a",
+                  "sha256": "e145e81deaca545aaacb980140e9b20f953f8906962e81b4aa5a4f7e98948082",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 204,
+                  "logical_bytes": 384,
+                  "logical_sha256": "1d44a7f6d98eeb606f5d4d8545c5b8a0ff21073bd6a8e07ab3cbea02a54346d3",
+                  "sha256": "986581b523db552c9b6c4cc17fd2a14e44c51cb596494b4e079826d260104c09",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "89fe620eddaa8f5759c1326eb9abd832022bd317cf13b19f4ecc83b50d8631ef",
+                "RD": "79aea04d5a3a9e4e2e2b6a4bb5ceae6d1254db4a1d9633d37e710ceef48f6f71",
+                "TYP": "99c47ca27bb22dbf26c770557458abcebfe04f92d3a6ba911f6dad7fa597f1db"
+              },
+              "iso_created": false,
+              "physical_named_S7": 73,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "80b90c69313dc6afe779f6ef2189bf29fc278a66d36766fdb5954edfc81156ee",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "e7c7af2b33abbfcd305edb715a75e23928efbc7f897b147d26dcfbdf250fe12a",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        },
+        "B": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "c04c54988eec1234d98e0f2442dfa787159f4f34330f1e27a80e0f11a1daffbf",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "7dfb75b9e6a379d36a5dace22ae8147ebb985c5016f64c69cde37535e11527e1",
+            "container_sha256": "c04c54988eec1234d98e0f2442dfa787159f4f34330f1e27a80e0f11a1daffbf",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "5997e3a63d02848260822ce78b6c6d012629c391e9c8b23940f0b74075061e2d",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 149,
+                "logical_sha256": "3a80d92c1263463dbddefb703c1538ca090361455caa7c643a443ad27887ed00",
+                "sha256": "ce0dc4de373eec4059befcbf3c50682d50211fd2359b4b308db7f8f5579ff0db"
+              },
+              "CT": {
+                "bytes": 132,
+                "logical_sha256": "448ca0f0da0434d3fee6593f4b7e547825d65dc6d8b1b2932c02dae9c1ddb314",
+                "sha256": "777b57528a89b8cec4f5bcfd326bd06738be84ed3ecbd9d414cffacd61030e6b"
+              },
+              "CTY": {
+                "bytes": 150,
+                "logical_sha256": "c07eb1dd43e2f62f26bc74ba91afee2df0bdcffe2f3e34ef065b235a44b24de3",
+                "sha256": "e4a2174176878ae1fd625950842c5176d0aedc6094aa6e235a53b56fb1620c96"
+              },
+              "IL": {
+                "bytes": 228,
+                "logical_sha256": "743e871d972e68e8838341f49cc5c84a0951a358b0a88ca10cf159248bcb70dd",
+                "sha256": "19f8aac2801eaff625a221e5df6d8cee78c1851a23b234fc22fd97dd44355332"
+              },
+              "IOF": {
+                "bytes": 139,
+                "logical_sha256": "7944ffaa9c1e4003ca372e87ff9eddc6542c45e8c94e5dcdca866f4e9b2b4da1",
+                "sha256": "81971325b4cae2eafe7832f0124dafd957e13973a60048da9c18f5a90e67cb6b"
+              },
+              "PDX": {
+                "bytes": 299,
+                "logical_sha256": "f0e8c4d89209c6782c8b74eceda763165a9506cfac8ea7652e81a97c65a228d9",
+                "sha256": "1576276575b7750429a5ec37abdad560be4cd5fcd80205f8efc71f6149cd308a"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "7092ce43e378b1a532b83d5b3f9cc32bf8c76337b47024602a71fef9526d7c9a",
+                "sha256": "7092ce43e378b1a532b83d5b3f9cc32bf8c76337b47024602a71fef9526d7c9a"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "9297d7cbca853cb001d9b2cbc4223ddfe764aecaab9e8a9564b49010a69453f4",
+                "sha256": "961335844b50f93c81e6b52a44508a7ce8969e036a2c6b5d116df1057fcd204b"
+              },
+              "RT": {
+                "bytes": 204,
+                "logical_sha256": "09f753b55ae76b5700aa397312e5001d4847f45bd10111919684d41405b794d0",
+                "sha256": "691aec976330e02a8fc8cf1a3c000ccfacc29152147b9bfa8e3aab28bb563880"
+              },
+              "TYP": {
+                "bytes": 174,
+                "logical_sha256": "db72a96c7be99c63d9e0279bd8a6f5be719bed666030e2f554dd6835d757f80f",
+                "sha256": "afd54fdf8fbc9309c20985fc8b9e984f5aa4c57f123969c42121741a99c177dc"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 12,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "94e73f02ba048f59288557bbdddb6fbe990f48e3dc79081bf25bb033ee4de742",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "5997e3a63d02848260822ce78b6c6d012629c391e9c8b23940f0b74075061e2d",
+              "files": {
+                "CL": {
+                  "bytes": 149,
+                  "logical_bytes": 182,
+                  "logical_sha256": "3a80d92c1263463dbddefb703c1538ca090361455caa7c643a443ad27887ed00",
+                  "sha256": "ce0dc4de373eec4059befcbf3c50682d50211fd2359b4b308db7f8f5579ff0db",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 132,
+                  "logical_bytes": 136,
+                  "logical_sha256": "448ca0f0da0434d3fee6593f4b7e547825d65dc6d8b1b2932c02dae9c1ddb314",
+                  "sha256": "777b57528a89b8cec4f5bcfd326bd06738be84ed3ecbd9d414cffacd61030e6b",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "9297d7cbca853cb001d9b2cbc4223ddfe764aecaab9e8a9564b49010a69453f4",
+                  "sha256": "961335844b50f93c81e6b52a44508a7ce8969e036a2c6b5d116df1057fcd204b",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 204,
+                  "logical_bytes": 384,
+                  "logical_sha256": "09f753b55ae76b5700aa397312e5001d4847f45bd10111919684d41405b794d0",
+                  "sha256": "691aec976330e02a8fc8cf1a3c000ccfacc29152147b9bfa8e3aab28bb563880",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "c07eb1dd43e2f62f26bc74ba91afee2df0bdcffe2f3e34ef065b235a44b24de3",
+                "RD": "7092ce43e378b1a532b83d5b3f9cc32bf8c76337b47024602a71fef9526d7c9a",
+                "TYP": "db72a96c7be99c63d9e0279bd8a6f5be719bed666030e2f554dd6835d757f80f"
+              },
+              "iso_created": false,
+              "physical_named_S7": 73,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "94e73f02ba048f59288557bbdddb6fbe990f48e3dc79081bf25bb033ee4de742",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "e7c7af2b33abbfcd305edb715a75e23928efbc7f897b147d26dcfbdf250fe12a",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        }
+      },
+      "ordinary_bytes_equal_prior": true,
+      "semantic_sha256": "8357c9e00074cc09cf30388f10bb2339ed8a3ddcb4ffde3039bf0bc458296b36"
+    },
+    "TERRACE-32": {
+      "addresses_rebound": 1,
+      "bounded_prior_negative": true,
+      "detached_OEM_components": {},
+      "foreign_members_rejected": 20,
+      "layouts": {
+        "A": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "d29f7ba75d02d53523314c9dc4d0c5e0bca13eb7cf5ae7b5a0802508cdf447b4",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "e12f95f7db8240b01fa65cb8e24d80ce5a731ef9bbc9164008b8911c9da3080a",
+            "container_sha256": "d29f7ba75d02d53523314c9dc4d0c5e0bca13eb7cf5ae7b5a0802508cdf447b4",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "eece9fafc6d36fae830217c3f841c75eb501cd67cd7bdf413fc3866e70d4265c",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "5c2aa9d4bea3f0ca577c678e612565e6ad163e00015876437e686834a10d4516",
+                "sha256": "e6af8426aa8e80c7f0d04a6d42ca95becb72d4032ff1d07be3591a10271e15b8"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "328d3e99b120a81f1e59db38a62a8600f4a38633bb3ccbe71d6fd30ca9a3a109",
+                "sha256": "e602dbc1a31823717b84531799525396ac26f1b4f6de19c6161941cae3c746d8"
+              },
+              "CTY": {
+                "bytes": 150,
+                "logical_sha256": "0030c2591906a39f580943fafedc7f7f047fff3cc559d15e893ff8555bb39b39",
+                "sha256": "98b9a0c425c7625ed3b67801b7bfe9a7bfc3d0b9373264b2fe56aaa699673e94"
+              },
+              "IL": {
+                "bytes": 226,
+                "logical_sha256": "eaececaf67f9f3f01d3c9fe1356eadb9712ae75050f914fc18ce57c41663e446",
+                "sha256": "cd8aa3a6ee820265f1eabb9ca48829d8c82a1cd986bd86371f99c3c8caa0a6d2"
+              },
+              "IOF": {
+                "bytes": 140,
+                "logical_sha256": "3f520a7c0d17cd9f0c878f9213721090aaba61070b8a506fa43ab1d124dc890a",
+                "sha256": "f50126ceb7e41098573ca384723584f928a86d897351a5ac811ea228afe7c61a"
+              },
+              "PDX": {
+                "bytes": 296,
+                "logical_sha256": "6659eabd5d31779b00a5b9920075c464e6392164715439f9a6aee6858c53dcfc",
+                "sha256": "b98868feba9d9b00bfe7a76393a6f283cf5e4d986b34498f09b5f6e4e4425e86"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "a5c5fdba4af75408d0afee05d124516a1539473339b0b963b4f7fad10c058e86",
+                "sha256": "a5c5fdba4af75408d0afee05d124516a1539473339b0b963b4f7fad10c058e86"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "24ac43c782338fec0f1c6ea48cca3647737ad670e3104424bfa91967e5c4de9d",
+                "sha256": "949c4169637459975ea3b95db6279c1b7254b23ec71364a506aecd613e8c5030"
+              },
+              "RT": {
+                "bytes": 203,
+                "logical_sha256": "47e6fb5617f6a2feed8745256512cbc2c78bc93a3939f2af19e83eb4609b54ba",
+                "sha256": "38d9c5940c3bea4a11470fefefc0e99aae720478057ff1b531f6cbb6560bd7b2"
+              },
+              "TYP": {
+                "bytes": 173,
+                "logical_sha256": "03097ad28dd90cb678c78a7dd1147fb9a936c364ee3cfda48671951459c40255",
+                "sha256": "89dfcdf5f7838afe16a8591540075b0f6a3675a548cf9d6e9a34d6bfba958001"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 32,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "6aeee6ea5626d36d954801f701639ec593705ed3c37f8216739f2fcd5c5c03c8",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "eece9fafc6d36fae830217c3f841c75eb501cd67cd7bdf413fc3866e70d4265c",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "5c2aa9d4bea3f0ca577c678e612565e6ad163e00015876437e686834a10d4516",
+                  "sha256": "e6af8426aa8e80c7f0d04a6d42ca95becb72d4032ff1d07be3591a10271e15b8",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "328d3e99b120a81f1e59db38a62a8600f4a38633bb3ccbe71d6fd30ca9a3a109",
+                  "sha256": "e602dbc1a31823717b84531799525396ac26f1b4f6de19c6161941cae3c746d8",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "24ac43c782338fec0f1c6ea48cca3647737ad670e3104424bfa91967e5c4de9d",
+                  "sha256": "949c4169637459975ea3b95db6279c1b7254b23ec71364a506aecd613e8c5030",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 203,
+                  "logical_bytes": 384,
+                  "logical_sha256": "47e6fb5617f6a2feed8745256512cbc2c78bc93a3939f2af19e83eb4609b54ba",
+                  "sha256": "38d9c5940c3bea4a11470fefefc0e99aae720478057ff1b531f6cbb6560bd7b2",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "0030c2591906a39f580943fafedc7f7f047fff3cc559d15e893ff8555bb39b39",
+                "RD": "a5c5fdba4af75408d0afee05d124516a1539473339b0b963b4f7fad10c058e86",
+                "TYP": "03097ad28dd90cb678c78a7dd1147fb9a936c364ee3cfda48671951459c40255"
+              },
+              "iso_created": false,
+              "physical_named_S7": 193,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "6aeee6ea5626d36d954801f701639ec593705ed3c37f8216739f2fcd5c5c03c8",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "52f1bc733a51a1d94386e7d1e51f71f6fdd4b987c5e917fc27483b2ce17f20db",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        },
+        "B": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "48f59592cd95dbeaa9f788713e49a71169cdedb1f1223cf0bd7fd8a82c6df325",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "e12f95f7db8240b01fa65cb8e24d80ce5a731ef9bbc9164008b8911c9da3080a",
+            "container_sha256": "48f59592cd95dbeaa9f788713e49a71169cdedb1f1223cf0bd7fd8a82c6df325",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "6d670e7b33329f207ba3a6778e481614f1794dde61918561d142bdcca1aad1ec",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "a982faa8484b175e0cb264248b45108976c8a63ca9873c37c2b816e3bb7307c5",
+                "sha256": "a2f395822ad47ea9ae5120503ff315f464ee2048859078aee9bbb3c34e5df2d2"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "986c07f950e9e8ee2d784c73aca51ba361b222ca84ac85806a21afa23b7cf19d",
+                "sha256": "eba5115a49d8de545a317694d31626c31f81b41b3fbd84e370f4a3b453022a08"
+              },
+              "CTY": {
+                "bytes": 150,
+                "logical_sha256": "e5ff9fc1d6e2776ed82515d59b811c20bd7c4aa6bd2aaf14692f5a670824a4d0",
+                "sha256": "33b42e4e8f9bc39963afe5a35ad418c12d6dcab76ef7f32de9716035c0e66e43"
+              },
+              "IL": {
+                "bytes": 226,
+                "logical_sha256": "dddb4fa3603a8133c6a373311e96c5e3deac69064835dcfbc0d5dff84f1bd197",
+                "sha256": "e93ec970420cdd09771cc7bf5ea035dd53f94262f7da465c28df2c99610e7549"
+              },
+              "IOF": {
+                "bytes": 140,
+                "logical_sha256": "4087daa8184c04b53db8f952aec1451806f9b9a59bf74624fa50b641982a4abf",
+                "sha256": "9aa6ed78ba32dd2c49211449b511eb5aaca732db098937c5128e3bd0976456cd"
+              },
+              "PDX": {
+                "bytes": 298,
+                "logical_sha256": "f609bcd7ed81b0ff15e6120180a6b687c711503bf444731997700c8380005f99",
+                "sha256": "c1ae126244749f2db1344926b6f1e76c49da0dcef870d37969315d185919ac9b"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "42f3a7f07dd69c0434ccb6451b6cafe76baab9655a463155f60ed7f5d1999f49",
+                "sha256": "42f3a7f07dd69c0434ccb6451b6cafe76baab9655a463155f60ed7f5d1999f49"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "6e6b8b3710353da37e0ff4718f04b47cb2b98783e9e482fef09062df63e9f1b6",
+                "sha256": "1b035fc2cabe76c2dfd3add8854799b5230ace1f4e49bbfeb21f113ca8bb600d"
+              },
+              "RT": {
+                "bytes": 203,
+                "logical_sha256": "8121e1a48ea02a75e86a30272ed0a88b77964fee344c314e4851ab70e8fd79d5",
+                "sha256": "86e33b42ac0248464fb3361d72f88d6717541490ca7bf0d6d29d36dea66bb1ae"
+              },
+              "TYP": {
+                "bytes": 173,
+                "logical_sha256": "b3813d1d057054fbd3e276174a9270e6d676eb255032a4828acd2852c5e320e8",
+                "sha256": "8b35ee6c3739fb344ad20556120638bde5f90b68e37ae64ccab14b07dfa7cd54"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 32,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "7724cdbc6a6d313a0c9cd65247ff7145f6e5dd02bbea90ad14f0ad720c64397f",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "6d670e7b33329f207ba3a6778e481614f1794dde61918561d142bdcca1aad1ec",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "a982faa8484b175e0cb264248b45108976c8a63ca9873c37c2b816e3bb7307c5",
+                  "sha256": "a2f395822ad47ea9ae5120503ff315f464ee2048859078aee9bbb3c34e5df2d2",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "986c07f950e9e8ee2d784c73aca51ba361b222ca84ac85806a21afa23b7cf19d",
+                  "sha256": "eba5115a49d8de545a317694d31626c31f81b41b3fbd84e370f4a3b453022a08",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "6e6b8b3710353da37e0ff4718f04b47cb2b98783e9e482fef09062df63e9f1b6",
+                  "sha256": "1b035fc2cabe76c2dfd3add8854799b5230ace1f4e49bbfeb21f113ca8bb600d",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 203,
+                  "logical_bytes": 384,
+                  "logical_sha256": "8121e1a48ea02a75e86a30272ed0a88b77964fee344c314e4851ab70e8fd79d5",
+                  "sha256": "86e33b42ac0248464fb3361d72f88d6717541490ca7bf0d6d29d36dea66bb1ae",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "e5ff9fc1d6e2776ed82515d59b811c20bd7c4aa6bd2aaf14692f5a670824a4d0",
+                "RD": "42f3a7f07dd69c0434ccb6451b6cafe76baab9655a463155f60ed7f5d1999f49",
+                "TYP": "b3813d1d057054fbd3e276174a9270e6d676eb255032a4828acd2852c5e320e8"
+              },
+              "iso_created": false,
+              "physical_named_S7": 193,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "7724cdbc6a6d313a0c9cd65247ff7145f6e5dd02bbea90ad14f0ad720c64397f",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "52f1bc733a51a1d94386e7d1e51f71f6fdd4b987c5e917fc27483b2ce17f20db",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        }
+      },
+      "ordinary_bytes_equal_prior": false,
+      "semantic_sha256": "441e0e3b2b575cd8a617a1c7cc98a7a492a253bda4a21f1b3eea17b243c3272d"
+    },
+    "TERRACE-64": {
+      "addresses_rebound": 1,
+      "bounded_prior_negative": true,
+      "detached_OEM_components": {},
+      "foreign_members_rejected": 20,
+      "layouts": {
+        "A": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "3c15180fe3c3813a0f357ef5c68be70452a1e953d56dff5d38d0f6ebd22d8619",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "6aa74a57383f9a3908e75f02503bb427f812f0a4f6b7730d50f9e1d1058d469f",
+            "container_sha256": "3c15180fe3c3813a0f357ef5c68be70452a1e953d56dff5d38d0f6ebd22d8619",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "fd2781fc494cae471f860bb75990c77dea5b908709c6da235238a0a4a170775d",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "25a3a3960204180dbcddc49c3b8c08367d1fefa5092002a86639ff66a4a8c9ce",
+                "sha256": "aa23cc2cde13a3e81b84fe435ba9b403ed4e15ea83ec13fa709ecdff82426d3e"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "4209c93f52db67b42e389e4b88afcbbdb68006eafe0c62916d3572e30a3c8195",
+                "sha256": "18c191a9b348eac9ffc139372717427e2685a8bf9a80910431ce16da255a9c3d"
+              },
+              "CTY": {
+                "bytes": 151,
+                "logical_sha256": "6b2c5a82536ec764eaea8f1c099a93c1de934eeadb60e15b1feb746e2063522c",
+                "sha256": "5835211ac7521062c9f7b0827d86bd278fb510ac11a5b1b119c0e6a13a971373"
+              },
+              "IL": {
+                "bytes": 229,
+                "logical_sha256": "687cdd169b4b1fc5c121f073f664e802bc23c968f17a36f1a6d73c2cec953854",
+                "sha256": "19010b1179320d95231c5aa0aba0248511378bab5b7c3e46abd9c19564e48703"
+              },
+              "IOF": {
+                "bytes": 140,
+                "logical_sha256": "a89e00b9b7d2ee991f582e04d63530255ea37b5bb500700b604513b91b64ae1d",
+                "sha256": "0644a2b3fd0433f680178ff0762ea6530cb409b7f7fbb516fa05d717633dfa61"
+              },
+              "PDX": {
+                "bytes": 299,
+                "logical_sha256": "6bf8e242654b2babb791bbbb03cf9188136ad6c077dbd2efead8abb73f622f7f",
+                "sha256": "eafead0251d88f8c114623cbe4fa4cb931aef15af737443e08d2ccbfffd03afb"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "0611d2a1f6930df11e585e7238b775c8d34d81ba832b3a08e97d5f85dbedfb18",
+                "sha256": "0611d2a1f6930df11e585e7238b775c8d34d81ba832b3a08e97d5f85dbedfb18"
+              },
+              "RL": {
+                "bytes": 196,
+                "logical_sha256": "ba54024b02d4fd0974cf6333d557d877391d8d5072a79a159767e230245cb68f",
+                "sha256": "47618a80e484cbc338b264e21c34ad63f0b05febb9d6ddb5ac7aabd821c7d54e"
+              },
+              "RT": {
+                "bytes": 205,
+                "logical_sha256": "868b0846a517d02861a580c0105a64139cf8724900d6d9c9daad7ca6229f42e8",
+                "sha256": "b1aa73ee254a23a9c19b4efe192c7a1a871e911aa19121efde68058b2b7c9fd4"
+              },
+              "TYP": {
+                "bytes": 175,
+                "logical_sha256": "48709965d451e6e7d6ad7841260db37f08096eeff9d41e93bf7446e624e3e5fc",
+                "sha256": "248d47a2b20738382b2b6df104c1d218bb875ae6b53901ff43acb5f88ea04aa2"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 64,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "3ebcd4ab827356fcf0aba6be42a5e8f2e7e40b848f07fd227755355ff8f007f4",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "fd2781fc494cae471f860bb75990c77dea5b908709c6da235238a0a4a170775d",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "25a3a3960204180dbcddc49c3b8c08367d1fefa5092002a86639ff66a4a8c9ce",
+                  "sha256": "aa23cc2cde13a3e81b84fe435ba9b403ed4e15ea83ec13fa709ecdff82426d3e",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "4209c93f52db67b42e389e4b88afcbbdb68006eafe0c62916d3572e30a3c8195",
+                  "sha256": "18c191a9b348eac9ffc139372717427e2685a8bf9a80910431ce16da255a9c3d",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 196,
+                  "logical_bytes": 582,
+                  "logical_sha256": "ba54024b02d4fd0974cf6333d557d877391d8d5072a79a159767e230245cb68f",
+                  "sha256": "47618a80e484cbc338b264e21c34ad63f0b05febb9d6ddb5ac7aabd821c7d54e",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 205,
+                  "logical_bytes": 384,
+                  "logical_sha256": "868b0846a517d02861a580c0105a64139cf8724900d6d9c9daad7ca6229f42e8",
+                  "sha256": "b1aa73ee254a23a9c19b4efe192c7a1a871e911aa19121efde68058b2b7c9fd4",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "6b2c5a82536ec764eaea8f1c099a93c1de934eeadb60e15b1feb746e2063522c",
+                "RD": "0611d2a1f6930df11e585e7238b775c8d34d81ba832b3a08e97d5f85dbedfb18",
+                "TYP": "48709965d451e6e7d6ad7841260db37f08096eeff9d41e93bf7446e624e3e5fc"
+              },
+              "iso_created": false,
+              "physical_named_S7": 385,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "3ebcd4ab827356fcf0aba6be42a5e8f2e7e40b848f07fd227755355ff8f007f4",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "f047a8b36f71bf6c25f653094d2c9aa731eb6e2c3e3b0f87010afb73c52a388a",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        },
+        "B": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "62758936cedcf02ba1a8f8e5f58924020b5107da935e91bc4b79b86120d9b871",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "6aa74a57383f9a3908e75f02503bb427f812f0a4f6b7730d50f9e1d1058d469f",
+            "container_sha256": "62758936cedcf02ba1a8f8e5f58924020b5107da935e91bc4b79b86120d9b871",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "82a646deefb77f7f04b5f3cf15d0a86583d19e8f8dd537335170d8a26012e558",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 150,
+                "logical_sha256": "54f7f83d5b78d8fec5c0fbf781b5d0105fa2d1bb08e3a1c8fe2c436135c27793",
+                "sha256": "f0f450d3bc797b647a664008d23b77bcc007c0b76d99f98bb19ee5b5f77b854c"
+              },
+              "CT": {
+                "bytes": 132,
+                "logical_sha256": "4b70ee68d49f4b541ecab4758563a37c6645f17ac0139e7c7ec0ecdd5e7e65a2",
+                "sha256": "81c5331bc8fbd0dd4724ff17721c13da0c552dd84d78da73ff9e7fd60f7458f7"
+              },
+              "CTY": {
+                "bytes": 150,
+                "logical_sha256": "e45dd820b732880b4133f8fadaec328506225b030c28e93b80396c9faa17ae5b",
+                "sha256": "4a72423f3c4ba08c5ffcf22bb8132b3abe2ea80cb6112f0d7c987823ccb9a843"
+              },
+              "IL": {
+                "bytes": 228,
+                "logical_sha256": "7ada333e0af28e37596f4488c2071f58b43a09007cb192f7f33835d207ad38a3",
+                "sha256": "9a1911bf6a1f8bee945286b69451762170db2aef7fd2e25399347fcf0c0d07e6"
+              },
+              "IOF": {
+                "bytes": 139,
+                "logical_sha256": "ca5c5c9a2cc1a0d07adb7cd72b64f9ad0890be496dbf41a4db6075fde13d6fe5",
+                "sha256": "bd579c0b6721e6b3cf7a148f977044d09d94043cc665b5d00f63de66a5ef39af"
+              },
+              "PDX": {
+                "bytes": 298,
+                "logical_sha256": "e46248376a7c42144b182b15fa017ae195d200144981252ac78362da08bc6da6",
+                "sha256": "51e5aab0a3046586595ef8c5ea9b56237b61e6b80425b3948542b16f9dc368c0"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "d50e4dfce2aa9e0bc338254742acf619cdef8aaa3924cc136822a805df0c158c",
+                "sha256": "d50e4dfce2aa9e0bc338254742acf619cdef8aaa3924cc136822a805df0c158c"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "3242206057489695978ca821bc5361479f315b3a44eaea63789fa684ce6fbb1b",
+                "sha256": "387f1fb0528e0648068c672335648fd99b524d62f43f9a22ab949676a9bd4060"
+              },
+              "RT": {
+                "bytes": 203,
+                "logical_sha256": "0f340625691c74ab1034d3681837ccb242ae124872df56d7573ee061f4003fa2",
+                "sha256": "92e0141d31af4b5c8a38a5ece86c2139eaa7b106c0a6c0f93415905d8ad9bd85"
+              },
+              "TYP": {
+                "bytes": 173,
+                "logical_sha256": "0a086acd00051bf0b1fe0a50d5f5b28854dfeb2d83698ac7911c2c3807902d8b",
+                "sha256": "66f831b87b217416a4f875a076a8efc7b4000bc50860bbd75f9df140d779c288"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 64,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "c7cc8074700e3244e8527b1e1ea36c86fe18a01100bab7354733e76acdee908c",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "82a646deefb77f7f04b5f3cf15d0a86583d19e8f8dd537335170d8a26012e558",
+              "files": {
+                "CL": {
+                  "bytes": 150,
+                  "logical_bytes": 182,
+                  "logical_sha256": "54f7f83d5b78d8fec5c0fbf781b5d0105fa2d1bb08e3a1c8fe2c436135c27793",
+                  "sha256": "f0f450d3bc797b647a664008d23b77bcc007c0b76d99f98bb19ee5b5f77b854c",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 132,
+                  "logical_bytes": 136,
+                  "logical_sha256": "4b70ee68d49f4b541ecab4758563a37c6645f17ac0139e7c7ec0ecdd5e7e65a2",
+                  "sha256": "81c5331bc8fbd0dd4724ff17721c13da0c552dd84d78da73ff9e7fd60f7458f7",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "3242206057489695978ca821bc5361479f315b3a44eaea63789fa684ce6fbb1b",
+                  "sha256": "387f1fb0528e0648068c672335648fd99b524d62f43f9a22ab949676a9bd4060",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 203,
+                  "logical_bytes": 384,
+                  "logical_sha256": "0f340625691c74ab1034d3681837ccb242ae124872df56d7573ee061f4003fa2",
+                  "sha256": "92e0141d31af4b5c8a38a5ece86c2139eaa7b106c0a6c0f93415905d8ad9bd85",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "e45dd820b732880b4133f8fadaec328506225b030c28e93b80396c9faa17ae5b",
+                "RD": "d50e4dfce2aa9e0bc338254742acf619cdef8aaa3924cc136822a805df0c158c",
+                "TYP": "0a086acd00051bf0b1fe0a50d5f5b28854dfeb2d83698ac7911c2c3807902d8b"
+              },
+              "iso_created": false,
+              "physical_named_S7": 385,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "c7cc8074700e3244e8527b1e1ea36c86fe18a01100bab7354733e76acdee908c",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "f047a8b36f71bf6c25f653094d2c9aa731eb6e2c3e3b0f87010afb73c52a388a",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        }
+      },
+      "ordinary_bytes_equal_prior": false,
+      "semantic_sha256": "7d12ee156b8e710cf1bed9a00d301ee50ad465b4cfc3e040956403fbb885764d"
+    },
+    "TERRACE-96": {
+      "addresses_rebound": 1,
+      "bounded_prior_negative": true,
+      "detached_OEM_components": {
+        "A": {
+          "claims": [
+            {
+              "absent_s8_refused": true,
+              "claim": "END_DOOR",
+              "fixture_position_class": 4,
+              "offset": 146,
+              "physical_s5_key": 253954,
+              "section_sha256": "9604c5527befe76c2e78eed5e57ae9ec9f64365f219cc70da7895a9cdd9ba03d",
+              "side": 0,
+              "wrong_number_refused": true
+            },
+            {
+              "absent_s8_refused": true,
+              "claim": "START_DOOR",
+              "fixture_position_class": 4,
+              "offset": 146,
+              "physical_s5_key": 274432,
+              "section_sha256": "3251e8d3aa37fe96669f038af3daa8b83e9994c8e7c9c775c604269d1f9d9e70",
+              "side": 0,
+              "wrong_number_refused": true
+            }
+          ],
+          "corners": {
+            "IL_clipped_45_byte_labels": 0,
+            "IL_rows": 16,
+            "explicit_IOF_owners": 8,
+            "state": "executed_detached_unchanged_stock"
+          },
+          "full_native_read": false,
+          "native_oem_open": false,
+          "search": {
+            "exact_queries": 10,
+            "leaf_calls": {
+              "native_negative_comparisons": 31,
+              "native_positive_comparisons": 55,
+              "wire_decoder_calls": 22,
+              "wire_decoder_steps": 1892
+            },
+            "positive_queries": 8,
+            "zip1": {
+              "CL": {
+                "blocks": 1,
+                "compressed_sha256": "183c649a586447a43edf55ab1b469dc68c8bd310614fccf08d18c5356e250682",
+                "logical_bytes": 182,
+                "logical_sha256": "888433d8c5674ad29a4cca325324a6a650e811c898b0a85931fae1f414ad5711"
+              },
+              "CT": {
+                "blocks": 1,
+                "compressed_sha256": "0ae59288068d1dc8ea9f1e362ec37df3fa91e54855ae0a845280d3f63f3f3397",
+                "logical_bytes": 136,
+                "logical_sha256": "023eb6e153275fc3a23003357c60c84b4e36936434c56cc2be71ce3172528414"
+              },
+              "CTY": {
+                "blocks": 1,
+                "compressed_sha256": "79e4a49181c38c84f7de67cb3abff50e0093afbbc5ec8c199c8474d79b64b225",
+                "logical_bytes": 450,
+                "logical_sha256": "3a8439b8275dcd3b76f0eedb6d659f56c70b3ecb472839f6d244e83b6240399f"
+              },
+              "IL": {
+                "blocks": 1,
+                "compressed_sha256": "3134c972973069f992c997e4c39992aa3bd2a6d260661e4dfc0d96f5f70b1ac6",
+                "logical_bytes": 437,
+                "logical_sha256": "9fe14da4bad8adfeb419f1398c5df117298e47070aded26535a5e29f714b5383"
+              },
+              "IOF": {
+                "blocks": 1,
+                "compressed_sha256": "51349279ffb7fb4516e1811fb90d2f4ec776f9d058fddbefea8fe78615a5f213",
+                "logical_bytes": 142,
+                "logical_sha256": "1aa31a40c9172242df92b4e654d69fd6af8a2279400bc89c7de843b16caf742e"
+              },
+              "PDX": {
+                "blocks": 1,
+                "compressed_sha256": "2f1997976bbe3fa4ba27657c411e3c15748cbd986bfa6395a0da60dce463a56b",
+                "logical_bytes": 613,
+                "logical_sha256": "b82d32eb11ca0352f485cf2c37335eff0f2f10d12a495bf6e37827eb1589a720"
+              },
+              "RL": {
+                "blocks": 1,
+                "compressed_sha256": "784b6da26ddf35c455dd00859307170024b24dfd68ef10d3cc18e9369c63366e",
+                "logical_bytes": 582,
+                "logical_sha256": "1755b21404288f9ec4739450f54004eab29efdb41fbfab0b13ea73bfff5811f0"
+              },
+              "RT": {
+                "blocks": 1,
+                "compressed_sha256": "789be9f008998abe049ce5aeaebe14af986a9df79a2df1b4ed9fd684c6ec65d5",
+                "logical_bytes": 384,
+                "logical_sha256": "3cdb59b8560c656e7fe52f422244d7e0493a9d29295c70f0956f66652b5ba06d"
+              },
+              "TYP": {
+                "blocks": 1,
+                "compressed_sha256": "57e6ba17592276c096ef9a8474507eb00ed3571afcf864971829fdb718a69b67",
+                "logical_bytes": 526,
+                "logical_sha256": "9e55995065b6e93d23749bcf4b31155aab67c0cb1c58e3861275f860f1a2ca82"
+              }
+            }
+          }
+        },
+        "B": {
+          "claims": [
+            {
+              "absent_s8_refused": true,
+              "claim": "END_DOOR",
+              "fixture_position_class": 4,
+              "offset": 146,
+              "physical_s5_key": 253954,
+              "section_sha256": "0fcfa93f43a4f917cba255f9d889583833a4543815eeb3ac4536e794674454a9",
+              "side": 0,
+              "wrong_number_refused": true
+            },
+            {
+              "absent_s8_refused": true,
+              "claim": "START_DOOR",
+              "fixture_position_class": 4,
+              "offset": 146,
+              "physical_s5_key": 274439,
+              "section_sha256": "07ecb7da306da5abac673068177186e28bc8f71a26414c96d523ec986721ab0b",
+              "side": 0,
+              "wrong_number_refused": true
+            }
+          ],
+          "corners": {
+            "IL_clipped_45_byte_labels": 0,
+            "IL_rows": 16,
+            "explicit_IOF_owners": 8,
+            "state": "executed_detached_unchanged_stock"
+          },
+          "full_native_read": false,
+          "native_oem_open": false,
+          "search": {
+            "exact_queries": 10,
+            "leaf_calls": {
+              "native_negative_comparisons": 31,
+              "native_positive_comparisons": 55,
+              "wire_decoder_calls": 22,
+              "wire_decoder_steps": 1892
+            },
+            "positive_queries": 8,
+            "zip1": {
+              "CL": {
+                "blocks": 1,
+                "compressed_sha256": "e9ad11463a9f5847de50d3aca5e625dd6a38369ab6f9a9e95578b1d84b3feef5",
+                "logical_bytes": 182,
+                "logical_sha256": "06dc864bfd563bb6a9955b161cbdbacba529d5e724ead4e60f1172cee688e0e8"
+              },
+              "CT": {
+                "blocks": 1,
+                "compressed_sha256": "ba72dc41b1524b4b1b21d9ad6c303de3a296583db6bdad251ec00939b99f5e4c",
+                "logical_bytes": 136,
+                "logical_sha256": "ea87bbc901b1d48dfb925419dea8e8074ce9b4ecc36d31aefe9a9d7b2727bed4"
+              },
+              "CTY": {
+                "blocks": 1,
+                "compressed_sha256": "a591cf9ac4f1373eb08f70aea6cc47bf9bd5944443a51f62d581cbec0b826efd",
+                "logical_bytes": 450,
+                "logical_sha256": "6952c532207b005efd721ad8b80aea17eaaf1f7f270b61f226a306f35e8131a2"
+              },
+              "IL": {
+                "blocks": 1,
+                "compressed_sha256": "4439c2e5d8f6875ee3a1aca56cdef7d1351c0f80ff62cc5fdece640f1886a364",
+                "logical_bytes": 437,
+                "logical_sha256": "4666bd5da8b1a2c8a3a1cc0b48564d1a5a85d3c09555adc010c3a90da1124d78"
+              },
+              "IOF": {
+                "blocks": 1,
+                "compressed_sha256": "e925072fdd53294532b94f861a81b32e0aec644d23faa29427fa6a33c2e78776",
+                "logical_bytes": 142,
+                "logical_sha256": "fa91a7aab541c0bf43c44f7ffd6142caa0021999c5c8b316e10775da02a86f05"
+              },
+              "PDX": {
+                "blocks": 1,
+                "compressed_sha256": "0821337f4b49c0d8edf719a7fef519808cfc479c6af3428deec2c24f495c99cb",
+                "logical_bytes": 613,
+                "logical_sha256": "c1e0c62de712d38ef79791510bd970fa94f9ea5b4773db0496c3635bdbb0cc31"
+              },
+              "RL": {
+                "blocks": 1,
+                "compressed_sha256": "3c7a24e6a11c69900267d55166d5da26f5c0f606235c8eb6e1bf255dd00935a6",
+                "logical_bytes": 582,
+                "logical_sha256": "2b4e7488def662cce6af30040beeedad5a5163ec8c583c91d47e9caae6a60829"
+              },
+              "RT": {
+                "blocks": 1,
+                "compressed_sha256": "36ae21825baa49d1c2526aa1c3a6d834e534a099be80e2b90e8165deb0e40e90",
+                "logical_bytes": 384,
+                "logical_sha256": "8d6fe4042f4d3a416beb690704c4978c80321eef102f444756407abecaab1b87"
+              },
+              "TYP": {
+                "blocks": 1,
+                "compressed_sha256": "4915917391954b273fff625f184aaa08f81df236c56eccc244d26a5b9fafe279",
+                "logical_bytes": 526,
+                "logical_sha256": "f814c3ad4c9a17615f9d23bf425e0cabb21e696dc064f2aa1c577fd47e57907b"
+              }
+            }
+          }
+        }
+      },
+      "foreign_members_rejected": 20,
+      "layouts": {
+        "A": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "200e0f9bcefc6dc6c3f4c5ddd094a64c5a918e7ce440351856a2fbc95dcf2496",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "97ffe28452a5ed8ae9e82f919e9cc1ec143389a851c0c25aa05146812817ae46",
+            "container_sha256": "200e0f9bcefc6dc6c3f4c5ddd094a64c5a918e7ce440351856a2fbc95dcf2496",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "dad10b8f3e309acd91a2ab6f12d99044ce6671a8b9494bea6cc7e3ac33b65a77",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "888433d8c5674ad29a4cca325324a6a650e811c898b0a85931fae1f414ad5711",
+                "sha256": "b688845eddf6e514448b5c8167d6f6b959b62e5d88c18acf236f6dd9a36693a6"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "023eb6e153275fc3a23003357c60c84b4e36936434c56cc2be71ce3172528414",
+                "sha256": "7be2a1612b37541c9408900b771a1e7de0db0a0b43d580f81a330773ca40943f"
+              },
+              "CTY": {
+                "bytes": 151,
+                "logical_sha256": "3a8439b8275dcd3b76f0eedb6d659f56c70b3ecb472839f6d244e83b6240399f",
+                "sha256": "2d27adbf4143baa878d481e7b0c55cb88d2464ad5d3960e79c41c869d18c3941"
+              },
+              "IL": {
+                "bytes": 227,
+                "logical_sha256": "9fe14da4bad8adfeb419f1398c5df117298e47070aded26535a5e29f714b5383",
+                "sha256": "cee0b8565e4b606d92d9d01e034dd8ddf5112ab96fd477e924a9b2afdf796202"
+              },
+              "IOF": {
+                "bytes": 140,
+                "logical_sha256": "1aa31a40c9172242df92b4e654d69fd6af8a2279400bc89c7de843b16caf742e",
+                "sha256": "bd81faa48eb5c9226631f14729a960fc038be139d0084c63dd0569ad2547c4d7"
+              },
+              "PDX": {
+                "bytes": 297,
+                "logical_sha256": "b82d32eb11ca0352f485cf2c37335eff0f2f10d12a495bf6e37827eb1589a720",
+                "sha256": "649d4eb89777f231ae8f52491b4a32e37f71730d5a410b9d4e85ed9b59a02107"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "639e34c1d2065d83e9b8374a633ad6b3868ed68912dc93978ee26786996378b2",
+                "sha256": "639e34c1d2065d83e9b8374a633ad6b3868ed68912dc93978ee26786996378b2"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "1755b21404288f9ec4739450f54004eab29efdb41fbfab0b13ea73bfff5811f0",
+                "sha256": "251daff572f9d2f351765e45131e763a58662020aa055399702483c2a59fc4ae"
+              },
+              "RT": {
+                "bytes": 204,
+                "logical_sha256": "3cdb59b8560c656e7fe52f422244d7e0493a9d29295c70f0956f66652b5ba06d",
+                "sha256": "fc0e7dadfba1cf7bda2cf645fdb4bc55d195193a02ff86f51de36dc6f7576c13"
+              },
+              "TYP": {
+                "bytes": 173,
+                "logical_sha256": "9e55995065b6e93d23749bcf4b31155aab67c0cb1c58e3861275f860f1a2ca82",
+                "sha256": "9c6c702af162e40b161edcad3a0a53bdb43b1b052fa71b5f8d0e1e6521382d37"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 96,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "de0a5f7a4daee3572c8b0c8c975beb48edf6181587caebee99167cccb23dada9",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "dad10b8f3e309acd91a2ab6f12d99044ce6671a8b9494bea6cc7e3ac33b65a77",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "888433d8c5674ad29a4cca325324a6a650e811c898b0a85931fae1f414ad5711",
+                  "sha256": "b688845eddf6e514448b5c8167d6f6b959b62e5d88c18acf236f6dd9a36693a6",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "023eb6e153275fc3a23003357c60c84b4e36936434c56cc2be71ce3172528414",
+                  "sha256": "7be2a1612b37541c9408900b771a1e7de0db0a0b43d580f81a330773ca40943f",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "1755b21404288f9ec4739450f54004eab29efdb41fbfab0b13ea73bfff5811f0",
+                  "sha256": "251daff572f9d2f351765e45131e763a58662020aa055399702483c2a59fc4ae",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 204,
+                  "logical_bytes": 384,
+                  "logical_sha256": "3cdb59b8560c656e7fe52f422244d7e0493a9d29295c70f0956f66652b5ba06d",
+                  "sha256": "fc0e7dadfba1cf7bda2cf645fdb4bc55d195193a02ff86f51de36dc6f7576c13",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "3a8439b8275dcd3b76f0eedb6d659f56c70b3ecb472839f6d244e83b6240399f",
+                "RD": "639e34c1d2065d83e9b8374a633ad6b3868ed68912dc93978ee26786996378b2",
+                "TYP": "9e55995065b6e93d23749bcf4b31155aab67c0cb1c58e3861275f860f1a2ca82"
+              },
+              "iso_created": false,
+              "physical_named_S7": 577,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "de0a5f7a4daee3572c8b0c8c975beb48edf6181587caebee99167cccb23dada9",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "e5aa961648fb82d5f68467f3e6dc11adac262ef610b316fc71bbffaace47f850",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        },
+        "B": {
+          "corner_coverage": {
+            "graph_adjacency_is_civic_evidence": false,
+            "implicit_selection_proven": false,
+            "iof_il_emitted": true,
+            "owners_held": {}
+          },
+          "known_ordinary_zone_projection": {
+            "abc_is_not_zone_cfg": true,
+            "author_zone_necessity_not_proven": true,
+            "cold_default_shape_mismatches": [
+              "CTY",
+              "IL",
+              "IOF"
+            ],
+            "entered_factory": false,
+            "excluded_from_selector_vector": [
+              "MP0",
+              "FEA",
+              "TYP",
+              "ZONE.CFG"
+            ],
+            "held_projected_roles": [
+              "ABC"
+            ],
+            "next_evidence": [
+              "live paired ordinary CFG-open/missing-file trace on an authorized original",
+              "same-session selected role open/read proof from real data provider",
+              "separate supported author configuration and ABC writer contract"
+            ],
+            "original_shapes_agree": 9,
+            "projected_roles": {
+              "ABC": {
+                "cold_default_mode": 4,
+                "held": true,
+                "observed_mode": 4
+              },
+              "CL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "CTY": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IL": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "IOF": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": false,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "PDX": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RD": {
+                "cold_default_mode": 4,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 4,
+                "original_shape_agrees": true,
+                "physical_transport": "DIRECT"
+              },
+              "RL": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              },
+              "RT": {
+                "cold_default_mode": 1,
+                "cold_default_shape_agrees": true,
+                "held": false,
+                "observed_mode": 1,
+                "original_shape_agrees": true,
+                "physical_transport": "ZIP1"
+              }
+            },
+            "provider_opened": false,
+            "schema": "omega021-ordinary-zone-dependency-projection-v1",
+            "status": "BLOCKER 001 / NO_GO",
+            "zone_cfg_emitted": false
+          },
+          "mp0_sha256": "37b6a0e9968f253e8d2be35998a66fc58f440bc9e3aeea19a790bff4b4cc6437",
+          "resources": {
+            "accepted_gates": [],
+            "cartographic_roles_emitted": 9,
+            "companion_typ": "LAB_READ_BACK",
+            "configuration_sha256": "97ffe28452a5ed8ae9e82f919e9cc1ec143389a851c0c25aa05146812817ae46",
+            "container_sha256": "37b6a0e9968f253e8d2be35998a66fc58f440bc9e3aeea19a790bff4b4cc6437",
+            "cty_duplicate_display_domains": 1,
+            "edition_sha256": "293936e7621556e0ba6d10b5fc2b0dcf9027a123f61d9893541065333a8f1098",
+            "explicit_ildirections": 16,
+            "files": {
+              "CL": {
+                "bytes": 151,
+                "logical_sha256": "06dc864bfd563bb6a9955b161cbdbacba529d5e724ead4e60f1172cee688e0e8",
+                "sha256": "d11976874fe6d1455a40a9bb6131426c0d8be5922726a9d9b6e6827733d8205d"
+              },
+              "CT": {
+                "bytes": 133,
+                "logical_sha256": "ea87bbc901b1d48dfb925419dea8e8074ce9b4ecc36d31aefe9a9d7b2727bed4",
+                "sha256": "0bc2e3810dea2eb085fa89250e7508ae17f80b0a16d3805c76be21c5f95f8499"
+              },
+              "CTY": {
+                "bytes": 151,
+                "logical_sha256": "6952c532207b005efd721ad8b80aea17eaaf1f7f270b61f226a306f35e8131a2",
+                "sha256": "267d9e6c59a60cec31c52ea4c68ac2897f476410b243632789c0e396525f2501"
+              },
+              "IL": {
+                "bytes": 227,
+                "logical_sha256": "4666bd5da8b1a2c8a3a1cc0b48564d1a5a85d3c09555adc010c3a90da1124d78",
+                "sha256": "ff45810320aaf9ba83eac79642754cde29fc1e65c474f43855bec1e4bcc41eb8"
+              },
+              "IOF": {
+                "bytes": 141,
+                "logical_sha256": "fa91a7aab541c0bf43c44f7ffd6142caa0021999c5c8b316e10775da02a86f05",
+                "sha256": "a6a6a4b159efbe88013564e4297d4b1faaaf305abf0b31e9b72348052e7aab4d"
+              },
+              "PDX": {
+                "bytes": 298,
+                "logical_sha256": "c1e0c62de712d38ef79791510bd970fa94f9ea5b4773db0496c3635bdbb0cc31",
+                "sha256": "55c45b652d5202cdfc0646d664bf007d97c046516025e970685a214c91ce53fd"
+              },
+              "RD": {
+                "bytes": 574,
+                "logical_sha256": "b38977dfc8c5810e03626dd718ab6f634a70d92b0a2bc0fef593680611cda69b",
+                "sha256": "b38977dfc8c5810e03626dd718ab6f634a70d92b0a2bc0fef593680611cda69b"
+              },
+              "RL": {
+                "bytes": 195,
+                "logical_sha256": "2b4e7488def662cce6af30040beeedad5a5163ec8c583c91d47e9caae6a60829",
+                "sha256": "139feb72aacb5eba1990d900d5fd4cabf7fde8f75971bbe520a1390ca9f0fcf9"
+              },
+              "RT": {
+                "bytes": 204,
+                "logical_sha256": "8d6fe4042f4d3a416beb690704c4978c80321eef102f444756407abecaab1b87",
+                "sha256": "37c5eccdf283a0e259cf0ad641fef85fed6d09225f0db731876fc2677a5746e6"
+              },
+              "TYP": {
+                "bytes": 174,
+                "logical_sha256": "f814c3ad4c9a17615f9d23bf425e0cabb21e696dc064f2aa1c577fd47e57907b",
+                "sha256": "2266df71b15b068ef2c65658c3e0bc46d7f6bc51da977d3b798f039095a1239d"
+              }
+            },
+            "installed": false,
+            "iof_held_rd_ordinals": [],
+            "iso_created": false,
+            "live_oem_open": false,
+            "named_road_count": 8,
+            "native_navigation": false,
+            "parcel_limit": 96,
+            "parcels": 96,
+            "pdx_rows": [
+              2,
+              2
+            ],
+            "physical_zone_written": false,
+            "real_address_claims": 0,
+            "revision_sha256": "43a36f39e0de04d798361a4caff76d72c65bfa44cea13cb355d725872d0724e2",
+            "role_status": {
+              "CL": "LAB_READ_BACK",
+              "CT": "LAB_READ_BACK",
+              "CTY": "LAB_READ_BACK",
+              "FEA": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "IL": "LAB_READ_BACK",
+              "IOF": "LAB_READ_BACK",
+              "MP0": "SEPARATE_MP0_OR_FEA_RECIPE",
+              "PDX": "LAB_READ_BACK",
+              "RD": "LAB_READ_BACK",
+              "RL": "LAB_READ_BACK",
+              "RT": "LAB_READ_BACK",
+              "ZONE.CFG": "UNRESOLVED_NO_AUTHOR_CFG"
+            },
+            "s8_claims": 2,
+            "schema": "omega021-resource-factory-held-v1",
+            "search": {
+              "accepted_gates": [],
+              "cty_total": 2,
+              "cty_without_search_root": [],
+              "edition_sha256": "293936e7621556e0ba6d10b5fc2b0dcf9027a123f61d9893541065333a8f1098",
+              "files": {
+                "CL": {
+                  "bytes": 151,
+                  "logical_bytes": 182,
+                  "logical_sha256": "06dc864bfd563bb6a9955b161cbdbacba529d5e724ead4e60f1172cee688e0e8",
+                  "sha256": "d11976874fe6d1455a40a9bb6131426c0d8be5922726a9d9b6e6827733d8205d",
+                  "zip1_blocks": 1
+                },
+                "CT": {
+                  "bytes": 133,
+                  "logical_bytes": 136,
+                  "logical_sha256": "ea87bbc901b1d48dfb925419dea8e8074ce9b4ecc36d31aefe9a9d7b2727bed4",
+                  "sha256": "0bc2e3810dea2eb085fa89250e7508ae17f80b0a16d3805c76be21c5f95f8499",
+                  "zip1_blocks": 1
+                },
+                "RL": {
+                  "bytes": 195,
+                  "logical_bytes": 582,
+                  "logical_sha256": "2b4e7488def662cce6af30040beeedad5a5163ec8c583c91d47e9caae6a60829",
+                  "sha256": "139feb72aacb5eba1990d900d5fd4cabf7fde8f75971bbe520a1390ca9f0fcf9",
+                  "zip1_blocks": 1
+                },
+                "RT": {
+                  "bytes": 204,
+                  "logical_bytes": 384,
+                  "logical_sha256": "8d6fe4042f4d3a416beb690704c4978c80321eef102f444756407abecaab1b87",
+                  "sha256": "37c5eccdf283a0e259cf0ad641fef85fed6d09225f0db731876fc2677a5746e6",
+                  "zip1_blocks": 1
+                }
+              },
+              "input_sha256": {
+                "CTY": "6952c532207b005efd721ad8b80aea17eaaf1f7f270b61f226a306f35e8131a2",
+                "RD": "b38977dfc8c5810e03626dd718ab6f634a70d92b0a2bc0fef593680611cda69b",
+                "TYP": "f814c3ad4c9a17615f9d23bf425e0cabb21e696dc064f2aa1c577fd47e57907b"
+              },
+              "iso_created": false,
+              "physical_named_S7": 577,
+              "provider": "indexed exact named host wire reader, not native open",
+              "revision_sha256": "43a36f39e0de04d798361a4caff76d72c65bfa44cea13cb355d725872d0724e2",
+              "rt_exact_lookups": 8,
+              "rt_groups": 2,
+              "rt_prefix_lookups": 52,
+              "schema": "omega021-indexed-search-v1",
+              "search_domains": 2,
+              "status": "BLOCKER 001 / NO_GO"
+            },
+            "source_sha256": "e5aa961648fb82d5f68467f3e6dc11adac262ef610b316fc71bbffaace47f850",
+            "status": "BLOCKER 001 / NO_GO",
+            "street_duplicate_display_domains": 0
+          }
+        }
+      },
+      "ordinary_bytes_equal_prior": false,
+      "semantic_sha256": "ea08af56baeeb3cf7ae8cf663b88dc6cfd885c8a8e73b231f342379e65aabbf1"
+    }
+  },
+  "real_address_claims": 0,
+  "schema": "omega021-resource-factory-replay-v1",
+  "status": "BLOCKER 001 / NO_GO"
+}
