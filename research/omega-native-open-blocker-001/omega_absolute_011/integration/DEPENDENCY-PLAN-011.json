@@ -1,0 +1,75 @@
+{
+  "profile": "campaign",
+  "release": "BLOCKER 001 / NO_GO",
+  "required_common_input": "repo_010",
+  "schema": "omega011-composed-lab-replay-v1",
+  "stages": {
+    "atlas": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "benelux",
+        "decoded",
+        "modules",
+        "toolchain_root"
+      ],
+      "scope": "optical and/or component graphics, not live CDFS or Atlas"
+    },
+    "cross-profile": {
+      "after": [
+        "road",
+        "resources"
+      ],
+      "inputs": [],
+      "scope": "actual changed MP0 must not query the old H26 address index"
+    },
+    "h26": {
+      "after": [],
+      "inputs": [
+        "repo_008",
+        "repo_009",
+        "h26_zip",
+        "mf002_zip"
+      ],
+      "scope": "exact held H26 and separate MP0/FEA pair"
+    },
+    "navigation": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "modules"
+      ],
+      "scope": "original stock navigation components, not a live destination or route"
+    },
+    "resources": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "h26_zip"
+      ],
+      "scope": "authored address intermediate; preserve the original H26 identity"
+    },
+    "road": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_009",
+        "h26_zip",
+        "mf002_zip",
+        "modules",
+        "historic_turns"
+      ],
+      "scope": "conservative local-cost MP0 on new physical keys; no route permission"
+    },
+    "sh4": {
+      "after": [],
+      "inputs": [
+        "toolchain_root"
+      ],
+      "scope": "generic author-written CPU conformance, no Windows CE"
+    }
+  }
+}

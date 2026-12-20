@@ -22,3 +22,7 @@ python -B public_manifest_011.py . --check
 - [Два окремі профілі MP0 та перевірки оригіналів](road/ROAD-011.uk.md).
 - [Типізовані кінці й частковий штатний запис наступного ребра](navigation/NAVIGATION-011.uk.md).
 - [Приватний адресний індекс і негативи PDX/IL](resources/AUTHOR-ADDRESS-011.uk.md).
+- [Штатні графічні компоненти FEA на чотирьох рівнях](atlas/ATLAS-FEA-011.uk.md).
+- [Єдина команда MAP FACTORY 011 і два чисті повтори](integration/INTEGRATION-011.uk.md).
+- [Протокол стаціонарного приймання на оригінальному диску](integration/PHYSICAL-011.uk.md), не виконаний.
+- [Окремі повтори координатора](INDEPENDENT-REPLAYS-011.json) · [маніфест SHA-256](SHA256-MANIFEST.json).
