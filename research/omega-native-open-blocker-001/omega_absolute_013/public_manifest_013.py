@@ -7,7 +7,7 @@ from pathlib import Path
 BASE = "ba7a065e29b121d5e3042fecd96a658ebe558119"
 
 MANIFEST = "SHA256-MANIFEST.json"
-TEXT = {".py",".md",".json",".txt",".sh",".s",".S",".c",".h",".log"}
+TEXT = {".py",".md",".json",".txt",".sh",".s",".S",".c",".h",".log",".SHA256",".ld"}
 
 
 def manifest(root):

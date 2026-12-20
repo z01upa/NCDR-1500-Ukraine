@@ -1,0 +1,131 @@
+{
+  "base_commit": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "gates_promoted": [],
+  "historical_inputs_readonly": {
+    "010-core-receipt": {
+      "repo_subpath": "omega_absolute_010/system-core/QEMU-CORE-010.json",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+    },
+    "010-system-core": {
+      "repo_subpath": "omega_absolute_010/system-core/SYSTEM-CORE-010.uk.md",
+      "sha256": "37ca8218104b9b9223581153220378fd34cbbf7a52131c2ce84bc541774d3e0b"
+    },
+    "011-ordinary-arithmetic": {
+      "repo_subpath": "omega_absolute_011/sh4/SH4-CONFORMANCE-011.uk.md",
+      "sha256": "84aa0758cccf4ecc49a9b52c10197d21b36978abba160274b64e1906b1eb87aa"
+    },
+    "011-ordinary-arithmetic-receipt": {
+      "repo_subpath": "omega_absolute_011/sh4/SH4-CONFORMANCE-011.json",
+      "sha256": "89bde6c912783487a477c83952d2df5c93b014dde9fe387210d9936955dc5b1a"
+    },
+    "012-macw-and-reset": {
+      "repo_subpath": "omega_absolute_012/sh4/SH4-MACW-012.uk.md",
+      "sha256": "ca058ee77123ebe93c806f43e93806f2e77bb40ec52c59b9c283a81ff0694cb2"
+    },
+    "012-macw-comparison-receipt": {
+      "repo_subpath": "omega_absolute_012/sh4/MACW-BACKPORTS-012.json",
+      "sha256": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7"
+    },
+    "012-negative-boundaries": {
+      "repo_subpath": "omega_absolute_012/sh4/SH4-COMPATIBILITY-012.json",
+      "sha256": "3ea531a249fcbc1e3db12d57ebf3f3e3b866cc287f7d99df9d848bd0130d076c"
+    }
+  },
+  "layers": [
+    {
+      "covered": [
+        "FADD",
+        "FMUL",
+        "FMAC",
+        "FLOAT",
+        "FTRC",
+        "RN-ties-to-even",
+        "RZ"
+      ],
+      "does_not_cover": [
+        "nonfinite",
+        "subnormals",
+        "exceptions",
+        "physical cpu",
+        "OS context"
+      ],
+      "grade": "executed-authored-architecture-only",
+      "id": "cpu-ordinary-binary32",
+      "receipt": "FPU-COMPARISON-013.json"
+    },
+    {
+      "covered": [
+        "FRCHG",
+        "FTRV exact-small-integers",
+        "FIPR exact-small-integers",
+        "FCNVDS",
+        "FCNVSD",
+        "FLOAT binary64",
+        "FTRC binary64"
+      ],
+      "does_not_cover": [
+        "vector approximation on inexact terms",
+        "OS register save/restore",
+        "physical ASIC"
+      ],
+      "grade": "executed-authored-architecture-only",
+      "id": "cpu-bank-vector-fp-width",
+      "receipt": "FPU-BANKS-COMPARISON-013.json"
+    },
+    {
+      "covered": [
+        "mapping of authored flash at physical zero",
+        "stock R2D initial PC and hold loop aliases"
+      ],
+      "does_not_cover": [
+        "OEM platform reset",
+        "Siemens platform behavior"
+      ],
+      "grade": "observed-synthetic-reset-alias-not-new-hypothesis",
+      "id": "qemu-r2d-platform-reset",
+      "receipt": "FPU-COMPARISON-013.json"
+    },
+    {
+      "does_not_cover": [
+        "Siemens OAL implementation",
+        "cold boot",
+        "OEM peripheral contract"
+      ],
+      "grade": "public-documentation-only",
+      "id": "ce-platform-oal-bsp",
+      "sources": [
+        "https://learn.microsoft.com/en-us/archive/msdn-magazine/2002/july/windows-ce-net-new-version-offers-revamped-platform-builder-improved-tools-enhanced-api-and-source-code",
+        "https://github.com/qemu/qemu/blob/v11.1.4/hw/sh4/r2d.c"
+      ]
+    },
+    {
+      "grade": "unresolved-not-retested",
+      "historical_inputs": [
+        "010-system-core",
+        "010-core-receipt",
+        "012-macw-and-reset"
+      ],
+      "id": "historical-system-stop",
+      "no_derived_root_cause": true,
+      "no_mac_or_fpu_causal_link_proven": true
+    },
+    {
+      "grade": "unconfirmed",
+      "id": "session-provider",
+      "unobserved": [
+        "continuous Windows CE session",
+        "FILESYS",
+        "W32A",
+        "real guest file handle",
+        "read 64 bytes",
+        "full read 6663 bytes",
+        "CDFS",
+        "Data Manager",
+        "Atlas",
+        "RouteCalculation"
+      ]
+    }
+  ],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega013-sh4-scope-matrix-v1"
+}

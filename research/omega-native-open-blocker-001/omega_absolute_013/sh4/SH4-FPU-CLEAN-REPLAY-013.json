@@ -1,0 +1,60 @@
+{
+  "base_commit": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "independent_guest_process_per_control": true,
+  "normalized_unit_log_sha256": "d496287cf88ac1d2217fece9f0b3f7dad952aecf45d1128f0cb774c60411a158",
+  "profiles_run_in_separate_temporary_environments": true,
+  "python_hash_seeds": [
+    31,
+    607
+  ],
+  "replays": {
+    "FPU-BANKS-COMPARISON-013.json": {
+      "byte_identical_two_runs": true,
+      "bytes": 7599,
+      "fresh_emulator_processes_per_seed": 4,
+      "reference_words_each_process": 30,
+      "sha256": "a33dba494a45a085ef389b653dcb8d26d146f455d8315d6364a4e5e5ce5e5566",
+      "strict_match_exit": [
+        0,
+        0
+      ]
+    },
+    "FPU-BANKS-CONFORMANCE-013.json": {
+      "byte_identical_two_runs": true,
+      "bytes": 5001,
+      "fresh_emulator_processes_per_seed": 2,
+      "reference_words_each_process": 30,
+      "sha256": "96c1aa82b0bee8a4b0c6de6f7da67f4b1c80d0c11347f8a2eed6ef0d8a30152d",
+      "strict_match_exit": [
+        0,
+        0
+      ]
+    },
+    "FPU-COMPARISON-013.json": {
+      "byte_identical_two_runs": true,
+      "bytes": 17540,
+      "fresh_emulator_processes_per_seed": 8,
+      "reference_words_each_process": 190,
+      "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a",
+      "strict_match_exit": [
+        0,
+        0
+      ]
+    },
+    "FPU-CONFORMANCE-013.json": {
+      "byte_identical_two_runs": true,
+      "bytes": 14848,
+      "fresh_emulator_processes_per_seed": 6,
+      "reference_words_each_process": 190,
+      "sha256": "80f6dc0c073fffb3930b4734614b674346b2e84d9d4b27d5a62ab48657341665",
+      "strict_match_exit": [
+        0,
+        0
+      ]
+    }
+  },
+  "schema": "omega013-sh4-clean-replay-v1",
+  "security_or_oem_credit": false,
+  "unit_tests": 12,
+  "unit_tests_pass_each_run": true
+}

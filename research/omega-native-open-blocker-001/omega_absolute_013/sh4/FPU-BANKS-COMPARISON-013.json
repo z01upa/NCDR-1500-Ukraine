@@ -1,0 +1,191 @@
+{
+  "all_documented_words_matched": true,
+  "all_negative_controls_detected": true,
+  "base_commit": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "boot_or_oem_credit": false,
+  "controls": {
+    "qemu-10.0.13": {
+      "exact_key_delta_match": true,
+      "expected_changed_keys": [
+        "RN/FIPR/dot",
+        "RN/FTRV/out3",
+        "RN/opposite-bank/fr15",
+        "RZ/FIPR/dot",
+        "RZ/FTRV/out3",
+        "RZ/opposite-bank/fr15"
+      ],
+      "observed_changed_keys": [
+        "RN/FIPR/dot",
+        "RN/FTRV/out3",
+        "RN/opposite-bank/fr15",
+        "RZ/FIPR/dot",
+        "RZ/FTRV/out3",
+        "RZ/opposite-bank/fr15"
+      ],
+      "rejected_stale_oracle": true
+    },
+    "qemu-11.1.4": {
+      "exact_key_delta_match": true,
+      "expected_changed_keys": [
+        "RN/FIPR/dot",
+        "RN/FTRV/out3",
+        "RN/opposite-bank/fr15",
+        "RZ/FIPR/dot",
+        "RZ/FTRV/out3",
+        "RZ/opposite-bank/fr15"
+      ],
+      "observed_changed_keys": [
+        "RN/FIPR/dot",
+        "RN/FTRV/out3",
+        "RN/opposite-bank/fr15",
+        "RZ/FIPR/dot",
+        "RZ/FTRV/out3",
+        "RZ/opposite-bank/fr15"
+      ],
+      "rejected_stale_oracle": true
+    }
+  },
+  "evidence_level": "architecture-only",
+  "fresh_emulator_runs": 4,
+  "gates_promoted": [],
+  "live_ce_run": false,
+  "primary_document": "Renesas REJ09B0318-0600 \u00a7\u00a76.6, 9.28, 9.29, 9.31, 9.35, 9.41, 9.46, 9.47",
+  "public_witnesses": {
+    "RN/FCNVDS/binary32": "0x3f800002",
+    "RN/FCNVSD/high-fr6": "0xbff00000",
+    "RN/FCNVSD/low-fr7": "0x60000000",
+    "RN/FIPR/dot": "0x42480000",
+    "RN/FLOAT/high-fr0": "0xc17fffff",
+    "RN/FLOAT/low-fr1": "0xf0000000",
+    "RN/FTRC/from-binary64": "0x00000001",
+    "RN/FTRV/out0": "0x41a80000",
+    "RN/FTRV/out1": "0x41200000",
+    "RN/FTRV/out2": "0x41900000",
+    "RN/FTRV/out3": "0xc0400000",
+    "RN/opposite-bank/fr0": "0x40400000",
+    "RN/opposite-bank/fr15": "0xc0000000",
+    "RN/visible-bank/fr0": "0xc1e80000",
+    "RN/visible-bank/fr15": "0x42ce0000",
+    "RZ/FCNVDS/binary32": "0x3f800001",
+    "RZ/FCNVSD/high-fr6": "0xbff00000",
+    "RZ/FCNVSD/low-fr7": "0x60000000",
+    "RZ/FIPR/dot": "0x42480000",
+    "RZ/FLOAT/high-fr0": "0xc17fffff",
+    "RZ/FLOAT/low-fr1": "0xf0000000",
+    "RZ/FTRC/from-binary64": "0x00000001",
+    "RZ/FTRV/out0": "0x41a80000",
+    "RZ/FTRV/out1": "0x41200000",
+    "RZ/FTRV/out2": "0x41900000",
+    "RZ/FTRV/out3": "0xc0400000",
+    "RZ/opposite-bank/fr0": "0x40400000",
+    "RZ/opposite-bank/fr15": "0xc0000000",
+    "RZ/visible-bank/fr0": "0xc1e80000",
+    "RZ/visible-bank/fr15": "0x42ce0000"
+  },
+  "reference_words_per_run": 30,
+  "release": "BLOCKER 001 / NO_GO",
+  "runs": {
+    "qemu-10.0.13/changed-matrix-coefficient": {
+      "authored_pflash_verified": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "input_table_sha256": "f0322b5bcdb6a197f93e494fe3c5c2109da22058565fdb968ed98fddee2a4394",
+        "linked_program_bytes": 500,
+        "linked_program_sha256": "b21882a32facd5209cef2a3be040bd09802b030011d7639ff5acc9a387c32ab7",
+        "pflash_sha256": "fafec8903806b38fc29dbb41e9f56356b50a758a8f01d95f7dea227a94740e1a",
+        "pflash_size": 16777216
+      },
+      "guard_bands_unchanged": true,
+      "hold_pc_alias": "0xa0000164",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "matching_words": 30,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true,
+      "sha256": "1722d077532486571b12e3d172b9d004d788f8ef518864e4ac97ed28b35ccd6c",
+      "size": 120
+    },
+    "qemu-10.0.13/reference": {
+      "authored_pflash_verified": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "input_table_sha256": "dc30d5c1c94ae7c683ff224616e31146a43cf0e2dd480aaf694b73374614d45b",
+        "linked_program_bytes": 500,
+        "linked_program_sha256": "a41990e4b1f3ffb2be73ba4bce970d4aa13f80dcb7cf23e41813da4ae06d2e16",
+        "pflash_sha256": "65e830d08979d878665b6679fa7ff76a664fe69838e58eeff032090789018851",
+        "pflash_size": 16777216
+      },
+      "guard_bands_unchanged": true,
+      "hold_pc_alias": "0xa0000164",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "matching_words": 30,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true,
+      "sha256": "0048df1692e86ea33acb087002a136efc70ee4c592b6c3b3ec02aa7ddd814ce8",
+      "size": 120
+    },
+    "qemu-11.1.4/changed-matrix-coefficient": {
+      "authored_pflash_verified": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "input_table_sha256": "f0322b5bcdb6a197f93e494fe3c5c2109da22058565fdb968ed98fddee2a4394",
+        "linked_program_bytes": 500,
+        "linked_program_sha256": "b21882a32facd5209cef2a3be040bd09802b030011d7639ff5acc9a387c32ab7",
+        "pflash_sha256": "fafec8903806b38fc29dbb41e9f56356b50a758a8f01d95f7dea227a94740e1a",
+        "pflash_size": 16777216
+      },
+      "guard_bands_unchanged": true,
+      "hold_pc_alias": "0x00000164",
+      "initial_pc": "0x00000000",
+      "initial_sdram_zero": true,
+      "matching_words": 30,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "readonly_flash_unchanged": true,
+      "sha256": "1722d077532486571b12e3d172b9d004d788f8ef518864e4ac97ed28b35ccd6c",
+      "size": 120
+    },
+    "qemu-11.1.4/reference": {
+      "authored_pflash_verified": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "input_table_sha256": "dc30d5c1c94ae7c683ff224616e31146a43cf0e2dd480aaf694b73374614d45b",
+        "linked_program_bytes": 500,
+        "linked_program_sha256": "a41990e4b1f3ffb2be73ba4bce970d4aa13f80dcb7cf23e41813da4ae06d2e16",
+        "pflash_sha256": "65e830d08979d878665b6679fa7ff76a664fe69838e58eeff032090789018851",
+        "pflash_size": 16777216
+      },
+      "guard_bands_unchanged": true,
+      "hold_pc_alias": "0x00000164",
+      "initial_pc": "0x00000000",
+      "initial_sdram_zero": true,
+      "matching_words": 30,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "readonly_flash_unchanged": true,
+      "sha256": "0048df1692e86ea33acb087002a136efc70ee4c592b6c3b3ec02aa7ddd814ce8",
+      "size": 120
+    }
+  },
+  "schema": "omega013-sh4-fpu-banks-v1",
+  "scope": "authored exact vector controls, two FPU banks, finite single/double conversion",
+  "sources": {
+    "fixture_assembly_sha256": "e2a4b91bb7d35c01d78c0013bf5a5948018da0a562c3d4149f48998b65e81d50",
+    "pinned_011_readonly_monitor_sha256": "8d8b99471439a15cc5ea9f4afd1c1a206558afd0434d5365bba7a3208d077b4f",
+    "pinned_012_tools_wrapper_sha256": "cf7c447f8ae6d9bd84f5bbf326bcbaddc5615d7a2c0b99895bc7eda76a255b78",
+    "python_runner_sha256": "879d904d15772a1eea55fbc6463721851873c8ffea282c73399f1cf0eb94ab11",
+    "shared_013_numeric_runner_sha256": "a3f5b582c7d522dfeb2579054bf57d2a163ced95c54f546b308d657687529e5f"
+  },
+  "system_exceptions_tested": false
+}

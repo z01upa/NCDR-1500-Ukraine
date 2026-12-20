@@ -1,0 +1,805 @@
+{
+  "acceptance": {
+    "groups": 31,
+    "historical": 17,
+    "matrix_sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965",
+    "new_full": 0,
+    "scoped_inherited": [
+      "B01",
+      "D05"
+    ]
+  },
+  "base_commit": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "baselines": {
+    "008": {
+      "files": 125,
+      "git": "bb77e78e59eed93179345b1d4cd2a11f5c69a387",
+      "manifest_sha256": "978bee01d0ba2b81a94bbd49b21ec2fd64a7b77ad4e3ebd3ac2da14c5de7558b"
+    },
+    "009": {
+      "files": 123,
+      "git": "8768613593da0e81b8aa71d5d656eb06712d28c3",
+      "manifest_sha256": "e44a79e925909ce08bdde959c798cb220e83631ba87c1da3fd400ff8407516bb"
+    },
+    "011": {
+      "files": 80,
+      "git": "f3811485a3f76977114d70ed045037f89980812b",
+      "manifest_sha256": "99716dcbc2a3e57ac93b7b12fd4f8fab6a88e2cdebbb65d2a8b0706cff7b5547"
+    },
+    "012": {
+      "files": 76,
+      "git": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+      "manifest_sha256": "94d2a11717667892c38f1a6f9073b6a5da4cba8f5fe828372a78592f97ac086a"
+    }
+  },
+  "gates_promoted": [],
+  "input_files": {
+    "benelux": {
+      "bytes": 281085952,
+      "sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd"
+    },
+    "h26_zip": {
+      "bytes": 18791506,
+      "sha256": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36"
+    },
+    "mf002_zip": {
+      "bytes": 11637626,
+      "sha256": "65df1fde8df793f876fea93237149ffb9c90a0180ade5e02d8f701cdb3e9e039"
+    },
+    "modules": {
+      "directories": 154,
+      "files": 674,
+      "manifest_sha256": "284a6230a1a03167fc3d7d9b3782296e0d7d6e2a306948054d4e4e3c0386e0fb"
+    },
+    "qemu": {
+      "bytes": 13965728,
+      "sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd"
+    },
+    "rom": {
+      "bytes": 17874468,
+      "sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906"
+    },
+    "rom_map": {
+      "bytes": 100153,
+      "sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738"
+    }
+  },
+  "installable": false,
+  "media_created": false,
+  "native_route": false,
+  "physical_observation": false,
+  "profile": "campaign",
+  "release": "BLOCKER 001 / NO_GO",
+  "review_inputs": {
+    "OWNER-RESULT-012.uk.md": {
+      "bytes": 1896,
+      "sha256": "fa5e73422f5426d9709ac233366c01ab36e5ecf6eb5f7a04172268795020cac5"
+    },
+    "PHYSICAL-012.uk.md": {
+      "bytes": 8748,
+      "sha256": "1387a94573fd6fedf36120b70be0f44daac97cac8e83949e860b6d5d6149d010"
+    },
+    "frozen_012_helper": {
+      "bytes": 28897,
+      "sha256": "96796e7d8d0f83e1c76431fbebb647bd5588c38b9b1fef44e06b516ba61fe314"
+    },
+    "locks": {
+      "bytes": 2465,
+      "sha256": "d90cec4ea615c7c736825433d99e9883938bba4b9fd0d5c97fe1158dd7d8299b"
+    },
+    "wrapper": {
+      "bytes": 34597,
+      "sha256": "93afbbea6f498a22018e12b42eacaa4ae8ad1449b549b57f19e32981865ab257"
+    }
+  },
+  "reviewed_component_code": {
+    "navigation/native_indexed_frontier_013.py": {
+      "bytes": 30848,
+      "sha256": "4008e6001c74eb1de404a0304b9f94908d3006f1d0199e7ae35b368554fded3b"
+    },
+    "resources/AUTHOR-S8-FIXTURE-013.json": {
+      "bytes": 2085,
+      "sha256": "ee0f91d5191de8f65da131e2e30225fcb6922a879cf644427717f2b28d7bcead"
+    },
+    "resources/s8_author_013.py": {
+      "bytes": 18162,
+      "sha256": "b01f771bd5c010bf95662f5f0e2fba595dbe0d715ffb6b7db3bdf16a626527a7"
+    },
+    "road/cascade_013.py": {
+      "bytes": 6589,
+      "sha256": "1da25bf9263579b260605248f480d397dd7350f0f14ebdb37d86e2165eebc696"
+    },
+    "road/turn_delta_013.py": {
+      "bytes": 18546,
+      "sha256": "4b0c7ffc6a74adf576f1860740a1b6aebaccacb44472b5f8f63721aa0ecd1f5e"
+    },
+    "sh4/sh4_fpu_013.S": {
+      "bytes": 1695,
+      "sha256": "d4afae07f0af3cadc10809042440d9ee74c678e78e8fee277d32fc0640cba26e"
+    },
+    "sh4/sh4_fpu_013.py": {
+      "bytes": 15914,
+      "sha256": "a3f5b582c7d522dfeb2579054bf57d2a163ced95c54f546b308d657687529e5f"
+    },
+    "sh4/sh4_fpu_banks_013.S": {
+      "bytes": 2454,
+      "sha256": "e2a4b91bb7d35c01d78c0013bf5a5948018da0a562c3d4149f48998b65e81d50"
+    },
+    "sh4/sh4_fpu_banks_013.py": {
+      "bytes": 8583,
+      "sha256": "879d904d15772a1eea55fbc6463721851873c8ffea282c73399f1cf0eb94ab11"
+    },
+    "storage/guest_optical_013.c": {
+      "bytes": 14283,
+      "sha256": "994b576b52909da4f1de699e3d62cbff8e08760c470ea9c7b56d79a80e83e8a2"
+    },
+    "storage/guest_optical_013.ld": {
+      "bytes": 381,
+      "sha256": "f1b3c401d848b686de4ed5a7ca81ed38798f49fa0f9837607deb88624674dd30"
+    },
+    "storage/guest_optical_013.py": {
+      "bytes": 20384,
+      "sha256": "fc5a48c22b93bf08e5260a1c515853f9f47d45ae708248b0e562fbbd9858e486"
+    },
+    "storage/guest_optical_013_start.S": {
+      "bytes": 379,
+      "sha256": "dde0729b7c93c5ee47107fc94ea683e1319721a18a6988ab88d620d2b1a81a1a"
+    }
+  },
+  "same_live_session": false,
+  "schema": "omega013-held-functional-convergence-v1",
+  "stages": {
+    "coarse-baseline": {
+      "after": [
+        "h26"
+      ],
+      "observed": {
+        "artifact": {
+          "bytes": 265820,
+          "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+        },
+        "component_sha256": "194c37c12b07846043e9b891a01e64aba12ed5ced1b0a9214e8a1fc7d2df83d0",
+        "replayed_inherited_not_new_result": true
+      },
+      "private_inventory": {
+        "directories": [
+          "coarse.NON_DRIVABLE"
+        ],
+        "files": {
+          "coarse.NON_DRIVABLE/GEO-BASIS.NON_DRIVABLE.mp0lab": {
+            "bytes": 1577462,
+            "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+          },
+          "coarse.NON_DRIVABLE/GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+            "bytes": 265820,
+            "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+          },
+          "coarse.NON_DRIVABLE/H26-COARSE-FEA-012.json": {
+            "bytes": 10376,
+            "sha256": "194c37c12b07846043e9b891a01e64aba12ed5ced1b0a9214e8a1fc7d2df83d0"
+          }
+        }
+      },
+      "scope": "recompile the inherited exact 012 layer only for a physical dependency in the separated preview"
+    },
+    "graphics-binding": {
+      "after": [
+        "h26",
+        "coarse-baseline"
+      ],
+      "observed": {
+        "actual_pairs": {
+          "held": {
+            "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+              "bytes": 1577462,
+              "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+            },
+            "GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+              "bytes": 221668,
+              "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+            }
+          },
+          "preview-200k": {
+            "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+              "bytes": 1577462,
+              "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+            },
+            "GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+              "bytes": 265820,
+              "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+            }
+          }
+        },
+        "bound_graph_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+        "h26_roles_unchanged": true,
+        "separate_preview_handoff": {
+          "actual_private_preview_pair": {
+            "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+              "bytes": 1577462,
+              "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+            },
+            "GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+              "bytes": 265820,
+              "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+            }
+          },
+          "baseline_fea_kept_separate": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119",
+          "coarse_component_receipt": {
+            "bytes": 10376,
+            "sha256": "194c37c12b07846043e9b891a01e64aba12ed5ced1b0a9214e8a1fc7d2df83d0"
+          },
+          "native_header_enabled": false,
+          "recipients_scope": "local separated graphical preview only",
+          "replacement_for_any_held_H26_role": false,
+          "siemens_media_or_navigation": false,
+          "strict_graph": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        }
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+            "bytes": 1577462,
+            "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+          },
+          "GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+            "bytes": 265820,
+            "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+          },
+          "H26-GRAPHICS-BINDINGS-013.json": {
+            "bytes": 1057,
+            "sha256": "3c68816dfd0487f0ff05182133527047418fefb4e136a0b4169f38f852c3b4a8"
+          },
+          "H26-VIEWPORT-HANDOFF-012.json": {
+            "bytes": 864,
+            "sha256": "50630bd3885452d0f9e915e51c438e2dbc6f629ab46d4ef385cf5325ced45477"
+          }
+        }
+      },
+      "scope": "copy and resolve the real exact H26/FEA 200k preview separately; no H26 role replaced"
+    },
+    "h26": {
+      "after": [],
+      "observed": {
+        "baseline_fea": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119",
+        "capsule_sha256": "e1c91063d59abf4749d0c998e1da2b7e4da6ff12c7ac87fa574b53b68f48b917",
+        "held_roles": [
+          "CL",
+          "CT",
+          "CTY",
+          "FEA",
+          "MP0",
+          "RD",
+          "RL",
+          "RT"
+        ],
+        "pair_sha256": "231fa5114d07ef91a81435e56a15f749315e881820707a48a40eea6506f4d6cd",
+        "physical_s5_basis": 116090,
+        "roles": {
+          "CL": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "CT": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "CTY": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "FEA": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "IL": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "missing",
+            "native_accepted": false,
+            "this_capsule_binary_held": false
+          },
+          "IOF": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "missing",
+            "native_accepted": false,
+            "this_capsule_binary_held": false
+          },
+          "MP0": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "PDX": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "bounded_fragment_only",
+            "native_accepted": false,
+            "this_capsule_binary_held": false
+          },
+          "RD": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "RL": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "RT": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "held_lab",
+            "native_accepted": false,
+            "this_capsule_binary_held": true
+          },
+          "ZONE.CFG": {
+            "cross_lane_transfer_allowed": false,
+            "historical_status": "missing",
+            "native_accepted": false,
+            "this_capsule_binary_held": false
+          }
+        },
+        "strict_graph": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+      },
+      "private_inventory": {
+        "directories": [
+          "h26.NON_DRIVABLE",
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE",
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held",
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private",
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/proof",
+          "pair.NON_DRIVABLE"
+        ],
+        "files": {
+          "h26.NON_DRIVABLE/ACCEPTANCE-008-FROZEN.json": {
+            "bytes": 35612,
+            "sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965"
+          },
+          "h26.NON_DRIVABLE/FULL-CHAIN-009.json": {
+            "bytes": 10857,
+            "sha256": "e1c91063d59abf4749d0c998e1da2b7e4da6ff12c7ac87fa574b53b68f48b917"
+          },
+          "h26.NON_DRIVABLE/HOLD-NOT-INSTALLABLE.txt": {
+            "bytes": 86,
+            "sha256": "4525b9a8e1aee463b50e0688471cface6d877bdbdd59242c4cbf0da19cc8f2a1"
+          },
+          "h26.NON_DRIVABLE/RESOURCE-CHAIN-REPORT-009.json": {
+            "bytes": 23614,
+            "sha256": "1290522d49e49c26b34a76b3e8e0d7bd347c3d6164028024ced9e8b50d9749e2"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/RESOURCE-CHAIN-009.json": {
+            "bytes": 23614,
+            "sha256": "1290522d49e49c26b34a76b3e8e0d7bd347c3d6164028024ced9e8b50d9749e2"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/CL.NON_DRIVABLE.lab": {
+            "bytes": 69,
+            "sha256": "76343e34f45a8f0aa0ee28be74ae3dd59f89fe1968c07f2023c93fc7c15067ac"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/CT.NON_DRIVABLE.lab": {
+            "bytes": 59,
+            "sha256": "9a4ef03df1eda3719d1baa4f688c1721286f08a9b5f22d801905a449c7f3716e"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/CTY.NON_DRIVABLE.lab": {
+            "bytes": 75,
+            "sha256": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/FEA.NON_DRIVABLE.lab": {
+            "bytes": 221668,
+            "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/MP0.NON_DRIVABLE.lab": {
+            "bytes": 1577462,
+            "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/RD.NON_DRIVABLE.lab": {
+            "bytes": 178654,
+            "sha256": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/RL.NON_DRIVABLE.lab": {
+            "bytes": 28018,
+            "sha256": "6105758945d5a41b1269c4dcd73f99ac8127fed7d673d3463596f5a67d1dd7e3"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/held/RT.NON_DRIVABLE.lab": {
+            "bytes": 36312,
+            "sha256": "1e80c2d2e8c7e379d594c9637b6ca3f79106e82174877a4015aabbf54d311aec"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-000.NON_DRIVABLE.jsonl": {
+            "bytes": 684962,
+            "sha256": "3a62d5897fd64f98f0a6597985e88f59511ebd5b35e1d1cec8e8f337b2c200d3"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-001.NON_DRIVABLE.jsonl": {
+            "bytes": 682285,
+            "sha256": "28b29c57f467102e8ab8c5e37b97d23fc5a3599cf3d12b4a55795076c207686f"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-002.NON_DRIVABLE.jsonl": {
+            "bytes": 682087,
+            "sha256": "dbb26f45488b866b9a9631c92b20e2eab8a6995fba5342d45ad6a6d23ca32040"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-003.NON_DRIVABLE.jsonl": {
+            "bytes": 682976,
+            "sha256": "ed101a3533b21702b2b2fb875ed7f746659b5788e1f8bfa2aebd24d3268a5608"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-004.NON_DRIVABLE.jsonl": {
+            "bytes": 685821,
+            "sha256": "c0aec86a4eece28ef831e3ccdd2f9fe07be592331ed7226b054ec94e766d6837"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-005.NON_DRIVABLE.jsonl": {
+            "bytes": 687611,
+            "sha256": "2069a5d084d4e4e352df2937810579eeedaa9b1c8edb6aeba5bd238f36a4df12"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-006.NON_DRIVABLE.jsonl": {
+            "bytes": 693284,
+            "sha256": "f7639a49ccf85497f3a795834c0f4cb0ff4cdb1b1812e7f607f1caa66fea0740"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-007.NON_DRIVABLE.jsonl": {
+            "bytes": 692647,
+            "sha256": "4a6fe8ea1c497e92fff63e1082a4e271cd23e3cbc63fafdb97948121ca131a81"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-008.NON_DRIVABLE.jsonl": {
+            "bytes": 693617,
+            "sha256": "d5bf9c40e8c99550a6d720418833191085a4fe68596018fc6622f8bf0a22a40c"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-009.NON_DRIVABLE.jsonl": {
+            "bytes": 695067,
+            "sha256": "376fded6bff80f62123b740413d9b5544834f4d362bd73162540be3d44abea4d"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-010.NON_DRIVABLE.jsonl": {
+            "bytes": 689648,
+            "sha256": "1368572fb37aee1ede8f8337d9ee052246d6295d24911c04ea4a2e60d2c9d301"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-011.NON_DRIVABLE.jsonl": {
+            "bytes": 692720,
+            "sha256": "48a626c21f32f8ddfba9c44702768df262d5fefe6022bcfa06592d6adc0c90ff"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-012.NON_DRIVABLE.jsonl": {
+            "bytes": 694724,
+            "sha256": "6922efae43fca13cf34629fe8723722a6f194c729dc16052ce3f73cd54b12315"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-013.NON_DRIVABLE.jsonl": {
+            "bytes": 695153,
+            "sha256": "1159396aae289f7bc288a388dff6631b2f84b545a4032c0ae2835c33c5306733"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-014.NON_DRIVABLE.jsonl": {
+            "bytes": 694515,
+            "sha256": "3015b4f55c72161595b7a0b78a8a854b8cfe97b5cc94c74c0791fb93d2731dba"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-015.NON_DRIVABLE.jsonl": {
+            "bytes": 694185,
+            "sha256": "c4fc09bd82f6240dd15512027c1af0090881fa2359ea99a4f15f78f1779fe209"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-016.NON_DRIVABLE.jsonl": {
+            "bytes": 693381,
+            "sha256": "b169043ba581bd1a3948156fe64a5f673f4d313ed67e18739413ab1bac5ffe20"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-017.NON_DRIVABLE.jsonl": {
+            "bytes": 694166,
+            "sha256": "f53753710f897de2512715d736f7fe6b61ccd362a68e85b9b736c68f1b83084f"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-018.NON_DRIVABLE.jsonl": {
+            "bytes": 692864,
+            "sha256": "54f5bbae248aa2e2f968bf6bb1e7003e6f59ec8dda67acb91271d56a996f4704"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-019.NON_DRIVABLE.jsonl": {
+            "bytes": 694150,
+            "sha256": "3cda09d2697451d1674f00d0479e75072b369b8e4c04fccf397bf13be3622787"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-020.NON_DRIVABLE.jsonl": {
+            "bytes": 693988,
+            "sha256": "311d9b88b9b4431f7c5e49ae083fa2b5a80701bd6a20d2866363c9a9444d3869"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-021.NON_DRIVABLE.jsonl": {
+            "bytes": 692873,
+            "sha256": "90cc09c51d468e78f7d72592db7eeb9017e3997df8c15b79eddb143ecef0e4b9"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-022.NON_DRIVABLE.jsonl": {
+            "bytes": 696532,
+            "sha256": "604da94012313f717b3c30439fcb9a455c2abe156bfd609b1836e6b630cf58f5"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-023.NON_DRIVABLE.jsonl": {
+            "bytes": 700091,
+            "sha256": "08adeff8ff056724208ac38c2a9fa652b1aac11454cafc0637fc9dcbbfb7e5ad"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-024.NON_DRIVABLE.jsonl": {
+            "bytes": 702136,
+            "sha256": "87d4f812ea76b0887dcb5530c2d8a77809d766b999a0fdb80b1ec504dcd78c38"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-025.NON_DRIVABLE.jsonl": {
+            "bytes": 707490,
+            "sha256": "1a44d2cdf4637b0b4ac96603713ea1cb223a6c1b17cf840499b0b6dfe19657c3"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-026.NON_DRIVABLE.jsonl": {
+            "bytes": 705019,
+            "sha256": "f2fce804dd2ea5e9dada83e9f46e16658f76c3dbe489ce265b54f8108886befc"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/private/S5-KEYS-027.NON_DRIVABLE.jsonl": {
+            "bytes": 698097,
+            "sha256": "afd881f3dee5125d1dd31a5560bc55403e0f344a568f093e29ec4f3dadf273e7"
+          },
+          "h26.NON_DRIVABLE/resource-chain.NON_DRIVABLE/proof/GRAPH-DISPLAY-RECEIPT.json": {
+            "bytes": 7300,
+            "sha256": "7ba008dec810349ab1a9155248c4692b4cb746f2a608a087db309f26d810c292"
+          },
+          "held-pair.receipt.json": {
+            "bytes": 791,
+            "sha256": "231fa5114d07ef91a81435e56a15f749315e881820707a48a40eea6506f4d6cd"
+          },
+          "pair.NON_DRIVABLE/GEO-BASIS.NON_DRIVABLE.mp0lab": {
+            "bytes": 1577462,
+            "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+          },
+          "pair.NON_DRIVABLE/GRAPH-DISPLAY-RECEIPT.json": {
+            "bytes": 7300,
+            "sha256": "7ba008dec810349ab1a9155248c4692b4cb746f2a608a087db309f26d810c292"
+          },
+          "pair.NON_DRIVABLE/GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+            "bytes": 221668,
+            "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+          }
+        }
+      },
+      "scope": "strict held H26, unchanged 116090 S5 and eight held resource roles"
+    },
+    "navigation": {
+      "after": [],
+      "observed": {
+        "additional_receipt_sha256": {},
+        "author_graph_used": false,
+        "component_receipt_sha256": "65f1fac2884f9efc9490d10c42ca997c93f9e8f50ae4f1d61780c57e8b7a2762",
+        "full_route": false,
+        "phase": "typed stock local index/frontier"
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "exact-stdout.receipt.json": {
+            "bytes": 8454,
+            "sha256": "65f1fac2884f9efc9490d10c42ca997c93f9e8f50ae4f1d61780c57e8b7a2762"
+          }
+        }
+      },
+      "scope": "original stock scoped navigation state; neither destination nor live routing"
+    },
+    "original-binding": {
+      "after": [
+        "storage",
+        "road",
+        "navigation"
+      ],
+      "observed": {
+        "actual_bytes_shared_to_live_application": false,
+        "original_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+        "original_mp0_bytes": 87005344,
+        "original_mp0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+        "primary_lba": 68685,
+        "release": "BLOCKER 001 / NO_GO",
+        "same_source_only_not_same_live_session": true,
+        "schema": "omega013-original-source-bridge-v1",
+        "source_binding_count": 3,
+        "verified_guest_windows": 6,
+        "windows_by_boot": {
+          "guest_empty_then_insert": [
+            {
+              "name": "BNLZ.MP0",
+              "offset": 0,
+              "path": "/DB/BNLZ.MP0",
+              "read": 96,
+              "requested": 96,
+              "sha256": "8bda7e155d2cd239e1c8544f2dc04998dbfc0b8d0906d03ae64c49b036704fda"
+            },
+            {
+              "name": "BNLZ.MP0",
+              "offset": 2047,
+              "path": "/DB/BNLZ.MP0",
+              "read": 23,
+              "requested": 23,
+              "sha256": "0b862e19f816cd637855372d319435cc24111d7031ca02a86d5b173e558a7385"
+            },
+            {
+              "name": "BNLZ.MP0",
+              "offset": 87005331,
+              "path": "/DB/BNLZ.MP0",
+              "read": 13,
+              "requested": 29,
+              "sha256": "e4028507b3b2fe7e9f167191bc871c490743f33eef61a4633324297698e012ce"
+            }
+          ],
+          "guest_initial_mounted": [
+            {
+              "name": "BNLZ.MP0",
+              "offset": 0,
+              "path": "/DB/BNLZ.MP0",
+              "read": 96,
+              "requested": 96,
+              "sha256": "8bda7e155d2cd239e1c8544f2dc04998dbfc0b8d0906d03ae64c49b036704fda"
+            },
+            {
+              "name": "BNLZ.MP0",
+              "offset": 2047,
+              "path": "/DB/BNLZ.MP0",
+              "read": 23,
+              "requested": 23,
+              "sha256": "0b862e19f816cd637855372d319435cc24111d7031ca02a86d5b173e558a7385"
+            },
+            {
+              "name": "BNLZ.MP0",
+              "offset": 87005331,
+              "path": "/DB/BNLZ.MP0",
+              "read": 13,
+              "requested": 29,
+              "sha256": "e4028507b3b2fe7e9f167191bc871c490743f33eef61a4633324297698e012ce"
+            }
+          ]
+        }
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "ORIGINAL-SOURCE-BRIDGE-013.json": {
+            "bytes": 1986,
+            "sha256": "e67595621435191bcc4d05a8322476f366f364c5767e7c74786939fb1cd99ba1"
+          }
+        }
+      },
+      "scope": "independent byte verification of guest MP0 windows against exact original road/navigation input"
+    },
+    "resources": {
+      "after": [
+        "h26"
+      ],
+      "observed": {
+        "additional_receipt_sha256": {},
+        "catalog_native_roles_added_to_h26": 0,
+        "component_receipt_sha256": "11c2a47d1385413bc92ad6876ff8004e885e281dd5b0a8d9b3ebd58ad65df93f",
+        "strict_graph_retained": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+        "synthetic_native_s8_rows": 5
+      },
+      "private_inventory": {
+        "directories": [
+          "author.NON_DRIVABLE.s8"
+        ],
+        "files": {
+          "author.NON_DRIVABLE.s8/AUTHORED.raw": {
+            "bytes": 284,
+            "sha256": "5274988c82546a5635729436ec4946fb7e86b23a2b2b919b2404670fd63258a8"
+          },
+          "author.NON_DRIVABLE.s8/BASELINE.raw": {
+            "bytes": 229,
+            "sha256": "464d2c6ef10dd523c0c02e992e9ad0b06fde5ebbd42de3f58ceddd2b59a2739b"
+          },
+          "author.NON_DRIVABLE.s8/RECEIPT.json": {
+            "bytes": 18553,
+            "sha256": "11c2a47d1385413bc92ad6876ff8004e885e281dd5b0a8d9b3ebd58ad65df93f"
+          },
+          "exact-stdout.receipt.json": {
+            "bytes": 18553,
+            "sha256": "11c2a47d1385413bc92ad6876ff8004e885e281dd5b0a8d9b3ebd58ad65df93f"
+          }
+        }
+      },
+      "scope": "source-witness-driven noninstallable address fixture and exact H26 admission boundary"
+    },
+    "revision-control": {
+      "after": [
+        "h26"
+      ],
+      "observed": {
+        "actual_current_graph": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+        "actual_offered_graph": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+        "equal_bytes_from_offset_69": true,
+        "exit_code": 2,
+        "pair_created": false,
+        "reason": "capsule schema, claimed scope, or inventory changed"
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "real-revision-refusal.receipt.json": {
+            "bytes": 339,
+            "sha256": "58d1a0db9f6ec07a1283ac5a410479de51bb707f7c29afb2edc73834725da774"
+          }
+        }
+      },
+      "scope": "actual older same-body MP0 rejected by identity, not by extent"
+    },
+    "road": {
+      "after": [
+        "h26"
+      ],
+      "observed": {
+        "additional_receipt_sha256": {
+          "cascade": "4a11bfad7e230b0d3baf6180fd65e137c1e44a9b2925c92f27965fc2b4e3c96c"
+        },
+        "component_receipt_sha256": "e897062c6943d531ad0b86186eeb6799dcc43b816d9630ebbd2e95eb5fff2aac",
+        "native_permissions_admitted_for_h26": false,
+        "stock_cascade_paths": 8,
+        "strict_graph_retained": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+      },
+      "private_inventory": {
+        "directories": [
+          "delta.NON_DRIVABLE"
+        ],
+        "files": {
+          "cascade.receipt.json": {
+            "bytes": 3777,
+            "sha256": "4a11bfad7e230b0d3baf6180fd65e137c1e44a9b2925c92f27965fc2b4e3c96c"
+          },
+          "delta.NON_DRIVABLE/LOCAL-EXCLUSION-013.json": {
+            "bytes": 9163,
+            "sha256": "e897062c6943d531ad0b86186eeb6799dcc43b816d9630ebbd2e95eb5fff2aac"
+          },
+          "exact-stdout.receipt.json": {
+            "bytes": 9163,
+            "sha256": "e897062c6943d531ad0b86186eeb6799dcc43b816d9630ebbd2e95eb5fff2aac"
+          }
+        }
+      },
+      "scope": "local causal comparisons and exact strict H26 boundary; no route authoring from unknown semantics"
+    },
+    "sh4": {
+      "after": [],
+      "observed": {
+        "additional_receipt_sha256": {
+          "banks": "a33dba494a45a085ef389b653dcb8d26d146f455d8315d6364a4e5e5ce5e5566"
+        },
+        "component_receipt_sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a",
+        "live_ce": false,
+        "ordinary_author_written_guest_only": true,
+        "probes": {
+          "omega013-sh4-fpu-banks-v1": {
+            "fresh_emulator_runs": 4,
+            "reference_words_per_run": 30
+          },
+          "omega013-sh4-fpu-conformance-v1": {
+            "fresh_emulator_runs": 8,
+            "reference_words_per_run": 190
+          }
+        }
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "banks.receipt.json": {
+            "bytes": 7599,
+            "sha256": "a33dba494a45a085ef389b653dcb8d26d146f455d8315d6364a4e5e5ce5e5566"
+          },
+          "exact-stdout.receipt.json": {
+            "bytes": 17540,
+            "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a"
+          }
+        }
+      },
+      "scope": "standalone authored architecture conformance; no OEM or Windows CE"
+    },
+    "storage": {
+      "after": [],
+      "observed": {
+        "additional_receipt_sha256": {},
+        "component_receipt_sha256": "8794ef85e821c9be541bc77185884d853e013affba1296bf386468f6c398d9d3",
+        "guest_boots": 2,
+        "live_data_manager_or_atlas": false,
+        "native_windows_ce_file_service": false,
+        "verified_windows_each": 10
+      },
+      "private_inventory": {
+        "directories": [],
+        "files": {
+          "exact-stdout.receipt.json": {
+            "bytes": 17430,
+            "sha256": "8794ef85e821c9be541bc77185884d853e013affba1296bf386468f6c398d9d3"
+          }
+        }
+      },
+      "scope": "original read-only transport and bounded stock functional stages; no live file service or Atlas"
+    }
+  }
+}

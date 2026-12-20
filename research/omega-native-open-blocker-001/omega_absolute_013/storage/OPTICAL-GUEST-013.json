@@ -1,0 +1,746 @@
+{
+  "evidence_level": "authored cold SH-4 guest plus detached stock CDFS/DEFLATE leaves",
+  "guest_build": {
+    "bytes": 4424,
+    "sha256": "3eeae0f587d01e28a93d5ae20dc807c5c46f5c96dbbcef221087c1c4457d6077"
+  },
+  "guest_empty_then_insert": {
+    "absent_name_misses": 2,
+    "backend_read_bytes": 94208,
+    "backend_read_operations": 46,
+    "backend_write_bytes": 0,
+    "closed_cursor_read_rejected": true,
+    "cpu_initial_pc": "0xa0000000",
+    "empty_before_insert": {
+      "backend_read_bytes": 0,
+      "completed_file_reads": 0,
+      "completed_sector_reads": 0,
+      "sense_key_asc_ascq": [
+        2,
+        58,
+        0
+      ],
+      "status": 65
+    },
+    "eof_returns_no_bytes": true,
+    "file_window_bytes": 3840,
+    "files": [
+      {
+        "joliet": {
+          "bytes": 78,
+          "lba": 130865
+        },
+        "name": "ZONE.CFG",
+        "path": "/DB/ZONE.CFG",
+        "primary": {
+          "bytes": 78,
+          "lba": 130865
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 87005344,
+          "lba": 68685
+        },
+        "name": "BNLZ.MP0",
+        "path": "/DB/BNLZ.MP0",
+        "primary": {
+          "bytes": 87005344,
+          "lba": 68685
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 9113776,
+          "lba": 111169
+        },
+        "name": "BNLZ.PDX",
+        "path": "/DB/BNLZ.PDX",
+        "primary": {
+          "bytes": 9113776,
+          "lba": 111169
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 37683255,
+          "lba": 20914
+        },
+        "name": "BNLZ.FEA",
+        "path": "/DB/BNLZ.FEA",
+        "primary": {
+          "bytes": 37683255,
+          "lba": 20914
+        }
+      }
+    ],
+    "guest_data_phases": 46,
+    "guest_read10_sectors": 31,
+    "medium_initially_present": false,
+    "medium_readonly": true,
+    "negative_cursor_attempts_performed_no_sector_reads": true,
+    "past_eof_seek_rejected": true,
+    "pio_trace": [
+      {
+        "data_phases": 1,
+        "lba": 16,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 17,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 18,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 28,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 35,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 130865,
+        "role": "ZONE.CFG"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "reopen-directory"
+      },
+      {
+        "data_phases": 1,
+        "lba": 130865,
+        "role": "ZONE.CFG"
+      },
+      {
+        "data_phases": 1,
+        "lba": 68685,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 4,
+        "lba": 68685,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 4,
+        "lba": 68686,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111168,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111169,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111170,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111171,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 20914,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 1,
+        "lba": 32051,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 1,
+        "lba": 32052,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35149,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35150,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35151,
+        "role": "BNLZ.FEA"
+      }
+    ],
+    "reopened_read_matches": true,
+    "root_and_db": [
+      [
+        28,
+        2048,
+        30,
+        2048
+      ],
+      [
+        35,
+        2048,
+        37,
+        2048
+      ]
+    ],
+    "sector_transfer_bytes": 63488,
+    "windows": [
+      {
+        "name": "ZONE.CFG",
+        "offset": 0,
+        "path": "/DB/ZONE.CFG",
+        "read": 78,
+        "requested": 192,
+        "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+      },
+      {
+        "name": "ZONE.CFG",
+        "offset": 0,
+        "path": "/DB/ZONE.CFG",
+        "read": 78,
+        "requested": 192,
+        "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 0,
+        "path": "/DB/BNLZ.MP0",
+        "read": 96,
+        "requested": 96,
+        "sha256": "8bda7e155d2cd239e1c8544f2dc04998dbfc0b8d0906d03ae64c49b036704fda"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 2047,
+        "path": "/DB/BNLZ.MP0",
+        "read": 23,
+        "requested": 23,
+        "sha256": "0b862e19f816cd637855372d319435cc24111d7031ca02a86d5b173e558a7385"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 87005331,
+        "path": "/DB/BNLZ.MP0",
+        "read": 13,
+        "requested": 29,
+        "sha256": "e4028507b3b2fe7e9f167191bc871c490743f33eef61a4633324297698e012ce"
+      },
+      {
+        "name": "BNLZ.PDX",
+        "offset": 0,
+        "path": "/DB/BNLZ.PDX",
+        "read": 188,
+        "requested": 188,
+        "sha256": "d7bb4b4d90a07cf3e540acff9888299b040880fdebb197dedecd23bdf42e6cad"
+      },
+      {
+        "name": "BNLZ.PDX",
+        "offset": 4093,
+        "path": "/DB/BNLZ.PDX",
+        "read": 29,
+        "requested": 29,
+        "sha256": "24835a6472c6d9989c51f86ff78aac96a2041d5c9c502c14a3104a8c693d7571"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 0,
+        "path": "/DB/BNLZ.FEA",
+        "read": 404,
+        "requested": 404,
+        "sha256": "55a6dd2ed9d218d76f73c356f09ad65c9cde7249e4517e78645495165ce2f540"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 22810618,
+        "path": "/DB/BNLZ.FEA",
+        "read": 14,
+        "requested": 14,
+        "sha256": "0148ce3f5225b37e13d2dbe11faa612d7e44853f2e47084a4523c3bb8355af92"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 29155005,
+        "path": "/DB/BNLZ.FEA",
+        "read": 2917,
+        "requested": 2917,
+        "sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0"
+      }
+    ]
+  },
+  "guest_initial_mounted": {
+    "absent_name_misses": 2,
+    "backend_read_bytes": 94208,
+    "backend_read_operations": 46,
+    "backend_write_bytes": 0,
+    "closed_cursor_read_rejected": true,
+    "cpu_initial_pc": "0xa0000000",
+    "empty_before_insert": null,
+    "eof_returns_no_bytes": true,
+    "file_window_bytes": 3840,
+    "files": [
+      {
+        "joliet": {
+          "bytes": 78,
+          "lba": 130865
+        },
+        "name": "ZONE.CFG",
+        "path": "/DB/ZONE.CFG",
+        "primary": {
+          "bytes": 78,
+          "lba": 130865
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 87005344,
+          "lba": 68685
+        },
+        "name": "BNLZ.MP0",
+        "path": "/DB/BNLZ.MP0",
+        "primary": {
+          "bytes": 87005344,
+          "lba": 68685
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 9113776,
+          "lba": 111169
+        },
+        "name": "BNLZ.PDX",
+        "path": "/DB/BNLZ.PDX",
+        "primary": {
+          "bytes": 9113776,
+          "lba": 111169
+        }
+      },
+      {
+        "joliet": {
+          "bytes": 37683255,
+          "lba": 20914
+        },
+        "name": "BNLZ.FEA",
+        "path": "/DB/BNLZ.FEA",
+        "primary": {
+          "bytes": 37683255,
+          "lba": 20914
+        }
+      }
+    ],
+    "guest_data_phases": 46,
+    "guest_read10_sectors": 31,
+    "medium_initially_present": true,
+    "medium_readonly": true,
+    "negative_cursor_attempts_performed_no_sector_reads": true,
+    "past_eof_seek_rejected": true,
+    "pio_trace": [
+      {
+        "data_phases": 1,
+        "lba": 16,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 17,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 18,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 28,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 35,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 30,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "directory-discovery"
+      },
+      {
+        "data_phases": 1,
+        "lba": 130865,
+        "role": "ZONE.CFG"
+      },
+      {
+        "data_phases": 1,
+        "lba": 37,
+        "role": "reopen-directory"
+      },
+      {
+        "data_phases": 1,
+        "lba": 130865,
+        "role": "ZONE.CFG"
+      },
+      {
+        "data_phases": 1,
+        "lba": 68685,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 4,
+        "lba": 68685,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 4,
+        "lba": 68686,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111168,
+        "role": "BNLZ.MP0"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111169,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111170,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 111171,
+        "role": "BNLZ.PDX"
+      },
+      {
+        "data_phases": 1,
+        "lba": 20914,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 1,
+        "lba": 32051,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 1,
+        "lba": 32052,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35149,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35150,
+        "role": "BNLZ.FEA"
+      },
+      {
+        "data_phases": 4,
+        "lba": 35151,
+        "role": "BNLZ.FEA"
+      }
+    ],
+    "reopened_read_matches": true,
+    "root_and_db": [
+      [
+        28,
+        2048,
+        30,
+        2048
+      ],
+      [
+        35,
+        2048,
+        37,
+        2048
+      ]
+    ],
+    "sector_transfer_bytes": 63488,
+    "windows": [
+      {
+        "name": "ZONE.CFG",
+        "offset": 0,
+        "path": "/DB/ZONE.CFG",
+        "read": 78,
+        "requested": 192,
+        "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+      },
+      {
+        "name": "ZONE.CFG",
+        "offset": 0,
+        "path": "/DB/ZONE.CFG",
+        "read": 78,
+        "requested": 192,
+        "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 0,
+        "path": "/DB/BNLZ.MP0",
+        "read": 96,
+        "requested": 96,
+        "sha256": "8bda7e155d2cd239e1c8544f2dc04998dbfc0b8d0906d03ae64c49b036704fda"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 2047,
+        "path": "/DB/BNLZ.MP0",
+        "read": 23,
+        "requested": 23,
+        "sha256": "0b862e19f816cd637855372d319435cc24111d7031ca02a86d5b173e558a7385"
+      },
+      {
+        "name": "BNLZ.MP0",
+        "offset": 87005331,
+        "path": "/DB/BNLZ.MP0",
+        "read": 13,
+        "requested": 29,
+        "sha256": "e4028507b3b2fe7e9f167191bc871c490743f33eef61a4633324297698e012ce"
+      },
+      {
+        "name": "BNLZ.PDX",
+        "offset": 0,
+        "path": "/DB/BNLZ.PDX",
+        "read": 188,
+        "requested": 188,
+        "sha256": "d7bb4b4d90a07cf3e540acff9888299b040880fdebb197dedecd23bdf42e6cad"
+      },
+      {
+        "name": "BNLZ.PDX",
+        "offset": 4093,
+        "path": "/DB/BNLZ.PDX",
+        "read": 29,
+        "requested": 29,
+        "sha256": "24835a6472c6d9989c51f86ff78aac96a2041d5c9c502c14a3104a8c693d7571"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 0,
+        "path": "/DB/BNLZ.FEA",
+        "read": 404,
+        "requested": 404,
+        "sha256": "55a6dd2ed9d218d76f73c356f09ad65c9cde7249e4517e78645495165ce2f540"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 22810618,
+        "path": "/DB/BNLZ.FEA",
+        "read": 14,
+        "requested": 14,
+        "sha256": "0148ce3f5225b37e13d2dbe11faa612d7e44853f2e47084a4523c3bb8355af92"
+      },
+      {
+        "name": "BNLZ.FEA",
+        "offset": 29155005,
+        "path": "/DB/BNLZ.FEA",
+        "read": 2917,
+        "requested": 2917,
+        "sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0"
+      }
+    ]
+  },
+  "live_atlas": false,
+  "live_w32a_descriptor": false,
+  "live_windows_ce": false,
+  "new_acceptance_criteria": [],
+  "oem_cdfs_mounted": false,
+  "original_media": {
+    "bytes": 281085952,
+    "sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd"
+  },
+  "original_untouched": true,
+  "prior_commit": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "same_session_insert_without_cpu_state_injection": true,
+  "schema": "omega013-guest-optical-component-v1",
+  "status": "BLOCKER 001 / NO_GO",
+  "stock_fea_handoff": {
+    "directory_ordinal": 53586,
+    "guest_sector_sha256": "362097baa1f7f25f989125c7d5a2ac5cdc001632476f3175ac36604bd9df7f4d",
+    "inflated_bytes": 5172,
+    "inflated_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+    "level": 1,
+    "manifests_and_native_actual_output_match": true,
+    "native_inflate": {
+      "blocks": [
+        {
+          "alphabet_read_steps": 559,
+          "counts": [
+            286,
+            25,
+            14
+          ],
+          "decode_steps": 157403,
+          "end_bit": 23282,
+          "final": true,
+          "first_stock_stop": "0x0109c14e before stock zalloc",
+          "header_bit": 0,
+          "header_steps": 133,
+          "length_read_steps": 14368,
+          "output_extent": 5172,
+          "previous_block_read_bytes": null,
+          "symbol_bit": 782,
+          "table_sizes": [
+            128,
+            578,
+            72
+          ],
+          "tree_build_steps": [
+            3935,
+            40167,
+            4287
+          ],
+          "type": 2,
+          "widths": [
+            7,
+            9,
+            6
+          ],
+          "window_write_offset": 5172
+        }
+      ],
+      "direct_abi_calls": true,
+      "native_deflate_bytes": 2911,
+      "output_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+      "output_size": 5172,
+      "packed_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+      "packed_size": 2917,
+      "stock_wrapper_completed": false
+    },
+    "outside_captured_sector_window_rejected": true,
+    "packed_bytes": 2917,
+    "packed_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+    "read_from_guest_memory_only": true,
+    "source_blocks": 3,
+    "source_lba": 35149,
+    "source_records_declared": 65,
+    "stock_window_and_copy": {
+      "block_count": 3,
+      "file_byte_offset": 29155005,
+      "logical_count": 2917,
+      "native_copy_steps": 49593,
+      "native_window_steps": 19,
+      "sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+      "start_lba": 35149
+    }
+  }
+}

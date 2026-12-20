@@ -1,0 +1,107 @@
+{
+  "profile": "campaign",
+  "release": "BLOCKER 001 / NO_GO",
+  "required_common_input": "repo_012",
+  "schema": "omega013-held-functional-convergence-v1",
+  "stages": {
+    "coarse-baseline": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_011",
+        "h26_zip",
+        "mf002_zip",
+        "benelux",
+        "decoded",
+        "modules"
+      ],
+      "scope": "recompile the inherited exact 012 layer only for a physical dependency in the separated preview"
+    },
+    "graphics-binding": {
+      "after": [
+        "h26",
+        "coarse-baseline"
+      ],
+      "inputs": [],
+      "scope": "copy and resolve the real exact H26/FEA 200k preview separately; no H26 role replaced"
+    },
+    "h26": {
+      "after": [],
+      "inputs": [
+        "repo_008",
+        "repo_009",
+        "h26_zip",
+        "mf002_zip"
+      ],
+      "scope": "strict held H26, unchanged 116090 S5 and eight held resource roles"
+    },
+    "navigation": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "modules"
+      ],
+      "scope": "original stock scoped navigation state; neither destination nor live routing"
+    },
+    "original-binding": {
+      "after": [
+        "storage",
+        "road",
+        "navigation"
+      ],
+      "inputs": [
+        "benelux"
+      ],
+      "scope": "independent byte verification of guest MP0 windows against exact original road/navigation input"
+    },
+    "resources": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "modules"
+      ],
+      "scope": "source-witness-driven noninstallable address fixture and exact H26 admission boundary"
+    },
+    "revision-control": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_009",
+        "mf002_zip"
+      ],
+      "scope": "actual older same-body MP0 rejected by identity, not by extent"
+    },
+    "road": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "benelux",
+        "modules"
+      ],
+      "scope": "local causal comparisons and exact strict H26 boundary; no route authoring from unknown semantics"
+    },
+    "sh4": {
+      "after": [],
+      "inputs": [
+        "toolchain_root",
+        "comparison_root"
+      ],
+      "scope": "standalone authored architecture conformance; no OEM or Windows CE"
+    },
+    "storage": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "decoded",
+        "modules",
+        "toolchain_root",
+        "sh4cc_root"
+      ],
+      "scope": "original read-only transport and bounded stock functional stages; no live file service or Atlas"
+    }
+  }
+}

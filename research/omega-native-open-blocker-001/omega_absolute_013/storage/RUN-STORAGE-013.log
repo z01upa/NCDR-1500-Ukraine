@@ -1,0 +1,20 @@
+OMEGA 013 actual storage replay log
+Python hash seeds: 13, 131. Two independent temporary workspaces.
+Each run: independent cold mounted QEMU guest and cold empty QEMU guest with actual virtual insertion.
+cmp: seed 13 and 131 receipts exactly identical
+receipt SHA256: 8794ef85e821c9be541bc77185884d853e013affba1296bf386468f6c398d9d3
+Exact-media refusal control:
+exact read-only CD_7184 BeNeLux required; alternate/author media refused
+wrong medium exit: 1; no receipt emitted
+Unit and receipt schema controls:
+test_causal_and_scoped_native_intake (test_guest_optical_013.EvidenceContract.test_causal_and_scoped_native_intake) ... ok
+test_recovery_is_fresh_actual_read_and_matches (test_guest_optical_013.EvidenceContract.test_recovery_is_fresh_actual_read_and_matches) ... ok
+test_incomplete_observation (test_guest_optical_013.ResultContract.test_incomplete_observation) ... ok
+test_inconsistent_measurement_count (test_guest_optical_013.ResultContract.test_inconsistent_measurement_count) ... ok
+test_little_endian_schema (test_guest_optical_013.ResultContract.test_little_endian_schema) ... ok
+test_wrong_medium_rejected_before_guest (test_guest_optical_013.ResultContract.test_wrong_medium_rejected_before_guest) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

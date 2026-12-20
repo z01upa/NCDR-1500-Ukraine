@@ -1,0 +1,73 @@
+{
+  "actual_both_graphics_bindings": {
+    "held": {
+      "binding": "held",
+      "graph_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+      "held_navigation_resource_replaced": false,
+      "installable": false,
+      "members": {
+        "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+          "bytes": 1577462,
+          "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        },
+        "GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+          "bytes": 221668,
+          "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+        }
+      },
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega013-checked-graphic-binding-v1"
+    },
+    "preview-200k": {
+      "binding": "preview-200k",
+      "graph_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+      "held_navigation_resource_replaced": false,
+      "installable": false,
+      "members": {
+        "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+          "bytes": 1577462,
+          "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+        },
+        "GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+          "bytes": 265820,
+          "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+        }
+      },
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega013-checked-graphic-binding-v1"
+    }
+  },
+  "control_context": "fresh A campaign; exact immutable input files; receipt negative changes an in-memory copy only",
+  "guest_cross_sector_window_corrupted_in_temporary_receipt_copy": {
+    "both_original_files_unchanged": true,
+    "offset": 2047,
+    "read": 23,
+    "rejected": true
+  },
+  "known_old_same_body_graph": {
+    "isolated_real_pair_stage": {
+      "actual_current_graph": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+      "actual_offered_graph": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+      "equal_bytes_from_offset_69": true,
+      "exit_code": 2,
+      "pair_created": false,
+      "reason": "capsule schema, claimed scope, or inventory changed"
+    },
+    "query_binding_exit": 2,
+    "sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f"
+  },
+  "real_valid_mf002_as_wrong_h26_zip": {
+    "exit": 2,
+    "output_created": false
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "release_guard_of_actual_clean_campaign": {
+    "exit": 3,
+    "receipt": {
+      "installable": false,
+      "media_created": false,
+      "release": "BLOCKER 001 / NO_GO"
+    }
+  },
+  "schema": "omega013-actual-integration-controls-v1"
+}

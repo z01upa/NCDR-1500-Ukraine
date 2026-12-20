@@ -1,0 +1,31 @@
+OMEGA 013 local synthetic S8 author control
+Pinned base: ba7a065e29b121d5e3042fecd96a658ebe558119
+Python: Python 3.12.16
+Bounded stock module loader: unchanged MF003; all required modules passed SHA-256 pins.
+Clean workspaces, PYTHONHASHSEED=53 and 293: CLI exit=0 both.
+cmp BASELINE.raw = 0; cmp AUTHORED.raw = 0; cmp RECEIPT.json = 0; cmp stdout.json = 0.
+464d2c6ef10dd523c0c02e992e9ad0b06fde5ebbd42de3f58ceddd2b59a2739b  BASELINE.raw
+5274988c82546a5635729436ec4946fb7e86b23a2b2b919b2404670fd63258a8  AUTHORED.raw
+11c2a47d1385413bc92ad6876ff8004e885e281dd5b0a8d9b3ebd58ad65df93f  RECEIPT.json
+{"s8_rows":5,"s9_rows":0,"stock_positives_count":29,"stock_negatives_count":6,"validation_negatives_count":5,"held_h26":{"independent_side_approach_and_offset_manifest_available":false,"manifest_sha256":"e1c91063d59abf4749d0c998e1da2b7e4da6ff12c7ac87fa574b53b68f48b917","mp0_sha256":"d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13","new_S8_S9_rows_emitted":0,"not_a_probe_using_an_arbitrary_owner_or_number":true,"parcels":82,"physical":{"S5":116090,"S7":44204,"S8":0,"S9":0}},"accepted_gates":[]}
+test_author_source_file_hash_is_checked_before_use (test_s8_author_013.AuthorFixture.test_author_source_file_hash_is_checked_before_use) ... ok
+test_correct_direction_not_enough_without_approach (test_s8_author_013.AuthorFixture.test_correct_direction_not_enough_without_approach) ... ok
+test_distinct_parity_still_not_a_proof_of_position (test_s8_author_013.AuthorFixture.test_distinct_parity_still_not_a_proof_of_position) ... ok
+test_duplicate_exact_address_fails_closed (test_s8_author_013.AuthorFixture.test_duplicate_exact_address_fails_closed) ... ok
+test_endpoints_require_source_support (test_s8_author_013.AuthorFixture.test_endpoints_require_source_support) ... ok
+test_metric_and_typed_orientation (test_s8_author_013.AuthorFixture.test_metric_and_typed_orientation) ... ok
+test_missing_survey_is_not_interpolated (test_s8_author_013.AuthorFixture.test_missing_survey_is_not_interpolated) ... ok
+test_multiple_street_connections_fail_even_when_key_available (test_s8_author_013.AuthorFixture.test_multiple_street_connections_fail_even_when_key_available) ... ok
+test_non_sixth_position_fails (test_s8_author_013.AuthorFixture.test_non_sixth_position_fails) ... ok
+test_opposite_deltas_in_different_s8_rows (test_s8_author_013.AuthorFixture.test_opposite_deltas_in_different_s8_rows) ... ok
+test_owner_mismatch_fails (test_s8_author_013.AuthorFixture.test_owner_mismatch_fails) ... ok
+test_owner_not_literal_identity (test_s8_author_013.AuthorFixture.test_owner_not_literal_identity) ... ok
+test_private_output_only_and_no_overwrite (test_s8_author_013.AuthorFixture.test_private_output_only_and_no_overwrite) ... ok
+test_singleton_must_have_observed_midpoint (test_s8_author_013.AuthorFixture.test_singleton_must_have_observed_midpoint) ... ok
+test_suffix_is_not_a_numeric_alias (test_s8_author_013.AuthorFixture.test_suffix_is_not_a_numeric_alias) ... ok
+test_wrong_storage_side_on_reversed_edge (test_s8_author_013.AuthorFixture.test_wrong_storage_side_on_reversed_edge) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.106s
+
+OK

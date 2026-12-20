@@ -1,0 +1,878 @@
+{
+  "accepted_gates": [],
+  "authored_decoded_sha256": "5274988c82546a5635729436ec4946fb7e86b23a2b2b919b2404670fd63258a8",
+  "base": "ba7a065e29b121d5e3042fecd96a658ebe558119",
+  "baseline_decoded_sha256": "464d2c6ef10dd523c0c02e992e9ad0b06fde5ebbd42de3f58ceddd2b59a2739b",
+  "collector": [
+    [
+      0,
+      {
+        "collector_calls": 2,
+        "collector_steps": 941,
+        "normalizer_steps": 347,
+        "owner_rows_read": 6,
+        "rows_normalized": 8
+      },
+      {
+        "collector_calls": 1,
+        "collector_steps": 177,
+        "normalizer_steps": 111,
+        "owner_rows_read": 2,
+        "rows_normalized": 3
+      }
+    ],
+    [
+      1,
+      {
+        "collector_calls": 2,
+        "collector_steps": 368,
+        "normalizer_steps": 347,
+        "owner_rows_read": 2,
+        "rows_normalized": 8
+      },
+      {
+        "collector_calls": 1,
+        "collector_steps": 118,
+        "normalizer_steps": 111,
+        "owner_rows_read": 1,
+        "rows_normalized": 3
+      }
+    ]
+  ],
+  "fixture_sha256": "ee0f91d5191de8f65da131e2e30225fcb6922a879cf644427717f2b28d7bcead",
+  "frozen_layout_sha256": "aa09fb57603a375db49b28157bf24e3f9d80b248649f98d1257fa1b8ff5ae731",
+  "held_h26": {
+    "independent_side_approach_and_offset_manifest_available": false,
+    "manifest_sha256": "e1c91063d59abf4749d0c998e1da2b7e4da6ff12c7ac87fa574b53b68f48b917",
+    "mp0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+    "new_S8_S9_rows_emitted": 0,
+    "not_a_probe_using_an_arbitrary_owner_or_number": true,
+    "parcels": 82,
+    "physical": {
+      "S5": 116090,
+      "S7": 44204,
+      "S8": 0,
+      "S9": 0
+    }
+  },
+  "iso": false,
+  "live_address_search": false,
+  "negatives": {
+    "before_s8": {
+      "exact": false,
+      "key_untouched": true,
+      "lower_bound_present": false,
+      "number": 104,
+      "owner": 0,
+      "stock_steps": 196,
+      "upper_bound_present": false
+    },
+    "between_spans": {
+      "exact": false,
+      "key_untouched": true,
+      "lower_bound_present": false,
+      "number": 201,
+      "owner": 0,
+      "stock_steps": 200,
+      "upper_bound_present": true
+    },
+    "beyond_endpoint": {
+      "exact": false,
+      "key_untouched": true,
+      "lower_bound_present": true,
+      "number": 303,
+      "owner": 0,
+      "stock_steps": 209,
+      "upper_bound_present": true
+    },
+    "other_city_range": {
+      "exact": false,
+      "key_untouched": true,
+      "lower_bound_present": true,
+      "number": 210,
+      "owner": 1,
+      "stock_steps": 108,
+      "upper_bound_present": false
+    },
+    "overlap_despite_disjoint_parity": {
+      "actual_stock_offset": 146,
+      "actual_stock_xy": [
+        1040,
+        50000
+      ],
+      "fixture_mutation": "e0 slot 1 odd ascending 101..113; joins unchanged",
+      "negative_parcel_sha256_not_written": "64f63a9af48ca060984269f6d3e71ef26d4fac927d1c94cf808de6b9ddd1c264",
+      "rejection": "ambiguous stock position against surveyed approach",
+      "stock_position_interval_slot": 0,
+      "stock_selected_physical_S5": 0,
+      "stock_selected_slot": 1,
+      "surveyed_offset": 73,
+      "surveyed_xy": [
+        1020,
+        50000
+      ],
+      "tested_number": 103
+    },
+    "range_hole": "implicit address interpolated without survey",
+    "unsupported_suffix": "suffix, leading zero or unsupported numeric address",
+    "wrong_parity": {
+      "exact": false,
+      "key_untouched": true,
+      "lower_bound_present": false,
+      "number": 101,
+      "owner": 0,
+      "stock_steps": 200,
+      "upper_bound_present": true
+    },
+    "wrong_survey_owner": "survey RD disagrees with exact physical S7 owner",
+    "wrong_survey_side": "no corroborated approached storage side"
+  },
+  "production_resources_emitted": 0,
+  "ranges": [
+    [
+      0,
+      0,
+      true,
+      [
+        [
+          0,
+          100,
+          112
+        ],
+        [
+          2,
+          210,
+          204
+        ]
+      ]
+    ],
+    [
+      1,
+      0,
+      false,
+      [
+        [
+          1,
+          301,
+          289
+        ],
+        [
+          2,
+          500,
+          500
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      true,
+      [
+        [
+          0,
+          100,
+          112
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "route": false,
+  "s5_rows": 3,
+  "s7_rows": 3,
+  "s8_rows": 5,
+  "s9_rows": 0,
+  "schema": "omega013-author-s8-v1",
+  "scope": "synthetic non-drivable decoded parcel",
+  "section_sha256": {
+    "0": "ce239ee2870f86508e308eafbe920755747cdd488a2b2db2824ca8fbb391a63e",
+    "1": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "10": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "3": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "4": "eb7f1756a54c48ac8728ff367def058fd31f94efc5570d7a8a5100a084c94532",
+    "5": "539785b965082e6fdf93a8e40aa27ad34d8a5370bf4efccb24616b8b784144d7",
+    "6": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "7": "706f7e9274497c00fe11ed18444e97deb35c79c8a525f02e02c0ab5c19b52bd4",
+    "8": "d2a857ac7dc7e3630312c60464a06a05dcc065e144f22966dd03810d913bc5fc",
+    "9": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stock_negatives_count": 6,
+  "stock_positives": [
+    {
+      "edge": 0,
+      "number": 100,
+      "offset": 0,
+      "owner": 0,
+      "position_q": 1,
+      "side": 0,
+      "site": "door-0-0-100",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 0,
+      "stock_parity_side": 0,
+      "stock_range_class": 1,
+      "stock_steps": 346,
+      "stock_xy": [
+        1000,
+        50000
+      ],
+      "xy": [
+        1000,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 102,
+      "offset": 73,
+      "owner": 0,
+      "position_q": 2,
+      "side": 0,
+      "site": "door-0-0-102",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 73,
+      "stock_parity_side": 0,
+      "stock_range_class": 2,
+      "stock_steps": 835,
+      "stock_xy": [
+        1020,
+        50000
+      ],
+      "xy": [
+        1020,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 104,
+      "offset": 146,
+      "owner": 0,
+      "position_q": 3,
+      "side": 0,
+      "site": "door-0-0-104",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 146,
+      "stock_parity_side": 0,
+      "stock_range_class": 3,
+      "stock_steps": 835,
+      "stock_xy": [
+        1040,
+        50000
+      ],
+      "xy": [
+        1040,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 106,
+      "offset": 219,
+      "owner": 0,
+      "position_q": 4,
+      "side": 0,
+      "site": "door-0-0-106",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 219,
+      "stock_parity_side": 0,
+      "stock_range_class": 4,
+      "stock_steps": 835,
+      "stock_xy": [
+        1060,
+        50000
+      ],
+      "xy": [
+        1060,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 108,
+      "offset": 292,
+      "owner": 0,
+      "position_q": 5,
+      "side": 0,
+      "site": "door-0-0-108",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 292,
+      "stock_parity_side": 0,
+      "stock_range_class": 5,
+      "stock_steps": 835,
+      "stock_xy": [
+        1080,
+        50000
+      ],
+      "xy": [
+        1080,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 110,
+      "offset": 365,
+      "owner": 0,
+      "position_q": 6,
+      "side": 0,
+      "site": "door-0-0-110",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 365,
+      "stock_parity_side": 0,
+      "stock_range_class": 6,
+      "stock_steps": 835,
+      "stock_xy": [
+        1100,
+        50000
+      ],
+      "xy": [
+        1100,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 112,
+      "offset": 438,
+      "owner": 0,
+      "position_q": 7,
+      "side": 0,
+      "site": "door-0-0-112",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 438,
+      "stock_parity_side": 0,
+      "stock_range_class": 7,
+      "stock_steps": 343,
+      "stock_xy": [
+        1120,
+        50000
+      ],
+      "xy": [
+        1120,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 204,
+      "offset": 438,
+      "owner": 0,
+      "position_q": 7,
+      "side": 1,
+      "site": "door-0-1-204",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 438,
+      "stock_parity_side": 1,
+      "stock_range_class": 7,
+      "stock_steps": 408,
+      "stock_xy": [
+        1120,
+        50000
+      ],
+      "xy": [
+        1120,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 205,
+      "offset": 365,
+      "owner": 0,
+      "position_q": 6,
+      "side": 1,
+      "site": "door-0-1-205",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 365,
+      "stock_parity_side": 1,
+      "stock_range_class": 6,
+      "stock_steps": 890,
+      "stock_xy": [
+        1100,
+        50000
+      ],
+      "xy": [
+        1100,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 206,
+      "offset": 292,
+      "owner": 0,
+      "position_q": 5,
+      "side": 1,
+      "site": "door-0-1-206",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 292,
+      "stock_parity_side": 1,
+      "stock_range_class": 5,
+      "stock_steps": 900,
+      "stock_xy": [
+        1080,
+        50000
+      ],
+      "xy": [
+        1080,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 207,
+      "offset": 219,
+      "owner": 0,
+      "position_q": 4,
+      "side": 1,
+      "site": "door-0-1-207",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 219,
+      "stock_parity_side": 1,
+      "stock_range_class": 4,
+      "stock_steps": 890,
+      "stock_xy": [
+        1060,
+        50000
+      ],
+      "xy": [
+        1060,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 208,
+      "offset": 146,
+      "owner": 0,
+      "position_q": 3,
+      "side": 1,
+      "site": "door-0-1-208",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 146,
+      "stock_parity_side": 1,
+      "stock_range_class": 3,
+      "stock_steps": 900,
+      "stock_xy": [
+        1040,
+        50000
+      ],
+      "xy": [
+        1040,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 209,
+      "offset": 73,
+      "owner": 0,
+      "position_q": 2,
+      "side": 1,
+      "site": "door-0-1-209",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 73,
+      "stock_parity_side": 1,
+      "stock_range_class": 2,
+      "stock_steps": 890,
+      "stock_xy": [
+        1020,
+        50000
+      ],
+      "xy": [
+        1020,
+        50000
+      ]
+    },
+    {
+      "edge": 0,
+      "number": 210,
+      "offset": 0,
+      "owner": 0,
+      "position_q": 1,
+      "side": 1,
+      "site": "door-0-1-210",
+      "stock_exact_key": 0,
+      "stock_numeric_interval_side": 1,
+      "stock_offset": 0,
+      "stock_parity_side": 1,
+      "stock_range_class": 1,
+      "stock_steps": 458,
+      "stock_xy": [
+        1000,
+        50000
+      ],
+      "xy": [
+        1000,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 289,
+      "offset": 438,
+      "owner": 0,
+      "position_q": 7,
+      "side": 0,
+      "site": "door-1-0-289",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 438,
+      "stock_parity_side": 0,
+      "stock_range_class": 7,
+      "stock_steps": 455,
+      "stock_xy": [
+        1160,
+        50000
+      ],
+      "xy": [
+        1160,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 291,
+      "offset": 365,
+      "owner": 0,
+      "position_q": 6,
+      "side": 0,
+      "site": "door-1-0-291",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 365,
+      "stock_parity_side": 0,
+      "stock_range_class": 6,
+      "stock_steps": 947,
+      "stock_xy": [
+        1180,
+        50000
+      ],
+      "xy": [
+        1180,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 293,
+      "offset": 292,
+      "owner": 0,
+      "position_q": 5,
+      "side": 0,
+      "site": "door-1-0-293",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 292,
+      "stock_parity_side": 0,
+      "stock_range_class": 5,
+      "stock_steps": 947,
+      "stock_xy": [
+        1200,
+        50000
+      ],
+      "xy": [
+        1200,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 295,
+      "offset": 219,
+      "owner": 0,
+      "position_q": 4,
+      "side": 0,
+      "site": "door-1-0-295",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 219,
+      "stock_parity_side": 0,
+      "stock_range_class": 4,
+      "stock_steps": 947,
+      "stock_xy": [
+        1220,
+        50000
+      ],
+      "xy": [
+        1220,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 297,
+      "offset": 146,
+      "owner": 0,
+      "position_q": 3,
+      "side": 0,
+      "site": "door-1-0-297",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 146,
+      "stock_parity_side": 0,
+      "stock_range_class": 3,
+      "stock_steps": 947,
+      "stock_xy": [
+        1240,
+        50000
+      ],
+      "xy": [
+        1240,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 299,
+      "offset": 73,
+      "owner": 0,
+      "position_q": 2,
+      "side": 0,
+      "site": "door-1-0-299",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 73,
+      "stock_parity_side": 0,
+      "stock_range_class": 2,
+      "stock_steps": 947,
+      "stock_xy": [
+        1260,
+        50000
+      ],
+      "xy": [
+        1260,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 301,
+      "offset": 0,
+      "owner": 0,
+      "position_q": 1,
+      "side": 0,
+      "site": "door-1-0-301",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 0,
+      "stock_parity_side": 0,
+      "stock_range_class": 1,
+      "stock_steps": 505,
+      "stock_xy": [
+        1280,
+        50000
+      ],
+      "xy": [
+        1280,
+        50000
+      ]
+    },
+    {
+      "edge": 1,
+      "number": 500,
+      "offset": 219,
+      "owner": 0,
+      "position_q": 4,
+      "side": 1,
+      "site": "door-1-1-500",
+      "stock_exact_key": 1,
+      "stock_numeric_interval_side": null,
+      "stock_offset": 219,
+      "stock_parity_side": 1,
+      "stock_range_class": 4,
+      "stock_steps": 908,
+      "stock_xy": [
+        1220,
+        50000
+      ],
+      "xy": [
+        1220,
+        50000
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 100,
+      "offset": 0,
+      "owner": 1,
+      "position_q": 1,
+      "side": 0,
+      "site": "door-2-0-100",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 0,
+      "stock_parity_side": 0,
+      "stock_range_class": 1,
+      "stock_steps": 346,
+      "stock_xy": [
+        1000,
+        50034
+      ],
+      "xy": [
+        1000,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 102,
+      "offset": 73,
+      "owner": 1,
+      "position_q": 2,
+      "side": 0,
+      "site": "door-2-0-102",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 73,
+      "stock_parity_side": 0,
+      "stock_range_class": 2,
+      "stock_steps": 835,
+      "stock_xy": [
+        1020,
+        50034
+      ],
+      "xy": [
+        1020,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 104,
+      "offset": 146,
+      "owner": 1,
+      "position_q": 3,
+      "side": 0,
+      "site": "door-2-0-104",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 146,
+      "stock_parity_side": 0,
+      "stock_range_class": 3,
+      "stock_steps": 835,
+      "stock_xy": [
+        1040,
+        50034
+      ],
+      "xy": [
+        1040,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 106,
+      "offset": 219,
+      "owner": 1,
+      "position_q": 4,
+      "side": 0,
+      "site": "door-2-0-106",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 219,
+      "stock_parity_side": 0,
+      "stock_range_class": 4,
+      "stock_steps": 835,
+      "stock_xy": [
+        1060,
+        50034
+      ],
+      "xy": [
+        1060,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 108,
+      "offset": 292,
+      "owner": 1,
+      "position_q": 5,
+      "side": 0,
+      "site": "door-2-0-108",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 292,
+      "stock_parity_side": 0,
+      "stock_range_class": 5,
+      "stock_steps": 835,
+      "stock_xy": [
+        1080,
+        50034
+      ],
+      "xy": [
+        1080,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 110,
+      "offset": 365,
+      "owner": 1,
+      "position_q": 6,
+      "side": 0,
+      "site": "door-2-0-110",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 365,
+      "stock_parity_side": 0,
+      "stock_range_class": 6,
+      "stock_steps": 835,
+      "stock_xy": [
+        1100,
+        50034
+      ],
+      "xy": [
+        1100,
+        50034
+      ]
+    },
+    {
+      "edge": 2,
+      "number": 112,
+      "offset": 438,
+      "owner": 1,
+      "position_q": 7,
+      "side": 0,
+      "site": "door-2-0-112",
+      "stock_exact_key": 2,
+      "stock_numeric_interval_side": 0,
+      "stock_offset": 438,
+      "stock_parity_side": 0,
+      "stock_range_class": 7,
+      "stock_steps": 343,
+      "stock_xy": [
+        1120,
+        50034
+      ],
+      "xy": [
+        1120,
+        50034
+      ]
+    }
+  ],
+  "stock_positives_count": 29,
+  "synthetic_authored": true,
+  "system_open": false,
+  "validation_negatives_count": 5
+}
