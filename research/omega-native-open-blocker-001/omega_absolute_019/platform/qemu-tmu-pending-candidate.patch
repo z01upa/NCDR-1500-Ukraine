@@ -1,0 +1,12 @@
+--- a/hw/timer/sh_timer.c
++++ b/hw/timer/sh_timer.c
+@@ -56,8 +56,7 @@
+     if (new_level != s->old_level) {
+         qemu_set_irq(s->irq, new_level);
+     }
+-    s->old_level = s->int_level;
+-    s->int_level = new_level;
++    s->old_level = new_level;
+ }
+ 
+ static uint32_t sh_timer_read(void *opaque, hwaddr offset)

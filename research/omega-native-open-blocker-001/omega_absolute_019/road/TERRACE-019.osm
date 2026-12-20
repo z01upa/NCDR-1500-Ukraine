@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="OMEGA019 SYNTHETIC CONTROL NON_DRIVABLE">
+  <node id="100" version="3" lon="0.02000" lat="0.00000" />
+  <node id="101" version="3" lon="0.02080" lat="0.00000" />
+  <node id="102" version="3" lon="0.02160" lat="0.00000" />
+  <node id="103" version="3" lon="0.02095" lat="0.00080" />
+  <node id="106" version="3" lon="0.02080" lat="0.00000" />
+  <node id="107" version="3" lon="0.02140" lat="0.00170" />
+  <node id="108" version="3" lon="0.02030" lat="0.00170" />
+  <node id="110" version="3" lon="0.02240" lat="0.00000" />
+  <node id="111" version="3" lon="0.02320" lat="0.00000" />
+  <node id="112" version="3" lon="0.02400" lat="0.00000" />
+  <node id="113" version="3" lon="0.02335" lat="0.00080">
+    <tag k="access" v="private" />
+    <tag k="barrier" v="gate" />
+  </node>
+  <node id="120" version="3" lon="0.02480" lat="0.00000" />
+  <node id="121" version="3" lon="0.02560" lat="0.00000" />
+  <node id="122" version="3" lon="0.02640" lat="0.00000" />
+  <node id="123" version="3" lon="0.02575" lat="0.00080" />
+  <way id="1001" version="4">
+    <nd ref="100" />
+    <nd ref="101" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB APPROACH" />
+  </way>
+  <way id="1002" version="4">
+    <nd ref="101" />
+    <nd ref="102" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB DIRECT" />
+  </way>
+  <way id="1003" version="4">
+    <nd ref="101" />
+    <nd ref="103" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB ARC" />
+  </way>
+  <way id="1004" version="4">
+    <nd ref="103" />
+    <nd ref="102" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB RETURN" />
+  </way>
+  <way id="1006" version="4">
+    <nd ref="102" />
+    <nd ref="110" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB LINK" />
+  </way>
+  <way id="1007" version="4">
+    <nd ref="106" />
+    <nd ref="107" />
+    <tag k="bridge" v="yes" />
+    <tag k="highway" v="service" />
+    <tag k="layer" v="2" />
+    <tag k="name" v="LAB OVERLOOK" />
+  </way>
+  <way id="1008" version="4">
+    <nd ref="107" />
+    <nd ref="108" />
+    <tag k="highway" v="service" />
+    <tag k="name" v="LAB CAP" />
+  </way>
+  <way id="1009" version="4">
+    <nd ref="108" />
+    <nd ref="106" />
+    <tag k="highway" v="service" />
+    <tag k="name" v="LAB GALLERY" />
+  </way>
+  <way id="1101" version="4">
+    <nd ref="110" />
+    <nd ref="111" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB APPROACH" />
+  </way>
+  <way id="1102" version="4">
+    <nd ref="111" />
+    <nd ref="112" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB DIRECT" />
+  </way>
+  <way id="1103" version="4">
+    <nd ref="111" />
+    <nd ref="113" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB ARC" />
+  </way>
+  <way id="1104" version="4">
+    <nd ref="113" />
+    <nd ref="112" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB RETURN" />
+  </way>
+  <way id="1106" version="4">
+    <nd ref="112" />
+    <nd ref="120" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB LINK" />
+    <tag k="oneway" v="yes" />
+  </way>
+  <way id="1201" version="4">
+    <nd ref="120" />
+    <nd ref="121" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB APPROACH" />
+  </way>
+  <way id="1202" version="4">
+    <nd ref="121" />
+    <nd ref="122" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB DIRECT" />
+  </way>
+  <way id="1203" version="4">
+    <nd ref="121" />
+    <nd ref="123" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB ARC" />
+  </way>
+  <way id="1204" version="4">
+    <nd ref="123" />
+    <nd ref="122" />
+    <tag k="highway" v="residential" />
+    <tag k="name" v="LAB RETURN" />
+  </way>
+  <relation id="301" version="2">
+    <member type="way" ref="1001" role="from" />
+    <member type="node" ref="101" role="via" />
+    <member type="way" ref="1002" role="to" />
+    <tag k="type" v="restriction" />
+    <tag k="restriction" v="no_straight_on" />
+  </relation>
+  <relation id="302" version="2">
+    <member type="way" ref="1001" role="from" />
+    <member type="way" ref="1002" role="via" />
+    <member type="way" ref="1006" role="to" />
+    <tag k="type" v="restriction" />
+    <tag k="restriction" v="no_straight_on" />
+  </relation>
+</osm>

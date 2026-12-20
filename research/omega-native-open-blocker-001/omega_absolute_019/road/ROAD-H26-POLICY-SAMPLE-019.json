@@ -1,0 +1,46 @@
+{
+  "archive_sha256": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36",
+  "crosswalk_sha256": "1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7",
+  "current_rules_verified": false,
+  "evidence_required": [
+    "current scoped OSM/authority restriction and access proofs",
+    "full ordered from/via/to occurrence, independently matched to exact typed owner and split segment",
+    "proved ordinary encoding of every relevant vehicle/exemption/time/via-way policy, no permissive default",
+    "per-edition readback and separate physical acceptance"
+  ],
+  "frozen_predecessor_MP0_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "groups": {
+    "ordered-via-way": {
+      "sampled": 4,
+      "status_counts": {
+        "native-projection-contract-not-established": 4
+      }
+    },
+    "other-or-scoped": {
+      "sampled": 8,
+      "status_counts": {
+        "native-projection-contract-not-established": 8
+      }
+    },
+    "point-mandatory": {
+      "sampled": 8,
+      "status_counts": {
+        "unique-incidence-candidate-only": 8
+      }
+    },
+    "point-prohibitory": {
+      "sampled": 8,
+      "status_counts": {
+        "unique-incidence-candidate-only": 8
+      }
+    }
+  },
+  "native_codec_projection": false,
+  "real_MP0_created": false,
+  "real_data_emitted": false,
+  "road_access_for_real_routes_verified": false,
+  "sample_selection": "first in immutable XML order, at most 8 per admitted shape; not exhaustive",
+  "schema": "omega019-h26-policy-qualification-sample-v1",
+  "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+  "status": "BLOCKER 001 / NO_GO"
+}
