@@ -1,0 +1,127 @@
+{
+  "NK_map_sha256": "e73f879b00b8ec4e042163075df0bc0c4304c32b28815e67b2f99ba775d28738",
+  "NK_mapped_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "NK_original_sha256": "d5a626f03cd1ef945d699b17332d57acf8f7c6fd7bbe765fbbcc771e14d90847",
+  "TMU_fix_changes_demonstrated_boot_depth": "no difference up to measured boundary",
+  "baseline": "26a78bd6ee778a40bc06dcc0321feec9a4462370",
+  "false_claims": [
+    "native cold boot",
+    "native FILESYS",
+    "live W32A",
+    "neutrality after the unexecuted OEM boundary",
+    "physical acceptance"
+  ],
+  "guest_prefix_observations_equal": true,
+  "patched": {
+    "binary_sha256": "68f0907f483008376c3dc0dc15f4021cef045bca325ab11e4c04a3096ba9373b",
+    "binary_version": "QEMU emulator version 11.1.4",
+    "guest_prefix": {
+      "OEM_continuation_tested": false,
+      "TMU_MMIO_reached": false,
+      "TMU_events_at_reset": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "TMU_events_entire_prefix": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "W32A": false,
+      "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "authentic_cold_boot": false,
+      "entry_selections": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0x00000000"
+        }
+      ],
+      "mmucr_saved_by_guest": "0x00000000",
+      "natural_platform_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "next_unexecuted": "PTEA read before board revision; not a supplied value",
+      "physical_acceptance": false,
+      "pinned_pre_board_boot_prefix": {
+        "gbr": "0x8d4f1800",
+        "pc": "0xac1f7640",
+        "pr": "0xac1f7640",
+        "r15": "0xad4f17c4",
+        "sr": "0x70008000",
+        "vbr": "0x8c1f5180"
+      },
+      "reset_pc": "0x00000000",
+      "unexpected_diagnostic_lines": 0
+    },
+    "logger_positive_control": {
+      "TCR0_reset_read": "0x0000",
+      "control_is_guest": false,
+      "events": {
+        "sh_timer_read": 1,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 1
+      },
+      "one_read_one_write_visible": true
+    }
+  },
+  "stock": {
+    "binary_sha256": "977ef1d22af0ac5f9fb21149110296e57309de46a7aa470290a3bbbc2476b433",
+    "binary_version": "QEMU emulator version 11.1.4",
+    "guest_prefix": {
+      "OEM_continuation_tested": false,
+      "TMU_MMIO_reached": false,
+      "TMU_events_at_reset": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "TMU_events_entire_prefix": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "W32A": false,
+      "actual_romhdr_data_sha256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "authentic_cold_boot": false,
+      "entry_selections": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0x00000000"
+        }
+      ],
+      "mmucr_saved_by_guest": "0x00000000",
+      "natural_platform_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "next_unexecuted": "PTEA read before board revision; not a supplied value",
+      "physical_acceptance": false,
+      "pinned_pre_board_boot_prefix": {
+        "gbr": "0x8d4f1800",
+        "pc": "0xac1f7640",
+        "pr": "0xac1f7640",
+        "r15": "0xad4f17c4",
+        "sr": "0x70008000",
+        "vbr": "0x8c1f5180"
+      },
+      "reset_pc": "0x00000000",
+      "unexpected_diagnostic_lines": 0
+    },
+    "logger_positive_control": {
+      "TCR0_reset_read": "0x0000",
+      "control_is_guest": false,
+      "events": {
+        "sh_timer_read": 1,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 1
+      },
+      "one_read_one_write_visible": true
+    }
+  }
+}
