@@ -1,0 +1,220 @@
+{
+  "acceptance_gates_promoted": [],
+  "alternate_tcg": {
+    "mode": "one-insn-per-tb=on",
+    "observation": {
+      "final_in_authored_hold_loop": true,
+      "guards_untouched": true,
+      "initial_ordinary_ram_unmodified": true,
+      "initial_pc": "0xa0000000",
+      "observed_payload_sha256": "c17f853df2f680981976ab416066eb83f71526961cf5e896926c657a8b4daf5e",
+      "observed_scratch_sha256": "63c8aea8804f4f6d26466765950d0f5af42544e2ba8903e2dec968bd23d3fdfa"
+    },
+    "original_readback_byte_identical": true
+  },
+  "alu_vectors": 40,
+  "base_commit": "8f8da17b0b6a5df0e9b2c189e4860fc991714601",
+  "cases": {
+    "different_branch_T": {
+      "deliberate_negative_word_differences": [
+        {
+          "expected_u32": 0,
+          "family": "control",
+          "observed_u32": 19,
+          "word": "bt_s_taken_path"
+        }
+      ],
+      "documented_mac_alias_differences": [
+        {
+          "expected_u32": 4294965295,
+          "family": "mac",
+          "observed_u32": 7569,
+          "word": "flash/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "flash/alias/high"
+        },
+        {
+          "expected_u32": 4294966514,
+          "family": "mac",
+          "observed_u32": 289,
+          "word": "sdram/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "sdram/alias/high"
+        }
+      ],
+      "final_in_authored_hold_loop": true,
+      "generated_program_bytes": 1904,
+      "generated_program_sha256": "b675a772fc18536269708ef4548788e1228f12037e40de484e238415990665f5",
+      "guards_untouched": true,
+      "initial_ordinary_ram_unmodified": true,
+      "initial_pc": "0xa0000000",
+      "matches_documented_oracle_completely": false,
+      "observed_payload_bytes": 5628,
+      "observed_payload_sha256": "750e6ad73f2e2220f122057101bb03b88f1877d5d939e6d3e07b92060249d266",
+      "observed_scratch_sha256": "63c8aea8804f4f6d26466765950d0f5af42544e2ba8903e2dec968bd23d3fdfa",
+      "program_flash_sha256": "7722a593b9ce41c94fd0cf33daeb86d8f6e631688157feb1009844e0139a5af7",
+      "program_flash_unchanged": true
+    },
+    "different_byte_lane": {
+      "deliberate_negative_word_differences": [
+        {
+          "expected_u32": 4294967293,
+          "family": "memory",
+          "observed_u32": 125,
+          "word": "b0"
+        },
+        {
+          "expected_u32": 32765,
+          "family": "memory",
+          "observed_u32": 32637,
+          "word": "w0"
+        },
+        {
+          "expected_u32": 4294967293,
+          "family": "memory",
+          "observed_u32": 125,
+          "word": "alias_byte"
+        },
+        {
+          "expected_u32": 32765,
+          "family": "memory",
+          "observed_u32": 32637,
+          "word": "alias_word"
+        },
+        {
+          "expected_u32": 2709880829,
+          "family": "memory",
+          "observed_u32": 2709880701,
+          "word": "alias_long"
+        },
+        {
+          "expected_u32": 2445486845,
+          "family": "memory",
+          "observed_u32": 2445486717,
+          "word": "gbr_word_after_stores"
+        }
+      ],
+      "documented_mac_alias_differences": [
+        {
+          "expected_u32": 4294965295,
+          "family": "mac",
+          "observed_u32": 7569,
+          "word": "flash/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "flash/alias/high"
+        },
+        {
+          "expected_u32": 4294966514,
+          "family": "mac",
+          "observed_u32": 289,
+          "word": "sdram/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "sdram/alias/high"
+        }
+      ],
+      "final_in_authored_hold_loop": true,
+      "generated_program_bytes": 1904,
+      "generated_program_sha256": "663edf2fde9822a26eb0ac9fdb787fa42bae7e40fda5f0864b7ae905577f024e",
+      "guards_untouched": true,
+      "initial_ordinary_ram_unmodified": true,
+      "initial_pc": "0xa0000000",
+      "matches_documented_oracle_completely": false,
+      "observed_payload_bytes": 5628,
+      "observed_payload_sha256": "a481a074829fc2e6182c4b1b2034041afc1249b7cba65924926af4565e113050",
+      "observed_scratch_sha256": "6e3b0be9e1085c9a73114d7f2230c0108502aa0e0941970734c9231e4fe641c2",
+      "program_flash_sha256": "90035dfb3746d899e7d78e4ebf0c27f92cefc60cb5a9d3bcefbbc06a30e7e590",
+      "program_flash_unchanged": true
+    },
+    "original": {
+      "deliberate_negative_word_differences": [],
+      "documented_mac_alias_differences": [
+        {
+          "expected_u32": 4294965295,
+          "family": "mac",
+          "observed_u32": 7569,
+          "word": "flash/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "flash/alias/high"
+        },
+        {
+          "expected_u32": 4294966514,
+          "family": "mac",
+          "observed_u32": 289,
+          "word": "sdram/alias/low"
+        },
+        {
+          "expected_u32": 4294967295,
+          "family": "mac",
+          "observed_u32": 0,
+          "word": "sdram/alias/high"
+        }
+      ],
+      "final_in_authored_hold_loop": true,
+      "generated_program_bytes": 1904,
+      "generated_program_sha256": "16340d22a0d2b800ecb58bd21046330b4373fdb410d4a0f70d75ad7ae661343a",
+      "guards_untouched": true,
+      "initial_ordinary_ram_unmodified": true,
+      "initial_pc": "0xa0000000",
+      "matches_documented_oracle_completely": false,
+      "observed_payload_bytes": 5628,
+      "observed_payload_sha256": "c17f853df2f680981976ab416066eb83f71526961cf5e896926c657a8b4daf5e",
+      "observed_scratch_sha256": "63c8aea8804f4f6d26466765950d0f5af42544e2ba8903e2dec968bd23d3fdfa",
+      "program_flash_sha256": "1e056d47976b3efd77a29f4f047ee4e6c0615fc2d7f1b8181e66def873969093",
+      "program_flash_unchanged": true
+    }
+  },
+  "complete_conformance_observed": false,
+  "division_vectors": 12,
+  "exception_paths_tested": false,
+  "families": {
+    "control": 18,
+    "division": 36,
+    "integer": 1280,
+    "mac": 58,
+    "memory": 15
+  },
+  "finished_reset_sessions": 4,
+  "live_ce_or_filesys": false,
+  "mac_vectors_including_alias_and_distinct": 15,
+  "oem_bytes_used": false,
+  "original_compared_result_words": 1407,
+  "original_documented_matches": 1403,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega011-generic-sh4-numerical-conformance-v1",
+  "scope": "standalone authored reset program on pristine R2D",
+  "source": {
+    "assembly_sha256": "63b52d00e087abd7b0984231c0b3543946fd7438e73d24e9ca15549dcd89760c",
+    "authored_vector_source_sha256": "425c65f8dd18cde5def3906b4b3f1610d7925d0c5714e80e42c3839b13cde73b"
+  },
+  "tools": {
+    "assembler_version": "GNU assembler (GNU Binutils for Debian) 2.44",
+    "executable_sha256": {
+      "qemu-system-sh4": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "sh4-linux-gnu-as": "f04bd9ca808704c0a4a53294430ae80457276d57502aa8c55d010971b406543e",
+      "sh4-linux-gnu-ld": "85db582f731e236d6668ed6e03c7830e05612e6ab30208b907b686ec2a8c6ac1",
+      "sh4-linux-gnu-nm": "0a03bad2aeb3ef0863f08859bcff963d2dab40793abbd000c9190f3beadd9991",
+      "sh4-linux-gnu-objcopy": "193a64550eaf1488ef19a02c9c1c4899f6c699b4caa7d84ed540c72d82f67f08"
+    },
+    "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+  }
+}

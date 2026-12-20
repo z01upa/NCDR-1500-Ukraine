@@ -1,0 +1,55 @@
+{
+  "base": "8f8da17b0b6a5df0e9b2c189e4860fc991714601",
+  "controls": {
+    "all_duplicate_exact_number_claimants_preserved": {
+      "lookup_receipt_sha256": "83220205d9aab4a7ef50cbeeda7a3cd60ef51d3508090ac35a68c071fe0450e7",
+      "matched_claims": 4,
+      "outcome": "multiple_source_claims"
+    },
+    "all_structural_cross_street_heads_retained": {
+      "candidate_heads": 2,
+      "lookup_receipt_sha256": "9e2cd59a41e3e83a533dc6cd544d3be825412c69ffec1bc493c7eabbb0e072d9"
+    },
+    "distinct_hyphenated_suffix": {
+      "lookup_receipt_sha256": "0263da82e749d1fd4e7a84f24bc9b6f3dec2e28c478e8d15ad95accfb1627dfb",
+      "matched_claims": 1,
+      "outcome": "unique_source_claim"
+    },
+    "edited_private_index_rejected": {
+      "guard": "pinned input changed",
+      "no_stdout": true,
+      "status": 2
+    },
+    "literal_latin_homoglyph_does_not_match": {
+      "lookup_receipt_sha256": "fcd858b2f45e9b0001f0131bfe68380dc10f338b041bc696f68177fd0e456dc2",
+      "matched_claims": 0,
+      "outcome": "not_found"
+    },
+    "literal_non_latin_suffix": {
+      "lookup_receipt_sha256": "9593f52efaa95dec14c69b2bbca2ab22e645ece829a772771c7c8544387e74db",
+      "matched_claims": 1,
+      "outcome": "unique_source_claim"
+    },
+    "same_route_body_stale_edition_refusal": {
+      "created_output": false,
+      "guard": "unexpected frozen member SHA-256",
+      "no_stdout": true,
+      "status": 2
+    },
+    "second_city_typed_domain": {
+      "city_ordinal": 1,
+      "lookup_receipt_sha256": "dd78808de9b0ee3cb94406b297f872afdaa6bf055565229413525f8759a51cb2",
+      "matched_claims": 1
+    },
+    "wrong_actual_graph_revision_lookup": {
+      "guard": "query requests other physical MP0 revision",
+      "no_stdout": true,
+      "status": 2
+    }
+  },
+  "graph_sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+  "provider_executed": false,
+  "release": "NO_GO",
+  "schema": "omega011-author-address-real-controls-v1",
+  "two_private_db_trees_identical": true
+}

@@ -1,0 +1,789 @@
+{
+  "base": "8f8da17b0b6a5df0e9b2c189e4860fc991714601",
+  "contrast": {
+    "current_media_states": [
+      {
+        "backend_inserted": true,
+        "backend_tray_open": false,
+        "capacity": {
+          "block_size": 2048,
+          "execution": {
+            "bytes_received": 8,
+            "cdb_hex": "250000000000000000000000",
+            "error_register": 0,
+            "phase_bytes": [
+              8
+            ],
+            "reason": 3,
+            "sha256": "a5d41ff317f94398723bc4c3326d334ca64cf01e0c08af224c7a84364ff777b0",
+            "status": 80
+          },
+          "last_lba": 137248
+        },
+        "event_polls": [
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "8e36a85470edb38af245a36876127f130466ee5cc4d279aadeb9a16ea0a27c9d",
+              "status": 80
+            },
+            "media_present": true,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          },
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "8e36a85470edb38af245a36876127f130466ee5cc4d279aadeb9a16ea0a27c9d",
+              "status": 80
+            },
+            "media_present": true,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          }
+        ],
+        "get_configuration": {
+          "current_profile": 8,
+          "execution": {
+            "bytes_received": 20,
+            "cdb_hex": "460000000000000020000000",
+            "error_register": 0,
+            "phase_bytes": [
+              20
+            ],
+            "reason": 3,
+            "sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+            "status": 80
+          },
+          "profile_descriptors": [
+            [
+              16,
+              false
+            ],
+            [
+              8,
+              true
+            ]
+          ]
+        },
+        "mode_sense_01": {
+          "execution": {
+            "bytes_received": 16,
+            "cdb_hex": "5a0001000000000010000000",
+            "error_register": 0,
+            "phase_bytes": [
+              16
+            ],
+            "reason": 3,
+            "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "mode_sense_2a": {
+          "execution": {
+            "bytes_received": 30,
+            "cdb_hex": "5a002a00000000001e000000",
+            "error_register": 0,
+            "phase_bytes": [
+              30
+            ],
+            "reason": 3,
+            "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "name": "initial",
+        "test_unit_ready": [
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 0,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 80
+            }
+          }
+        ],
+        "toc": {
+          "lba": {
+            "block": 2048,
+            "execution": {
+              "bytes_received": 20,
+              "cdb_hex": "430000000000000014000000",
+              "error_register": 0,
+              "phase_bytes": [
+                20
+              ],
+              "reason": 3,
+              "sha256": "6747dea783f26f2d78173a144c980e50f031aa5cfd798fd1fe36c3cef3989a1f",
+              "status": 80
+            },
+            "leadout_lba": 137249,
+            "track1_lba": 0
+          },
+          "msf": {
+            "block": 2048,
+            "execution": {
+              "bytes_received": 20,
+              "cdb_hex": "430200000000000014000000",
+              "error_register": 0,
+              "phase_bytes": [
+                20
+              ],
+              "reason": 3,
+              "sha256": "80d205f765f003c6cd991793dd7725448b028bc950accdd2fe947b8669284d3d",
+              "status": 80
+            },
+            "leadout_lba": 137249,
+            "track1_lba": 0
+          }
+        }
+      },
+      {
+        "backend_inserted": false,
+        "backend_tray_open": true,
+        "capacity": {
+          "execution": {
+            "bytes_received": 0,
+            "cdb_hex": "250000000000000000000000",
+            "error_register": 32,
+            "phase_bytes": [],
+            "reason": 3,
+            "status": 65
+          },
+          "sense": {
+            "asc": 58,
+            "ascq": 0,
+            "bytes_received": 18,
+            "cdb_hex": "030000001200000000000000",
+            "error_register": 0,
+            "key": 2,
+            "phase_bytes": [
+              18
+            ],
+            "reason": 3,
+            "status": 80
+          }
+        },
+        "event_polls": [
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "134743a9be2a7bfa8b8a38ea7acc1248ce0889625738bcac1a57c1f0fe8e99dd",
+              "status": 80
+            },
+            "media_present": false,
+            "strict_mmc_length_matches": false,
+            "tray_open": true
+          },
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "134743a9be2a7bfa8b8a38ea7acc1248ce0889625738bcac1a57c1f0fe8e99dd",
+              "status": 80
+            },
+            "media_present": false,
+            "strict_mmc_length_matches": false,
+            "tray_open": true
+          }
+        ],
+        "get_configuration": {
+          "current_profile": 0,
+          "execution": {
+            "bytes_received": 20,
+            "cdb_hex": "460000000000000020000000",
+            "error_register": 0,
+            "phase_bytes": [
+              20
+            ],
+            "reason": 3,
+            "sha256": "2145e0a4bb5edc8751c9df82243c3a9381227636c81c22186f611f7b71b9601a",
+            "status": 80
+          },
+          "profile_descriptors": [
+            [
+              16,
+              false
+            ],
+            [
+              8,
+              false
+            ]
+          ]
+        },
+        "mode_sense_01": {
+          "execution": {
+            "bytes_received": 16,
+            "cdb_hex": "5a0001000000000010000000",
+            "error_register": 0,
+            "phase_bytes": [
+              16
+            ],
+            "reason": 3,
+            "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "mode_sense_2a": {
+          "execution": {
+            "bytes_received": 30,
+            "cdb_hex": "5a002a00000000001e000000",
+            "error_register": 0,
+            "phase_bytes": [
+              30
+            ],
+            "reason": 3,
+            "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "name": "open and empty",
+        "test_unit_ready": [
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 32,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 65
+            },
+            "sense": {
+              "asc": 58,
+              "ascq": 0,
+              "bytes_received": 18,
+              "cdb_hex": "030000001200000000000000",
+              "error_register": 0,
+              "key": 2,
+              "phase_bytes": [
+                18
+              ],
+              "reason": 3,
+              "status": 80
+            }
+          }
+        ]
+      },
+      {
+        "backend_inserted": false,
+        "backend_tray_open": false,
+        "capacity": {
+          "execution": {
+            "bytes_received": 0,
+            "cdb_hex": "250000000000000000000000",
+            "error_register": 32,
+            "phase_bytes": [],
+            "reason": 3,
+            "status": 65
+          },
+          "sense": {
+            "asc": 58,
+            "ascq": 0,
+            "bytes_received": 18,
+            "cdb_hex": "030000001200000000000000",
+            "error_register": 0,
+            "key": 2,
+            "phase_bytes": [
+              18
+            ],
+            "reason": 3,
+            "status": 80
+          }
+        },
+        "event_polls": [
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 2,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "38ae38c9cf7ececc2a3388e4d27a25e4196f2877855c3dc03339ee2637c89d7d",
+              "status": 80
+            },
+            "media_present": false,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          },
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "f4a866b0e0f147a5eab107a2de5562c08f5f0098359eb13be8eccb4078818b20",
+              "status": 80
+            },
+            "media_present": false,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          }
+        ],
+        "get_configuration": {
+          "current_profile": 0,
+          "execution": {
+            "bytes_received": 20,
+            "cdb_hex": "460000000000000020000000",
+            "error_register": 0,
+            "phase_bytes": [
+              20
+            ],
+            "reason": 3,
+            "sha256": "2145e0a4bb5edc8751c9df82243c3a9381227636c81c22186f611f7b71b9601a",
+            "status": 80
+          },
+          "profile_descriptors": [
+            [
+              16,
+              false
+            ],
+            [
+              8,
+              false
+            ]
+          ]
+        },
+        "mode_sense_01": {
+          "execution": {
+            "bytes_received": 16,
+            "cdb_hex": "5a0001000000000010000000",
+            "error_register": 0,
+            "phase_bytes": [
+              16
+            ],
+            "reason": 3,
+            "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "mode_sense_2a": {
+          "execution": {
+            "bytes_received": 30,
+            "cdb_hex": "5a002a00000000001e000000",
+            "error_register": 0,
+            "phase_bytes": [
+              30
+            ],
+            "reason": 3,
+            "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "name": "closed and empty",
+        "test_unit_ready": [
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 32,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 65
+            },
+            "sense": {
+              "asc": 58,
+              "ascq": 0,
+              "bytes_received": 18,
+              "cdb_hex": "030000001200000000000000",
+              "error_register": 0,
+              "key": 2,
+              "phase_bytes": [
+                18
+              ],
+              "reason": 3,
+              "status": 80
+            }
+          }
+        ]
+      },
+      {
+        "backend_inserted": true,
+        "backend_tray_open": false,
+        "capacity": {
+          "block_size": 2048,
+          "execution": {
+            "bytes_received": 8,
+            "cdb_hex": "250000000000000000000000",
+            "error_register": 0,
+            "phase_bytes": [
+              8
+            ],
+            "reason": 3,
+            "sha256": "a5d41ff317f94398723bc4c3326d334ca64cf01e0c08af224c7a84364ff777b0",
+            "status": 80
+          },
+          "last_lba": 137248
+        },
+        "event_polls": [
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 2,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "516001133c9834d05f2cef8ec388dab1a00290d10d86d8b57d22847a0af6daaa",
+              "status": 80
+            },
+            "media_present": true,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          },
+          {
+            "actual_bytes_after_length": 6,
+            "claimed_length_field": 4,
+            "event_code": 0,
+            "execution": {
+              "bytes_received": 8,
+              "cdb_hex": "4a0100001000000008000000",
+              "error_register": 0,
+              "phase_bytes": [
+                8
+              ],
+              "reason": 3,
+              "sha256": "8e36a85470edb38af245a36876127f130466ee5cc4d279aadeb9a16ea0a27c9d",
+              "status": 80
+            },
+            "media_present": true,
+            "strict_mmc_length_matches": false,
+            "tray_open": false
+          }
+        ],
+        "get_configuration": {
+          "current_profile": 8,
+          "execution": {
+            "bytes_received": 20,
+            "cdb_hex": "460000000000000020000000",
+            "error_register": 0,
+            "phase_bytes": [
+              20
+            ],
+            "reason": 3,
+            "sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+            "status": 80
+          },
+          "profile_descriptors": [
+            [
+              16,
+              false
+            ],
+            [
+              8,
+              true
+            ]
+          ]
+        },
+        "mode_sense_01": {
+          "execution": {
+            "bytes_received": 16,
+            "cdb_hex": "5a0001000000000010000000",
+            "error_register": 0,
+            "phase_bytes": [
+              16
+            ],
+            "reason": 3,
+            "sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "mode_sense_2a": {
+          "execution": {
+            "bytes_received": 30,
+            "cdb_hex": "5a002a00000000001e000000",
+            "error_register": 0,
+            "phase_bytes": [
+              30
+            ],
+            "reason": 3,
+            "sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+            "status": 80
+          },
+          "medium_type": 112
+        },
+        "name": "same original reinserted read-only",
+        "test_unit_ready": [
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 32,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 65
+            },
+            "sense": {
+              "asc": 58,
+              "ascq": 0,
+              "bytes_received": 18,
+              "cdb_hex": "030000001200000000000000",
+              "error_register": 0,
+              "key": 2,
+              "phase_bytes": [
+                18
+              ],
+              "reason": 3,
+              "status": 80
+            }
+          },
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 96,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 65
+            },
+            "sense": {
+              "asc": 40,
+              "ascq": 0,
+              "bytes_received": 18,
+              "cdb_hex": "030000001200000000000000",
+              "error_register": 0,
+              "key": 6,
+              "phase_bytes": [
+                18
+              ],
+              "reason": 3,
+              "status": 80
+            }
+          },
+          {
+            "execution": {
+              "bytes_received": 0,
+              "cdb_hex": "000000000000000000000000",
+              "error_register": 0,
+              "phase_bytes": [],
+              "reason": 3,
+              "status": 80
+            }
+          }
+        ],
+        "toc": {
+          "lba": {
+            "block": 2048,
+            "execution": {
+              "bytes_received": 20,
+              "cdb_hex": "430000000000000014000000",
+              "error_register": 0,
+              "phase_bytes": [
+                20
+              ],
+              "reason": 3,
+              "sha256": "6747dea783f26f2d78173a144c980e50f031aa5cfd798fd1fe36c3cef3989a1f",
+              "status": 80
+            },
+            "leadout_lba": 137249,
+            "track1_lba": 0
+          },
+          "msf": {
+            "block": 2048,
+            "execution": {
+              "bytes_received": 20,
+              "cdb_hex": "430200000000000014000000",
+              "error_register": 0,
+              "phase_bytes": [
+                20
+              ],
+              "reason": 3,
+              "sha256": "80d205f765f003c6cd991793dd7725448b028bc950accdd2fe947b8669284d3d",
+              "status": 80
+            },
+            "leadout_lba": 137249,
+            "track1_lba": 0
+          }
+        }
+      }
+    ],
+    "ejected_read10": {
+      "execution": {
+        "bytes_received": 0,
+        "cdb_hex": "280000000010000001000000",
+        "error_register": 32,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      },
+      "sense": {
+        "asc": 58,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 2,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      }
+    },
+    "exact_legacy_page_00": {
+      "execution": {
+        "bytes_received": 0,
+        "cdb_hex": "5a0000000000000010000000",
+        "error_register": 80,
+        "phase_bytes": [],
+        "reason": 3,
+        "status": 65
+      },
+      "sense": {
+        "asc": 36,
+        "ascq": 0,
+        "bytes_received": 18,
+        "cdb_hex": "030000001200000000000000",
+        "error_register": 0,
+        "key": 5,
+        "phase_bytes": [
+          18
+        ],
+        "reason": 3,
+        "status": 80
+      }
+    },
+    "guest_mode_sense_command_substituted": false,
+    "identical_mode_sense_01_and_2a_per_page_across_four_states": true,
+    "model_codes_interpreted_using": "SFF-8020i Table 59 (legacy medium only)",
+    "pvd_read10_read_cd_reinsert_sha256": "3a260cb61fbc3683ad189ef0938e2fc55b44ac6b87549a35ee45451b4463927f"
+  },
+  "inquiry": {
+    "execution": {
+      "bytes_received": 36,
+      "cdb_hex": "120000002400000000000000",
+      "error_register": 0,
+      "phase_bytes": [
+        36
+      ],
+      "reason": 3,
+      "sha256": "c77c152a98f5cffc1a7b584be74a0270f0e85073ef83e0ccc12260d29b95ffec",
+      "status": 80
+    },
+    "peripheral": 5,
+    "removable": true
+  },
+  "iso_created": false,
+  "live_cdfs": false,
+  "live_file_handle": false,
+  "oem_or_guest_code_executed": false,
+  "original_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "pristine_qemu": true,
+  "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+  "schema": "omega011-readonly-atapi-medialifecycle-v1",
+  "status": "BLOCKER 001 / NO_GO",
+  "transport": {
+    "backend_write_bytes": 0,
+    "original_unchanged": true,
+    "pc_at_reset": "0xa0000000",
+    "read_operations": [
+      {
+        "atapi": {
+          "bytes_received": 2048,
+          "cdb_hex": "280000000010000001000000",
+          "error_register": 0,
+          "phase_bytes": [
+            2048
+          ],
+          "reason": 3,
+          "sha256": "3a260cb61fbc3683ad189ef0938e2fc55b44ac6b87549a35ee45451b4463927f",
+          "status": 80
+        },
+        "blocks": 1,
+        "label": "PVD before removal (+READ CD comparison)",
+        "lba": 16
+      },
+      {
+        "atapi": {
+          "bytes_received": 2048,
+          "cdb_hex": "be0800000010000001100000",
+          "error_register": 0,
+          "phase_bytes": [
+            2048
+          ],
+          "reason": 3,
+          "sha256": "3a260cb61fbc3683ad189ef0938e2fc55b44ac6b87549a35ee45451b4463927f",
+          "status": 80
+        },
+        "blocks": 1,
+        "label": "PVD before removal / READ CD",
+        "lba": 16
+      },
+      {
+        "atapi": {
+          "bytes_received": 2048,
+          "cdb_hex": "280000000010000001000000",
+          "error_register": 0,
+          "phase_bytes": [
+            2048
+          ],
+          "reason": 3,
+          "sha256": "3a260cb61fbc3683ad189ef0938e2fc55b44ac6b87549a35ee45451b4463927f",
+          "status": 80
+        },
+        "blocks": 1,
+        "label": "PVD after reinsertion",
+        "lba": 16
+      }
+    ],
+    "separate_transport_not_cdfs": true
+  }
+}

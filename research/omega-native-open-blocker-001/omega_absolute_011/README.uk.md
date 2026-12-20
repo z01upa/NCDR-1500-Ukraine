@@ -13,3 +13,12 @@ python -B public_manifest_011.py . --check
 ~~~
 
 [Хеші журналів](regression/REGRESSION-650.json) і [два журнали 60 тестів OMEGA 010](regression/OMEGA010-SEMANTIC-REGRESSION.log). У кожному наборі пройшло 650 із 650, без пропусків. Це відтворення еталону, не новий функціональний доказ.
+
+## Незалежні компоненти
+
+- [Стани ресурсів і доказові межі](RESULTS.uk.md).
+- [Standalone SH‑4](sh4/SH4-CONFORMANCE-011.uk.md).
+- [Оптичний контроль BeNeLux](atlas/OPTICAL-MEDIA-011.uk.md).
+- [Два окремі профілі MP0 та перевірки оригіналів](road/ROAD-011.uk.md).
+- [Типізовані кінці й частковий штатний запис наступного ребра](navigation/NAVIGATION-011.uk.md).
+- [Приватний адресний індекс і негативи PDX/IL](resources/AUTHOR-ADDRESS-011.uk.md).

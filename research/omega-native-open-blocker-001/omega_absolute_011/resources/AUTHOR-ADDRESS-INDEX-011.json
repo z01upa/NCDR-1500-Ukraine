@@ -1,0 +1,99 @@
+{
+  "base": "8f8da17b0b6a5df0e9b2c189e4860fc991714601",
+  "boundaries": {
+    "0": {
+      "historical_boundary_sha256": "10125bd52bf074965229170f1cd999a1987aa02410cd3855bc1a43bf9887e2b8",
+      "outer_ways": 41,
+      "relation": 3154746,
+      "ring_edges_sha256": "c88d83420b0866ab0bcee5d02e7b0656a280d34e2d1985e2afd09c69f93650e1",
+      "ring_vertices": 1870,
+      "version": 82
+    },
+    "1": {
+      "historical_boundary_sha256": "3b30b87c9a9cf9907bd459d6ca1033a5e4f64c8065cfcdec8ddbec533d09023e",
+      "outer_ways": 8,
+      "relation": 3559942,
+      "ring_edges_sha256": "09a15d1b1108e5fa58b4da19553429830f75922b4ebb144a29fef647ad03df2f",
+      "ring_vertices": 408,
+      "version": 35
+    }
+  },
+  "dispositions_and_compilation": {
+    "claims_in_duplicate_exact_address_label_groups": 5279,
+    "conflicting_or_unrecognized_declared_city": 99,
+    "cross_street_same_rd_pair_more_than_one_s4": 447,
+    "duplicate_exact_address_label_groups": 1532,
+    "mapped": 11251,
+    "mapped_from_geometry_without_declared_city": 10938,
+    "mapped_literal_multivalue_label_not_split": 1,
+    "mapped_non_integer_label": 3610,
+    "mapped_with_same_named_road_incidence": 1,
+    "missing_street": 59153,
+    "no_literal_street_in_domain": 1228,
+    "place_not_street": 7,
+    "structural_cross_street_rows": 6475,
+    "typed_endpoint_links": 4,
+    "unique_exact_address_labels": 7504,
+    "unsupported_geometry": 611
+  },
+  "graph_counts": {
+    "actual_s4_heads": 106061,
+    "actual_s5_records": 116090,
+    "graph_logical_occurrences": 114653,
+    "named_s7_physical": 44204,
+    "physical_reciprocal_pairs": 1437
+  },
+  "held_back": [
+    "S8/S9: served side, native interval and arrival position",
+    "PDX: category, two selectors, native row/order and location policies",
+    "IOF/IL: directed menu membership/order, implicit numbers and author type metadata",
+    "ZONE.CFG: authored edition identity and live parser/registration",
+    "Any permission, vehicle route, destination, physical media or OEM release"
+  ],
+  "input_sha256": {
+    "graph": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13",
+    "held_cty": "9ca79b4ecf9405c38b3b022f9e4469b9bfc4aa1f69b4f9c920360cf4a22dd836",
+    "held_rd": "21605885be4415ad67fbcc126093f5b4febbf61fb90433858bff37283f991108",
+    "physical_lineage": "72a50247a54730db7416bcf622b1a930c23f5a1caf55ae678b1b014ac2f3f49c",
+    "resource_chain_009": "1290522d49e49c26b34a76b3e8e0d7bd347c3d6164028024ced9e8b50d9749e2",
+    "source_archive": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36",
+    "source_xml": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+  },
+  "mapped_claims_by_city": {
+    "0": 11054,
+    "1": 197
+  },
+  "native_files_emitted": [],
+  "native_provider_executed": false,
+  "private_output": {
+    "file": "AUTHOR-ADDRESS.NON_DRIVABLE.sqlite3",
+    "sha256": "d022d85579c4c54e359c4ad74db09dbd56ceb8d4df3f052a99e0d7d853e11155",
+    "size": 9863168
+  },
+  "readback": {
+    "duplicate_search_keys_preserved": 1532,
+    "mapped_source_claims_sha256": "57ddf8beebe73885a3224b3ca719ac29690eaaa23d698641178da38e45b5550c",
+    "physical_sqlite_rows": {
+      "alias": 5969,
+      "city": 2,
+      "claim": 72349,
+      "manifest": 11,
+      "road": 2976,
+      "s4_contact": 6475,
+      "s5": 44204,
+      "s5_contact": 4
+    }
+  },
+  "release": "NO_GO",
+  "schema": "omega011-author-address-index-v1",
+  "source_counts": {
+    "node": 475847,
+    "relation": 1447,
+    "way": 92103
+  },
+  "tool_versions": {
+    "geos_c": "3.13.1-CAPI-1.19.2",
+    "sqlite": "3.55.0"
+  },
+  "vehicle_arrival_inferred": false
+}
