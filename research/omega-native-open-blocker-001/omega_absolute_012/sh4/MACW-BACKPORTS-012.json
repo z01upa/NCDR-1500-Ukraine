@@ -1,0 +1,1232 @@
+{
+  "addressing_modes": [
+    "same-register-flash",
+    "same-register-sdram",
+    "split-streams-distinct",
+    "equal-addresses-distinct"
+  ],
+  "base_commit": "f3811485a3f76977114d70ed045037f89980812b",
+  "baseline": {
+    "different_by_group_and_field": {
+      "same-register-flash/mach": 14,
+      "same-register-flash/macl": 33,
+      "same-register-sdram/mach": 14,
+      "same-register-sdram/macl": 33
+    },
+    "documented_differences": [
+      [
+        "signed-small/same-register-flash/step-1/macl",
+        4294965295,
+        7569
+      ],
+      [
+        "signed-small/same-register-flash/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "signed-small/same-register-flash/step-2/macl",
+        4294964513,
+        7858
+      ],
+      [
+        "signed-small/same-register-flash/step-2/mach",
+        4294967295,
+        0
+      ],
+      [
+        "signed-small/same-register-sdram/step-1/macl",
+        4294965295,
+        7569
+      ],
+      [
+        "signed-small/same-register-sdram/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "signed-small/same-register-sdram/step-2/macl",
+        4294964513,
+        7858
+      ],
+      [
+        "signed-small/same-register-sdram/step-2/mach",
+        4294967295,
+        0
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-flash/step-1/macl",
+        3221258240,
+        1073741824
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-flash/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-flash/step-2/macl",
+        32768,
+        2147483648
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-sdram/step-1/macl",
+        3221258240,
+        1073741824
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-sdram/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "unsigned-magnitude-extremes/same-register-sdram/step-2/macl",
+        32768,
+        2147483648
+      ],
+      [
+        "zero-lanes/same-register-flash/step-2/macl",
+        0,
+        83229129
+      ],
+      [
+        "zero-lanes/same-register-sdram/step-2/macl",
+        0,
+        83229129
+      ],
+      [
+        "low-half-carry/same-register-flash/step-1/macl",
+        3,
+        4294967293
+      ],
+      [
+        "low-half-carry/same-register-flash/step-1/mach",
+        65554,
+        65553
+      ],
+      [
+        "low-half-carry/same-register-flash/step-2/macl",
+        4294967284,
+        22
+      ],
+      [
+        "low-half-carry/same-register-flash/step-2/mach",
+        65553,
+        65554
+      ],
+      [
+        "low-half-carry/same-register-sdram/step-1/macl",
+        3,
+        4294967293
+      ],
+      [
+        "low-half-carry/same-register-sdram/step-1/mach",
+        65554,
+        65553
+      ],
+      [
+        "low-half-carry/same-register-sdram/step-2/macl",
+        4294967284,
+        22
+      ],
+      [
+        "low-half-carry/same-register-sdram/step-2/mach",
+        65553,
+        65554
+      ],
+      [
+        "low-half-borrow/same-register-flash/step-1/macl",
+        4294967289,
+        1
+      ],
+      [
+        "low-half-borrow/same-register-flash/step-1/mach",
+        65552,
+        65553
+      ],
+      [
+        "low-half-borrow/same-register-flash/step-2/macl",
+        8,
+        26
+      ],
+      [
+        "low-half-borrow/same-register-sdram/step-1/macl",
+        4294967289,
+        1
+      ],
+      [
+        "low-half-borrow/same-register-sdram/step-1/mach",
+        65552,
+        65553
+      ],
+      [
+        "low-half-borrow/same-register-sdram/step-2/macl",
+        8,
+        26
+      ],
+      [
+        "wrap-forward/same-register-flash/step-1/macl",
+        3,
+        1
+      ],
+      [
+        "wrap-forward/same-register-flash/step-2/macl",
+        4294967293,
+        5
+      ],
+      [
+        "wrap-forward/same-register-flash/step-2/mach",
+        4294967295,
+        0
+      ],
+      [
+        "wrap-forward/same-register-sdram/step-1/macl",
+        3,
+        1
+      ],
+      [
+        "wrap-forward/same-register-sdram/step-2/macl",
+        4294967293,
+        5
+      ],
+      [
+        "wrap-forward/same-register-sdram/step-2/mach",
+        4294967295,
+        0
+      ],
+      [
+        "wrap-backward/same-register-flash/step-1/macl",
+        4294967294,
+        8
+      ],
+      [
+        "wrap-backward/same-register-flash/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "wrap-backward/same-register-flash/step-2/macl",
+        4,
+        12
+      ],
+      [
+        "wrap-backward/same-register-sdram/step-1/macl",
+        4294967294,
+        8
+      ],
+      [
+        "wrap-backward/same-register-sdram/step-1/mach",
+        4294967295,
+        0
+      ],
+      [
+        "wrap-backward/same-register-sdram/step-2/macl",
+        4,
+        12
+      ],
+      [
+        "signed64-upper/same-register-flash/step-1/macl",
+        3,
+        1
+      ],
+      [
+        "signed64-upper/same-register-flash/step-2/macl",
+        4294967293,
+        5
+      ],
+      [
+        "signed64-upper/same-register-flash/step-2/mach",
+        2147483647,
+        2147483648
+      ],
+      [
+        "signed64-upper/same-register-sdram/step-1/macl",
+        3,
+        1
+      ],
+      [
+        "signed64-upper/same-register-sdram/step-2/macl",
+        4294967293,
+        5
+      ],
+      [
+        "signed64-upper/same-register-sdram/step-2/mach",
+        2147483647,
+        2147483648
+      ],
+      [
+        "signed64-lower/same-register-flash/step-1/macl",
+        4294967294,
+        8
+      ],
+      [
+        "signed64-lower/same-register-flash/step-1/mach",
+        2147483647,
+        2147483648
+      ],
+      [
+        "signed64-lower/same-register-flash/step-2/macl",
+        4,
+        12
+      ],
+      [
+        "signed64-lower/same-register-sdram/step-1/macl",
+        4294967294,
+        8
+      ],
+      [
+        "signed64-lower/same-register-sdram/step-1/mach",
+        2147483647,
+        2147483648
+      ],
+      [
+        "signed64-lower/same-register-sdram/step-2/macl",
+        4,
+        12
+      ],
+      [
+        "saturation-positive-recovery/same-register-flash/step-2/macl",
+        2147483641,
+        2147483647
+      ],
+      [
+        "saturation-positive-recovery/same-register-sdram/step-2/macl",
+        2147483641,
+        2147483647
+      ],
+      [
+        "saturation-negative-recovery/same-register-flash/step-1/macl",
+        2147483648,
+        2147483655
+      ],
+      [
+        "saturation-negative-recovery/same-register-flash/step-1/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-negative-recovery/same-register-flash/step-2/macl",
+        2147483654,
+        2147483659
+      ],
+      [
+        "saturation-negative-recovery/same-register-flash/step-2/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-negative-recovery/same-register-sdram/step-1/macl",
+        2147483648,
+        2147483655
+      ],
+      [
+        "saturation-negative-recovery/same-register-sdram/step-1/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-negative-recovery/same-register-sdram/step-2/macl",
+        2147483654,
+        2147483659
+      ],
+      [
+        "saturation-negative-recovery/same-register-sdram/step-2/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-exact-negative/same-register-flash/step-1/macl",
+        2147483648,
+        2147483666
+      ],
+      [
+        "saturation-exact-negative/same-register-flash/step-2/macl",
+        2147483648,
+        2147483666
+      ],
+      [
+        "saturation-exact-negative/same-register-sdram/step-1/macl",
+        2147483648,
+        2147483666
+      ],
+      [
+        "saturation-exact-negative/same-register-sdram/step-2/macl",
+        2147483648,
+        2147483666
+      ],
+      [
+        "saturation-in-range-negative/same-register-flash/step-1/macl",
+        2147483649,
+        2147483667
+      ],
+      [
+        "saturation-in-range-negative/same-register-flash/step-2/macl",
+        2147483649,
+        2147483667
+      ],
+      [
+        "saturation-in-range-negative/same-register-sdram/step-1/macl",
+        2147483649,
+        2147483667
+      ],
+      [
+        "saturation-in-range-negative/same-register-sdram/step-2/macl",
+        2147483649,
+        2147483667
+      ],
+      [
+        "saturation-signed-magnitude/same-register-flash/step-1/macl",
+        2147483648,
+        3221159937
+      ],
+      [
+        "saturation-signed-magnitude/same-register-flash/step-1/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-signed-magnitude/same-register-flash/step-2/macl",
+        2147483648,
+        3221159937
+      ],
+      [
+        "saturation-signed-magnitude/same-register-flash/step-2/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-signed-magnitude/same-register-sdram/step-1/macl",
+        2147483648,
+        3221159937
+      ],
+      [
+        "saturation-signed-magnitude/same-register-sdram/step-1/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-signed-magnitude/same-register-sdram/step-2/macl",
+        2147483648,
+        3221159937
+      ],
+      [
+        "saturation-signed-magnitude/same-register-sdram/step-2/mach",
+        1,
+        0
+      ],
+      [
+        "saturation-high-irrelevant/same-register-flash/step-1/macl",
+        14,
+        26
+      ],
+      [
+        "saturation-high-irrelevant/same-register-flash/step-2/macl",
+        49,
+        51
+      ],
+      [
+        "saturation-high-irrelevant/same-register-sdram/step-1/macl",
+        14,
+        26
+      ],
+      [
+        "saturation-high-irrelevant/same-register-sdram/step-2/macl",
+        49,
+        51
+      ],
+      [
+        "saturation-sticky-flag/same-register-flash/step-1/macl",
+        4294967280,
+        4294967288
+      ],
+      [
+        "saturation-sticky-flag/same-register-flash/step-2/macl",
+        4294967280,
+        4294967288
+      ],
+      [
+        "saturation-sticky-flag/same-register-sdram/step-1/macl",
+        4294967280,
+        4294967288
+      ],
+      [
+        "saturation-sticky-flag/same-register-sdram/step-2/macl",
+        4294967280,
+        4294967288
+      ],
+      [
+        "opposite-sign-then-positive/same-register-flash/step-1/macl",
+        4294967205,
+        169
+      ],
+      [
+        "opposite-sign-then-positive/same-register-flash/step-2/macl",
+        4294967277,
+        313
+      ],
+      [
+        "opposite-sign-then-positive/same-register-sdram/step-1/macl",
+        4294967205,
+        169
+      ],
+      [
+        "opposite-sign-then-positive/same-register-sdram/step-2/macl",
+        4294967277,
+        313
+      ],
+      [
+        "zero-bit-boundary/same-register-flash/step-2/macl",
+        0,
+        1073741824
+      ],
+      [
+        "zero-bit-boundary/same-register-sdram/step-2/macl",
+        0,
+        1073741824
+      ]
+    ],
+    "matches_documented": 706,
+    "matches_documented_completely": false,
+    "matches_repeat_first_alias_model_completely": true,
+    "words": 800
+  },
+  "complete_conformance_observed": false,
+  "fresh_emulator_runs": 6,
+  "gates_promoted": [],
+  "live_ce_run": false,
+  "live_w32a": false,
+  "manual_section": "Renesas SH-4 REJ09B0318-0600 \u00a79.55; ST/Hitachi ADCS 7182230F \u00a713 MAC.W",
+  "mutated_controls": {
+    "changed-saturation-mode": {
+      "case_is_distinct_guest_run": true,
+      "exact_changed_words_independently_predicted": [
+        "saturation-positive-recovery/equal-addresses-distinct/step-1/mach",
+        "saturation-positive-recovery/equal-addresses-distinct/step-1/macl",
+        "saturation-positive-recovery/equal-addresses-distinct/step-2/mach",
+        "saturation-positive-recovery/equal-addresses-distinct/step-2/macl",
+        "saturation-positive-recovery/same-register-flash/step-1/mach",
+        "saturation-positive-recovery/same-register-flash/step-1/macl",
+        "saturation-positive-recovery/same-register-flash/step-2/mach",
+        "saturation-positive-recovery/same-register-flash/step-2/macl",
+        "saturation-positive-recovery/same-register-sdram/step-1/mach",
+        "saturation-positive-recovery/same-register-sdram/step-1/macl",
+        "saturation-positive-recovery/same-register-sdram/step-2/mach",
+        "saturation-positive-recovery/same-register-sdram/step-2/macl",
+        "saturation-positive-recovery/split-streams-distinct/step-1/mach",
+        "saturation-positive-recovery/split-streams-distinct/step-1/macl",
+        "saturation-positive-recovery/split-streams-distinct/step-2/mach",
+        "saturation-positive-recovery/split-streams-distinct/step-2/macl"
+      ],
+      "observed_changed_word_count": 16
+    },
+    "changed-second-word": {
+      "case_is_distinct_guest_run": true,
+      "exact_changed_words_independently_predicted": [
+        "signed-small/equal-addresses-distinct/step-2/macl",
+        "signed-small/split-streams-distinct/step-1/macl",
+        "signed-small/split-streams-distinct/step-2/macl"
+      ],
+      "observed_changed_word_count": 3
+    }
+  },
+  "oem_input": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "reset_run_observations": {
+    "changed-saturation-mode": {
+      "completed_in_authored_hold_loop": true,
+      "fixture": {
+        "linked_program_bytes": 944,
+        "linked_program_sha256": "967b6de509231db990e5aaf6f8a4af259bfaad9a3a4a6601b74b79773b77ce86",
+        "pflash_length": 16777216,
+        "pflash_sha256": "078fa5f3f69186829c09c6c341b832cbcecf8e02afe77a957a83932b01ea8ea1",
+        "table_sha256": "958a20acbf2921f527cf8deb66504baacd511b97bcd33d107710ce6106928da9"
+      },
+      "guard_bands_unchanged": true,
+      "observed_cpu_model": "sh7751r",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "d05ed9c7209f9e46e9e02c0745454fa6026c580dfb6eb05d8878847cfadb0958",
+      "ordinary_ram_initially_zero": true,
+      "program_flash_unchanged": true,
+      "r2d_reset_observed": true
+    },
+    "changed-second-word": {
+      "completed_in_authored_hold_loop": true,
+      "fixture": {
+        "linked_program_bytes": 944,
+        "linked_program_sha256": "c1cd4d62d4411fe50994a2496be6bf854bf49a45345f8a50dd6967c8d6a1c335",
+        "pflash_length": 16777216,
+        "pflash_sha256": "2052248441b48a5c0fdedf08e18a76af20e20e24ed595052878bbf057273ad50",
+        "table_sha256": "5eff116a2ff66975d3726b61ee8551b4190f1a69f82cc56f17255a97ec804f47"
+      },
+      "guard_bands_unchanged": true,
+      "observed_cpu_model": "sh7751r",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "1b86d24ebe3e972cf06c5154af8f0043064f40228bf8c72ebbfa31bbd92b4918",
+      "ordinary_ram_initially_zero": true,
+      "program_flash_unchanged": true,
+      "r2d_reset_observed": true
+    },
+    "reference": {
+      "completed_in_authored_hold_loop": true,
+      "fixture": {
+        "linked_program_bytes": 944,
+        "linked_program_sha256": "c0b4efedcefc36947e9d21269bd9707d4334f37c65e1e0eab6324c7d2906b78e",
+        "pflash_length": 16777216,
+        "pflash_sha256": "497234c6b1b6af511dacad68d5de2e8bfcce862b9d26342d83880a4c1c9c5173",
+        "table_sha256": "6ca4a7d0611d07709a245bf8cbaa0fcc9808f30432af686a6c20d5de7915dcd6"
+      },
+      "guard_bands_unchanged": true,
+      "observed_cpu_model": "sh7751r",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "e2354ac81a2ef57121359a8976a9b965e32bf32b5257a63bbd5baedcb376ad8a",
+      "ordinary_ram_initially_zero": true,
+      "program_flash_unchanged": true,
+      "r2d_reset_observed": true
+    }
+  },
+  "schema": "omega012-standalone-sh4-macw-v1",
+  "scope": "authored numeric guest only, pristine R2D",
+  "sequential_macw_per_case": 2,
+  "source": {
+    "assembly_sha256": "3c2835ca28dffdb02b2fb5378137e3274076233faabf7c8916a8944cdd857b02",
+    "read_only_monitor_011_source_sha256": "8d8b99471439a15cc5ea9f4afd1c1a206558afd0434d5365bba7a3208d077b4f"
+  },
+  "system_exceptions_tested": false,
+  "toolchain": {
+    "assembler_version": "GNU assembler (GNU Binutils for Debian) 2.44",
+    "executable_sha256": {
+      "qemu-system-sh4": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "sh4-linux-gnu-as": "f04bd9ca808704c0a4a53294430ae80457276d57502aa8c55d010971b406543e",
+      "sh4-linux-gnu-ld": "85db582f731e236d6668ed6e03c7830e05612e6ab30208b907b686ec2a8c6ac1",
+      "sh4-linux-gnu-nm": "0a03bad2aeb3ef0863f08859bcff963d2dab40793abbd000c9190f3beadd9991",
+      "sh4-linux-gnu-objcopy": "193a64550eaf1488ef19a02c9c1c4899f6c699b4caa7d84ed540c72d82f67f08"
+    },
+    "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+  },
+  "variants": {
+    "Debian-backports-QEMU": {
+      "authored_hold_loop_pc_alias": "0x000001c4",
+      "authored_pflash_verified_at_physical_zero": true,
+      "byte_identical_to_reference": true,
+      "completed_in_authored_hold_loop": true,
+      "documented_differences": [
+        [
+          "signed-small/same-register-flash/step-1/macl",
+          4294965295,
+          7569
+        ],
+        [
+          "signed-small/same-register-flash/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "signed-small/same-register-flash/step-2/macl",
+          4294964513,
+          7858
+        ],
+        [
+          "signed-small/same-register-flash/step-2/mach",
+          4294967295,
+          0
+        ],
+        [
+          "signed-small/same-register-sdram/step-1/macl",
+          4294965295,
+          7569
+        ],
+        [
+          "signed-small/same-register-sdram/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "signed-small/same-register-sdram/step-2/macl",
+          4294964513,
+          7858
+        ],
+        [
+          "signed-small/same-register-sdram/step-2/mach",
+          4294967295,
+          0
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-flash/step-1/macl",
+          3221258240,
+          1073741824
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-flash/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-flash/step-2/macl",
+          32768,
+          2147483648
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-sdram/step-1/macl",
+          3221258240,
+          1073741824
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-sdram/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "unsigned-magnitude-extremes/same-register-sdram/step-2/macl",
+          32768,
+          2147483648
+        ],
+        [
+          "zero-lanes/same-register-flash/step-2/macl",
+          0,
+          83229129
+        ],
+        [
+          "zero-lanes/same-register-sdram/step-2/macl",
+          0,
+          83229129
+        ],
+        [
+          "low-half-carry/same-register-flash/step-1/macl",
+          3,
+          4294967293
+        ],
+        [
+          "low-half-carry/same-register-flash/step-1/mach",
+          65554,
+          65553
+        ],
+        [
+          "low-half-carry/same-register-flash/step-2/macl",
+          4294967284,
+          22
+        ],
+        [
+          "low-half-carry/same-register-flash/step-2/mach",
+          65553,
+          65554
+        ],
+        [
+          "low-half-carry/same-register-sdram/step-1/macl",
+          3,
+          4294967293
+        ],
+        [
+          "low-half-carry/same-register-sdram/step-1/mach",
+          65554,
+          65553
+        ],
+        [
+          "low-half-carry/same-register-sdram/step-2/macl",
+          4294967284,
+          22
+        ],
+        [
+          "low-half-carry/same-register-sdram/step-2/mach",
+          65553,
+          65554
+        ],
+        [
+          "low-half-borrow/same-register-flash/step-1/macl",
+          4294967289,
+          1
+        ],
+        [
+          "low-half-borrow/same-register-flash/step-1/mach",
+          65552,
+          65553
+        ],
+        [
+          "low-half-borrow/same-register-flash/step-2/macl",
+          8,
+          26
+        ],
+        [
+          "low-half-borrow/same-register-sdram/step-1/macl",
+          4294967289,
+          1
+        ],
+        [
+          "low-half-borrow/same-register-sdram/step-1/mach",
+          65552,
+          65553
+        ],
+        [
+          "low-half-borrow/same-register-sdram/step-2/macl",
+          8,
+          26
+        ],
+        [
+          "wrap-forward/same-register-flash/step-1/macl",
+          3,
+          1
+        ],
+        [
+          "wrap-forward/same-register-flash/step-2/macl",
+          4294967293,
+          5
+        ],
+        [
+          "wrap-forward/same-register-flash/step-2/mach",
+          4294967295,
+          0
+        ],
+        [
+          "wrap-forward/same-register-sdram/step-1/macl",
+          3,
+          1
+        ],
+        [
+          "wrap-forward/same-register-sdram/step-2/macl",
+          4294967293,
+          5
+        ],
+        [
+          "wrap-forward/same-register-sdram/step-2/mach",
+          4294967295,
+          0
+        ],
+        [
+          "wrap-backward/same-register-flash/step-1/macl",
+          4294967294,
+          8
+        ],
+        [
+          "wrap-backward/same-register-flash/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "wrap-backward/same-register-flash/step-2/macl",
+          4,
+          12
+        ],
+        [
+          "wrap-backward/same-register-sdram/step-1/macl",
+          4294967294,
+          8
+        ],
+        [
+          "wrap-backward/same-register-sdram/step-1/mach",
+          4294967295,
+          0
+        ],
+        [
+          "wrap-backward/same-register-sdram/step-2/macl",
+          4,
+          12
+        ],
+        [
+          "signed64-upper/same-register-flash/step-1/macl",
+          3,
+          1
+        ],
+        [
+          "signed64-upper/same-register-flash/step-2/macl",
+          4294967293,
+          5
+        ],
+        [
+          "signed64-upper/same-register-flash/step-2/mach",
+          2147483647,
+          2147483648
+        ],
+        [
+          "signed64-upper/same-register-sdram/step-1/macl",
+          3,
+          1
+        ],
+        [
+          "signed64-upper/same-register-sdram/step-2/macl",
+          4294967293,
+          5
+        ],
+        [
+          "signed64-upper/same-register-sdram/step-2/mach",
+          2147483647,
+          2147483648
+        ],
+        [
+          "signed64-lower/same-register-flash/step-1/macl",
+          4294967294,
+          8
+        ],
+        [
+          "signed64-lower/same-register-flash/step-1/mach",
+          2147483647,
+          2147483648
+        ],
+        [
+          "signed64-lower/same-register-flash/step-2/macl",
+          4,
+          12
+        ],
+        [
+          "signed64-lower/same-register-sdram/step-1/macl",
+          4294967294,
+          8
+        ],
+        [
+          "signed64-lower/same-register-sdram/step-1/mach",
+          2147483647,
+          2147483648
+        ],
+        [
+          "signed64-lower/same-register-sdram/step-2/macl",
+          4,
+          12
+        ],
+        [
+          "saturation-positive-recovery/same-register-flash/step-2/macl",
+          2147483641,
+          2147483647
+        ],
+        [
+          "saturation-positive-recovery/same-register-sdram/step-2/macl",
+          2147483641,
+          2147483647
+        ],
+        [
+          "saturation-negative-recovery/same-register-flash/step-1/macl",
+          2147483648,
+          2147483655
+        ],
+        [
+          "saturation-negative-recovery/same-register-flash/step-1/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-negative-recovery/same-register-flash/step-2/macl",
+          2147483654,
+          2147483659
+        ],
+        [
+          "saturation-negative-recovery/same-register-flash/step-2/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-negative-recovery/same-register-sdram/step-1/macl",
+          2147483648,
+          2147483655
+        ],
+        [
+          "saturation-negative-recovery/same-register-sdram/step-1/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-negative-recovery/same-register-sdram/step-2/macl",
+          2147483654,
+          2147483659
+        ],
+        [
+          "saturation-negative-recovery/same-register-sdram/step-2/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-exact-negative/same-register-flash/step-1/macl",
+          2147483648,
+          2147483666
+        ],
+        [
+          "saturation-exact-negative/same-register-flash/step-2/macl",
+          2147483648,
+          2147483666
+        ],
+        [
+          "saturation-exact-negative/same-register-sdram/step-1/macl",
+          2147483648,
+          2147483666
+        ],
+        [
+          "saturation-exact-negative/same-register-sdram/step-2/macl",
+          2147483648,
+          2147483666
+        ],
+        [
+          "saturation-in-range-negative/same-register-flash/step-1/macl",
+          2147483649,
+          2147483667
+        ],
+        [
+          "saturation-in-range-negative/same-register-flash/step-2/macl",
+          2147483649,
+          2147483667
+        ],
+        [
+          "saturation-in-range-negative/same-register-sdram/step-1/macl",
+          2147483649,
+          2147483667
+        ],
+        [
+          "saturation-in-range-negative/same-register-sdram/step-2/macl",
+          2147483649,
+          2147483667
+        ],
+        [
+          "saturation-signed-magnitude/same-register-flash/step-1/macl",
+          2147483648,
+          3221159937
+        ],
+        [
+          "saturation-signed-magnitude/same-register-flash/step-1/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-signed-magnitude/same-register-flash/step-2/macl",
+          2147483648,
+          3221159937
+        ],
+        [
+          "saturation-signed-magnitude/same-register-flash/step-2/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-signed-magnitude/same-register-sdram/step-1/macl",
+          2147483648,
+          3221159937
+        ],
+        [
+          "saturation-signed-magnitude/same-register-sdram/step-1/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-signed-magnitude/same-register-sdram/step-2/macl",
+          2147483648,
+          3221159937
+        ],
+        [
+          "saturation-signed-magnitude/same-register-sdram/step-2/mach",
+          1,
+          0
+        ],
+        [
+          "saturation-high-irrelevant/same-register-flash/step-1/macl",
+          14,
+          26
+        ],
+        [
+          "saturation-high-irrelevant/same-register-flash/step-2/macl",
+          49,
+          51
+        ],
+        [
+          "saturation-high-irrelevant/same-register-sdram/step-1/macl",
+          14,
+          26
+        ],
+        [
+          "saturation-high-irrelevant/same-register-sdram/step-2/macl",
+          49,
+          51
+        ],
+        [
+          "saturation-sticky-flag/same-register-flash/step-1/macl",
+          4294967280,
+          4294967288
+        ],
+        [
+          "saturation-sticky-flag/same-register-flash/step-2/macl",
+          4294967280,
+          4294967288
+        ],
+        [
+          "saturation-sticky-flag/same-register-sdram/step-1/macl",
+          4294967280,
+          4294967288
+        ],
+        [
+          "saturation-sticky-flag/same-register-sdram/step-2/macl",
+          4294967280,
+          4294967288
+        ],
+        [
+          "opposite-sign-then-positive/same-register-flash/step-1/macl",
+          4294967205,
+          169
+        ],
+        [
+          "opposite-sign-then-positive/same-register-flash/step-2/macl",
+          4294967277,
+          313
+        ],
+        [
+          "opposite-sign-then-positive/same-register-sdram/step-1/macl",
+          4294967205,
+          169
+        ],
+        [
+          "opposite-sign-then-positive/same-register-sdram/step-2/macl",
+          4294967277,
+          313
+        ],
+        [
+          "zero-bit-boundary/same-register-flash/step-2/macl",
+          0,
+          1073741824
+        ],
+        [
+          "zero-bit-boundary/same-register-sdram/step-2/macl",
+          0,
+          1073741824
+        ]
+      ],
+      "documented_word_matches": 706,
+      "guard_bands_unchanged": true,
+      "guest_pc_overridden_by_host": false,
+      "matches_repeat_first_alias_model": true,
+      "observed_cpu_model": "sh7751r",
+      "observed_initial_pc": "0x00000000",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "e2354ac81a2ef57121359a8976a9b965e32bf32b5257a63bbd5baedcb376ad8a",
+      "ordinary_ram_initially_zero": true,
+      "original_reference_initial_pc": "0xa0000000",
+      "qemu": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "r2d_reset_observed": true
+    },
+    "standalone-r2d-sh7750r": {
+      "byte_identical_to_reference": true,
+      "completed_in_authored_hold_loop": true,
+      "guard_bands_unchanged": true,
+      "observed_cpu_model": "sh7750r",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "e2354ac81a2ef57121359a8976a9b965e32bf32b5257a63bbd5baedcb376ad8a",
+      "ordinary_ram_initially_zero": true,
+      "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "r2d_reset_observed": true
+    },
+    "standalone-r2d-single-insn-TCG": {
+      "byte_identical_to_reference": true,
+      "completed_in_authored_hold_loop": true,
+      "guard_bands_unchanged": true,
+      "observed_cpu_model": "sh7751r",
+      "observed_operand_scratch_sha256": "1a6bd0217b6e77a35c502c7febd9908e3859b48f434f0493863645f14239dabc",
+      "observed_result_bytes": 3200,
+      "observed_result_sha256": "e2354ac81a2ef57121359a8976a9b965e32bf32b5257a63bbd5baedcb376ad8a",
+      "ordinary_ram_initially_zero": true,
+      "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "r2d_reset_observed": true
+    }
+  },
+  "vectors": 20,
+  "witnesses": {
+    "negative_saturation_then_recovery": {
+      "equal-addresses-distinct": [
+        [
+          2147483655,
+          0
+        ],
+        [
+          2147483664,
+          0
+        ]
+      ],
+      "same-register-flash": [
+        [
+          2147483655,
+          0
+        ],
+        [
+          2147483659,
+          0
+        ]
+      ],
+      "same-register-sdram": [
+        [
+          2147483655,
+          0
+        ],
+        [
+          2147483659,
+          0
+        ]
+      ],
+      "split-streams-distinct": [
+        [
+          2147483648,
+          1
+        ],
+        [
+          2147483654,
+          1
+        ]
+      ]
+    },
+    "positive_saturation_then_recovery": {
+      "equal-addresses-distinct": [
+        [
+          2147483647,
+          1
+        ],
+        [
+          2147483647,
+          1
+        ]
+      ],
+      "same-register-flash": [
+        [
+          2147483647,
+          1
+        ],
+        [
+          2147483647,
+          1
+        ]
+      ],
+      "same-register-sdram": [
+        [
+          2147483647,
+          1
+        ],
+        [
+          2147483647,
+          1
+        ]
+      ],
+      "split-streams-distinct": [
+        [
+          2147483647,
+          1
+        ],
+        [
+          2147483641,
+          1
+        ]
+      ]
+    },
+    "unsaturated_distinct_products_accumulated": {
+      "equal-addresses-distinct": [
+        7569,
+        8098
+      ],
+      "same-register-flash": [
+        7569,
+        7858
+      ],
+      "same-register-sdram": [
+        7569,
+        7858
+      ],
+      "split-streams-distinct": [
+        -2001,
+        -2783
+      ]
+    }
+  }
+}

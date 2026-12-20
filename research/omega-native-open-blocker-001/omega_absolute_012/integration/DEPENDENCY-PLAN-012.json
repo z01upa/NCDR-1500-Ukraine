@@ -1,0 +1,86 @@
+{
+  "profile": "campaign",
+  "release": "BLOCKER 001 / NO_GO",
+  "required_common_input": "repo_011",
+  "schema": "omega012-strict-held-convergence-v1",
+  "stages": {
+    "atlas": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "benelux",
+        "h26_zip",
+        "mf002_zip",
+        "decoded",
+        "modules"
+      ],
+      "scope": "new separately held FEA candidate on the exact strict MP0, not native Atlas"
+    },
+    "display-handoff": {
+      "after": [
+        "h26",
+        "atlas"
+      ],
+      "inputs": [],
+      "scope": "materialized new held graphical pair; no address, navigation or release substitution"
+    },
+    "h26": {
+      "after": [],
+      "inputs": [
+        "repo_008",
+        "repo_009",
+        "h26_zip",
+        "mf002_zip"
+      ],
+      "scope": "exact strict H26; unchanged MP0 and baseline FEA remain held"
+    },
+    "navigation": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "modules"
+      ],
+      "scope": "original scoped stock components; no destination, native route, or live provider"
+    },
+    "resources": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "benelux",
+        "scandinavia",
+        "modules"
+      ],
+      "scope": "scoped native layout component; no automatic completion of native author roles"
+    },
+    "revision-control": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_009",
+        "mf002_zip"
+      ],
+      "scope": "actual same-parcel-body older graph refused by exact H26 handoff"
+    },
+    "road": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "benelux",
+        "scandinavia",
+        "modules"
+      ],
+      "scope": "original and strict H26 typed-incidence tables; no author permissions"
+    },
+    "sh4": {
+      "after": [],
+      "inputs": [
+        "toolchain_root"
+      ],
+      "scope": "standalone written SH-4 arithmetic, not a Windows CE session"
+    }
+  }
+}

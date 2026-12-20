@@ -1,0 +1,50 @@
+{
+  "base_commit": "f3811485a3f76977114d70ed045037f89980812b",
+  "profiles": [
+    {
+      "environment": "QEMU 10.0.13 Debian trixie R2D SH7751R",
+      "evidence": "fresh native instructions of the authored arithmetic guest",
+      "observed_initial_pc": "0xa0000000",
+      "macw_documented_matches": 706,
+      "total_observed_words": 800,
+      "live_windows_ce": false
+    },
+    {
+      "environment": "QEMU 10.0.13 Debian trixie R2D SH7750R",
+      "evidence": "fresh authored run; QOM confirms selected alternate CPU",
+      "byte_identical_to_reference": true,
+      "live_windows_ce": false
+    },
+    {
+      "environment": "QEMU 10.0.13 Debian trixie R2D SH7751R, TCG one-insn-per-tb",
+      "evidence": "fresh authored run",
+      "byte_identical_to_reference": true,
+      "live_windows_ce": false
+    },
+    {
+      "environment": "QEMU 11.1.4 Debian trixie-backports R2D SH7751R",
+      "evidence": "fresh authored run, stock paused PC and physical flash inspection before execution",
+      "observed_initial_pc": "0x00000000",
+      "byte_identical_to_reference": true,
+      "macw_documented_matches": 706,
+      "total_observed_words": 800,
+      "live_windows_ce": false
+    },
+    {
+      "environment": "GNU GDB historical sim/sh",
+      "evidence": "public source reference only, not executed",
+      "scope_limit": "sequential memory operand evaluation in public source, historical high accumulator conventions may differ; no board or OEM runtime",
+      "source": "https://gnu.googlesource.com/binutils-gdb/+/ee3a7b7f0d021019dd51b6c86375aaa399f63f13/sim/sh/interp.c#1307",
+      "live_windows_ce": false
+    },
+    {
+      "environment": "Matching Siemens OEM board / authentic BSP and stock Windows CE 2.12",
+      "evidence": "not executed or provided by this experiment",
+      "scope_limit": "generic R2D instruction behavior cannot certify board reset, MMU, services, file reads or CD mount",
+      "live_windows_ce": false
+    }
+  ],
+  "prior_o010_exception_reproduced": false,
+  "gates_promoted": [],
+  "status": "BLOCKER 001 / NO_GO"
+}

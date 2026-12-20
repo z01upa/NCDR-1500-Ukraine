@@ -1,0 +1,35 @@
+{
+  "base_commit": "f3811485a3f76977114d70ed045037f89980812b",
+  "clean_host_seeds": [
+    31,
+    607
+  ],
+  "profiles": {
+    "10.0.13-only": {
+      "sha256_by_seed": {
+        "31": "ebb7860953f8668111d0fa077862ec110aa1816f14d89f40fac11e9282669a66",
+        "607": "ebb7860953f8668111d0fa077862ec110aa1816f14d89f40fac11e9282669a66"
+      },
+      "receipt": "MACW-CONFORMANCE-012.json",
+      "pairwise_cmp_exit": 0
+    },
+    "10.0.13-and-11.1.4": {
+      "sha256_by_seed": {
+        "31": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7",
+        "607": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7"
+      },
+      "receipt": "MACW-BACKPORTS-012.json",
+      "pairwise_cmp_exit": 0
+    }
+  },
+  "negative_control_documented_mismatch": {
+    "command_option": "--require-full-match",
+    "observed_exit": 3,
+    "receipt_unchanged": true
+  },
+  "stock_payload_bytes": 3200,
+  "stock_payload_sha256": "e2354ac81a2ef57121359a8976a9b965e32bf32b5257a63bbd5baedcb376ad8a",
+  "unit_tests": 12,
+  "unit_failures": 0,
+  "OEM_native_execution": false
+}

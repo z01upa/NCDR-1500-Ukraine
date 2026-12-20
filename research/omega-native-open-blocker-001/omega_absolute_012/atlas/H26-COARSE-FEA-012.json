@@ -1,0 +1,316 @@
+{
+  "actual_policy": {
+    "author_display_policy_not_oem": true,
+    "classes": [
+      "motorway",
+      "primary",
+      "trunk"
+    ],
+    "flags": 2,
+    "global_slot": 11,
+    "kind": 190,
+    "level": 3,
+    "mask": 4,
+    "nominal_scale": 200000,
+    "not_a_route_or_road_permission": true,
+    "same_way_chain_cap": 24,
+    "subtype": 1025,
+    "unknown_style_semantics_unchanged": true
+  },
+  "artifacts": {
+    "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+      "bytes": 1577462,
+      "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    "GRAPH-DISPLAY-200K.NON_DRIVABLE.fealab": {
+      "bytes": 265820,
+      "sha256": "1ab82d18d586d1b2a2cf87ff992d140a4d7b6d6050371fbdde816a3da8504106"
+    }
+  },
+  "base": "f3811485a3f76977114d70ed045037f89980812b",
+  "exact_input_fingerprints": {
+    "GEO-BASIS.NON_DRIVABLE.mp0lab": {
+      "bytes": 1577462,
+      "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+    },
+    "GRAPH-DISPLAY-RECEIPT.json": {
+      "bytes": 7300,
+      "sha256": "7ba008dec810349ab1a9155248c4692b4cb746f2a608a087db309f26d810c292"
+    },
+    "GRAPH-DISPLAY.NON_DRIVABLE.fealab": {
+      "bytes": 221668,
+      "sha256": "26f07286a00963867ea1ed057cc3c73ca1532f47c7c5ea0a9b22136ed78b8119"
+    }
+  },
+  "gates_promoted": [],
+  "geometry_binding": {
+    "aligned_interval_count": 0,
+    "canonical_source_occurrences": 6454,
+    "exact_selected_keys_and_source_shapes_sha256": "7043a08f5c4502b20b743a822976d331edafad02e013bd83dfb0ba0c7e3f4a4f",
+    "independent_grid_fragment_count": 3218,
+    "lines_before_tile_clipping": 3218,
+    "new_labels_emitted": 0,
+    "old_graph_roles_not_touched": true,
+    "old_graph_typed_provenance_sha256": "a2f905bf5c73fa57e1f1f34493d70f46ebcb20bd88985ae67c572db820e91462",
+    "old_road_names_rd_s7_unchanged": true,
+    "protected_or_junction_nodes_are_not_joined": true,
+    "rounded_point_only_intervals": 0,
+    "shape_canonicalization": "only strictly forward collinear interior points",
+    "source_class_counts": {
+      "primary": 5408,
+      "trunk": 1046
+    },
+    "source_ir_sha256": "ab34c6ad51395a4c66c099aba02e3c5a2459dcfd456ff1444c2a2c991914eb61"
+  },
+  "independent_readback": {
+    "changed_cells": {
+      "0": 3218
+    },
+    "full_physical_level_end_verified": true,
+    "independent_wire_reader": true,
+    "l3_descriptors_and_nominal_keys_exact": true,
+    "maximum_lengths": [
+      192550,
+      85713
+    ],
+    "new_material_strokes": 3218,
+    "new_records": 3218,
+    "new_source_rectangles_exact": true,
+    "normalized_author_payload_sha256": "2879becbbb21dd636e671ed2bbdbc3d3202d9eafad7009e5a6e9281652968bff",
+    "old_all_level_rows": 9946,
+    "old_l0_l2_bytes_exact": true,
+    "old_l3_record_prefixes_exact": true,
+    "old_l3_wire_rows_preserved": 1833
+  },
+  "installable": false,
+  "iso_created": false,
+  "native_header_enabled": false,
+  "native_numeric_component": {
+    "actual_local_positive_and_negative_mask": {
+      "scope": "only mask branch; no point allocation",
+      "slot_bits": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        2,
+        4,
+        8
+      ],
+      "tested_all_profile_slots": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "carried_disabled_header_gate": {
+      "branch_status_writes": [
+        [
+          "0x01016F30",
+          4294967295
+        ]
+      ],
+      "comparison_steps": 23,
+      "decision": "MAGIC_MISMATCH",
+      "header_input_sha256": "f0fb5d94ed86a723bdd4ef13ce1a3bd92ef9c05e600bce58ab532f400d496c0a",
+      "observed_caller_header_read_offsets": [
+        0
+      ],
+      "projection_steps": 409,
+      "stop_before": "0x1016f72",
+      "table_allocation": false
+    },
+    "host_decode_for_held_cells": true,
+    "lab_views": [
+      {
+        "actual_slot_byte": 2,
+        "camera": "kharkiv",
+        "different_pixels": 0,
+        "earlier_pixel_count": 289,
+        "earlier_plane_sha256": "ba6541c90d3480b7ebab735181ace97e2c44397ab13105e2a8ff1b7c7a4d00d3",
+        "existing_geometry_rows": 29,
+        "level": 3,
+        "native_stores": 290,
+        "new_geometry_rows": 29,
+        "new_pixel_count": 289,
+        "new_plane_sha256": "ba6541c90d3480b7ebab735181ace97e2c44397ab13105e2a8ff1b7c7a4d00d3",
+        "nominal_scale": 100000,
+        "numeric_extent": 640,
+        "stock_row_xy_hashes_scope_sha256": "99542bbf5a7ad7e60d6d62da5c7dc9d8c35be1903db59ab4429c237b6966e2dc"
+      },
+      {
+        "actual_slot_byte": 4,
+        "camera": "kharkiv",
+        "different_pixels": 467,
+        "earlier_pixel_count": 0,
+        "earlier_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "existing_geometry_rows": 0,
+        "level": 3,
+        "native_stores": 481,
+        "new_geometry_rows": 136,
+        "new_pixel_count": 467,
+        "new_plane_sha256": "709e1076fd29b0f516ffe3913f26ee715cb56d018858e1187a4da9e78531cf8c",
+        "nominal_scale": 200000,
+        "numeric_extent": 1280,
+        "stock_row_xy_hashes_scope_sha256": "2f402afbe5e6337b449106c21da83192fdfb959ac0182bd4772e67995658a1c3"
+      },
+      {
+        "actual_slot_byte": 8,
+        "camera": "kharkiv",
+        "different_pixels": 0,
+        "earlier_pixel_count": 0,
+        "earlier_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "existing_geometry_rows": 0,
+        "level": 3,
+        "native_stores": 0,
+        "new_geometry_rows": 0,
+        "new_pixel_count": 0,
+        "new_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "nominal_scale": 500000,
+        "numeric_extent": 1280,
+        "stock_row_xy_hashes_scope_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "actual_slot_byte": 2,
+        "camera": "pisochyn",
+        "different_pixels": 0,
+        "earlier_pixel_count": 44,
+        "earlier_plane_sha256": "3aa4f6bd0d60bfa29235a9d4c486297fe09817a76c089f05694580236eba88a3",
+        "existing_geometry_rows": 4,
+        "level": 3,
+        "native_stores": 44,
+        "new_geometry_rows": 4,
+        "new_pixel_count": 44,
+        "new_plane_sha256": "3aa4f6bd0d60bfa29235a9d4c486297fe09817a76c089f05694580236eba88a3",
+        "nominal_scale": 100000,
+        "numeric_extent": 1600,
+        "stock_row_xy_hashes_scope_sha256": "e2c681302b586eda78282078f2fa4262402a50cdfc85582632ba37e48bc575dc"
+      },
+      {
+        "actual_slot_byte": 4,
+        "camera": "pisochyn",
+        "different_pixels": 128,
+        "earlier_pixel_count": 0,
+        "earlier_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "existing_geometry_rows": 0,
+        "level": 3,
+        "native_stores": 128,
+        "new_geometry_rows": 12,
+        "new_pixel_count": 128,
+        "new_plane_sha256": "f1ffd25267bd8d527f67e5939da29b2af112f2bb2d8d30a88f0d6416c0a81caa",
+        "nominal_scale": 200000,
+        "numeric_extent": 1600,
+        "stock_row_xy_hashes_scope_sha256": "a8e24d84408183b381dc620ee49a3b8a05b0c48af8ae19b78377b4b6a3894234"
+      },
+      {
+        "actual_slot_byte": 8,
+        "camera": "pisochyn",
+        "different_pixels": 0,
+        "earlier_pixel_count": 0,
+        "earlier_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "existing_geometry_rows": 0,
+        "level": 3,
+        "native_stores": 0,
+        "new_geometry_rows": 0,
+        "new_pixel_count": 0,
+        "new_plane_sha256": "6300b9a18c300406876b7eec73ae36b90fb24fabcc00de63750f903d473e339f",
+        "nominal_scale": 500000,
+        "numeric_extent": 1600,
+        "stock_row_xy_hashes_scope_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "live_surface": false,
+    "native_full_atlas_frame": false,
+    "old_and_new_route_profile_exact": true,
+    "stock_numeric_directory": true,
+    "stock_numerical_raster": true,
+    "stock_selector_mapping_count": 39
+  },
+  "native_provider": false,
+  "negative_repacked_candidate_checks": {
+    "altered_real_geometry": {
+      "fresh_physical_directory_and_compression": true,
+      "reason": "coarse source/geometry",
+      "sha256": "132fdbd77feace25a0b0d1e72eef44efcffa6146989d264b11277936639a785d"
+    },
+    "wrong_real_scale_bit": {
+      "fresh_physical_directory_and_compression": true,
+      "reason": "not the bounded scale-200000",
+      "sha256": "9c1578649e47620299e69019d811d72df78889a8593372d479272b1ced588801"
+    }
+  },
+  "original_slot_discriminator": {
+    "actual_local_controls": [
+      {
+        "cell": 0,
+        "kind": 125,
+        "mask": 15,
+        "native_instruction_mask_contrast": true,
+        "row_sha256": "af3f498f745851fa2fb949746155e58b416660e8b9f646927f9738bda7d82c2e",
+        "slot_11_visible": true
+      },
+      {
+        "cell": 23,
+        "kind": 190,
+        "mask": 2,
+        "native_instruction_mask_contrast": true,
+        "row_sha256": "3f7ab1fc724a1298df1d62f7f19f7bd8a014589bdd44be19bc95ca658933e2f4",
+        "slot_11_visible": false
+      }
+    ],
+    "actual_mapping_count": 39,
+    "all_l3_rows": 7602,
+    "archived_eight_type190_l3_active_200000_rows": {
+      "7178": 0,
+      "7182": 0,
+      "7183": 0,
+      "7184": 0,
+      "7185": 0,
+      "7186": 0,
+      "7187": 0,
+      "7188": 0
+    },
+    "not_oem_policy_equivalence": true,
+    "original_disc_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "original_fea_sha256": "dd2f2c4e33c8d74dfd16b759b6280076176e2b9b3e2c2535f30761850d75508b",
+    "original_type190_at_200000": false,
+    "original_type195_at_200000": false,
+    "scope": "exact host ISO read, no CDFS",
+    "type190_l3_masks_same_edition": {
+      "2": 122,
+      "3": 513
+    },
+    "type195_l3_masks_same_edition": {
+      "1": 4329
+    },
+    "visible_200000_counts_by_kind": {
+      "35": 19,
+      "80": 818,
+      "95": 20,
+      "110": 35,
+      "125": 1190,
+      "182": 4,
+      "183": 119
+    },
+    "visible_200000_records": 2205
+  },
+  "physical_test": false,
+  "schema": "omega012-h26-viewport-200000-coarse-author-lab-v1",
+  "status": "BLOCKER 001 / NO_GO"
+}

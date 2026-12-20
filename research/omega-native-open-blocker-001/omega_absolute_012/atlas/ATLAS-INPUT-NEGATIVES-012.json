@@ -1,0 +1,26 @@
+{
+  "all_mixed_input_files_were_real_and_read_only": true,
+  "cases": [
+    {
+      "actual_old_archived_mp0_sha256": "2ef24148b1ea44c26621b74e2ff7585fb3e935c02773da1fceb07d24ceb4473f",
+      "diagnostic_sha256": "3f2ff853ad6b1434d1b681527cbc9f39df11a80efd8f53471ecc267694e76d55",
+      "exit": 2,
+      "name": "mixed-held",
+      "no_output_directory": true,
+      "no_stdout": true,
+      "reason": "pinned MP0 mismatch",
+      "stock_earlier_payload_same": true,
+      "wrong_exact_header_pin": true
+    },
+    {
+      "diagnostic_sha256": "3a2e1f8bd08dc854b78d2d2ef8145b9fb26c30c52ab99a75aee5869cc256e14a",
+      "exit": 2,
+      "name": "foreign-disc",
+      "no_output_directory": true,
+      "no_stdout": true,
+      "reason": "wrong pinned BeNeLux input"
+    }
+  ],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega012-actual-mixed-author-fea-negative-v1"
+}

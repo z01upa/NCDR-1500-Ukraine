@@ -1,0 +1,218 @@
+{
+  "base_commit": "f3811485a3f76977114d70ed045037f89980812b",
+  "fixtures": [
+    {
+      "address_fixture": "shared_stem_Delft",
+      "fresh_original_address_to_detached_queue_control": {
+        "actual_native_candidate_records": 9,
+        "all_heap_bytes_match_independent_oracle": true,
+        "all_physical_states_match_independent_bellman_ford": true,
+        "bounded_graph_depth": 3,
+        "bounded_nonnegative_relations": 9,
+        "bounded_states": 10,
+        "emitted_edge_path_sha256": "95c401926f36d98e707fbd60fb019da441b2dd0cfef85a3fb7d50fe6bdcf68a8",
+        "genuine_blocked_arm": {
+          "excluded_slot": 0,
+          "mask": 1,
+          "physical_S4": "0x01597152",
+          "specific_stock_blocked_arm": true
+        },
+        "headed_path_from_native_parent_pointers_only": [
+          [
+            "0x01597161",
+            "0x01597152",
+            4
+          ],
+          [
+            "0x01597163",
+            "0x01597148",
+            7
+          ],
+          [
+            "0x01597150",
+            "0x01597154",
+            14
+          ]
+        ],
+        "heap_order_evidence_sha256": "644e2b9bd3735d498565873443ff9cf8d9b049f2bdb0d41aedd5491d4790ea0c",
+        "maximum_frontier_size": 3,
+        "mode": 0,
+        "native_operation_counts": {
+          "pop": 10,
+          "push": 10
+        },
+        "original_parcel": 5527,
+        "original_raw_parcel_sha256": "de993810d4e006ba9ead7ffccb922621cf8d9ccc2b51f3870849a45bbfe8e552",
+        "root_initial_numeric_link_steps": 8,
+        "same_score_items_in_native_extractions": 2,
+        "scope_omissions": {
+          "nonself_excluded_local_filter": 3,
+          "same_incoming_edge_explicit_scope_omission": 6
+        },
+        "source_coverage_or_road_access_not_inferred": true,
+        "source_seed_candidate_sha256": "12bb170ed73e35512a3e87976031540c3ffb6179fe562d27a28b9e08f57d6b16",
+        "stock_partial_branch_counts": {
+          "actual_node_to_next_meta": 10,
+          "actual_parent_and_priority_writes": 9,
+          "cumulative_native_steps": 27,
+          "flag_class_changes_in_final_tail": 0,
+          "link_steps": 72,
+          "metadata_steps": 300,
+          "node_materialization_steps": 180,
+          "post_policy_packing_steps": 378
+        }
+      },
+      "genuine_earlier_parcel_miss": null,
+      "name_hierarchy_is_read_only_host_resolution": true,
+      "original_name_row_sha256": "45dec86f1df3f6d491dae4afb29ec87e2611481821950a662f263a431089185d",
+      "physical_S5_from_fresh_stock_numeric_match": "0x01597164",
+      "stock_address_class_control": {
+        "class_if_parity_matched_interval_was_used": 3,
+        "enabled_scalar": true,
+        "matched_parity_side": 0,
+        "native_first_numeric_interval_side": 0,
+        "stock_interval_reads": 1,
+        "stock_range_class": 3,
+        "stock_steps": 249
+      },
+      "stock_address_geometry_was_rechecked": true,
+      "stock_candidate_buffer_sha256": "59f286d1e7f55f99a74b0f6ad3f1898ab68e99a0f386e9a166feeca6a47438d2",
+      "stock_exact_number_match": {
+        "eligible_candidate_sides": 1,
+        "exact": true,
+        "matched_candidate_slot": 6,
+        "matched_parity_side": 0,
+        "stock_steps": 675
+      },
+      "stock_number_miss_never_entered_the_queue": {
+        "exact": false,
+        "key_untouched": true,
+        "lower_bound_present": true,
+        "stock_steps": 1082,
+        "upper_bound_present": false
+      },
+      "stock_spatial_order": {
+        "confirmed_rectangle_load_steps": 82,
+        "native_order_count": 1,
+        "original_tree_order_sha256": "e65372815a69a853dba2da12a704310ad1b03f779d31d933e2e652b13a15c30a",
+        "stock_steps": 51821
+      },
+      "typed_route_control_uses_an_exact_endpoint_not_house_coordinates": true
+    },
+    {
+      "address_fixture": "query_matches_second_parcel_only",
+      "fresh_original_address_to_detached_queue_control": {
+        "actual_native_candidate_records": 8,
+        "all_heap_bytes_match_independent_oracle": true,
+        "all_physical_states_match_independent_bellman_ford": true,
+        "bounded_graph_depth": 3,
+        "bounded_nonnegative_relations": 8,
+        "bounded_states": 9,
+        "emitted_edge_path_sha256": "b558d4a3931459e5d498da09051bdecf46f975ef59365473339aae29cff30926",
+        "genuine_blocked_arm": null,
+        "headed_path_from_native_parent_pointers_only": [
+          [
+            "0x00486163",
+            "0x00486026",
+            1
+          ],
+          [
+            "0x00486025",
+            "0x00486028",
+            4
+          ],
+          [
+            "0x00486027",
+            "0x00486030",
+            17
+          ]
+        ],
+        "heap_order_evidence_sha256": "79cba78ccb2505d7de63c6f37c1ab5dd227218f9c21ff45b1ffe8658e2e0e530",
+        "maximum_frontier_size": 4,
+        "mode": 0,
+        "native_operation_counts": {
+          "pop": 9,
+          "push": 9
+        },
+        "original_parcel": 1158,
+        "original_raw_parcel_sha256": "24be8dd0354cfb6219b2f277b3ee3e2f12d5443ac30c70f9fb97b41b236401a4",
+        "root_initial_numeric_link_steps": 8,
+        "same_score_items_in_native_extractions": 0,
+        "scope_omissions": {
+          "foreign_stop_held": 1,
+          "same_incoming_edge_explicit_scope_omission": 6
+        },
+        "source_coverage_or_road_access_not_inferred": true,
+        "source_seed_candidate_sha256": "1378624847df5516bb9f40c1b5fe14e7023302125d312b1db60776ef67bef7c8",
+        "stock_partial_branch_counts": {
+          "actual_node_to_next_meta": 9,
+          "actual_parent_and_priority_writes": 8,
+          "cumulative_native_steps": 24,
+          "flag_class_changes_in_final_tail": 0,
+          "link_steps": 64,
+          "metadata_steps": 270,
+          "node_materialization_steps": 160,
+          "post_policy_packing_steps": 336
+        }
+      },
+      "genuine_earlier_parcel_miss": {
+        "evidence": {
+          "exact": false,
+          "key_untouched": true,
+          "lower_bound_present": true,
+          "stock_steps": 412,
+          "upper_bound_present": false
+        },
+        "first_parcel": 578,
+        "first_parcel_key_untouched": true,
+        "later_parcel": 1158
+      },
+      "name_hierarchy_is_read_only_host_resolution": true,
+      "original_name_row_sha256": "5305592dab669c3d9306e660f9d0dad9a21c2a8d0a87ca965b7b0d8ded69db97",
+      "physical_S5_from_fresh_stock_numeric_match": "0x0048600d",
+      "stock_address_class_control": {
+        "class_if_parity_matched_interval_was_used": 4,
+        "enabled_scalar": true,
+        "matched_parity_side": 0,
+        "native_first_numeric_interval_side": 0,
+        "stock_interval_reads": 1,
+        "stock_range_class": 4,
+        "stock_steps": 234
+      },
+      "stock_address_geometry_was_rechecked": true,
+      "stock_candidate_buffer_sha256": "4cda31f8d5a4b9c24fea2e1687de8c193f6b5e0b0f5202b378c131f3576218b7",
+      "stock_exact_number_match": {
+        "eligible_candidate_sides": 1,
+        "exact": true,
+        "matched_candidate_slot": 5,
+        "matched_parity_side": 0,
+        "stock_steps": 564
+      },
+      "stock_number_miss_never_entered_the_queue": {
+        "exact": false,
+        "key_untouched": true,
+        "lower_bound_present": true,
+        "stock_steps": 1020,
+        "upper_bound_present": false
+      },
+      "stock_spatial_order": {
+        "confirmed_rectangle_load_steps": 164,
+        "native_order_count": 2,
+        "original_tree_order_sha256": "dd846f9484c54acef91900f56bd6778cdd6a57fd31ee3aafbd687fe680bd7913",
+        "stock_steps": 21097
+      },
+      "typed_route_control_uses_an_exact_endpoint_not_house_coordinates": true
+    }
+  ],
+  "fresh_owner_footprint_parcels": 7766,
+  "gates_promoted": [],
+  "house_position_used_as_live_coordinate": false,
+  "immutable_source_address_py_sha256": "9d4d2860f9d09c0d27d67fdbf3844844c11f8344fdb604414596a2782eb64fed",
+  "immutable_stock_frontier_sha256": "462eb3ccab8a0fbd4c0addbe89f12cb6f25a14bd8407748599adbff1527fbc6e",
+  "native_CoLocation_SetDestination_RouteCalculation": false,
+  "original_MP0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "original_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "release": "BLOCKER 001 / NO_GO",
+  "same_live_session_or_native_address_provider": false,
+  "schema": "omega012-original-address-frontier-v1"
+}
