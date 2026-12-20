@@ -1,0 +1,126 @@
+{
+  "OEM_execution": false,
+  "base_commit": "712d4f60d86d3ce3b36453929fe5386ffc755605",
+  "metric_physical_matches": 56,
+  "profiles": [
+    {
+      "address_keys": [
+        [
+          "EAST_DOOR",
+          3
+        ],
+        [
+          "WEST_DOOR",
+          4096
+        ]
+      ],
+      "catalog_order": [
+        "EAST",
+        "WEST"
+      ],
+      "container_sha256": "84e9cdc02584a618f94077d7df7080237eba8a8cba8350e652b5ff2dc3bd4c78",
+      "layout": "A",
+      "metric_physical_matches": 10,
+      "oracle_agreement": true,
+      "probe_count": 165,
+      "probe_sha256": "b8b0d9c4e26dd57b354d037f6d9aa4fb018f70bba601822033c0982b65a6d1e7",
+      "source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10"
+    },
+    {
+      "address_keys": [
+        [
+          "EAST_DOOR",
+          1
+        ],
+        [
+          "WEST_DOOR",
+          4100
+        ]
+      ],
+      "catalog_order": [
+        "EAST",
+        "WEST"
+      ],
+      "container_sha256": "94a5bd7c80b51f7e81309fdc8e7706a42f9d6380fc0276408c00123996dd31d6",
+      "layout": "B",
+      "metric_physical_matches": 10,
+      "oracle_agreement": true,
+      "probe_count": 165,
+      "probe_sha256": "b8b0d9c4e26dd57b354d037f6d9aa4fb018f70bba601822033c0982b65a6d1e7",
+      "source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10"
+    },
+    {
+      "address_keys": [
+        [
+          "WEST_EVEN",
+          0
+        ],
+        [
+          "WEST_ODD",
+          0
+        ],
+        [
+          "ORCHARD_EVEN",
+          4099
+        ],
+        [
+          "THROUGH_EVEN",
+          8193
+        ]
+      ],
+      "catalog_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "container_sha256": "9b38e777059625083d48c8bbbbbc8f3a0e5ab8d8a151a66a78fb84b8eb9e6976",
+      "layout": "A",
+      "metric_physical_matches": 18,
+      "oracle_agreement": true,
+      "probe_count": 529,
+      "probe_sha256": "df8f85393a3a3de5beee845754b4055be757810194b9b9ec586bd9e9f2334264",
+      "source_sha256": "d2af8b9d03c4608586dacd1815a23019520e47543ac735e48e28b9e8892cec83"
+    },
+    {
+      "address_keys": [
+        [
+          "ORCHARD_EVEN",
+          4
+        ],
+        [
+          "WEST_EVEN",
+          4102
+        ],
+        [
+          "WEST_ODD",
+          4102
+        ],
+        [
+          "THROUGH_EVEN",
+          8193
+        ]
+      ],
+      "catalog_order": [
+        "B",
+        "A",
+        "C"
+      ],
+      "container_sha256": "014b3cbf5e9dba38ac98dedfe8db11c558096cd3ba7105271fd164fc17730b99",
+      "layout": "B",
+      "metric_physical_matches": 18,
+      "oracle_agreement": true,
+      "probe_count": 529,
+      "probe_sha256": "6edabdc74ec9837cfc68a10a0d71a22e2100098835e3cc5a7a7920490af9d5cc",
+      "source_sha256": "d2af8b9d03c4608586dacd1815a23019520e47543ac735e48e28b9e8892cec83"
+    }
+  ],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega018-mp0-independent-controls-v1",
+  "spatial_probes": 1388,
+  "strict_H26": {
+    "bytes": 1577462,
+    "read_only": true,
+    "refused_as_new_held_profile": true,
+    "sha256": "d92c1926754e19997f424bc22fba564a755ae2d3a7c1282a618b0c40ab31cf13"
+  }
+}

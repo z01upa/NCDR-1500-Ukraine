@@ -1,0 +1,27 @@
+{
+  "candidate_bytes": 4338,
+  "candidate_sha256": "ed7b151454bc4f7344eb302971e94f451a5738898c695c393da8848b6610a633",
+  "executed": false,
+  "extra_imports_require_review": [],
+  "format": "PE32",
+  "imports": [],
+  "installed": false,
+  "machine": 332,
+  "minimum_subsystem_version": [
+    4,
+    0
+  ],
+  "new_gates_promoted": [],
+  "passes_static_probe_contract": false,
+  "proves_boot_or_w32a": false,
+  "recognized_required_public_imports": [],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega018.static-probe-image.v1",
+  "scope": "static format and import target cross-check; not SDK provenance, startup ABI, load or runtime",
+  "static_limitations": [
+    "not explicitly little-endian SuperH-4 PE32",
+    "not an explicit CE GUI subsystem at or below the target version",
+    "required probe imports missing from exact public export cross-check"
+  ],
+  "subsystem": 2
+}

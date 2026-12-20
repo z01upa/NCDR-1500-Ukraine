@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="OMEGA 018 imaginary bridge control">
+  <bounds minlat="-0.00150" minlon="0.00090" maxlat="0.00150" maxlon="0.00630"/>
+  <node id="1" version="2" lon="0.00100" lat="0.00000"/>
+  <node id="2" version="3" lon="0.00220" lat="0.00000"/>
+  <node id="3" version="2" lon="0.00220" lat="0.00120"/>
+  <node id="4" version="4" lon="0.00500" lat="0.00000"/>
+  <node id="5" version="1" lon="0.00500" lat="0.00120"/>
+  <node id="6" version="5" lon="0.00620" lat="0.00000"/>
+  <node id="7" version="1" lon="0.00620" lat="0.00120">
+    <tag k="barrier" v="gate"/><tag k="access" v="private"/>
+  </node>
+  <node id="8" version="2" lon="0.00220" lat="0.00000"/>
+  <node id="9" version="4" lon="0.00100" lat="-0.00120"/>
+  <way id="101" version="7"><nd ref="1"/><nd ref="2"/><tag k="highway" v="residential"/><tag k="name" v="WEST LANE"/></way>
+  <way id="102" version="4"><nd ref="2"/><nd ref="3"/><tag k="highway" v="residential"/><tag k="name" v="WEST BEND"/><tag k="oneway" v="yes"/></way>
+  <way id="103" version="2"><nd ref="2"/><nd ref="4"/><tag k="highway" v="primary"/><tag k="name" v="ELM BRIDGE"/></way>
+  <way id="104" version="2"><nd ref="3"/><nd ref="5"/><tag k="highway" v="secondary"/><tag k="name" v="SUMMIT ROAD"/><tag k="oneway" v="yes"/></way>
+  <way id="105" version="3"><nd ref="5"/><nd ref="4"/><tag k="highway" v="residential"/><tag k="name" v="EAST BEND"/></way>
+  <way id="106" version="8"><nd ref="4"/><nd ref="6"/><tag k="highway" v="residential"/><tag k="name" v="GOAL ROAD"/></way>
+  <way id="107" version="6"><nd ref="5"/><nd ref="7"/><tag k="highway" v="service"/><tag k="name" v="PRIVATE SPUR"/><tag k="motor_vehicle:conditional" v="no @ (sunset-sunrise)"/></way>
+  <way id="108" version="3"><nd ref="8"/><nd ref="9"/><tag k="highway" v="service"/><tag k="name" v="UPPER LANE"/></way>
+  <relation id="201" version="5">
+    <member type="way" ref="101" role="from"/><member type="node" ref="2" role="via"/><member type="way" ref="103" role="to"/>
+    <tag k="type" v="restriction"/><tag k="restriction" v="no_right_turn"/>
+  </relation>
+</osm>

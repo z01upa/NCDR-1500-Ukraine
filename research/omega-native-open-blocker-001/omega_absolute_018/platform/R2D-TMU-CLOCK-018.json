@@ -1,0 +1,924 @@
+{
+  "authored_program": {
+    "assembly_sha256": "f25f5053194c4e6d6e824534c1acdffed7f839546aa8f6df9118d046da6123a1",
+    "normal": {
+      "bytes": 1656,
+      "sha256": "2f31789d483cb08722c45c42b2e71e522d2454035c5bcb84f762d6c7917d1dce"
+    },
+    "swapped_timing": {
+      "bytes": 1656,
+      "sha256": "cefaba373b7fc3581684ca7bb942bd9d98e4bedba8016e29cd17755b9f96f73e"
+    }
+  },
+  "clock_evidence": {
+    "R2D_count_at_expected_81MHz_deadline": 13123,
+    "R2D_ordinary_counterfactual_reload_37499_ns": [
+      9999000,
+      10000000
+    ],
+    "firmware_calculation_not_physical_measurement": {
+      "Pclk_Hz_assumption": 81000000,
+      "divisor": 16,
+      "nominal_ns": 10000000,
+      "reload": 50624
+    },
+    "observed_R2D_underflow_interval_ns": [
+      13499000,
+      13500000
+    ],
+    "simulation_nominal_ratio": [
+      27,
+      20
+    ],
+    "timing_only_no_analogue_measurement": true
+  },
+  "compatibility_matrix": {
+    "clock_and_timer": {
+      "OEM": "81 MHz is a prior software parameter, not measured; physical clock and real handler timing unknown",
+      "R2D": "60 MHz equivalent; normal vectors 0x400/0x420; scope virtual TMU plus isolated author guest",
+      "separation": "early timebase contract, independent of optical transport and prior isolated exception"
+    },
+    "external_inputs_bus_and_uart": {
+      "OEM": "static transaction intents, not observed hardware values; matching revision documentation missing",
+      "scope": "early platform inputs; not equivalent to open R2D memory apertures"
+    },
+    "live_system_thread_and_services": {
+      "OEM": "last confirmed state is detached NK create/schedule and genuine thread consumer (010); full OEM session unconfirmed",
+      "dependencies": "ordinary thread/lifecycle\u2192FILESYS/W32A\u2192same-handle full-ROM read; separate optical mount\u2192Data Manager"
+    },
+    "matching_oem_BSP_or_booted_session": {
+      "need": "legal matching NCDR revision and documented clocks, reset/hand-off, bus/peripherals, or already running supported OEM read-only session",
+      "not_equivalent": [
+        "SH4 QEMU target, Linux",
+        "MAME Dreamcast",
+        "historical generic Platform Builder version"
+      ],
+      "status": "not found in reviewed primary sources"
+    },
+    "optical_interrupt_and_registers": {
+      "historical_017": {
+        "actual_oem_event_delivery_measured": false,
+        "atapi_software_event_key": "0x300",
+        "control_physical": "0x16000000",
+        "different_apertures_and_event_key": true,
+        "display_software_event_key": "0x220",
+        "mask_register_physical": "0x12800000",
+        "observed_r2d_event": "0x220",
+        "static_oem_event_key_is_not_measured_physical_delivery": true,
+        "taskfile_physical": "0x14000000"
+      },
+      "scope": "additional prerequisite for media/CDFS; not necessary to independently read an OEM ROM file"
+    },
+    "reset_and_area3": {
+      "OEM": "authorized matching reset/handoff and initial BSC/RAM state still absent",
+      "scope": "earliest missing cold-start prerequisite; no bootstrap guessed"
+    }
+  },
+  "evidence_objects": {
+    "board": {
+      "path": "genesis_003/board_dependencies.json",
+      "sha256": "f1214f44de1a8c39ac6a3727535af7d2818d8842f91aa67e71d0fd293e3deb24"
+    },
+    "bus": {
+      "path": "genesis_003/bus_contract.json",
+      "sha256": "6bacf2d070998187008cdba3f74890555eff2f991df60db2abf2239d89367734"
+    },
+    "isolated_kernel": {
+      "path": "omega_absolute_010/system-core/QEMU-CORE-010.json",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+    },
+    "offline_provider_017": {
+      "path": "omega_absolute_017/provider/PROVIDER-ORDINARY-APIS-017.json",
+      "sha256": "d09542606f7d5743cc0e2a60598685262270d68acb7e2e4df4adb2374ab81763"
+    },
+    "r2d_optical_017": {
+      "path": "omega_absolute_017/platform/R2D-CF-IRQ-017.json",
+      "sha256": "f655766dcd7d6b3257bab5d3706139fbe077473b40c24419f42421c8ca150723"
+    },
+    "reset": {
+      "path": "genesis_003/reset.stock.json",
+      "sha256": "467049b9d00a2a7734ad9d6b6063516d8a592561f4a43e38ebff623c85b14a04"
+    }
+  },
+  "exact_base": "712d4f60d86d3ce3b36453929fe5386ffc755605",
+  "hypothesis": {
+    "TMU_frequency_difference_caused_OMEGA010_stop": "unresolved; no causal OEM replay",
+    "both_guest_vectors_use_different_programmed_sources": "confirmed on authored R2D only",
+    "clock_081_implied_by_oem_software_parameter_also_holds_in_tested_r2d": "refuted"
+  },
+  "live_Data_Manager": false,
+  "live_W32A": false,
+  "live_Windows_CE": false,
+  "new_gate_credits": [],
+  "physical_tests": 0,
+  "public_qmp_transport_sha256": "c6949bd75b761d2c4f7acc9dc9d4db66747229b880a918411d9537d8c93620f1",
+  "public_source_links": {
+    "mame_0_286_tmu": "https://github.com/mamedev/mame/blob/ca48656c92325c821b85984952e96241d60c7aef/src/devices/cpu/sh/sh4tmu.cpp",
+    "microsoft_bsp_contract": "https://download.microsoft.com/download/6/7/2/672327A4-CACD-4B9E-9C40-CB5223CB8F3D/WINCE_Min_Requirements_BSP.pdf",
+    "microsoft_historical_tools": "https://news.microsoft.com/source/1999/09/28/microsoft-announces-availability-of-windows-ce-platform-builder-2-12/",
+    "qtest_protocol": "https://qemu.readthedocs.io/en/master/devel/testing/qtest.html#qtest-protocol",
+    "renesas_sh7751r_clock_and_timer": "https://www.renesas.com/en/document/mah/sh7751-group-sh7751r-group-users-manual-hardware"
+  },
+  "qtest_r2d_shared_register_observations": {
+    "FRQCR_readback_only": 0,
+    "channel_pause_resume_and_TCOR_update": [
+      {
+        "channels": [
+          {
+            "counter": 209714,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 279619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 0,
+        "tstr": 3
+      },
+      {
+        "channels": [
+          {
+            "counter": 205964,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 264619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 1000000,
+        "tstr": 3
+      },
+      {
+        "channels": [
+          {
+            "counter": 205964,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 264619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 1000000,
+        "tstr": 2
+      },
+      {
+        "channels": [
+          {
+            "counter": 205964,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 234619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 3000000,
+        "tstr": 2
+      },
+      {
+        "channels": [
+          {
+            "counter": 205963,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 234619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 3000000,
+        "tstr": 3
+      },
+      {
+        "channels": [
+          {
+            "counter": 202213,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 219619,
+            "reload": 279620,
+            "status": 32
+          }
+        ],
+        "ns": 4000000,
+        "tstr": 3
+      },
+      {
+        "channels": [
+          {
+            "counter": 202213,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 219619,
+            "reload": 42000,
+            "status": 32
+          }
+        ],
+        "ns": 4000000,
+        "tstr": 3
+      },
+      {
+        "channels": [
+          {
+            "counter": 147302,
+            "reload": 209715,
+            "status": 33
+          },
+          {
+            "counter": 41974,
+            "reload": 42000,
+            "status": 288
+          }
+        ],
+        "ns": 18643000,
+        "tstr": 3
+      }
+    ],
+    "matched_10ms_counterfactual": {
+      "calibration": [
+        {
+          "counter_delta_at_8ms": 30000,
+          "divisor": 16,
+          "expected_60mhz_period_ns": 10000000,
+          "inferred_Pclk_Hz_interval_from_count_delta": [
+            [
+              59998000,
+              1
+            ],
+            [
+              60002000,
+              1
+            ]
+          ],
+          "reload_underflow_ns_interval": [
+            9999000,
+            10000000
+          ]
+        },
+        {
+          "counter_delta_at_8ms": 120000,
+          "divisor": 4,
+          "expected_60mhz_period_ns": 12000000,
+          "inferred_Pclk_Hz_interval_from_count_delta": [
+            [
+              59999500,
+              1
+            ],
+            [
+              60000500,
+              1
+            ]
+          ],
+          "reload_underflow_ns_interval": [
+            11999000,
+            12000000
+          ]
+        }
+      ],
+      "observed": [
+        {
+          "channels": [
+            {
+              "counter": 37498,
+              "reload": 37499,
+              "status": 33
+            },
+            {
+              "counter": 179998,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 0,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 7498,
+              "reload": 37499,
+              "status": 33
+            },
+            {
+              "counter": 59998,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 8000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 2,
+              "reload": 37499,
+              "status": 33
+            },
+            {
+              "counter": 30013,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 9999000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 37497,
+              "reload": 37499,
+              "status": 289
+            },
+            {
+              "counter": 29998,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 10000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 37494,
+              "reload": 37499,
+              "status": 289
+            },
+            {
+              "counter": 29983,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 10001000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 30001,
+              "reload": 37499,
+              "status": 289
+            },
+            {
+              "counter": 13,
+              "reload": 179999,
+              "status": 32
+            }
+          ],
+          "ns": 11999000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 29997,
+              "reload": 37499,
+              "status": 289
+            },
+            {
+              "counter": 179997,
+              "reload": 179999,
+              "status": 288
+            }
+          ],
+          "ns": 12000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 29994,
+              "reload": 37499,
+              "status": 289
+            },
+            {
+              "counter": 179982,
+              "reload": 179999,
+              "status": 288
+            }
+          ],
+          "ns": 12001000,
+          "tstr": 3
+        }
+      ]
+    },
+    "polling_UNF": {
+      "actual_polling_UNF_set": false,
+      "documented_UNF_independent_of_UNIE": true,
+      "observed_after": {
+        "channels": [
+          {
+            "counter": 3594,
+            "reload": 3599,
+            "status": 289
+          },
+          {
+            "counter": 14382,
+            "reload": 14399,
+            "status": 0
+          }
+        ],
+        "ns": 961000,
+        "tstr": 3
+      },
+      "observed_before": {
+        "channels": [
+          {
+            "counter": 2,
+            "reload": 3599,
+            "status": 33
+          },
+          {
+            "counter": 13,
+            "reload": 14399,
+            "status": 0
+          }
+        ],
+        "ns": 959000,
+        "tstr": 3
+      }
+    },
+    "reference_reload": {
+      "calibration": [
+        {
+          "counter_delta_at_8ms": 30000,
+          "divisor": 16,
+          "expected_60mhz_period_ns": 13500000,
+          "inferred_Pclk_Hz_interval_from_count_delta": [
+            [
+              59998000,
+              1
+            ],
+            [
+              60002000,
+              1
+            ]
+          ],
+          "reload_underflow_ns_interval": [
+            13499000,
+            13500000
+          ]
+        },
+        {
+          "counter_delta_at_8ms": 120000,
+          "divisor": 4,
+          "expected_60mhz_period_ns": 9000000,
+          "inferred_Pclk_Hz_interval_from_count_delta": [
+            [
+              59999500,
+              1
+            ],
+            [
+              60000500,
+              1
+            ]
+          ],
+          "reload_underflow_ns_interval": [
+            8999000,
+            9000000
+          ]
+        }
+      ],
+      "observed": [
+        {
+          "channels": [
+            {
+              "counter": 50623,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 134998,
+              "reload": 134999,
+              "status": 32
+            }
+          ],
+          "ns": 0,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 20623,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 14998,
+              "reload": 134999,
+              "status": 32
+            }
+          ],
+          "ns": 8000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 16877,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 13,
+              "reload": 134999,
+              "status": 32
+            }
+          ],
+          "ns": 8999000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 16873,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 134997,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 9000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 16870,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 134982,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 9001000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 13123,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 119997,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 10000000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 2,
+              "reload": 50624,
+              "status": 33
+            },
+            {
+              "counter": 67512,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 13499000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 50622,
+              "reload": 50624,
+              "status": 289
+            },
+            {
+              "counter": 67497,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 13500000,
+          "tstr": 3
+        },
+        {
+          "channels": [
+            {
+              "counter": 50619,
+              "reload": 50624,
+              "status": 289
+            },
+            {
+              "counter": 67482,
+              "reload": 134999,
+              "status": 288
+            }
+          ],
+          "ns": 13501000,
+          "tstr": 3
+        }
+      ]
+    }
+  },
+  "runner_sha256": "317d3c19e713f9766b1d2d4f434d0044949a8c0d5f74c9535c74ce14843b9031",
+  "runs": {
+    "10.0.13": {
+      "binary": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "cpus": {
+        "sh7751r": {
+          "executed_guest_controls": {
+            "normal": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x420",
+                "0x400"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1056,
+                "event_second": 1024,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 1,
+                "tcnt0_after_8ms_instruction_budget": 20623,
+                "tcnt1_after_8ms_instruction_budget": 14997,
+                "tcor0": 50624,
+                "tcor1": 134999,
+                "tcr_after_ack_first": 32,
+                "tcr_after_ack_second": 33,
+                "tcr_entry_first": 288,
+                "tcr_entry_second": 289,
+                "tstr_after": 0
+              },
+              "reset_pc": "0xa0000000"
+            },
+            "swapped_timing": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x400",
+                "0x420"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1024,
+                "event_second": 1056,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 2,
+                "tcnt0_after_8ms_instruction_budget": 7498,
+                "tcnt1_after_8ms_instruction_budget": 59997,
+                "tcor0": 37499,
+                "tcor1": 179999,
+                "tcr_after_ack_first": 33,
+                "tcr_after_ack_second": 32,
+                "tcr_entry_first": 289,
+                "tcr_entry_second": 288,
+                "tstr_after": 0
+              },
+              "reset_pc": "0xa0000000"
+            }
+          },
+          "qtest_virtual_clock": false
+        },
+        "sh7785": {
+          "executed_guest_controls": {
+            "normal": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x420",
+                "0x400"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1056,
+                "event_second": 1024,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 1,
+                "tcnt0_after_8ms_instruction_budget": 20623,
+                "tcnt1_after_8ms_instruction_budget": 14997,
+                "tcor0": 50624,
+                "tcor1": 134999,
+                "tcr_after_ack_first": 32,
+                "tcr_after_ack_second": 33,
+                "tcr_entry_first": 288,
+                "tcr_entry_second": 289,
+                "tstr_after": 0
+              },
+              "reset_pc": "0xa0000000"
+            },
+            "swapped_timing": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x400",
+                "0x420"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1024,
+                "event_second": 1056,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 2,
+                "tcnt0_after_8ms_instruction_budget": 7498,
+                "tcnt1_after_8ms_instruction_budget": 59997,
+                "tcor0": 37499,
+                "tcor1": 179999,
+                "tcr_after_ack_first": 33,
+                "tcr_after_ack_second": 32,
+                "tcr_entry_first": 289,
+                "tcr_entry_second": 288,
+                "tstr_after": 0
+              },
+              "reset_pc": "0xa0000000"
+            }
+          },
+          "qtest_virtual_clock": false
+        }
+      },
+      "qtest_virtual_clock_note": "packaged qtest accelerator absent; verified by ordinary TCG guest instead",
+      "version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+    },
+    "11.1.4": {
+      "binary": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "cpus": {
+        "sh7751r": {
+          "executed_guest_controls": {
+            "normal": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x420",
+                "0x400"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1056,
+                "event_second": 1024,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 1,
+                "tcnt0_after_8ms_instruction_budget": 20623,
+                "tcnt1_after_8ms_instruction_budget": 14997,
+                "tcor0": 50624,
+                "tcor1": 134999,
+                "tcr_after_ack_first": 32,
+                "tcr_after_ack_second": 33,
+                "tcr_entry_first": 288,
+                "tcr_entry_second": 289,
+                "tstr_after": 0
+              },
+              "reset_pc": "0x0"
+            },
+            "swapped_timing": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x400",
+                "0x420"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1024,
+                "event_second": 1056,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 2,
+                "tcnt0_after_8ms_instruction_budget": 7498,
+                "tcnt1_after_8ms_instruction_budget": 59997,
+                "tcor0": 37499,
+                "tcor1": 179999,
+                "tcr_after_ack_first": 33,
+                "tcr_after_ack_second": 32,
+                "tcr_entry_first": 289,
+                "tcr_entry_second": 288,
+                "tstr_after": 0
+              },
+              "reset_pc": "0x0"
+            }
+          },
+          "qtest_virtual_clock": true
+        },
+        "sh7785": {
+          "executed_guest_controls": {
+            "normal": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x420",
+                "0x400"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1056,
+                "event_second": 1024,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 1,
+                "tcnt0_after_8ms_instruction_budget": 20623,
+                "tcnt1_after_8ms_instruction_budget": 14997,
+                "tcor0": 50624,
+                "tcor1": 134999,
+                "tcr_after_ack_first": 32,
+                "tcr_after_ack_second": 33,
+                "tcr_entry_first": 288,
+                "tcr_entry_second": 289,
+                "tstr_after": 0
+              },
+              "reset_pc": "0x0"
+            },
+            "swapped_timing": {
+              "calibration_loop_instructions": 250000,
+              "event_order": [
+                "0x400",
+                "0x420"
+              ],
+              "icount_shift_ns": 32,
+              "ordinary_guest_completed": true,
+              "registers": {
+                "done": 1,
+                "event_first": 1024,
+                "event_second": 1056,
+                "irq_count": 2,
+                "magic": 945114452,
+                "running_on_first": 3,
+                "running_on_second": 2,
+                "tcnt0_after_8ms_instruction_budget": 7498,
+                "tcnt1_after_8ms_instruction_budget": 59997,
+                "tcor0": 37499,
+                "tcor1": 179999,
+                "tcr_after_ack_first": 33,
+                "tcr_after_ack_second": 32,
+                "tcr_entry_first": 289,
+                "tcr_entry_second": 288,
+                "tstr_after": 0
+              },
+              "reset_pc": "0x0"
+            }
+          },
+          "qtest_virtual_clock": true
+        }
+      },
+      "qtest_accelerator_module_sha256": "22438832e0af7be5aec05694153e92a06d1a45b2a96700dd74072a47c46906e8",
+      "version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)"
+    }
+  },
+  "schema": "OMEGA018.r2d-TMU-clock.v1",
+  "source_code_pins": {
+    "10.0.13": {
+      "hw/sh4/sh7750.c": "15af845f54d79f07443982d9cbce8eebac144e347a4bd5ea757c281b486bc3bb",
+      "hw/timer/sh_timer.c": "1184e6d17710923632e39cb81756a49fafed18506bc54de71a55b1711077fcf4"
+    },
+    "11.1.4": {
+      "hw/sh4/sh7750.c": "d69060de8c42da410142414476e4330bbdb46bdef28a621b38249aa30af820d4",
+      "hw/timer/sh_timer.c": "55bfbc737a1e3dd316d18436425b745e63a57ff60c213dc53556c11e3adea959"
+    }
+  },
+  "status": "BLOCKER 001 / NO_GO"
+}

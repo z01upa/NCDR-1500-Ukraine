@@ -1,0 +1,161 @@
+{
+  "base_commit": "712d4f60d86d3ce3b36453929fe5386ffc755605",
+  "byte_equality_invalid_as_only_physical_path_equality_test": true,
+  "endpoint_arithmetic": {
+    "bucket_preimage_formula": "k=q-1; intersect 0..L with ceil((kL-floor(L/2))/6)..floor(((k+1)L-floor(L/2)-1)/6); mirror interval before selection",
+    "exact_half_tie_counterexamples": 4,
+    "formula_not_live_provider": true,
+    "independent_018_interval_formula": "choose j=2-marker; orient p if side+j=1 else L-p",
+    "model_only_buckets_by_small_scalar": {
+      "1": [
+        1,
+        7
+      ],
+      "2": [
+        1,
+        4,
+        7
+      ],
+      "3": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "4": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "5": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "6": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "stock_cases_in_015": 60,
+    "stock_cases_in_017": 240,
+    "stock_reflection_pairs_checked_against_inverted_intervals": 12
+  },
+  "evidence": "reconciled historical local stock observations, not rerun or newly accepted",
+  "exact_same_path_ranking_counterexample": [
+    {
+      "label": "A-middle",
+      "raw_meeting_score": 72,
+      "retained_rows": 8,
+      "stored_metric_units": 1384,
+      "unique_additive_comparison": 62
+    },
+    {
+      "label": "B-late",
+      "raw_meeting_score": 65,
+      "retained_rows": 9,
+      "stored_metric_units": 1398,
+      "unique_additive_comparison": 63
+    },
+    {
+      "label": "A-late",
+      "raw_meeting_score": 64,
+      "retained_rows": 8,
+      "stored_metric_units": 1384,
+      "unique_additive_comparison": 62
+    }
+  ],
+  "fields": [
+    {
+      "kind": "two wing references; first may be empty",
+      "offset": "+0x00/+0x04",
+      "record": "local goal"
+    },
+    {
+      "kind": "preliminary raw meeting score",
+      "offset": "+0x08",
+      "record": "local goal"
+    },
+    {
+      "kind": "count of retained rows; not edge count",
+      "offset": "+0x0c",
+      "record": "held result"
+    },
+    {
+      "kind": "copied preliminary raw meeting score; not final",
+      "offset": "+0x20",
+      "record": "held result"
+    },
+    {
+      "kind": "32-bit local typed S4 head key",
+      "offset": "+0x00",
+      "record": "retained row"
+    },
+    {
+      "kind": "16-bit flags; bits 4..6 local search wing's arm slot",
+      "offset": "+0x04",
+      "record": "retained row"
+    },
+    {
+      "kind": "two bytes untouched by bounded writer",
+      "offset": "+0x06",
+      "record": "retained row"
+    },
+    {
+      "kind": "32-bit original metric word; tested class high byte/length low bits",
+      "offset": "+0x08",
+      "record": "retained row"
+    },
+    {
+      "kind": "local input key and integer bucket 1..7",
+      "offset": "+0/+4",
+      "record": "separate numeric descriptor"
+    }
+  ],
+  "gates_promoted": [],
+  "historical_two_wing_row_writes": 18,
+  "media_created": false,
+  "raw_score_is_not_proof_of_final_time_cost_or_sorted_metric": true,
+  "receipt_sha256": {
+    "research/omega-native-open-blocker-001/omega_absolute_013/navigation/NAV-INDEXED-FRONTIER-013.json": "65f1fac2884f9efc9490d10c42ca997c93f9e8f50ae4f1d61780c57e8b7a2762",
+    "research/omega-native-open-blocker-001/omega_absolute_014/navigation/NAV-REPARENT-ROWS-014.json": "94d781c7be1863f8e8b4aff89098e8176764694d00191e572137c512e307883f",
+    "research/omega-native-open-blocker-001/omega_absolute_014/navigation/NAV-ROUTE-JOIN-014.json": "cd07f69027c20d27ba97e4b67d494d04e25694469a40454813188b2b74babab0",
+    "research/omega-native-open-blocker-001/omega_absolute_015/navigation/NAV-ENDPOINT-FRACTION-015.json": "b619bfab4a807cd6d39aa4113f1c86f684cfad2ab36cb005651fa8d077189651",
+    "research/omega-native-open-blocker-001/omega_absolute_015/navigation/NAV-RETAINED-ROUTE-015.json": "4ea3696735f5741cf902199e321bf0542e2f286d03fb03586aabfd2f137631e5",
+    "research/omega-native-open-blocker-001/omega_absolute_016/navigation/NAV-GOAL-ENCOUNTER-016.json": "d4788ab836ab2ee2ba4de42404b1b1bee22e0925ff89eb9e98ea46723f04040c",
+    "research/omega-native-open-blocker-001/omega_absolute_017/navigation/NAV-ENDPOINT-FRONTIER-017.json": "b6498a2d108f35f3a794c3f9f556b91fd2581649ba472b5e173907151bccc947",
+    "research/omega-native-open-blocker-001/omega_absolute_017/navigation/NAV-ENDPOINT-MIRROR-017.json": "f437e6c2b48e26e358a59fdf039f5a1d35dac1a5e33a1a1e9d9ae20a5395482a"
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "route_finalization_complete": false,
+  "schema": "omega018-pinned-component-result-contract-v1",
+  "stopped_before_provider": {
+    "one_wing_before_rows": 4,
+    "same_unexecuted_prerequisite_call": "0x00ffb7fc",
+    "two_wing_after_rows": 12,
+    "unexecuted_target": "0x0101213c"
+  },
+  "unresolved": [
+    "live provider with genuine thread context",
+    "external typed key resolution",
+    "actual allocation and connected result publication",
+    "global search stop criterion",
+    "end-to-end SetDestination and RouteCalculation",
+    "final metric/time/score semantics",
+    "native maneuvers, rerouting and physical navigation"
+  ],
+  "verified_known_predecessor_balance": [
+    67,
+    49
+  ]
+}

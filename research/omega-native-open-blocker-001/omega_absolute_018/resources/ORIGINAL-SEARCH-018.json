@@ -1,0 +1,81 @@
+{
+  "accepted_gates": [],
+  "checks": {
+    "CL_RL_matches_primary_RD_owner": 1070533,
+    "CL_RL_paths": 1711259,
+    "CL_label_equals_CTY": 29593
+  },
+  "cl_distinct_CTY": 31782,
+  "cl_rows": 32893,
+  "cl_rt_windows_verified": 32893,
+  "cl_unique_owner_root_pairs": 31782,
+  "ct_nodes": 57552,
+  "cty_rows": 32517,
+  "cty_without_CL": 735,
+  "db_directory_lbas": {
+    "Joliet": 37,
+    "Primary": 30
+  },
+  "files": {
+    "CL": {
+      "bytes": 571219,
+      "logical_bytes": 1447386,
+      "logical_sha256": "18c3832d38260cf6c5922534148d5f31fc3d3b2bb4981e4966853bef48c86540",
+      "sha256": "2dd12daeb7466175395a8b3db1db798ee59dc4f84eab3c9b293ad0293c148f0c",
+      "zip1_pages": 472
+    },
+    "CT": {
+      "bytes": 285346,
+      "logical_bytes": 805822,
+      "logical_sha256": "307d2f560b5b6c57b2db6d57898d5e0e9382dabf117d46049689609f3eca0e2d",
+      "sha256": "9990cee38cc61e8c09996aa6f323445c921ce77c71cb73803e28c78671b77625",
+      "zip1_pages": 263
+    },
+    "CTY": {
+      "bytes": 950864,
+      "logical_bytes": 5788120,
+      "logical_sha256": "0942604446e375306aa48fe72cfc4c441236790680cbc9d2cbcd2788924ded05",
+      "sha256": "c18a135b1ae7c1bca715bd426a01bff2d508bf34e4b961163581b535898e7da7",
+      "zip1_pages": 1885
+    },
+    "RD": {
+      "bytes": 36467674,
+      "logical_bytes": 36467674,
+      "logical_sha256": "b29a7781ce0989b3beab49c2801010f83ba0b61b210937b9d911cc57556cc828",
+      "sha256": "b29a7781ce0989b3beab49c2801010f83ba0b61b210937b9d911cc57556cc828",
+      "zip1_pages": 0
+    },
+    "RL": {
+      "bytes": 17411490,
+      "logical_bytes": 77800714,
+      "logical_sha256": "a601d707a4590705b42f1143f225e748668b2272dda8eb3e894b817ba587ef09",
+      "sha256": "2f8bd9cd5022503289d8721a934222046539db7b0f383c47ce0cd9510f6160ff",
+      "zip1_pages": 25326
+    },
+    "RT": {
+      "bytes": 13788056,
+      "logical_bytes": 42241380,
+      "logical_sha256": "59ed535f77df592200167df8f10ea29dd3e2df9930303302c12c994f70954b4c",
+      "sha256": "70ab0c9e5867695ec806106298e592a2ed0b2e96bf71c497308c4338036eac53",
+      "zip1_pages": 13751
+    },
+    "ZONE.CFG": {
+      "bytes": 78,
+      "sha256": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+    }
+  },
+  "inference": "Original proves CTY superset and aliases; authored mode holds absent RD search domains, not OEM alias rules.",
+  "iso_created": false,
+  "iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "live_provider": false,
+  "rd_distinct_reached": 585018,
+  "rd_rows": 607793,
+  "rl_rows": 1275420,
+  "rt_distinct_CL_offsets": 31782,
+  "schema": "omega018-original-search-structure-v1",
+  "scope": "offline ordinary original read only",
+  "status": "BLOCKER 001 / NO_GO",
+  "zone_author_emitted": false,
+  "zone_install_requirement_proved": false,
+  "zone_original_present": true
+}

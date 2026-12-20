@@ -1,0 +1,337 @@
+{
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0 (real OSM inputs only)",
+  "author_identity_inferred": false,
+  "bounds": [
+    "0.00090",
+    "-0.00150",
+    "0.00630",
+    "0.00150"
+  ],
+  "canonically_retained_policy_count": 5,
+  "coincident_xy_candidates": [
+    [
+      2,
+      8
+    ]
+  ],
+  "highway_ways": 8,
+  "missing_versions": [],
+  "missing_way_refs": [],
+  "mp0": {
+    "ISO_created": false,
+    "OEM_version_created": false,
+    "acceptance_gates_promoted": [],
+    "base_commit": "712d4f60d86d3ce3b36453929fe5386ffc755605",
+    "catalogue": [
+      {
+        "bounds": [
+          500,
+          0,
+          620,
+          120
+        ],
+        "catalogue_ordinal": 0,
+        "encoding": "zlib",
+        "logical_bytes": 262,
+        "offset": 170,
+        "page_sha256": "55ed4ec5b794052e57756838656246c8d7bfb3151297b60a428c528ce1f65df7",
+        "part": "EAST",
+        "physical_bytes": 141,
+        "physical_sha256": "21460f9217f4a62228f87af002e9231f6cd1ce4894d010f97e744d5da3604c7d",
+        "s4_heads": 4,
+        "s5": 5,
+        "s7": 5,
+        "s8": 1,
+        "source_parcel_provenance": 1552
+      },
+      {
+        "bounds": [
+          100,
+          -120,
+          220,
+          120
+        ],
+        "catalogue_ordinal": 1,
+        "encoding": "zlib",
+        "logical_bytes": 288,
+        "offset": 311,
+        "page_sha256": "d4e84d71c9baa4c78213ce6280e6689c31e186dba2981912b6be00b3946203ff",
+        "part": "WEST",
+        "physical_bytes": 156,
+        "physical_sha256": "8db605e9065448398b481e01473c94d9ba4e55276cccbabb809802fb84e225af",
+        "s4_heads": 5,
+        "s5": 5,
+        "s7": 5,
+        "s8": 1,
+        "source_parcel_provenance": 1551
+      }
+    ],
+    "container_sha256": "94a5bd7c80b51f7e81309fdc8e7706a42f9d6380fc0276408c00123996dd31d6",
+    "edition_sha256": "145116d30e4ce8c90b8cdbc0703534b325618bf9d3e771213b4e619a10a08001",
+    "geometry_sha256": "f7e1ff7df579b21330e183f1660a00f6be9bd8b0e5b79815c3eb85c9844c1846",
+    "installable": false,
+    "lab_prefix_only": true,
+    "layout": "B",
+    "logical_S5": 8,
+    "native_accepted": false,
+    "physical_S5": 10,
+    "physical_S7": 10,
+    "physical_S8": 2,
+    "reciprocal_pairs": 2,
+    "release": "BLOCKER 001 / NO_GO",
+    "revision_sha256": "4f994d293ebc53b732b05481a1f2f7c06cacadbbb1099b61799aae400a8c1845",
+    "root_bounds": [
+      100,
+      -120,
+      620,
+      120
+    ],
+    "schema": "omega018-held-mp0-receipt-v1",
+    "source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10",
+    "unrepresented_policy": [
+      {
+        "binding": null,
+        "record_id": "node/7/1",
+        "source": {
+          "id": 7,
+          "members": [],
+          "tags": {
+            "access": "private",
+            "barrier": "gate"
+          },
+          "type": "node",
+          "version": 1
+        },
+        "status": "barrier-policy-unconfirmed"
+      },
+      {
+        "binding": null,
+        "record_id": "way/107/6",
+        "source": {
+          "id": 107,
+          "members": [],
+          "tags": {
+            "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+          },
+          "type": "way",
+          "version": 6
+        },
+        "status": "access-policy-unconfirmed"
+      }
+    ]
+  },
+  "native_traffic_permission_proven": false,
+  "object_counts": {
+    "node": 9,
+    "relation": 1,
+    "way": 8
+  },
+  "policy_records": [
+    {
+      "coordinate_text": [
+        "0.00620",
+        "0.00120"
+      ],
+      "id": 7,
+      "members": [],
+      "policy_keys": [
+        "access",
+        "barrier"
+      ],
+      "quantized_xy": [
+        620,
+        120
+      ],
+      "tags": {
+        "access": "private",
+        "barrier": "gate"
+      },
+      "type": "node",
+      "version": 1
+    },
+    {
+      "id": 102,
+      "members": [],
+      "ordered_nodes": [
+        2,
+        3
+      ],
+      "policy_keys": [
+        "oneway"
+      ],
+      "tags": {
+        "highway": "residential",
+        "name": "WEST BEND",
+        "oneway": "yes"
+      },
+      "type": "way",
+      "version": 4
+    },
+    {
+      "id": 104,
+      "members": [],
+      "ordered_nodes": [
+        3,
+        5
+      ],
+      "policy_keys": [
+        "oneway"
+      ],
+      "tags": {
+        "highway": "secondary",
+        "name": "SUMMIT ROAD",
+        "oneway": "yes"
+      },
+      "type": "way",
+      "version": 2
+    },
+    {
+      "id": 107,
+      "members": [],
+      "ordered_nodes": [
+        5,
+        7
+      ],
+      "policy_keys": [
+        "motor_vehicle:conditional"
+      ],
+      "tags": {
+        "highway": "service",
+        "motor_vehicle:conditional": "no @ (sunset-sunrise)",
+        "name": "PRIVATE SPUR"
+      },
+      "type": "way",
+      "version": 6
+    },
+    {
+      "id": 201,
+      "members": [
+        [
+          "way",
+          101,
+          "from"
+        ],
+        [
+          "node",
+          2,
+          "via"
+        ],
+        [
+          "way",
+          103,
+          "to"
+        ]
+      ],
+      "policy_keys": [
+        "restriction",
+        "type"
+      ],
+      "tags": {
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "type": "relation",
+      "version": 5
+    }
+  ],
+  "projected": [
+    {
+      "id": "node/7/1",
+      "original_record_sha256": "0e4e39188601f79345225d7180708b8d12b60fbf924e5880e94b354f290cb350",
+      "outcome": "hold",
+      "policy_record": {
+        "id": 7,
+        "members": [],
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "type": "node",
+        "version": 1
+      },
+      "reason": "not-an-unambiguous-confirmed-local-policy"
+    },
+    {
+      "id": "way/102/4",
+      "original_record_sha256": "b4903b5d96a25cd5468363a17b5b619e786c2cb144f088f9046737f941583c60",
+      "outcome": "veto_departure",
+      "policy_record": {
+        "id": 102,
+        "members": [],
+        "tags": {
+          "oneway": "yes"
+        },
+        "type": "way",
+        "version": 4
+      },
+      "reason": "single-source-occurrence-and-direction"
+    },
+    {
+      "id": "way/104/2",
+      "original_record_sha256": "2af48b842776569557f4c31ab73abf4f6528c8577103c795b2f47a466b3a6c1b",
+      "outcome": "veto_departure",
+      "policy_record": {
+        "id": 104,
+        "members": [],
+        "tags": {
+          "oneway": "yes"
+        },
+        "type": "way",
+        "version": 2
+      },
+      "reason": "single-source-occurrence-and-direction"
+    },
+    {
+      "id": "way/107/6",
+      "original_record_sha256": "6c48c8bf81aec7fb86bf7a6b795538edcdcb437a5b9a9afde284b1d76a6c3720",
+      "outcome": "hold",
+      "policy_record": {
+        "id": 107,
+        "members": [],
+        "tags": {
+          "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+        },
+        "type": "way",
+        "version": 6
+      },
+      "reason": "not-an-unambiguous-confirmed-local-policy"
+    },
+    {
+      "id": "relation/201/5",
+      "original_record_sha256": "621d0ec979f0ac0d2d1b97313cea6c1bac74f74a77e0b28be90ebbd8e06e74ad",
+      "outcome": "no_turn",
+      "policy_record": {
+        "id": 201,
+        "members": [
+          [
+            "way",
+            101,
+            "from"
+          ],
+          [
+            "node",
+            2,
+            "via"
+          ],
+          [
+            "way",
+            103,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 5
+      },
+      "reason": "one-exact-typed-local-arm-of-each-source-member"
+    }
+  ],
+  "projected_source_sha256": "2dd24cc27c4733b4a1ea8ed27e0c56e14a6a5219d99624636677264d0a8b1a10",
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega018-osm-evidence-v1",
+  "snapshot_sha256": "0a2144e3fc4f0c0292530f5ce40e75898bdd39ac5b494b817f53406cbb46291b",
+  "source_objects_sha256": "c823d6dfa247d38a59e52260cff909122b65d01c4416fc358a2c5e6c84007b48"
+}

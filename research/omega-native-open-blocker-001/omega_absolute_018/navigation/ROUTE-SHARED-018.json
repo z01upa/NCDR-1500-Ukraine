@@ -1,0 +1,1641 @@
+{
+  "foreign_edition_s8_rejected": true,
+  "gates_promoted": [],
+  "independent_algorithms_agree": true,
+  "layouts": {
+    "A": {
+      "container_sha256": "9b38e777059625083d48c8bbbbbc8f3a0e5ab8d8a151a66a78fb84b8eb9e6976",
+      "directed_logical_edges": 28,
+      "disabled_edition_sha256": "7221564641c652b63f36382c07281af52dd6cdb679a1668d86b5efa9f035a941",
+      "exact_s8_inputs": 4,
+      "gates_promoted": [],
+      "held_source_identities": [
+        [
+          "node",
+          1012,
+          2
+        ],
+        [
+          "relation",
+          3010,
+          8
+        ],
+        [
+          "relation",
+          3011,
+          9
+        ],
+        [
+          "way",
+          2011,
+          3
+        ]
+      ],
+      "media_created": false,
+      "native_RouteCalculation": false,
+      "native_SetDestination": false,
+      "native_route_finalization": false,
+      "profile_graph_revision_sha256": "7cc2e15c0b5836e4da509bee3a7109d056a106d4266f13d550bce22b8eaded4f",
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega018-exact-disabled-container-route-differential-v1",
+      "scope": "constrained fictional positive metric; full typed vertices; partial S8; no repeated typed vertices; no consecutive same-edge reversal",
+      "witnesses": [
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "HELD_RULE_EXCLUDES_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2432,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 295,
+              "direction_side": 1,
+              "first_offset": 295,
+              "last_offset": 0,
+              "logical_edge": "B_SPUR",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4099,
+              "rd": 3,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 590,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2300,
+                162,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 1,
+              "first_offset": 1096,
+              "last_offset": 0,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4096,
+              "rd": 1,
+              "reciprocal_physical_s5": 4,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 1,
+              "first_offset": 2082,
+              "last_offset": 1041,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 4,
+              "physical_s5": 0,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                1430,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 3768,
+          "row_count": 3,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2432,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 295,
+              "direction_side": 1,
+              "first_offset": 295,
+              "last_offset": 0,
+              "logical_edge": "B_SPUR",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4099,
+              "rd": 3,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 590,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2300,
+                162,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 1,
+              "first_offset": 1096,
+              "last_offset": 0,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4096,
+              "rd": 1,
+              "reciprocal_physical_s5": 4,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 1,
+              "first_offset": 2082,
+              "last_offset": 1041,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 4,
+              "physical_s5": 0,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                1430,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 3768,
+          "row_count": 3,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 4329,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 0,
+              "first_offset": 1041,
+              "last_offset": 2082,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4,
+              "physical_departure_s4": 0,
+              "physical_s5": 0,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                1430,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1096,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4,
+              "physical_s5": 4,
+              "rd": 1,
+              "reciprocal_physical_s5": 4096,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 913,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 913,
+              "logical_edge": "B_LINK",
+              "physical_arrival_s4": 4101,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4098,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 913,
+              "typed_arrival": [
+                2550,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 914,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 914,
+              "logical_edge": "GREEN",
+              "physical_arrival_s4": 8192,
+              "physical_departure_s4": 4101,
+              "physical_s5": 4103,
+              "rd": 1,
+              "reciprocal_physical_s5": 8192,
+              "stored_full_edge_units": 914,
+              "typed_arrival": [
+                2800,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2550,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 365,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 365,
+              "logical_edge": "C_THROUGH",
+              "physical_arrival_s4": 8193,
+              "physical_departure_s4": 8192,
+              "physical_s5": 8193,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 730,
+              "typed_arrival": [
+                3000,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2800,
+                10,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 5735,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4099,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 4329,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 0,
+              "first_offset": 1041,
+              "last_offset": 2082,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4,
+              "physical_departure_s4": 0,
+              "physical_s5": 0,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                1430,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1096,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4,
+              "physical_s5": 4,
+              "rd": 1,
+              "reciprocal_physical_s5": 4096,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 913,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 913,
+              "logical_edge": "B_LINK",
+              "physical_arrival_s4": 4101,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4098,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 913,
+              "typed_arrival": [
+                2550,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 914,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 914,
+              "logical_edge": "GREEN",
+              "physical_arrival_s4": 8192,
+              "physical_departure_s4": 4101,
+              "physical_s5": 4103,
+              "rd": 1,
+              "reciprocal_physical_s5": 8192,
+              "stored_full_edge_units": 914,
+              "typed_arrival": [
+                2800,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2550,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 365,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 365,
+              "logical_edge": "C_THROUGH",
+              "physical_arrival_s4": 8193,
+              "physical_departure_s4": 8192,
+              "physical_s5": 8193,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 730,
+              "typed_arrival": [
+                3000,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2800,
+                10,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 5735,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 0,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        }
+      ]
+    },
+    "B": {
+      "container_sha256": "014b3cbf5e9dba38ac98dedfe8db11c558096cd3ba7105271fd164fc17730b99",
+      "directed_logical_edges": 28,
+      "disabled_edition_sha256": "f62d77f20602e1c7e087adcb03b050d19465c5673be28dfe60678edeb6f3da3d",
+      "exact_s8_inputs": 4,
+      "gates_promoted": [],
+      "held_source_identities": [
+        [
+          "node",
+          1012,
+          2
+        ],
+        [
+          "relation",
+          3010,
+          8
+        ],
+        [
+          "relation",
+          3011,
+          9
+        ],
+        [
+          "way",
+          2011,
+          3
+        ]
+      ],
+      "media_created": false,
+      "native_RouteCalculation": false,
+      "native_SetDestination": false,
+      "native_route_finalization": false,
+      "profile_graph_revision_sha256": "2ade79718a8c9ab4f8d3d8c8e7223868d1a0b4dd2983f4cdbb497a3ae8662b4b",
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega018-exact-disabled-container-route-differential-v1",
+      "scope": "constrained fictional positive metric; full typed vertices; partial S8; no repeated typed vertices; no consecutive same-edge reversal",
+      "witnesses": [
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "HELD_RULE_EXCLUDES_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2432,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 295,
+              "direction_side": 1,
+              "first_offset": 295,
+              "last_offset": 0,
+              "logical_edge": "B_SPUR",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 2,
+              "physical_s5": 4,
+              "rd": 3,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 590,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2300,
+                162,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 1,
+              "first_offset": 1096,
+              "last_offset": 0,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 0,
+              "physical_s5": 7,
+              "rd": 1,
+              "reciprocal_physical_s5": 4098,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 1,
+              "first_offset": 2082,
+              "last_offset": 1041,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4102,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                1430,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 3768,
+          "row_count": 3,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2432,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 295,
+              "direction_side": 1,
+              "first_offset": 295,
+              "last_offset": 0,
+              "logical_edge": "B_SPUR",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 2,
+              "physical_s5": 4,
+              "rd": 3,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 590,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2300,
+                162,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 1,
+              "first_offset": 1096,
+              "last_offset": 0,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 0,
+              "physical_s5": 7,
+              "rd": 1,
+              "reciprocal_physical_s5": 4098,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 1,
+              "first_offset": 2082,
+              "last_offset": 1041,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4096,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4102,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                1430,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 3768,
+          "row_count": 3,
+          "source": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 4329,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 0,
+              "first_offset": 1041,
+              "last_offset": 2082,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4102,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                1430,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1096,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4098,
+              "rd": 1,
+              "reciprocal_physical_s5": 7,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 913,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 913,
+              "logical_edge": "B_LINK",
+              "physical_arrival_s4": 5,
+              "physical_departure_s4": 0,
+              "physical_s5": 5,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 913,
+              "typed_arrival": [
+                2550,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 914,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 914,
+              "logical_edge": "GREEN",
+              "physical_arrival_s4": 8192,
+              "physical_departure_s4": 5,
+              "physical_s5": 0,
+              "rd": 1,
+              "reciprocal_physical_s5": 8194,
+              "stored_full_edge_units": 914,
+              "typed_arrival": [
+                2800,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2550,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 365,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 365,
+              "logical_edge": "C_THROUGH",
+              "physical_arrival_s4": 8193,
+              "physical_departure_s4": 8192,
+              "physical_s5": 8193,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 730,
+              "typed_arrival": [
+                3000,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2800,
+                10,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 5735,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": null,
+          "edge_pieces": null,
+          "full_edge_length_sum": null,
+          "row_count": null,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "NO_ADMISSIBLE_PATH_IN_DECLARED_DOMAIN",
+          "target": {
+            "claim": "ORCHARD_EVEN",
+            "edge": "B_SPUR",
+            "number": 234,
+            "owner_s5": 4,
+            "rd": 3,
+            "s8_roadside": 0,
+            "stored_position": 295
+          }
+        },
+        {
+          "clipped_stored_metric_units": 4329,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 1041,
+              "direction_side": 0,
+              "first_offset": 1041,
+              "last_offset": 2082,
+              "logical_edge": "FEED",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 4096,
+              "physical_s5": 4102,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 2082,
+              "typed_arrival": [
+                2000,
+                0,
+                0
+              ],
+              "typed_departure": [
+                1430,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1096,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1096,
+              "logical_edge": "BLUE",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4098,
+              "rd": 1,
+              "reciprocal_physical_s5": 7,
+              "stored_full_edge_units": 1096,
+              "typed_arrival": [
+                2300,
+                0,
+                -3
+              ],
+              "typed_departure": [
+                2000,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 913,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 913,
+              "logical_edge": "B_LINK",
+              "physical_arrival_s4": 5,
+              "physical_departure_s4": 0,
+              "physical_s5": 5,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 913,
+              "typed_arrival": [
+                2550,
+                0,
+                0
+              ],
+              "typed_departure": [
+                2300,
+                0,
+                -3
+              ]
+            },
+            {
+              "clipped_piece_units": 914,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 914,
+              "logical_edge": "GREEN",
+              "physical_arrival_s4": 8192,
+              "physical_departure_s4": 5,
+              "physical_s5": 0,
+              "rd": 1,
+              "reciprocal_physical_s5": 8194,
+              "stored_full_edge_units": 914,
+              "typed_arrival": [
+                2800,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2550,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 365,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 365,
+              "logical_edge": "C_THROUGH",
+              "physical_arrival_s4": 8193,
+              "physical_departure_s4": 8192,
+              "physical_s5": 8193,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 730,
+              "typed_arrival": [
+                3000,
+                10,
+                0
+              ],
+              "typed_departure": [
+                2800,
+                10,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 5735,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "THROUGH_EVEN",
+            "edge": "C_THROUGH",
+            "number": 324,
+            "owner_s5": 8193,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 365
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_EVEN",
+            "edge": "FEED",
+            "number": 100,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 0,
+            "stored_position": 1041
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_ODD",
+            "edge": "FEED",
+            "number": 101,
+            "owner_s5": 4102,
+            "rd": 0,
+            "s8_roadside": 1,
+            "stored_position": 1041
+          }
+        }
+      ]
+    }
+  },
+  "logical_projection_sha256": "c60e2e16b2826b80a25cb8034e4b2e2c546f49e2914c3bcec9b66bcbc8069aba",
+  "media_created": false,
+  "named_causal_control": {
+    "control": "shared",
+    "expected_historical_metric": 4329,
+    "same_length_after_full_container_key_rebind": true,
+    "two_reciprocal_seams_counted_once": true,
+    "unsupported_via_way_never_renders_route": true
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega018-exact-disabled-container-route-differential-v1",
+  "typed_s5_owner_or_reciprocal_changed": 26
+}

@@ -1,0 +1,187 @@
+{
+  "ISO_created": false,
+  "OEM_version_created": false,
+  "acceptance_gates_promoted": [],
+  "base_commit": "712d4f60d86d3ce3b36453929fe5386ffc755605",
+  "catalogue": [
+    {
+      "bounds": [
+        2300,
+        -120,
+        2550,
+        162
+      ],
+      "catalogue_ordinal": 0,
+      "encoding": "zlib",
+      "logical_bytes": 374,
+      "offset": 198,
+      "page_sha256": "bb51fad8577320cb5ea72bf5f613c6685f3c9ce284c81369fbc45b4a959baf6d",
+      "part": "B",
+      "physical_bytes": 211,
+      "physical_sha256": "59fe6aee206ef78818ae1cadbc43cd871cb3622683c01221f2c0f0b7f4978fc7",
+      "s4_heads": 6,
+      "s5": 8,
+      "s7": 8,
+      "s8": 1,
+      "source_parcel_provenance": 701
+    },
+    {
+      "bounds": [
+        1430,
+        -200,
+        2090,
+        200
+      ],
+      "catalogue_ordinal": 1,
+      "encoding": "zlib",
+      "logical_bytes": 407,
+      "offset": 409,
+      "page_sha256": "463dc3fbc3c2ca58fa6cd40db1ace7b89ea886e496b715b92ed5ba2981249fe2",
+      "part": "A",
+      "physical_bytes": 218,
+      "physical_sha256": "29cac949c6a715756a4a6a4e77bf9bbd2459b0bd40e2a2e92f2318db80921c25",
+      "s4_heads": 7,
+      "s5": 7,
+      "s7": 7,
+      "s8": 2,
+      "source_parcel_provenance": 700
+    },
+    {
+      "bounds": [
+        2800,
+        10,
+        3000,
+        80
+      ],
+      "catalogue_ordinal": 2,
+      "encoding": "zlib",
+      "logical_bytes": 190,
+      "offset": 627,
+      "page_sha256": "be0fc11a7517c8f1558c7291e776edc06824b87aff62bcf3d455b3db5410d2db",
+      "part": "C",
+      "physical_bytes": 118,
+      "physical_sha256": "e41c198399b35ac9ead176475e87b11f4d883cb7bb1031b1ee9f0738bd69fb97",
+      "s4_heads": 3,
+      "s5": 3,
+      "s7": 3,
+      "s8": 1,
+      "source_parcel_provenance": 702
+    }
+  ],
+  "container_sha256": "014b3cbf5e9dba38ac98dedfe8db11c558096cd3ba7105271fd164fc17730b99",
+  "edition_sha256": "f62d77f20602e1c7e087adcb03b050d19465c5673be28dfe60678edeb6f3da3d",
+  "geometry_sha256": "9c3bbbd3690b33ccd40c0ed3e1edd5eab6678ce4c9c6cc0b40582ce5133dd6fa",
+  "installable": false,
+  "lab_prefix_only": true,
+  "layout": "B",
+  "logical_S5": 15,
+  "native_accepted": false,
+  "physical_S5": 18,
+  "physical_S7": 18,
+  "physical_S8": 4,
+  "reciprocal_pairs": 3,
+  "release": "BLOCKER 001 / NO_GO",
+  "revision_sha256": "2ade79718a8c9ab4f8d3d8c8e7223868d1a0b4dd2983f4cdbb497a3ae8662b4b",
+  "root_bounds": [
+    1430,
+    -200,
+    3000,
+    200
+  ],
+  "schema": "omega018-held-mp0-receipt-v1",
+  "source_sha256": "d2af8b9d03c4608586dacd1815a23019520e47543ac735e48e28b9e8892cec83",
+  "unrepresented_policy": [
+    {
+      "binding": null,
+      "record_id": "node/1012/2",
+      "source": {
+        "id": 1012,
+        "members": [],
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "type": "node",
+        "version": 2
+      },
+      "status": "barrier-policy-unconfirmed"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3010/8",
+      "source": {
+        "id": 3010,
+        "members": [
+          [
+            "way",
+            2008,
+            "from"
+          ],
+          [
+            "way",
+            2007,
+            "via"
+          ],
+          [
+            "way",
+            2012,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 8
+      },
+      "status": "via-way-history-not-local"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3011/9",
+      "source": {
+        "id": 3011,
+        "members": [
+          [
+            "way",
+            2001,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction:conditional": "no_right_turn @ (Mo-Fr 07:00-09:00)",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 9
+      },
+      "status": "scope-conditional-or-exempt"
+    },
+    {
+      "binding": null,
+      "record_id": "way/2011/3",
+      "source": {
+        "id": 2011,
+        "members": [],
+        "tags": {
+          "access": "destination",
+          "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "access-policy-unconfirmed"
+    }
+  ]
+}

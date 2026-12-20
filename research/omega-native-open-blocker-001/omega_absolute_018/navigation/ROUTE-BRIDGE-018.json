@@ -1,0 +1,703 @@
+{
+  "foreign_edition_s8_rejected": true,
+  "gates_promoted": [],
+  "independent_algorithms_agree": true,
+  "layouts": {
+    "A": {
+      "container_sha256": "84e9cdc02584a618f94077d7df7080237eba8a8cba8350e652b5ff2dc3bd4c78",
+      "directed_logical_edges": 14,
+      "disabled_edition_sha256": "85217b02d3684c48e1984aa23fbf192bf707978a5900efc9c96ad00b0978384b",
+      "exact_s8_inputs": 2,
+      "gates_promoted": [],
+      "held_source_identities": [
+        [
+          "node",
+          7,
+          1
+        ],
+        [
+          "way",
+          107,
+          6
+        ]
+      ],
+      "media_created": false,
+      "native_RouteCalculation": false,
+      "native_SetDestination": false,
+      "native_route_finalization": false,
+      "profile_graph_revision_sha256": "02c19d03b43a7d24dede6a1545b840e19e136cf6d3b6840745e21f3abb9cb10e",
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega018-exact-disabled-container-route-differential-v1",
+      "scope": "constrained fictional positive metric; full typed vertices; partial S8; no repeated typed vertices; no consecutive same-edge reversal",
+      "witnesses": [
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 3,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 3,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 1461,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 1,
+              "first_offset": 219,
+              "last_offset": 0,
+              "logical_edge": "W2Y_S0",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 2,
+              "physical_s5": 3,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                500,
+                0,
+                0
+              ],
+              "typed_departure": [
+                620,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1023,
+              "direction_side": 1,
+              "first_offset": 1023,
+              "last_offset": 0,
+              "logical_edge": "W2V_S0",
+              "physical_arrival_s4": 4098,
+              "physical_departure_s4": 0,
+              "physical_s5": 0,
+              "rd": 1,
+              "reciprocal_physical_s5": 4098,
+              "stored_full_edge_units": 1023,
+              "typed_arrival": [
+                220,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 1,
+              "first_offset": 438,
+              "last_offset": 219,
+              "logical_edge": "W2T_S0",
+              "physical_arrival_s4": 4097,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4096,
+              "rd": 7,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                100,
+                0,
+                0
+              ],
+              "typed_departure": [
+                220,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 1899,
+          "row_count": 3,
+          "source": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 3,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4096,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2335,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 0,
+              "first_offset": 219,
+              "last_offset": 438,
+              "logical_edge": "W2T_S0",
+              "physical_arrival_s4": 4098,
+              "physical_departure_s4": 4097,
+              "physical_s5": 4096,
+              "rd": 7,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                220,
+                0,
+                0
+              ],
+              "typed_departure": [
+                100,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 437,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 437,
+              "logical_edge": "W2U_S0",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4097,
+              "rd": 6,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 437,
+              "typed_arrival": [
+                220,
+                120,
+                0
+              ],
+              "typed_departure": [
+                220,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1023,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1023,
+              "logical_edge": "W2W_S0",
+              "physical_arrival_s4": 1,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4099,
+              "rd": 4,
+              "reciprocal_physical_s5": 1,
+              "stored_full_edge_units": 1023,
+              "typed_arrival": [
+                500,
+                120,
+                0
+              ],
+              "typed_departure": [
+                220,
+                120,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 437,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 437,
+              "logical_edge": "W2X_S0",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 1,
+              "physical_s5": 2,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 437,
+              "typed_arrival": [
+                500,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                120,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 219,
+              "logical_edge": "W2Y_S0",
+              "physical_arrival_s4": 2,
+              "physical_departure_s4": 0,
+              "physical_s5": 3,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                620,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 2773,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4096,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 3,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4096,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4096,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        }
+      ]
+    },
+    "B": {
+      "container_sha256": "94a5bd7c80b51f7e81309fdc8e7706a42f9d6380fc0276408c00123996dd31d6",
+      "directed_logical_edges": 14,
+      "disabled_edition_sha256": "145116d30e4ce8c90b8cdbc0703534b325618bf9d3e771213b4e619a10a08001",
+      "exact_s8_inputs": 2,
+      "gates_promoted": [],
+      "held_source_identities": [
+        [
+          "node",
+          7,
+          1
+        ],
+        [
+          "way",
+          107,
+          6
+        ]
+      ],
+      "media_created": false,
+      "native_RouteCalculation": false,
+      "native_SetDestination": false,
+      "native_route_finalization": false,
+      "profile_graph_revision_sha256": "4f994d293ebc53b732b05481a1f2f7c06cacadbbb1099b61799aae400a8c1845",
+      "release": "BLOCKER 001 / NO_GO",
+      "schema": "omega018-exact-disabled-container-route-differential-v1",
+      "scope": "constrained fictional positive metric; full typed vertices; partial S8; no repeated typed vertices; no consecutive same-edge reversal",
+      "witnesses": [
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 1,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 1,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 1461,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 1,
+              "first_offset": 219,
+              "last_offset": 0,
+              "logical_edge": "W2Y_S0",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 2,
+              "physical_s5": 1,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                500,
+                0,
+                0
+              ],
+              "typed_departure": [
+                620,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1023,
+              "direction_side": 1,
+              "first_offset": 1023,
+              "last_offset": 0,
+              "logical_edge": "W2V_S0",
+              "physical_arrival_s4": 4098,
+              "physical_departure_s4": 0,
+              "physical_s5": 4,
+              "rd": 1,
+              "reciprocal_physical_s5": 4098,
+              "stored_full_edge_units": 1023,
+              "typed_arrival": [
+                220,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 1,
+              "first_offset": 438,
+              "last_offset": 219,
+              "logical_edge": "W2T_S0",
+              "physical_arrival_s4": 4097,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4100,
+              "rd": 7,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                100,
+                0,
+                0
+              ],
+              "typed_departure": [
+                220,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 1899,
+          "row_count": 3,
+          "source": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 1,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4100,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 2335,
+          "edge_pieces": [
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 0,
+              "first_offset": 219,
+              "last_offset": 438,
+              "logical_edge": "W2T_S0",
+              "physical_arrival_s4": 4098,
+              "physical_departure_s4": 4097,
+              "physical_s5": 4100,
+              "rd": 7,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                220,
+                0,
+                0
+              ],
+              "typed_departure": [
+                100,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 437,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 437,
+              "logical_edge": "W2U_S0",
+              "physical_arrival_s4": 4100,
+              "physical_departure_s4": 4098,
+              "physical_s5": 4099,
+              "rd": 6,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 437,
+              "typed_arrival": [
+                220,
+                120,
+                0
+              ],
+              "typed_departure": [
+                220,
+                0,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 1023,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 1023,
+              "logical_edge": "W2W_S0",
+              "physical_arrival_s4": 1,
+              "physical_departure_s4": 4100,
+              "physical_s5": 4097,
+              "rd": 4,
+              "reciprocal_physical_s5": 3,
+              "stored_full_edge_units": 1023,
+              "typed_arrival": [
+                500,
+                120,
+                0
+              ],
+              "typed_departure": [
+                220,
+                120,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 437,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 437,
+              "logical_edge": "W2X_S0",
+              "physical_arrival_s4": 0,
+              "physical_departure_s4": 1,
+              "physical_s5": 2,
+              "rd": 0,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 437,
+              "typed_arrival": [
+                500,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                120,
+                0
+              ]
+            },
+            {
+              "clipped_piece_units": 219,
+              "direction_side": 0,
+              "first_offset": 0,
+              "last_offset": 219,
+              "logical_edge": "W2Y_S0",
+              "physical_arrival_s4": 2,
+              "physical_departure_s4": 0,
+              "physical_s5": 1,
+              "rd": 2,
+              "reciprocal_physical_s5": null,
+              "stored_full_edge_units": 438,
+              "typed_arrival": [
+                620,
+                0,
+                0
+              ],
+              "typed_departure": [
+                500,
+                0,
+                0
+              ]
+            }
+          ],
+          "full_edge_length_sum": 2773,
+          "row_count": 5,
+          "source": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4100,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "FICTIONAL_METRIC_WITNESS",
+          "target": {
+            "claim": "EAST_DOOR",
+            "edge": "W2Y_S0",
+            "number": 42,
+            "owner_s5": 1,
+            "rd": 2,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        },
+        {
+          "clipped_stored_metric_units": 0,
+          "edge_pieces": [],
+          "full_edge_length_sum": null,
+          "row_count": 0,
+          "source": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4100,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          },
+          "status": "COINCIDENT_EXACT_S8_POSITION",
+          "target": {
+            "claim": "WEST_DOOR",
+            "edge": "W2T_S0",
+            "number": 20,
+            "owner_s5": 4100,
+            "rd": 7,
+            "s8_roadside": 0,
+            "stored_position": 219
+          }
+        }
+      ]
+    }
+  },
+  "logical_projection_sha256": "f2abaf875c6ea7b914c0b058fbfabe206ab7e41b304b0056526772652d59300e",
+  "media_created": false,
+  "named_causal_control": {
+    "control": "bridge",
+    "independent_osm_xml_topology": [
+      {
+        "counterfactual_metric_only_stored_units": 1461,
+        "excluded_candidate_never_written_as_route": true,
+        "forward_metric": 2335,
+        "layout": "A",
+        "retained_unrepresented_source_rules": [
+          [
+            "node",
+            7,
+            1
+          ],
+          [
+            "way",
+            107,
+            6
+          ]
+        ],
+        "reverse_metric": 1461,
+        "shorter_forward_candidate_denied": true,
+        "source_way_order_forward": [
+          101,
+          102,
+          104,
+          105,
+          106
+        ],
+        "typed_equal_xy_levels_disagree": true
+      },
+      {
+        "counterfactual_metric_only_stored_units": 1461,
+        "excluded_candidate_never_written_as_route": true,
+        "forward_metric": 2335,
+        "layout": "B",
+        "retained_unrepresented_source_rules": [
+          [
+            "node",
+            7,
+            1
+          ],
+          [
+            "way",
+            107,
+            6
+          ]
+        ],
+        "reverse_metric": 1461,
+        "shorter_forward_candidate_denied": true,
+        "source_way_order_forward": [
+          101,
+          102,
+          104,
+          105,
+          106
+        ],
+        "typed_equal_xy_levels_disagree": true
+      }
+    ]
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega018-exact-disabled-container-route-differential-v1",
+  "typed_s5_owner_or_reciprocal_changed": 12
+}
