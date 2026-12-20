@@ -1,0 +1,279 @@
+{
+  "accepted_gates": [],
+  "author_decision_sha256": "45821a2024f6773b9d4307228fe0e18d653508137bdfd086176b541a16a2b47f",
+  "base_commit": "1d0c3bd4f7d58ca0e9b35afd0eaf8d378a296880",
+  "categories": {
+    "9101": {
+      "declared_supplied_count": 3,
+      "label": "FICTIVE KIOSKS",
+      "mode": 1,
+      "primary_buckets": [
+        [
+          0,
+          1,
+          6751
+        ],
+        [
+          3,
+          1,
+          6826
+        ],
+        [
+          5,
+          1,
+          6900
+        ]
+      ],
+      "secondary_buckets": [
+        [
+          1,
+          1,
+          387
+        ],
+        [
+          27,
+          3,
+          462
+        ]
+      ]
+    },
+    "9102": {
+      "declared_supplied_count": 70,
+      "label": "FICTIVE CIVIC",
+      "mode": 2,
+      "primary_buckets": [
+        [
+          0,
+          68,
+          0
+        ],
+        [
+          5,
+          2,
+          6559
+        ]
+      ],
+      "secondary_buckets": [
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          27,
+          2,
+          193
+        ]
+      ]
+    }
+  },
+  "common_disabled_sha256": "4844688f8de7562d2c6c336436577cc64f1fc299afdd29d7cd56e7be481976b5",
+  "cty_records": 6,
+  "files": {
+    "CTY.NON_DRIVABLE.logical": {
+      "bytes": 1162,
+      "sha256": "2beb1cdddf86b811ca1851d291e3d60dac055cd869f58708a50a86fa80ffc2b5"
+    },
+    "PARCEL-31.NON_DRIVABLE.page": {
+      "bytes": 230,
+      "sha256": "798be2220339a12460ba019cc65469bc9f6e8f943f7d7311e63afef228b9d095"
+    },
+    "PARCEL-47.NON_DRIVABLE.page": {
+      "bytes": 230,
+      "sha256": "15e0fd4023616bc216c9f81184a2a50b7c45391acebad869a97670788543d7cc"
+    },
+    "PDX.NON_DRIVABLE.zip1": {
+      "bytes": 1007,
+      "sha256": "1e7383378049d6725ba992fa17accc09ab72100520e6cc9a6c26c6a785574533"
+    }
+  },
+  "graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6",
+  "graph_typed_edges": 8,
+  "h26_authored_real_points": 0,
+  "h26_changed": false,
+  "iso_created": false,
+  "live_CTY_open": false,
+  "live_PDX_open": false,
+  "negatives": {
+    "bad_zip1_trailing_physical_byte_refused": true,
+    "correct_shape_but_other_selector_refused": true,
+    "cross_role_count_mutation_refused": true,
+    "duplicate_civic_claim_refused": true,
+    "foreign_cty_revision_refused": true,
+    "global_to_file_relative_primary_offset_refused": true,
+    "implicit_secondary_selection_omission_refused": true,
+    "other_graph_revision_refused": true,
+    "reverse_primary_city_order_refused": true,
+    "second_catalogue_relative_secondary_offset_refused": true,
+    "secondary_key_does_not_own_xy_refused": true,
+    "unattested_selection_refused": true,
+    "unresolved_selector_refused": true,
+    "zero_one_positional_guess_off_exact_road_refused": true
+  },
+  "original_readonly": {
+    "cty_physical_sha256": "c18a135b1ae7c1bca715bd426a01bff2d508bf34e4b961163581b535898e7da7",
+    "header_and_row_data_copied": false,
+    "independent_primary_bounded_count": 1,
+    "mp0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+    "native_primary_bounded_control": {
+      "actual_comparator_calls": 6,
+      "actual_comparator_steps": 207,
+      "actual_row_decode_steps": 54,
+      "actual_row_filter_steps": 7,
+      "category": 4170,
+      "decoded_row_calls": 1,
+      "exact_city_rows_selected": 1,
+      "kind": "pinned_BeNeLux_original_positive",
+      "mode": 1,
+      "projection_steps": 72,
+      "query_equals_bucket_key": true,
+      "rows_in_candidate": 1,
+      "selection_branch": "0x11bc2b6"
+    },
+    "pdx_physical_sha256": "40e21b32ecf63790e93cff080601e60b949e162287abe120d8e2a0a0059d7726",
+    "source_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "zip1_pages": [
+      6581,
+      1885
+    ]
+  },
+  "pdx_logical_bytes": 8188,
+  "pdx_logical_sha256": "4023a988af7f4568da59d6b4c5b2cba1735790783d9fb3640e48015f088b71cc",
+  "pdx_selectors_inferred": false,
+  "pdxtype": 26,
+  "primary_secondary_rows": [
+    73,
+    8
+  ],
+  "road_approach_geometric_guess": false,
+  "roles": {
+    "CTY": "complete paired disabled ordinal/name probe; no real municipalities",
+    "PDX": "full disabled physical ZIP1, independent catalogues; not installed"
+  },
+  "schema": "omega016-reviewed-fict-pdx-v1",
+  "source": "fully fictional, non-OEM categories and no real address or approach data",
+  "status": "BLOCKER 001 / NO_GO",
+  "stock_readback": {
+    "primary_controls": [
+      {
+        "actual_comparator_calls": 3,
+        "actual_comparator_steps": 120,
+        "actual_row_decode_steps": 3672,
+        "actual_row_filter_steps": 849,
+        "category": 9102,
+        "decoded_row_calls": 68,
+        "exact_city_rows_selected": 35,
+        "kind": "mode2_contained_nonkey_city",
+        "mode": 2,
+        "projection_steps": 72,
+        "query_equals_bucket_key": false,
+        "rows_in_candidate": 68,
+        "selection_branch": "0x11bc2f8"
+      },
+      {
+        "actual_comparator_calls": 3,
+        "actual_comparator_steps": 120,
+        "actual_row_decode_steps": 3672,
+        "actual_row_filter_steps": 884,
+        "category": 9102,
+        "decoded_row_calls": 68,
+        "exact_city_rows_selected": 0,
+        "kind": "mode2_existing_CTY_empty_in_real_bucket",
+        "mode": 2,
+        "projection_steps": 72,
+        "query_equals_bucket_key": false,
+        "rows_in_candidate": 68,
+        "selection_branch": "0x11bc2f8"
+      },
+      {
+        "actual_comparator_calls": 3,
+        "actual_comparator_steps": 120,
+        "actual_row_decode_steps": 3672,
+        "actual_row_filter_steps": 882,
+        "category": 9102,
+        "decoded_row_calls": 68,
+        "exact_city_rows_selected": 2,
+        "kind": "mode2_complete_boundary_city_not_split",
+        "mode": 2,
+        "projection_steps": 72,
+        "query_equals_bucket_key": false,
+        "rows_in_candidate": 68,
+        "selection_branch": "0x11bc2f8"
+      },
+      {
+        "actual_comparator_calls": 1,
+        "actual_comparator_steps": 27,
+        "actual_row_decode_steps": 54,
+        "actual_row_filter_steps": 7,
+        "category": 9101,
+        "decoded_row_calls": 1,
+        "exact_city_rows_selected": 1,
+        "kind": "mode1_exact_existing_CTY_bucket",
+        "mode": 1,
+        "projection_steps": 72,
+        "query_equals_bucket_key": true,
+        "rows_in_candidate": 1,
+        "selection_branch": "0x11bc2b6"
+      },
+      {
+        "actual_comparator_calls": 2,
+        "actual_comparator_steps": 69,
+        "category": 9101,
+        "exact_city_rows_selected": 0,
+        "kind": "mode1_existing_CTY_sparse_miss",
+        "mode": 1,
+        "negative_branch": "0x11bc2d4",
+        "rows_in_candidate": 0
+      }
+    ],
+    "provider_calls_executed": false,
+    "same_xy_s5_catalogue_selector_diff_retained": true,
+    "scope": "real unchanged raw DEFLATE and NaviDB numeric windows; host provides exact checked data at cut points",
+    "secondary": {
+      "comparison_counts": [
+        2,
+        2,
+        3
+      ],
+      "iterations": 3131,
+      "negative_mode2_predecessor_instead": true,
+      "stock_cell_class": 7,
+      "stock_cells_visited": 12,
+      "stock_first_exact_cell": 27,
+      "stock_sparse_exact_miss": true
+    },
+    "secondary_only_row_retained": true,
+    "stock_header_identity_validated": false,
+    "tail_controls": {
+      "native_delta_controls": 3,
+      "native_delta_steps": 39,
+      "private_input_wire_tails_sha256": "44b0e83c0bc4076a717a3914c58d723138f6e72adf9dcc0c42f69da6644d09d6",
+      "stock_argument_projection_steps": 42,
+      "stock_five_word_projections": 3,
+      "stock_integer_projection_steps": 357,
+      "tail_reads": 60
+    },
+    "zip1_stock_raw_members": [
+      {
+        "stock_blocks": 1,
+        "stock_output_bytes": 3072,
+        "stock_output_sha256": "0540a84b4c76052fa0feb1ebb2b5ce23dde6e8c207b9c655233cd9a5200cb1b3",
+        "stored_host_passthrough": false
+      },
+      {
+        "stock_blocks": 1,
+        "stock_output_bytes": 3072,
+        "stock_output_sha256": "21125760b1d15b0d69d2cbf09ec6bcf30633cba1ec7fe8d3f69d7ea4f207c4e5",
+        "stored_host_passthrough": false
+      },
+      {
+        "stock_blocks": 1,
+        "stock_output_bytes": 2044,
+        "stock_output_sha256": "cb8dd7e035a9d4ba1913306f1a0aa5a4fbf1b41bdb727ed139c0382e354e86fe",
+        "stored_host_passthrough": false
+      }
+    ]
+  },
+  "zip1_pages": 3,
+  "zone_created": false
+}

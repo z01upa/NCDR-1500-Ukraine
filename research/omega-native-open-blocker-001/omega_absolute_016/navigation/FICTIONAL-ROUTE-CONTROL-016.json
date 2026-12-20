@@ -1,0 +1,138 @@
+{
+  "fixture_sha256": "42d1fc049e4ad34128b382ed6d0a6a629bf3ca0068f6c69e09037a4eed329fec",
+  "gates_promoted": [],
+  "held_source_identities": [
+    [
+      "node",
+      1012,
+      2
+    ],
+    [
+      "relation",
+      3010,
+      8
+    ],
+    [
+      "relation",
+      3011,
+      9
+    ],
+    [
+      "way",
+      2011,
+      3
+    ]
+  ],
+  "layouts": {
+    "A": {
+      "actual_departure_keys": [
+        2867200,
+        2867204,
+        2871298,
+        2871303,
+        2875393
+      ],
+      "comparison_not_vehicle_permission": true,
+      "dropping_history_hold_causes_false_availability_with_no_repeats": true,
+      "independent_sum_metric_units": 5845,
+      "logical_path": [
+        "FEED",
+        "BLUE",
+        "B_LINK",
+        "GREEN",
+        "C_THROUGH"
+      ],
+      "negative_vertex_simple_pairs": [
+        [
+          "CEND",
+          "WEST"
+        ],
+        [
+          "WEST",
+          "CBAD"
+        ],
+        [
+          "B_DROP",
+          "CEND"
+        ],
+        [
+          "WEST",
+          "UPPER_SPUR"
+        ]
+      ],
+      "permissive_same_history_search_used_repeated_vertices": true,
+      "revision_sha256": "c5e6a4b3b085c12255960356d15b7e240b9e14d5db10cb7228145f33c5cf609d",
+      "typed_reciprocal_seams": [
+        [
+          "BLUE",
+          2867204,
+          2871296
+        ],
+        [
+          "GREEN",
+          2871303,
+          2875392
+        ]
+      ]
+    },
+    "B": {
+      "actual_departure_keys": [
+        2867206,
+        2867202,
+        2871301,
+        2871296,
+        2875393
+      ],
+      "comparison_not_vehicle_permission": true,
+      "dropping_history_hold_causes_false_availability_with_no_repeats": true,
+      "independent_sum_metric_units": 5845,
+      "logical_path": [
+        "FEED",
+        "BLUE",
+        "B_LINK",
+        "GREEN",
+        "C_THROUGH"
+      ],
+      "negative_vertex_simple_pairs": [
+        [
+          "CEND",
+          "WEST"
+        ],
+        [
+          "WEST",
+          "CBAD"
+        ],
+        [
+          "B_DROP",
+          "CEND"
+        ],
+        [
+          "WEST",
+          "UPPER_SPUR"
+        ]
+      ],
+      "permissive_same_history_search_used_repeated_vertices": true,
+      "revision_sha256": "bba0c008e92add9b2002bdf028829458d1ad4145aa91ccb9e3d84bf891c0f6ce",
+      "typed_reciprocal_seams": [
+        [
+          "BLUE",
+          2867202,
+          2871303
+        ],
+        [
+          "GREEN",
+          2871296,
+          2875394
+        ]
+      ]
+    }
+  },
+  "logical_path_invariant_with_changed_physical_keys": true,
+  "mixed_layout_binding_rejected": true,
+  "native_SetDestination_or_RouteCalculation": false,
+  "native_provider": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "route_finalization_complete": false,
+  "schema": "omega016-fictional-two-seam-route-comparator-v1",
+  "wire_readback_code_sha256": "656b455e5c46b84fa7670cfc078a175fc408609d405424700808f8974d05618e"
+}

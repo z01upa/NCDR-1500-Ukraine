@@ -1,0 +1,66 @@
+{
+  "schema": "OMEGA016.provider-dependencies.v1",
+  "based_on": "1d0c3bd4f7d58ca0e9b35afd0eaf8d378a296880",
+  "status": "BLOCKER 001 / NO_GO",
+  "native_acceptance_delta": [],
+  "original_rom_reference": {
+    "role": "offline oracle, not a live byte observation",
+    "path": "\\Windows\\LK841_17.fnt",
+    "ordinal": 4,
+    "bytes": 6663,
+    "prefix_bytes": 64,
+    "prefix_sha256": "4218763263bba92a61700b55546c581e7e7fd1286cb89245cf75505181a49553",
+    "full_sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e"
+  },
+  "layers": {
+    "OEM NK": {
+      "confirmed": "detached stock process and scheduled initial thread in OMEGA010",
+      "missing": "supported continuous OEM session through stock service startup"
+    },
+    "FILESYS": {
+      "confirmed": "detached attach/initialization prefix and static service dependency graph",
+      "missing": "actual running FILESYS with native synchronization and memory initialization"
+    },
+    "W32A": {
+      "confirmed": "structural CreateAPISet and registration call sites; open dispatch class 20 method 9",
+      "missing": "same-session registration and observed ordinary client open returning a live file object"
+    },
+    "W32H": {
+      "confirmed": "structural ROM/object-store handle dispatch, separate from CDFS object",
+      "missing": "trusted read and close provenance for the actual handle returned by the ordinary same-session client"
+    },
+    "CDFS / FSDMGR": {
+      "confirmed": "structural registered-volume to PFSD to CDFS to HFSD pathway; standalone optical controls separately",
+      "missing": "stock mount and CDFS object on the actual CD_7184 medium, with same-volume provenance for opens, reads and closes"
+    },
+    "Data Manager": {
+      "confirmed": "distinct storage-provider and application-consumer boundaries",
+      "missing": "actual registered edition and region, opens and reads of the exact original MP0, FEA and address resources through the live provider"
+    },
+    "Navigation": {
+      "confirmed": "stock local edge fields and endpoint handling in OMEGA015, no provider continuation",
+      "missing": "genuine current-thread context and current live provider; completed SetDestination and RouteCalculation on exact edition"
+    },
+    "Atlas": {
+      "confirmed": "component-level geometry/layout inputs and dependencies",
+      "missing": "live Data Manager and exact MP0/FEA, initialized graphics owner/surface, full actual frame"
+    }
+  },
+  "handoff_record_requirements": [
+    "observer-backed matched boot and operating mode with an unchanged OEM image",
+    "actual calling process and thread from that boot",
+    "actual producer type and lifecycle generation for this file object",
+    "for CDFS, the mounted volume and concrete media insertion generation",
+    "logical resource path and independently pinned exact source and expected bytes",
+    "actual returned length and bytes consumed through the same provider",
+    "successful close, fresh reopen, separate EOF and missing-file observations",
+    "live map region registration and exact resource revision before route or atlas"
+  ],
+  "limits": [
+    "ordinary Linux fstat identity and flock are never OEM evidence",
+    "desktop PE32+ compilation is not Win32 execution, Windows CE SDK compatibility or CE startup",
+    "correct path, length and prefix are not sufficient to establish a unique file-object or medium identity",
+    "a digest is a comparison to an independent source, not a signature or a proof of service authenticity",
+    "same numeric object type or numeric handle in different generations does not prove identical file provenance"
+  ]
+}

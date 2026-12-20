@@ -1,0 +1,657 @@
+{
+  "actual_forward_arm_checks": {
+    "A": {
+      "count": 7,
+      "native_candidate_records_sha256": "d70bb60f72c5d19cd8fbc53480340866d544fde4ef9e1d0afa2597874e0641d6"
+    },
+    "B": {
+      "count": 8,
+      "native_candidate_records_sha256": "76b691bee552f560ef6ab6a9c238c87bf1e38a02710fe074ddab351da5352499"
+    }
+  },
+  "base_commit": "1d0c3bd4f7d58ca0e9b35afd0eaf8d378a296880",
+  "comparison_prior": "https://github.com/z01upa/NCDR-1500-Ukraine/pull/3#issuecomment-7887219653",
+  "dependency": "edd0b251501b7808e5df2c238df8ccba84c4c3cabda159dbdc7a080362192dc0",
+  "fork_differential": {
+    "native_raw_goal_order_is_not_demonstrated_final_cost_order": true,
+    "only_wing_relative_arm_slot_differences_row_slot_before_slot_after": {
+      "A-late__A-equal": [
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "A-middle__A-equal": [
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "A-middle__A-late": [
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          3
+        ]
+      ]
+    },
+    "ordered_typed_S4_keys_and_edge_metric_words_unchanged": true,
+    "original_lower_additive_path_can_have_greater_raw_goal": true,
+    "same_path_has_identical_retained_bytes": false,
+    "same_typed_path_moves_across_competing_candidate_when_seam_moves": true
+  },
+  "frozen_native_sections": {
+    "coredll_text_sha256": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+    "harness_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+    "nav_data_sha256": "f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3",
+    "nav_ro_sha256": "87de7ed999f8a2daa6b453095e388db9296d6714050f3d2abb304caf70df8751",
+    "nav_text_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9"
+  },
+  "gates_promoted": [],
+  "linked_original_code": {
+    "copied_goal_score_offset": "+0x08 -> +0x20",
+    "endpoint_entry": "0x010724b4",
+    "goal_sorted_list": "0x010720D4..0x01072102",
+    "goal_wing_trim_and_score": "0x01071E82..0x01071F38",
+    "numeric_copy_ends_before_first_wing_call": "0x01072174",
+    "opposite_match": "0x01071FA8..0x010720D2",
+    "ordinary_provider_entry": "0x00ffb7ec",
+    "post_object_allocation_copy_numeric_slice": "0x01072156..0x01072172",
+    "predecessor_row_stores": "0x01072246..0x010723E8",
+    "provider_prerequisite_call_stop_before": "0x00ffb7fc",
+    "provider_prerequisite_unexecuted_target": "0x0101213c",
+    "row_loop_start": "0x01072246",
+    "trim_leaf_entry": "0x01072428",
+    "unexecuted_foreign_provider_helper": "0x01019794",
+    "unexecuted_goal_object_allocator": "0x01041EE4",
+    "unexecuted_segment_buffer_allocator": "0x01041FE8"
+  },
+  "local_native_records": [
+    {
+      "additive_numeric_candidate_comparison": 62,
+      "both_ends_recorded_on_one_host_owned_object": true,
+      "count_distinct_physical_S5": 7,
+      "label": "A-middle",
+      "meeting_edge_index": 3,
+      "native_history_sha256s": [
+        "98630179bdc24314621848d724718915e544cc6dcca0bf0f9f4452d01201f7f9",
+        "7cc51f45fa6fdb8da274d6e3c5b5b49a1e909f074698ac2752c83847e5df96ff"
+      ],
+      "native_join_steps": [
+        27,
+        26
+      ],
+      "native_meeting_lookups": [
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 183
+        },
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 193
+        }
+      ],
+      "native_raw_goal_score": 72,
+      "native_result_record_initial_score": 72,
+      "native_result_record_row_count": 8,
+      "native_result_record_score_through_detached_row_frontier": 72,
+      "no_live_allocation_or_provider_call": true,
+      "ordered_retained_raw_rows_sha256": "778aafe84b7fa59645362e1687cf7aeda678d4d44913fa7aa4222d84ec0e3c1a",
+      "original_typed_path_sha256": "5bbaa009fd9d16f83a3bceaaa1ca2b41adb9cfc49773447ea5c33a69bf1285b9",
+      "path": "A",
+      "retained_wings": [
+        {
+          "count_after": 4,
+          "endpoint_marker": 2,
+          "rows": 4,
+          "score_field_at_cut": 72,
+          "steps": 278,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 12,
+          "unused_capacity": 2
+        },
+        {
+          "count_after": 8,
+          "endpoint_marker": 1,
+          "rows": 4,
+          "score_field_at_cut": 72,
+          "steps": 281,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 12,
+          "unused_capacity": 1
+        }
+      ],
+      "shared_numeric_contribution": 10,
+      "stock_goal_copy_steps": 14,
+      "stored_S5_length_units": 1384,
+      "verified_original_slots": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "additive_numeric_candidate_comparison": 63,
+      "both_ends_recorded_on_one_host_owned_object": true,
+      "count_distinct_physical_S5": 8,
+      "label": "B-late",
+      "meeting_edge_index": 5,
+      "native_history_sha256s": [
+        "def7b02ac942e2d7d1d5f66ab99323f49279d8f8a9098bfd29c2af80c581eaa7",
+        "9f8e2d9debe86c1fdbe4fb764399f41307f8e3f192658eb92c14f9485a5196a1"
+      ],
+      "native_join_steps": [
+        27,
+        26
+      ],
+      "native_meeting_lookups": [
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 183
+        },
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 193
+        }
+      ],
+      "native_raw_goal_score": 65,
+      "native_result_record_initial_score": 65,
+      "native_result_record_row_count": 9,
+      "native_result_record_score_through_detached_row_frontier": 65,
+      "no_live_allocation_or_provider_call": true,
+      "ordered_retained_raw_rows_sha256": "4122648e83a5e688ea16843255e5aac02fd4ba2251649df38043eb9791743a35",
+      "original_typed_path_sha256": "3c262c5e94db2f616a781fb20f9e8482437cda79c839fb895b3f0e92be0f0b8f",
+      "path": "B",
+      "retained_wings": [
+        {
+          "count_after": 6,
+          "endpoint_marker": 2,
+          "rows": 6,
+          "score_field_at_cut": 65,
+          "steps": 364,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 18,
+          "unused_capacity": 2
+        },
+        {
+          "count_after": 9,
+          "endpoint_marker": 1,
+          "rows": 3,
+          "score_field_at_cut": 65,
+          "steps": 238,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 9,
+          "unused_capacity": 1
+        }
+      ],
+      "shared_numeric_contribution": 2,
+      "stock_goal_copy_steps": 14,
+      "stored_S5_length_units": 1398,
+      "verified_original_slots": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "additive_numeric_candidate_comparison": 62,
+      "both_ends_recorded_on_one_host_owned_object": true,
+      "count_distinct_physical_S5": 7,
+      "label": "A-late",
+      "meeting_edge_index": 5,
+      "native_history_sha256s": [
+        "def7b02ac942e2d7d1d5f66ab99323f49279d8f8a9098bfd29c2af80c581eaa7",
+        "3ff5906e46883939a626f046f54503de6270e0bf9d7e6ba2b939439a25414599"
+      ],
+      "native_join_steps": [
+        27,
+        26
+      ],
+      "native_meeting_lookups": [
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 183
+        },
+        {
+          "bucket_positions_checked": 2,
+          "returned_reverse_history": true,
+          "stock_instructions": 193
+        }
+      ],
+      "native_raw_goal_score": 64,
+      "native_result_record_initial_score": 64,
+      "native_result_record_row_count": 8,
+      "native_result_record_score_through_detached_row_frontier": 64,
+      "no_live_allocation_or_provider_call": true,
+      "ordered_retained_raw_rows_sha256": "5421d9db92af0d44c198ea0d25db4266bf7e8fce3b27d9095ecfe4b6bc7c1aed",
+      "original_typed_path_sha256": "5bbaa009fd9d16f83a3bceaaa1ca2b41adb9cfc49773447ea5c33a69bf1285b9",
+      "path": "A",
+      "retained_wings": [
+        {
+          "count_after": 6,
+          "endpoint_marker": 2,
+          "rows": 6,
+          "score_field_at_cut": 64,
+          "steps": 364,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 18,
+          "unused_capacity": 2
+        },
+        {
+          "count_after": 8,
+          "endpoint_marker": 1,
+          "rows": 2,
+          "score_field_at_cut": 64,
+          "steps": 195,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 6,
+          "unused_capacity": 1
+        }
+      ],
+      "shared_numeric_contribution": 2,
+      "stock_goal_copy_steps": 14,
+      "stored_S5_length_units": 1384,
+      "verified_original_slots": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "additive_numeric_candidate_comparison": 62,
+      "both_ends_recorded_on_one_host_owned_object": true,
+      "count_distinct_physical_S5": 7,
+      "label": "A-equal",
+      "meeting_edge_index": 4,
+      "native_history_sha256s": [
+        "b4b16932c66e1f977351ac199641af7ac95e4745d5612c3e2e86c6005d0aa5ea",
+        "f3c3d66fad040d09200cba9793e52ae872e0f3b3bbb21288054759ffcc8318de"
+      ],
+      "native_join_steps": [
+        27,
+        26
+      ],
+      "native_meeting_lookups": [
+        {
+          "bucket_positions_checked": 3,
+          "returned_reverse_history": true,
+          "stock_instructions": 183
+        },
+        {
+          "bucket_positions_checked": 3,
+          "returned_reverse_history": true,
+          "stock_instructions": 193
+        }
+      ],
+      "native_raw_goal_score": 72,
+      "native_result_record_initial_score": 72,
+      "native_result_record_row_count": 8,
+      "native_result_record_score_through_detached_row_frontier": 72,
+      "no_live_allocation_or_provider_call": true,
+      "ordered_retained_raw_rows_sha256": "0a8d766aea9cff8f9ec3d7efaf2f23c008d435fb141998e268d60c4d83a1ac4d",
+      "original_typed_path_sha256": "5bbaa009fd9d16f83a3bceaaa1ca2b41adb9cfc49773447ea5c33a69bf1285b9",
+      "path": "A",
+      "retained_wings": [
+        {
+          "count_after": 5,
+          "endpoint_marker": 2,
+          "rows": 5,
+          "score_field_at_cut": 72,
+          "steps": 321,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 15,
+          "unused_capacity": 2
+        },
+        {
+          "count_after": 8,
+          "endpoint_marker": 1,
+          "rows": 3,
+          "score_field_at_cut": 72,
+          "steps": 238,
+          "stopped_before_provider_prerequisite": true,
+          "stores": 9,
+          "unused_capacity": 1
+        }
+      ],
+      "shared_numeric_contribution": 10,
+      "stock_goal_copy_steps": 14,
+      "stored_S5_length_units": 1384,
+      "verified_original_slots": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    }
+  ],
+  "maneuvers_executed": false,
+  "mode3_distinct_paths_with_equal_raw_score": {
+    "records": [
+      {
+        "additive_numeric_candidate_comparison": 18,
+        "both_ends_recorded_on_one_host_owned_object": true,
+        "count_distinct_physical_S5": 7,
+        "label": "A-late",
+        "meeting_edge_index": 5,
+        "native_candidate_gate_records_sha256": "739c40f5e702244f250a5e9d6d855fbb84da640ff1221ac51cd72366c143ea96",
+        "native_history_sha256s": [
+          "4d1afd868ae177ab702fbfdbdf4f1c64b88573e02fd95fa17e962e70da4f429d",
+          "db514b70756ef10370512dcfd9a433860db543e7712ddecb5d65e24dda3708de"
+        ],
+        "native_join_steps": [
+          27,
+          26
+        ],
+        "native_meeting_lookups": [
+          {
+            "bucket_positions_checked": 2,
+            "returned_reverse_history": true,
+            "stock_instructions": 183
+          },
+          {
+            "bucket_positions_checked": 2,
+            "returned_reverse_history": true,
+            "stock_instructions": 193
+          }
+        ],
+        "native_raw_goal_score": 19,
+        "native_result_record_initial_score": 19,
+        "native_result_record_row_count": 8,
+        "native_result_record_score_through_detached_row_frontier": 19,
+        "no_live_allocation_or_provider_call": true,
+        "ordered_retained_raw_rows_sha256": "5421d9db92af0d44c198ea0d25db4266bf7e8fce3b27d9095ecfe4b6bc7c1aed",
+        "original_typed_path_sha256": "5bbaa009fd9d16f83a3bceaaa1ca2b41adb9cfc49773447ea5c33a69bf1285b9",
+        "path": "A",
+        "retained_wings": [
+          {
+            "count_after": 6,
+            "endpoint_marker": 2,
+            "rows": 6,
+            "score_field_at_cut": 19,
+            "steps": 364,
+            "stopped_before_provider_prerequisite": true,
+            "stores": 18,
+            "unused_capacity": 2
+          },
+          {
+            "count_after": 8,
+            "endpoint_marker": 1,
+            "rows": 2,
+            "score_field_at_cut": 19,
+            "steps": 195,
+            "stopped_before_provider_prerequisite": true,
+            "stores": 6,
+            "unused_capacity": 1
+          }
+        ],
+        "shared_numeric_contribution": 1,
+        "stock_goal_copy_steps": 14,
+        "stored_S5_length_units": 1384,
+        "verified_original_slots": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "additive_numeric_candidate_comparison": 18,
+        "both_ends_recorded_on_one_host_owned_object": true,
+        "count_distinct_physical_S5": 8,
+        "label": "B-late",
+        "meeting_edge_index": 5,
+        "native_candidate_gate_records_sha256": "b5efb1604430bfb7927ebcbc81da342881c49d56fb8c75341934c268adbe9dc9",
+        "native_history_sha256s": [
+          "4d1afd868ae177ab702fbfdbdf4f1c64b88573e02fd95fa17e962e70da4f429d",
+          "4c36532bed56dae418fe8ef82b9c6167b124dcc95a85f9fe7a98fd7b496be986"
+        ],
+        "native_join_steps": [
+          27,
+          26
+        ],
+        "native_meeting_lookups": [
+          {
+            "bucket_positions_checked": 2,
+            "returned_reverse_history": true,
+            "stock_instructions": 183
+          },
+          {
+            "bucket_positions_checked": 2,
+            "returned_reverse_history": true,
+            "stock_instructions": 193
+          }
+        ],
+        "native_raw_goal_score": 19,
+        "native_result_record_initial_score": 19,
+        "native_result_record_row_count": 9,
+        "native_result_record_score_through_detached_row_frontier": 19,
+        "no_live_allocation_or_provider_call": true,
+        "ordered_retained_raw_rows_sha256": "4122648e83a5e688ea16843255e5aac02fd4ba2251649df38043eb9791743a35",
+        "original_typed_path_sha256": "3c262c5e94db2f616a781fb20f9e8482437cda79c839fb895b3f0e92be0f0b8f",
+        "path": "B",
+        "retained_wings": [
+          {
+            "count_after": 6,
+            "endpoint_marker": 2,
+            "rows": 6,
+            "score_field_at_cut": 19,
+            "steps": 364,
+            "stopped_before_provider_prerequisite": true,
+            "stores": 18,
+            "unused_capacity": 2
+          },
+          {
+            "count_after": 9,
+            "endpoint_marker": 1,
+            "rows": 3,
+            "score_field_at_cut": 19,
+            "steps": 238,
+            "stopped_before_provider_prerequisite": true,
+            "stores": 9,
+            "unused_capacity": 1
+          }
+        ],
+        "shared_numeric_contribution": 1,
+        "stock_goal_copy_steps": 14,
+        "stored_S5_length_units": 1398,
+        "verified_original_slots": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "stable_arrival_orders": [
+      {
+        "final_label_score_order": [
+          [
+            "A-late",
+            19
+          ],
+          [
+            "B-late",
+            19
+          ]
+        ],
+        "insertions": 2,
+        "stable_at_equal_score": true,
+        "stock_instructions_per_insert": [
+          12,
+          21
+        ]
+      },
+      {
+        "final_label_score_order": [
+          [
+            "B-late",
+            19
+          ],
+          [
+            "A-late",
+            19
+          ]
+        ],
+        "insertions": 2,
+        "stable_at_equal_score": true,
+        "stock_instructions_per_insert": [
+          12,
+          21
+        ]
+      }
+    ]
+  },
+  "mode_numeric": 0,
+  "native_SetDestination_or_RouteCalculation": false,
+  "new_full_release_criteria": [],
+  "original_BeNeLux_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+  "original_MP0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+  "original_same_ordered_typed_vertices_at_endpoints": true,
+  "parcel": 93,
+  "parcel_sha256": "387065eb4b5882a2e3acb0237f2d6f6978253bd29b692883d6829ff8d5eea8dc",
+  "physical_acceptance": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "route_calculation_live": false,
+  "route_finalization_complete": false,
+  "schema": "omega016-native-goal-encounter-v1",
+  "scope": "One pinned original in two separate local modes; bounded stock slices. Host supplies the candidates, memory and meeting scheduling. Local forward checks are not global route permissions. First copy of raw score is not final cost; instructions stop before provider prerequisite. No final time, route, maneuver or driving.",
+  "stock_local_goal_list_order_permutations": [
+    {
+      "final_label_score_order": [
+        [
+          "B-late",
+          65
+        ],
+        [
+          "A-middle",
+          72
+        ],
+        [
+          "A-equal",
+          72
+        ]
+      ],
+      "insertions": 3,
+      "stable_at_equal_score": true,
+      "stock_instructions_per_insert": [
+        12,
+        16,
+        29
+      ]
+    },
+    {
+      "final_label_score_order": [
+        [
+          "B-late",
+          65
+        ],
+        [
+          "A-equal",
+          72
+        ],
+        [
+          "A-middle",
+          72
+        ]
+      ],
+      "insertions": 3,
+      "stable_at_equal_score": true,
+      "stock_instructions_per_insert": [
+        12,
+        16,
+        29
+      ]
+    },
+    {
+      "final_label_score_order": [
+        [
+          "A-late",
+          64
+        ],
+        [
+          "B-late",
+          65
+        ],
+        [
+          "A-middle",
+          72
+        ],
+        [
+          "A-equal",
+          72
+        ]
+      ],
+      "insertions": 4,
+      "stable_at_equal_score": true,
+      "stock_instructions_per_insert": [
+        12,
+        16,
+        16,
+        37
+      ]
+    },
+    {
+      "final_label_score_order": [
+        [
+          "A-late",
+          64
+        ],
+        [
+          "B-late",
+          65
+        ],
+        [
+          "A-equal",
+          72
+        ],
+        [
+          "A-middle",
+          72
+        ]
+      ],
+      "insertions": 4,
+      "stable_at_equal_score": true,
+      "stock_instructions_per_insert": [
+        12,
+        16,
+        25,
+        37
+      ]
+    }
+  ]
+}

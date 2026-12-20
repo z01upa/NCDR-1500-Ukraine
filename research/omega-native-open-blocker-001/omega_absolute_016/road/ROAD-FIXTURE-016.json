@@ -1,0 +1,814 @@
+{
+  "edges": [
+    [
+      "FEED",
+      "WEST",
+      "JOIN",
+      4,
+      0,
+      2000,
+      3,
+      0
+    ],
+    [
+      "FEED_ALT",
+      "WEST_ALT",
+      "JOIN",
+      5,
+      3,
+      2001,
+      3,
+      0
+    ],
+    [
+      "N",
+      "JOIN",
+      "NORTH",
+      7,
+      1,
+      2002,
+      3,
+      0
+    ],
+    [
+      "FORK",
+      "SOUTH",
+      "JOIN",
+      4,
+      0,
+      2003,
+      3,
+      0
+    ],
+    [
+      "BLUE",
+      "JOIN",
+      "BLOW",
+      4,
+      0,
+      2004,
+      3,
+      0
+    ],
+    [
+      "RED",
+      "JOIN",
+      "BUP",
+      4,
+      0,
+      2005,
+      3,
+      0
+    ],
+    [
+      "UP_ROUTE",
+      "UPPER",
+      "UPPER_SPUR",
+      5,
+      3,
+      2006,
+      3,
+      0
+    ],
+    [
+      "B_LINK",
+      "BLOW",
+      "BJ",
+      4,
+      0,
+      2007,
+      3,
+      0
+    ],
+    [
+      "B_SPUR",
+      "BLOW",
+      "B_DROP",
+      5,
+      3,
+      2008,
+      3,
+      0
+    ],
+    [
+      "RED_LINK",
+      "BUP",
+      "BJ",
+      4,
+      0,
+      2009,
+      3,
+      0
+    ],
+    [
+      "RED_CHEAP",
+      "BUP",
+      "B_UP_END",
+      7,
+      1,
+      2010,
+      3,
+      0
+    ],
+    [
+      "B_ALT_WAY",
+      "B_ALT",
+      "BJ",
+      5,
+      3,
+      2011,
+      3,
+      0
+    ],
+    [
+      "GREEN",
+      "BJ",
+      "CJ",
+      4,
+      0,
+      2012,
+      3,
+      0
+    ],
+    [
+      "C_THROUGH",
+      "CJ",
+      "CEND",
+      4,
+      0,
+      2013,
+      3,
+      0
+    ],
+    [
+      "C_WRONG",
+      "CJ",
+      "CBAD",
+      5,
+      3,
+      2014,
+      3,
+      0
+    ]
+  ],
+  "layouts": {
+    "A": {
+      "arm_order": {
+        "BJ": [
+          "B_LINK",
+          "RED_LINK",
+          "B_ALT_WAY",
+          "GREEN"
+        ],
+        "BLOW": [
+          "BLUE",
+          "B_LINK",
+          "B_SPUR"
+        ],
+        "BUP": [
+          "RED",
+          "RED_LINK",
+          "RED_CHEAP"
+        ],
+        "B_ALT": [
+          "B_ALT_WAY"
+        ],
+        "B_DROP": [
+          "B_SPUR"
+        ],
+        "B_UP_END": [
+          "RED_CHEAP"
+        ],
+        "CBAD": [
+          "C_WRONG"
+        ],
+        "CEND": [
+          "C_THROUGH"
+        ],
+        "CJ": [
+          "GREEN",
+          "C_THROUGH",
+          "C_WRONG"
+        ],
+        "JOIN": [
+          "FEED",
+          "FEED_ALT",
+          "N",
+          "FORK",
+          "BLUE",
+          "RED"
+        ],
+        "NORTH": [
+          "N"
+        ],
+        "SOUTH": [
+          "FORK"
+        ],
+        "UPPER": [
+          "UP_ROUTE"
+        ],
+        "UPPER_SPUR": [
+          "UP_ROUTE"
+        ],
+        "WEST": [
+          "FEED"
+        ],
+        "WEST_ALT": [
+          "FEED_ALT"
+        ]
+      },
+      "edge_order": {
+        "A": [
+          "FEED",
+          "FEED_ALT",
+          "N",
+          "FORK",
+          "BLUE",
+          "RED",
+          "UP_ROUTE"
+        ],
+        "B": [
+          "BLUE",
+          "RED",
+          "B_LINK",
+          "B_SPUR",
+          "RED_LINK",
+          "RED_CHEAP",
+          "B_ALT_WAY",
+          "GREEN"
+        ],
+        "C": [
+          "GREEN",
+          "C_THROUGH",
+          "C_WRONG"
+        ]
+      }
+    },
+    "B": {
+      "arm_order": {
+        "BJ": [
+          "GREEN",
+          "B_ALT_WAY",
+          "RED_LINK",
+          "B_LINK"
+        ],
+        "BLOW": [
+          "B_SPUR",
+          "B_LINK",
+          "BLUE"
+        ],
+        "BUP": [
+          "RED_CHEAP",
+          "RED_LINK",
+          "RED"
+        ],
+        "B_ALT": [
+          "B_ALT_WAY"
+        ],
+        "B_DROP": [
+          "B_SPUR"
+        ],
+        "B_UP_END": [
+          "RED_CHEAP"
+        ],
+        "CBAD": [
+          "C_WRONG"
+        ],
+        "CEND": [
+          "C_THROUGH"
+        ],
+        "CJ": [
+          "C_WRONG",
+          "C_THROUGH",
+          "GREEN"
+        ],
+        "JOIN": [
+          "RED",
+          "BLUE",
+          "FORK",
+          "N",
+          "FEED_ALT",
+          "FEED"
+        ],
+        "NORTH": [
+          "N"
+        ],
+        "SOUTH": [
+          "FORK"
+        ],
+        "UPPER": [
+          "UP_ROUTE"
+        ],
+        "UPPER_SPUR": [
+          "UP_ROUTE"
+        ],
+        "WEST": [
+          "FEED"
+        ],
+        "WEST_ALT": [
+          "FEED_ALT"
+        ]
+      },
+      "edge_order": {
+        "A": [
+          "UP_ROUTE",
+          "RED",
+          "BLUE",
+          "FORK",
+          "N",
+          "FEED_ALT",
+          "FEED"
+        ],
+        "B": [
+          "GREEN",
+          "B_ALT_WAY",
+          "RED_CHEAP",
+          "RED_LINK",
+          "B_SPUR",
+          "B_LINK",
+          "RED",
+          "BLUE"
+        ],
+        "C": [
+          "C_WRONG",
+          "C_THROUGH",
+          "GREEN"
+        ]
+      }
+    }
+  },
+  "nodes": [
+    [
+      "WEST",
+      "A",
+      -600,
+      0,
+      0,
+      1000,
+      2
+    ],
+    [
+      "WEST_ALT",
+      "A",
+      -300,
+      60,
+      0,
+      1001,
+      2
+    ],
+    [
+      "JOIN",
+      "A",
+      0,
+      0,
+      0,
+      1002,
+      2
+    ],
+    [
+      "NORTH",
+      "A",
+      -160,
+      200,
+      0,
+      1003,
+      2
+    ],
+    [
+      "SOUTH",
+      "A",
+      -200,
+      -200,
+      0,
+      1004,
+      2
+    ],
+    [
+      "UPPER",
+      "A",
+      0,
+      0,
+      1,
+      1005,
+      2
+    ],
+    [
+      "UPPER_SPUR",
+      "A",
+      90,
+      80,
+      1,
+      1006,
+      2
+    ],
+    [
+      "BLOW",
+      "B",
+      300,
+      0,
+      -3,
+      1007,
+      2
+    ],
+    [
+      "BUP",
+      "B",
+      300,
+      0,
+      -2,
+      1008,
+      2
+    ],
+    [
+      "BJ",
+      "B",
+      550,
+      0,
+      0,
+      1009,
+      2
+    ],
+    [
+      "B_DROP",
+      "B",
+      310,
+      160,
+      0,
+      1010,
+      2
+    ],
+    [
+      "B_ALT",
+      "B",
+      460,
+      -120,
+      0,
+      1011,
+      2
+    ],
+    [
+      "B_UP_END",
+      "B",
+      440,
+      80,
+      1,
+      1012,
+      2
+    ],
+    [
+      "CJ",
+      "C",
+      800,
+      10,
+      0,
+      1013,
+      2
+    ],
+    [
+      "CEND",
+      "C",
+      1000,
+      0,
+      0,
+      1014,
+      2
+    ],
+    [
+      "CBAD",
+      "C",
+      1000,
+      80,
+      0,
+      1015,
+      2
+    ]
+  ],
+  "parcels": {
+    "A": 700,
+    "B": 701,
+    "C": 702
+  },
+  "records": [
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "RED",
+          0
+        ]
+      ],
+      "kind": "no_turn",
+      "original": {
+        "id": 3000,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2005,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      }
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "N",
+          0
+        ]
+      ],
+      "kind": "no_turn",
+      "original": {
+        "id": 3001,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      }
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "N",
+          0
+        ],
+        [
+          "BLUE",
+          0
+        ]
+      ],
+      "kind": "only_turn",
+      "original": {
+        "id": 3002,
+        "members": [
+          [
+            "way",
+            2002,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2004,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      }
+    },
+    {
+      "binding": [
+        "BLOW",
+        [
+          "BLUE",
+          1
+        ],
+        [
+          "B_LINK",
+          0
+        ]
+      ],
+      "kind": "only_turn",
+      "original": {
+        "id": 3003,
+        "members": [
+          [
+            "way",
+            2004,
+            "from"
+          ],
+          [
+            "node",
+            1007,
+            "via"
+          ],
+          [
+            "way",
+            2007,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_straight_on",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      }
+    },
+    {
+      "binding": [
+        "CJ",
+        [
+          "GREEN",
+          1
+        ],
+        [
+          "C_WRONG",
+          0
+        ]
+      ],
+      "kind": "no_turn",
+      "original": {
+        "id": 3004,
+        "members": [
+          [
+            "way",
+            2012,
+            "from"
+          ],
+          [
+            "node",
+            1013,
+            "via"
+          ],
+          [
+            "way",
+            2014,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      }
+    },
+    {
+      "binding": [
+        "RED",
+        0
+      ],
+      "kind": "veto_departure",
+      "original": {
+        "id": 2005,
+        "members": [],
+        "tags": {
+          "oneway": "-1"
+        },
+        "type": "way",
+        "version": 3
+      }
+    },
+    {
+      "binding": [
+        "GREEN",
+        1
+      ],
+      "kind": "veto_departure",
+      "original": {
+        "id": 2012,
+        "members": [],
+        "tags": {
+          "oneway": "yes"
+        },
+        "type": "way",
+        "version": 3
+      }
+    },
+    {
+      "binding": null,
+      "kind": "hold",
+      "original": {
+        "id": 3010,
+        "members": [
+          [
+            "way",
+            2008,
+            "from"
+          ],
+          [
+            "way",
+            2007,
+            "via"
+          ],
+          [
+            "way",
+            2012,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 8
+      }
+    },
+    {
+      "binding": null,
+      "kind": "hold",
+      "original": {
+        "id": 3011,
+        "members": [
+          [
+            "way",
+            2001,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction:conditional": "no_right_turn @ (Mo-Fr 07:00-09:00)",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 9
+      }
+    },
+    {
+      "binding": null,
+      "kind": "hold",
+      "original": {
+        "id": 1012,
+        "members": [],
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "type": "node",
+        "version": 2
+      }
+    },
+    {
+      "binding": null,
+      "kind": "hold",
+      "original": {
+        "id": 2011,
+        "members": [],
+        "tags": {
+          "access": "destination",
+          "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+        },
+        "type": "way",
+        "version": 3
+      }
+    }
+  ],
+  "scope": "FICTIONAL DECODED ROAD TRANSACTION; NON_DRIVABLE"
+}

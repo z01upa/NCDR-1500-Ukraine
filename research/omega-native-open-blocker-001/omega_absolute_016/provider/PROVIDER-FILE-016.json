@@ -1,0 +1,785 @@
+{
+  "acceptance": {
+    "cdfs": false,
+    "data_manager": false,
+    "native_credit": false,
+    "oem_filesys": false,
+    "status": "BLOCKER 001 / NO_GO",
+    "w32a": false,
+    "wine_runtime": false
+  },
+  "disposition": "NON_DRIVABLE",
+  "handoff": {
+    "atlas": {
+      "live_provider_admitted": false,
+      "requires": [
+        "verified OEM session and live Data Manager registration",
+        "exact FEA/MP0 pair",
+        "live graphics and surface owner"
+      ]
+    },
+    "binding_fields": [
+      "scope",
+      "session",
+      "pid",
+      "tid",
+      "source_sha256",
+      "generation",
+      "file_key"
+    ],
+    "local_windows": [
+      {
+        "after_sha256": "3286f2ee50a51fe2f370b4b370b0393834de805a5de978c1e52426d4b5da29bf",
+        "before_sha256": "da5d09f6fcfce7834ff2a18440696b6f6ab9f3cfa323d2a8983f69672ba8a83d",
+        "length": 16,
+        "offset": 4093
+      }
+    ],
+    "route": {
+      "live_provider_admitted": false,
+      "requires": [
+        "verified OEM session and current thread",
+        "original volume and real live provider context",
+        "registered exact region and physical graph revision"
+      ]
+    },
+    "scope_limited_to": "linux_posix_control_only"
+  },
+  "inputs": {
+    "fixture_prefix_sha256": "d38a4d74f500bdcf237b96fecca73a8892c3a09e0c9060c8d5231c6e8088243d",
+    "fixture_sha256": "f62eda2773bf6e8f000c16ad9b4ff79061186ae6bcc650dd2cb3b7ceff10d111",
+    "posix_probe_source_sha256": "efc8e47634c9a4f5a8e28df2274e8711eb442ef42f7fbedf345e61bea65767f3",
+    "synthetic_fixture_bytes": 6663,
+    "windows_probe_source_sha256": "14caca679d27ace88afc53416674521ebb8320b37eecc7c5e7f010aace1dd6e3"
+  },
+  "negative": {
+    "eof_must_not_fabricate_payload": "consumer-window-out-of-bounds",
+    "reopen_same_bytes_different_open_generation": "consumer-context-mismatch",
+    "reopen_same_path_different_source": "consumer-context-mismatch",
+    "same_bytes_other_capture": "consumer-context-mismatch",
+    "short_file_despite_matching_prefix": "byte-count:read-rest",
+    "spliced_session": "trace-session",
+    "wrong_data_same_path_length_and_prefix": "content:read-reopen:4097"
+  },
+  "observations": {
+    "baseline": {
+      "event_count": 22,
+      "observed": [
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-primary"
+        },
+        {
+          "bytes": 64,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 64,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "d38a4d74f500bdcf237b96fecca73a8892c3a09e0c9060c8d5231c6e8088243d",
+          "request": 64,
+          "step": "read-prefix"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 11,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": false,
+          "request": 6,
+          "step": "flock-exclusive"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": null,
+          "offset_before": 0,
+          "ok": true,
+          "request": 0,
+          "step": "close-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-peer"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 11,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "179c1645723991801ad4e8bebac32e9bfa2e2cf95f2a6fc2fe5d6a00694596f8",
+          "request": 11,
+          "step": "read-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": null,
+          "offset_before": 11,
+          "ok": true,
+          "request": 0,
+          "step": "close-peer"
+        },
+        {
+          "bytes": 6599,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 64,
+          "ok": true,
+          "payload_sha256": "52f055c8bf2f11aaec0b70006f0d348dcf14c233d5fb40bd26853701071b2e93",
+          "request": 6599,
+          "step": "read-rest"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 1,
+          "step": "read-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6652,
+          "offset_before": 6663,
+          "ok": true,
+          "request": -11,
+          "step": "seek-tail"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6652,
+          "ok": true,
+          "payload_sha256": "442e9654aef29513cfe2cfb0efdf31facec32dbbd5161a6759d4920e5ae395ba",
+          "request": 19,
+          "step": "read-tail"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 1,
+          "step": "read-tail-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 22,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": false,
+          "request": -1,
+          "step": "seek-before-start"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 0,
+          "step": "close-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 9,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 1,
+          "step": "read-closed"
+        },
+        {
+          "bytes": 0,
+          "errno": 2,
+          "generation": 0,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 0,
+          "step": "open-missing"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "reopen"
+        },
+        {
+          "bytes": 6663,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 6663,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "f62eda2773bf6e8f000c16ad9b4ff79061186ae6bcc650dd2cb3b7ceff10d111",
+          "request": 6663,
+          "step": "read-reopen"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": null,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 0,
+          "step": "close-reopen"
+        }
+      ],
+      "primary_sha256": "f62eda2773bf6e8f000c16ad9b4ff79061186ae6bcc650dd2cb3b7ceff10d111",
+      "reopen_sha256": "f62eda2773bf6e8f000c16ad9b4ff79061186ae6bcc650dd2cb3b7ceff10d111",
+      "same_file_identity": true,
+      "same_process_and_thread": true
+    },
+    "changed_offset": 4097,
+    "identical_prefix_after_replacement": true,
+    "path_replacement": {
+      "event_count": 23,
+      "observed": [
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-primary"
+        },
+        {
+          "bytes": 64,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 64,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "d38a4d74f500bdcf237b96fecca73a8892c3a09e0c9060c8d5231c6e8088243d",
+          "request": 64,
+          "step": "read-prefix"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 11,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": false,
+          "request": 6,
+          "step": "flock-exclusive"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": null,
+          "offset_before": 0,
+          "ok": true,
+          "request": 0,
+          "step": "close-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-peer"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 11,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "179c1645723991801ad4e8bebac32e9bfa2e2cf95f2a6fc2fe5d6a00694596f8",
+          "request": 11,
+          "step": "read-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": null,
+          "offset_before": 11,
+          "ok": true,
+          "request": 0,
+          "step": "close-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 0,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "replace-path"
+        },
+        {
+          "bytes": 6599,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 64,
+          "ok": true,
+          "payload_sha256": "52f055c8bf2f11aaec0b70006f0d348dcf14c233d5fb40bd26853701071b2e93",
+          "request": 6599,
+          "step": "read-rest"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 1,
+          "step": "read-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6652,
+          "offset_before": 6663,
+          "ok": true,
+          "request": -11,
+          "step": "seek-tail"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6652,
+          "ok": true,
+          "payload_sha256": "442e9654aef29513cfe2cfb0efdf31facec32dbbd5161a6759d4920e5ae395ba",
+          "request": 19,
+          "step": "read-tail"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 1,
+          "step": "read-tail-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 22,
+          "generation": 1,
+          "offset_after": 6663,
+          "offset_before": 6663,
+          "ok": false,
+          "request": -1,
+          "step": "seek-before-start"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 0,
+          "step": "close-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 9,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 1,
+          "step": "read-closed"
+        },
+        {
+          "bytes": 0,
+          "errno": 2,
+          "generation": 0,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 0,
+          "step": "open-missing"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "reopen"
+        },
+        {
+          "bytes": 6663,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 6663,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "6a9907af4cf2d48fd17ddf05b3c3d3b9209152b006fef85733abc7b0996a9b62",
+          "request": 6663,
+          "step": "read-reopen"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": null,
+          "offset_before": 6663,
+          "ok": true,
+          "request": 0,
+          "step": "close-reopen"
+        }
+      ],
+      "primary_sha256": "f62eda2773bf6e8f000c16ad9b4ff79061186ae6bcc650dd2cb3b7ceff10d111",
+      "reopen_sha256": "6a9907af4cf2d48fd17ddf05b3c3d3b9209152b006fef85733abc7b0996a9b62",
+      "same_file_identity": false,
+      "same_process_and_thread": true
+    },
+    "primary_prefix_bytes": 64,
+    "primary_read_bytes": 6663,
+    "total_actual_events": 67,
+    "truncated_control": {
+      "event_count": 22,
+      "observed": [
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-primary"
+        },
+        {
+          "bytes": 64,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 64,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "d38a4d74f500bdcf237b96fecca73a8892c3a09e0c9060c8d5231c6e8088243d",
+          "request": 64,
+          "step": "read-prefix"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 11,
+          "generation": 2,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": false,
+          "request": 6,
+          "step": "flock-exclusive"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 2,
+          "offset_after": null,
+          "offset_before": 0,
+          "ok": true,
+          "request": 0,
+          "step": "close-contender"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "open-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 0,
+          "offset_before": 0,
+          "ok": true,
+          "request": 5,
+          "step": "flock-peer"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": 11,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "179c1645723991801ad4e8bebac32e9bfa2e2cf95f2a6fc2fe5d6a00694596f8",
+          "request": 11,
+          "step": "read-peer"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 3,
+          "offset_after": null,
+          "offset_before": 11,
+          "ok": true,
+          "request": 0,
+          "step": "close-peer"
+        },
+        {
+          "bytes": 6598,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6662,
+          "offset_before": 64,
+          "ok": true,
+          "payload_sha256": "50e6b0f046a7587bc67c92829eae0f905bfc932893b5499604749a312fd6e82a",
+          "request": 6599,
+          "step": "read-rest"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6662,
+          "offset_before": 6662,
+          "ok": true,
+          "request": 1,
+          "step": "read-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6651,
+          "offset_before": 6662,
+          "ok": true,
+          "request": -11,
+          "step": "seek-tail"
+        },
+        {
+          "bytes": 11,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6662,
+          "offset_before": 6651,
+          "ok": true,
+          "payload_sha256": "ba7602116c3b1bd34c830d2c5d3c6d83136a1c3182b794d6ee433d2924ea07af",
+          "request": 19,
+          "step": "read-tail"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": 6662,
+          "offset_before": 6662,
+          "ok": true,
+          "request": 1,
+          "step": "read-tail-eof"
+        },
+        {
+          "bytes": 0,
+          "errno": 22,
+          "generation": 1,
+          "offset_after": 6662,
+          "offset_before": 6662,
+          "ok": false,
+          "request": -1,
+          "step": "seek-before-start"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": 6662,
+          "ok": true,
+          "request": 0,
+          "step": "close-primary"
+        },
+        {
+          "bytes": 0,
+          "errno": 9,
+          "generation": 1,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 1,
+          "step": "read-closed"
+        },
+        {
+          "bytes": 0,
+          "errno": 2,
+          "generation": 0,
+          "offset_after": null,
+          "offset_before": null,
+          "ok": false,
+          "request": 0,
+          "step": "open-missing"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 0,
+          "offset_before": null,
+          "ok": true,
+          "request": 0,
+          "step": "reopen"
+        },
+        {
+          "bytes": 6662,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": 6662,
+          "offset_before": 0,
+          "ok": true,
+          "payload_sha256": "ac746d098ad19c282e01dca2275310296b29e765a65b525f69b0a223f92d7dcd",
+          "request": 6663,
+          "step": "read-reopen"
+        },
+        {
+          "bytes": 0,
+          "errno": 0,
+          "generation": 4,
+          "offset_after": null,
+          "offset_before": 6662,
+          "ok": true,
+          "request": 0,
+          "step": "close-reopen"
+        }
+      ],
+      "primary_sha256": "ac746d098ad19c282e01dca2275310296b29e765a65b525f69b0a223f92d7dcd",
+      "reopen_sha256": "ac746d098ad19c282e01dca2275310296b29e765a65b525f69b0a223f92d7dcd",
+      "same_file_identity": true,
+      "same_process_and_thread": true
+    }
+  },
+  "schema": "OMEGA016.provider-file-contract.v1",
+  "scope": "linux_posix_control_only"
+}

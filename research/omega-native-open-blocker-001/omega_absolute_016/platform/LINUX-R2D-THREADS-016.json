@@ -1,0 +1,433 @@
+{
+  "actual_vm_boots": 4,
+  "authored_elf_sha256": "3a3dad11bdf84df2bee454c21acb08f7b565c874f6a3cc74515765d130e6fb19",
+  "base_commit": "1d0c3bd4f7d58ca0e9b35afd0eaf8d378a296880",
+  "compiled_window": {
+    "control_transfers_inside_window_or_return": true,
+    "instructions": 44,
+    "syscall_or_call_instructions": 0
+  },
+  "configured_cpu": "sh7785",
+  "configured_vcpus": 1,
+  "gates_promoted": [],
+  "history_sha256_not_new_experiments": {
+    "genesis_001/README.uk.md": {
+      "scope": "immutable OEM references, not a live handle",
+      "sha256": "b2d75fc5981c29340488402b77710c24609e3db34627f4be0bcc5c5841d801f0"
+    },
+    "genesis_002/filesys.lifecycle.json": {
+      "scope": "detached FILESYS and distinct CDFS/HFSD path",
+      "sha256": "4fee8d1318bdb786753fe39588f56ff3c39de5a8d29b3160ccea74e7db7857f7"
+    },
+    "genesis_003/qemu_source_contract.json": {
+      "scope": "generic peripherals and observed omissions",
+      "sha256": "72296ed72de1fca06079b6a9565d08e616e6d0b9451ad5470a706af7395f4911"
+    },
+    "genesis_003/r2d_board_map.json": {
+      "scope": "R2D board map differs from NCDR hardware contract",
+      "sha256": "560d5bdeeed05518bcc9f052ddd1b9d8446af9088457176b3e3f3b17173d7c87"
+    },
+    "omega_absolute_005/QEMU-11.2-CE-AUDIT.json": {
+      "scope": "source/version number is not OEM compatibility",
+      "sha256": "059a152a8513ec181d6a283df546368d1e64f31a2f9cab04124ce7f2b93e6242"
+    },
+    "omega_absolute_006/ROM-REFERENCE.json": {
+      "scope": "reference bytes independent of guest reads",
+      "sha256": "c986cfd437d6254257a47baff290e4e8d1282e56c4a7f2c181d6dd965776b57f"
+    },
+    "omega_absolute_007/native-rom/ROM-PROBE-OFFLINE.json": {
+      "scope": "offline ABI/preflight is not service readiness",
+      "sha256": "d0b28b0a539f330dfe0d6595a902f4dc5635c7499982e9f41c89e96ca6f6eb18"
+    },
+    "omega_absolute_008/system-storage/STOCK-STORAGE-008.json": {
+      "scope": "local metadata, not a real live handle",
+      "sha256": "34fd2d8a1fa1fe1c4fa2c31d31ea7f62451d5e79d02f529d38286bf67318125c"
+    },
+    "omega_absolute_009/system-storage/STORAGE-CHAIN-009.json": {
+      "scope": "ROMHDR/arena and bounded name selection",
+      "sha256": "292a317f3011c941e46b068ded4dd2dfe75d38c8761d69f79643cc9f2920fd95"
+    },
+    "omega_absolute_010/system-core/QEMU-CORE-010.json": {
+      "scope": "highest isolated OEM scheduler/current TID observation",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+    },
+    "omega_absolute_011/sh4/SH4-CONFORMANCE-011.json": {
+      "scope": "separate arithmetic experiment, no OEM diagnosis",
+      "sha256": "89bde6c912783487a477c83952d2df5c93b014dde9fe387210d9936955dc5b1a"
+    },
+    "omega_absolute_012/sh4/MACW-BACKPORTS-012.json": {
+      "scope": "separate arithmetic experiment, no OEM diagnosis",
+      "sha256": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7"
+    },
+    "omega_absolute_013/sh4/FPU-COMPARISON-013.json": {
+      "scope": "detached FPU control",
+      "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a"
+    },
+    "omega_absolute_013/storage/OPTICAL-GUEST-013.json": {
+      "scope": "author optical reader, not OEM filesystem",
+      "sha256": "8794ef85e821c9be541bc77185884d853e013affba1296bf386468f6c398d9d3"
+    },
+    "omega_absolute_014/sh4/SH4-CONTEXT-COMPARISON-014.json": {
+      "scope": "cooperative userspace context is not preemption",
+      "sha256": "5372d045f1ff1b529e156c3a233830412eedea880de4dd498bb0d41096c042ea"
+    },
+    "omega_absolute_014/storage/OPTICAL-MEDIA-GENERATION-014.json": {
+      "scope": "author media generation, not CDFS",
+      "sha256": "7949393a1474bb98713f82e22051802fc294295b1e6f15c5b805b5ce9f69c14a"
+    },
+    "omega_absolute_015/navigation/NAV-RETAINED-ROUTE-015.json": {
+      "scope": "stopped before first provider dependency",
+      "sha256": "4ea3696735f5741cf902199e321bf0542e2f286d03fb03586aabfd2f137631e5"
+    },
+    "omega_absolute_015/system/LINUX-R2D-FILE-015.json": {
+      "scope": "stock Linux VFS and process lifecycle control",
+      "sha256": "aee78e4a4fdaf2375cff1863cc3dcf2ce24ae2c8232e16484c40e1aa6f35a5bd"
+    }
+  },
+  "kernel_sha256": "29d9b2aba604a0f53a5dc3b5d0f2b8e35d497de1129f8ee5139eb6fdf0db692f",
+  "linux_futex_sleep_wake": true,
+  "linux_thread_lifecycle": true,
+  "linux_user_mode_preemption": true,
+  "live_ce_run": false,
+  "live_w32a": false,
+  "machine": "r2d",
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega016-linux-r2d-thread-scheduler-v1",
+  "scope": "real stock open Linux only; no OEM images, media, scheduler state, or CE compatibility claim",
+  "source_sha256": {
+    "linux_r2d_threads_016.py": "e9c16f7c08a7cabd0715e10bb365da0d733039ab1762e5a58cc55c577aa57398",
+    "linux_threads_016.c": "16f5b14e860fddfe9f63a898fc4457301310f7019616f0aa03fd0a5acc53c7a4",
+    "linux_threads_016_start.S": "c16063b3a7553caaf0e5588dd7bc403c9ffc8e3eabce834e6d5a4a6a2e80c9c4"
+  },
+  "system_readiness": {
+    "Atlas": "unconfirmed",
+    "CDFS": "unconfirmed",
+    "Data_Manager": "unconfirmed",
+    "FILESYS": "unconfirmed",
+    "W32A": "unconfirmed",
+    "W32H": "unconfirmed",
+    "full_RouteCalculation": "unconfirmed",
+    "linux_r2d_threads": "confirmed_by_this_fixture_only",
+    "linux_r2d_vfs": "confirmed_in_015_not_replayed_as_new_work",
+    "oem_board_reset_handoff": "unproven",
+    "oem_continuous_scheduler_and_sync": "unconfirmed",
+    "oem_kernel_exception_cause": "unresolved",
+    "oem_kernel_first_process_thread": "isolated_historical_010_only",
+    "oem_rom_handle_and_reads": "unconfirmed",
+    "physical": "not_run"
+  },
+  "versions": {
+    "10.0.13": {
+      "cases": {
+        "matching_key": {
+          "built_initramfs_sha256": "666c9147489d5f8012181681d9d602b8675586a5cc5257b0f4f49b43c3001ba4",
+          "case_byte_sha256": "5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2",
+          "futex_rounds": [
+            {
+              "round": 0,
+              "unchanged_channel_words": [
+                97,
+                141
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            },
+            {
+              "round": 1,
+              "unchanged_channel_words": [
+                98,
+                142
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 1,
+              "wake_result": 1,
+              "waking_role": 0
+            },
+            {
+              "round": 2,
+              "unchanged_channel_words": [
+                99,
+                143
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            }
+          ],
+          "involuntary_switches_nonzero": true,
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "no_syscall_peer_cells": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "single_cpu_affinity": true,
+          "task_lifecycle": [
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 0,
+              "tgid_matches_init": true
+            },
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 1,
+              "tgid_matches_init": true
+            }
+          ],
+          "worker_tids_distinct": true,
+          "wrong_expected_value_result": -11
+        },
+        "wrong_middle_key": {
+          "built_initramfs_sha256": "66aa72d4038b4731c018bb41256cdbf52cd8c574774c9781af4e36be7499f104",
+          "case_byte_sha256": "8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b",
+          "futex_rounds": [
+            {
+              "round": 0,
+              "unchanged_channel_words": [
+                97,
+                141
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            },
+            {
+              "round": 1,
+              "unchanged_channel_words": [
+                98,
+                142
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": -110,
+              "waiting_role": 1,
+              "wake_result": 0,
+              "waking_role": 0
+            },
+            {
+              "round": 2,
+              "unchanged_channel_words": [
+                99,
+                143
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            }
+          ],
+          "involuntary_switches_nonzero": true,
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "no_syscall_peer_cells": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "single_cpu_affinity": true,
+          "task_lifecycle": [
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 0,
+              "tgid_matches_init": true
+            },
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 1,
+              "tgid_matches_init": true
+            }
+          ],
+          "worker_tids_distinct": true,
+          "wrong_expected_value_result": -11
+        }
+      },
+      "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "wrong_middle_key_delta": {
+        "wait_result": [
+          0,
+          -110
+        ],
+        "wake_result": [
+          1,
+          0
+        ]
+      }
+    },
+    "11.1.4": {
+      "cases": {
+        "matching_key": {
+          "built_initramfs_sha256": "666c9147489d5f8012181681d9d602b8675586a5cc5257b0f4f49b43c3001ba4",
+          "case_byte_sha256": "5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2",
+          "futex_rounds": [
+            {
+              "round": 0,
+              "unchanged_channel_words": [
+                97,
+                141
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            },
+            {
+              "round": 1,
+              "unchanged_channel_words": [
+                98,
+                142
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 1,
+              "wake_result": 1,
+              "waking_role": 0
+            },
+            {
+              "round": 2,
+              "unchanged_channel_words": [
+                99,
+                143
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            }
+          ],
+          "involuntary_switches_nonzero": true,
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "no_syscall_peer_cells": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "single_cpu_affinity": true,
+          "task_lifecycle": [
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 0,
+              "tgid_matches_init": true
+            },
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 1,
+              "tgid_matches_init": true
+            }
+          ],
+          "worker_tids_distinct": true,
+          "wrong_expected_value_result": -11
+        },
+        "wrong_middle_key": {
+          "built_initramfs_sha256": "66aa72d4038b4731c018bb41256cdbf52cd8c574774c9781af4e36be7499f104",
+          "case_byte_sha256": "8ce86a6ae65d3692e7305e2c58ac62eebd97d3d943e093f577da25c36988246b",
+          "futex_rounds": [
+            {
+              "round": 0,
+              "unchanged_channel_words": [
+                97,
+                141
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            },
+            {
+              "round": 1,
+              "unchanged_channel_words": [
+                98,
+                142
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": -110,
+              "waiting_role": 1,
+              "wake_result": 0,
+              "waking_role": 0
+            },
+            {
+              "round": 2,
+              "unchanged_channel_words": [
+                99,
+                143
+              ],
+              "voluntary_switch_in_wait": true,
+              "wait_result": 0,
+              "waiting_role": 0,
+              "wake_result": 1,
+              "waking_role": 1
+            }
+          ],
+          "involuntary_switches_nonzero": true,
+          "kernel_machine": "sh4a",
+          "kernel_release": "5.15.18",
+          "no_syscall_peer_cells": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "single_cpu_affinity": true,
+          "task_lifecycle": [
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 0,
+              "tgid_matches_init": true
+            },
+            {
+              "clone_parent_child_gettid_agree": true,
+              "linux_cleared_child_tid": true,
+              "private_stack_guard_preserved": true,
+              "role": 1,
+              "tgid_matches_init": true
+            }
+          ],
+          "worker_tids_distinct": true,
+          "wrong_expected_value_result": -11
+        }
+      },
+      "qemu_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "wrong_middle_key_delta": {
+        "wait_result": [
+          0,
+          -110
+        ],
+        "wake_result": [
+          1,
+          0
+        ]
+      }
+    }
+  }
+}

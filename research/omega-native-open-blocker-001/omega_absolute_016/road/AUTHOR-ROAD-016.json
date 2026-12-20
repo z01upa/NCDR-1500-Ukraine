@@ -1,0 +1,1271 @@
+{
+  "H26_or_original_edited": false,
+  "base_commit": "1d0c3bd4f7d58ca0e9b35afd0eaf8d378a296880",
+  "controls": {
+    "control_history_b": [
+      "BLUE",
+      "B_LINK",
+      "GREEN"
+    ],
+    "held_history_a": [
+      "B_SPUR",
+      "B_LINK",
+      "GREEN"
+    ],
+    "held_history_not_projected": true,
+    "negative_controls": {
+      "binding_wrong_revision": "stale physical revision",
+      "mixed_binary_set": "S5 order belongs to a different revision",
+      "only_turn_conflict": "only-turn target is vetoed; do not manufacture an alternative",
+      "unilateral_marker": "reciprocal typed copy, metric or common marker mismatch",
+      "via_way_projection": "unsupported source policy must not be projected",
+      "wrong_incidence": "turn lacks exact incident typed ends"
+    },
+    "shared_last_pair": [
+      "B_LINK",
+      "GREEN"
+    ],
+    "source_bindings_complete": true
+  },
+  "covered_source_records": 11,
+  "full_MP0_or_ISO_created": false,
+  "layout_reports": {
+    "A": {
+      "binding_sha256": "38a3fabb12633515016e0fbc025f21a3d142b5cf8987ca6a2d2525cffb976ef0",
+      "geometry_and_metrics_unchanged": true,
+      "marker_bits_cleared_in_physical_copies": 4,
+      "page_sha256": {
+        "A": "75c39d33d6b08ff6e3d62712849751f3005f276616072f3f0ce821b5060444d4",
+        "B": "adfc7436866701936cdad3a5f6229b342a07e814801478a7b79bfad7757ddc1d",
+        "C": "bcea459e8705bd1783d47e247e2202e362dfca87849d563cba9a149ea8511ce7"
+      },
+      "physical_s4_heads": 16,
+      "physical_s5": 18,
+      "revision_sha256": "c5e6a4b3b085c12255960356d15b7e240b9e14d5db10cb7228145f33c5cf609d",
+      "s4_continuation_rows": 1,
+      "turn_mask_bits_added": 8,
+      "unique_reciprocal_pairs": 3,
+      "variant_sha256": {
+        "BASE": {
+          "A": "7e8829901af96255e9c17ab3bf54180fe99cf83a91568e43e961ccfb918af1d4",
+          "B": "4708ff3eac3f8083a9b3fc2fedad4e716c88db1a24ba48d2b8bf4e5861230672",
+          "C": "ef9e5c4cdab7458b62c0aa8f623850be6fd71b46c8d905e353502326c5732e7c"
+        },
+        "MARKERS": {
+          "A": "4b8c3bc5cdbf2dd5fd4743fd39f31e927580ab9062f8084ed7a2a8426a9efeda",
+          "B": "307a650c995196b7bbd45a11b24763faae41b7890eef07fe9a552ec8098aa59c",
+          "C": "35cef2b4d04015719a6fcbd8fbb1a8761af1a0a0fb4ba9ebd23a8c627016c6a3"
+        },
+        "MIXED": {
+          "A": "75c39d33d6b08ff6e3d62712849751f3005f276616072f3f0ce821b5060444d4",
+          "B": "adfc7436866701936cdad3a5f6229b342a07e814801478a7b79bfad7757ddc1d",
+          "C": "bcea459e8705bd1783d47e247e2202e362dfca87849d563cba9a149ea8511ce7"
+        },
+        "TURNS": {
+          "A": "b78609a8e570e232b248b57879503d97ed3d69b25ff3cabaaff06992bf1d4862",
+          "B": "24298f8a4bf59032745621ec95ccc3d8fd79f25a24d162d6527a9c5688780c2b",
+          "C": "1fff2e0f36cc31f57ee724c8f36d121e5cb1f3f30d6371d0820af2cf1dc44e9d"
+        }
+      },
+      "xy_only_alias_counts": [
+        [
+          "BLUE",
+          "A",
+          "B",
+          2
+        ],
+        [
+          "BLUE",
+          "B",
+          "A",
+          2
+        ],
+        [
+          "GREEN",
+          "B",
+          "C",
+          1
+        ],
+        [
+          "GREEN",
+          "C",
+          "B",
+          1
+        ],
+        [
+          "RED",
+          "A",
+          "B",
+          2
+        ],
+        [
+          "RED",
+          "B",
+          "A",
+          2
+        ]
+      ]
+    },
+    "B": {
+      "binding_sha256": "90c5b72bb6530faa403908f601bc21dd55e9239807a5dab8848f80e9c2b5a04d",
+      "geometry_and_metrics_unchanged": true,
+      "marker_bits_cleared_in_physical_copies": 4,
+      "page_sha256": {
+        "A": "1c61af2b491d5169fadba4beee600e76d8e6a5ffed96518d310043a6c7ff4d6c",
+        "B": "67c95d78160c09dc37555756f692174bbfee94e874e1875d9a6d705c43524ae6",
+        "C": "a23ea30e910d1777bcd347e4a00b0c5e17afdc8ce0f82cb30777396a9f3099ef"
+      },
+      "physical_s4_heads": 16,
+      "physical_s5": 18,
+      "revision_sha256": "bba0c008e92add9b2002bdf028829458d1ad4145aa91ccb9e3d84bf891c0f6ce",
+      "s4_continuation_rows": 1,
+      "turn_mask_bits_added": 8,
+      "unique_reciprocal_pairs": 3,
+      "variant_sha256": {
+        "BASE": {
+          "A": "aed8f80f983ea5640637515be390723682151b58145e57c49f7da897e8985eaa",
+          "B": "820fb5c01e45ab22504762528ff79be504dc8625870ecf8c5b4ef3e5f77421a7",
+          "C": "b9b61b40b3407f9e5614e058b505c621cc1b276add1dd764a182a311e45ac41a"
+        },
+        "MARKERS": {
+          "A": "2c594139ebf3301eac3965dc3ce14612cb3e44665805ba4f1df885a302e46608",
+          "B": "48789914a9e77f12274244d20bad0f216a5ed603c857caecd3bda42c441d0f12",
+          "C": "f7d1f2a61ad7fe37b2a6f317832dc42517d78d67a0b35c64f9d27926557fe625"
+        },
+        "MIXED": {
+          "A": "1c61af2b491d5169fadba4beee600e76d8e6a5ffed96518d310043a6c7ff4d6c",
+          "B": "67c95d78160c09dc37555756f692174bbfee94e874e1875d9a6d705c43524ae6",
+          "C": "a23ea30e910d1777bcd347e4a00b0c5e17afdc8ce0f82cb30777396a9f3099ef"
+        },
+        "TURNS": {
+          "A": "906cf192aa2a351d27e0a412c5b251cd9715c100457e667c902cddfdb8bf0bce",
+          "B": "5c6cf46d45af1edad73c9932ac59315bac10a25db411d3277676e0e17f8c6c6c",
+          "C": "bf36a90cb811142a21d02f0905567ecd3701bb351ea0e9dd503ead05e43059b9"
+        }
+      },
+      "xy_only_alias_counts": [
+        [
+          "BLUE",
+          "A",
+          "B",
+          2
+        ],
+        [
+          "BLUE",
+          "B",
+          "A",
+          2
+        ],
+        [
+          "GREEN",
+          "B",
+          "C",
+          1
+        ],
+        [
+          "GREEN",
+          "C",
+          "B",
+          1
+        ],
+        [
+          "RED",
+          "A",
+          "B",
+          2
+        ],
+        [
+          "RED",
+          "B",
+          "A",
+          2
+        ]
+      ]
+    }
+  },
+  "live_provider_or_global_route_proven": false,
+  "native": {
+    "layouts": {
+      "A": {
+        "comparisons": {
+          "BASE": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 60,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [],
+            "new_reverse_vetoes": []
+          },
+          "MARKERS": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 60,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "CJ",
+                "C_THROUGH",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "BLUE",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": []
+          },
+          "MIXED": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 52,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "BLOW",
+                "BLUE",
+                "B_SPUR"
+              ],
+              [
+                "CJ",
+                "C_THROUGH",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "GREEN",
+                "C_WRONG"
+              ],
+              [
+                "JOIN",
+                "BLUE",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED_ALT"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FORK"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": [
+              [
+                "BLOW",
+                "B_SPUR",
+                "BLUE"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "N"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "N"
+              ]
+            ]
+          },
+          "TURNS": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 52,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "BLOW",
+                "BLUE",
+                "B_SPUR"
+              ],
+              [
+                "CJ",
+                "GREEN",
+                "C_WRONG"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED_ALT"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FORK"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": [
+              [
+                "BLOW",
+                "B_SPUR",
+                "BLUE"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "N"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "N"
+              ]
+            ]
+          }
+        },
+        "seam_candidate_control": {
+          "explicitly_vetoed_candidates": [
+            [
+              "JOIN",
+              "RED",
+              37
+            ],
+            [
+              "JOIN",
+              "N",
+              37
+            ],
+            [
+              "BLOW",
+              "B_SPUR",
+              5
+            ],
+            [
+              "CJ",
+              "C_WRONG",
+              5
+            ]
+          ],
+          "full_route_or_driving_permission": false,
+          "partial_candidates": [
+            {
+              "edge": "BLUE",
+              "head": "JOIN",
+              "native_far_key": 4294967294,
+              "physical_s5": 2867204,
+              "receiver": "BLOW",
+              "record_sha256": "17e998a9de2edf3f2deb666b455d839c378fe1820c1e3dd54fdbf19d7544958a",
+              "seam_locally_bound_offline": true,
+              "source_part": "A",
+              "target_part": "B",
+              "typed_boundary_sha256": "c71a81d7d1fa8cf762f14e64a3236c55c5ab1faeea6772317198dc508649f793"
+            },
+            {
+              "edge": "B_LINK",
+              "head": "BLOW",
+              "native_far_key": 2871296,
+              "physical_s5": 2871298,
+              "receiver": "BJ",
+              "record_sha256": "96033fdd63fbbccbbdea6da3ad5d5a633b667e3cc7f4dc6dba3bd3d88670166b",
+              "seam_locally_bound_offline": false,
+              "source_part": "B",
+              "target_part": "B",
+              "typed_boundary_sha256": "db4d6b1bbb2eef4f7c95c76fc980dcd5699f2fac333b266b909601623c5aa914"
+            },
+            {
+              "edge": "GREEN",
+              "head": "BJ",
+              "native_far_key": 4294967294,
+              "physical_s5": 2871303,
+              "receiver": "CJ",
+              "record_sha256": "38a571446ef5855aabd66f0ad8672ff7759f113398455071b034dd00926dd856",
+              "seam_locally_bound_offline": true,
+              "source_part": "B",
+              "target_part": "C",
+              "typed_boundary_sha256": "820bd9f8614cefef92a31a4799de8144fa7eb46ac1e4fa10ea722659af9bcf5b"
+            },
+            {
+              "edge": "C_THROUGH",
+              "head": "CJ",
+              "native_far_key": 2875393,
+              "physical_s5": 2875393,
+              "receiver": "CEND",
+              "record_sha256": "8a95b8e432825423f8206471036a1d5ce1c608a5ef9203a004185804e02f88e1",
+              "seam_locally_bound_offline": false,
+              "source_part": "C",
+              "target_part": "C",
+              "typed_boundary_sha256": "0aba1e4f12af5746f1ac6fe43d0cf062970a42fee3a6d3f9a2fcbb94f1ec23eb"
+            }
+          ],
+          "stock_final_route_proven": false,
+          "stock_provider_used": false
+        }
+      },
+      "B": {
+        "comparisons": {
+          "BASE": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 60,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [],
+            "new_reverse_vetoes": []
+          },
+          "MARKERS": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 60,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "CJ",
+                "C_THROUGH",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "BLUE",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": []
+          },
+          "MIXED": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 52,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "BLOW",
+                "BLUE",
+                "B_SPUR"
+              ],
+              [
+                "CJ",
+                "C_THROUGH",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "CJ",
+                "GREEN",
+                "C_WRONG"
+              ],
+              [
+                "JOIN",
+                "BLUE",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED_ALT"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FORK"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": [
+              [
+                "BLOW",
+                "B_SPUR",
+                "BLUE"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "N"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "N"
+              ]
+            ]
+          },
+          "TURNS": {
+            "costs_unchanged_in_all_four_modes": true,
+            "counts": {
+              "cost_reads": 120,
+              "direction_reads": 52,
+              "dispatches": 60,
+              "gates": 180,
+              "mode2_mode8_external_pairs": 6,
+              "typed_anchor_matches": 30
+            },
+            "new_forward_vetoes": [
+              [
+                "BLOW",
+                "BLUE",
+                "B_SPUR"
+              ],
+              [
+                "CJ",
+                "GREEN",
+                "C_WRONG"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "RED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED_ALT"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FORK"
+              ],
+              [
+                "JOIN",
+                "N",
+                "RED"
+              ]
+            ],
+            "new_reverse_vetoes": [
+              [
+                "BLOW",
+                "B_SPUR",
+                "BLUE"
+              ],
+              [
+                "CJ",
+                "C_WRONG",
+                "GREEN"
+              ],
+              [
+                "JOIN",
+                "FEED",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FEED_ALT",
+                "N"
+              ],
+              [
+                "JOIN",
+                "FORK",
+                "N"
+              ],
+              [
+                "JOIN",
+                "N",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "FEED"
+              ],
+              [
+                "JOIN",
+                "RED",
+                "N"
+              ]
+            ]
+          }
+        },
+        "seam_candidate_control": {
+          "explicitly_vetoed_candidates": [
+            [
+              "JOIN",
+              "RED",
+              41
+            ],
+            [
+              "JOIN",
+              "N",
+              41
+            ],
+            [
+              "BLOW",
+              "B_SPUR",
+              5
+            ],
+            [
+              "CJ",
+              "C_WRONG",
+              5
+            ]
+          ],
+          "full_route_or_driving_permission": false,
+          "partial_candidates": [
+            {
+              "edge": "BLUE",
+              "head": "JOIN",
+              "native_far_key": 4294967294,
+              "physical_s5": 2867202,
+              "receiver": "BLOW",
+              "record_sha256": "01192f9f8044a92119630b11ebe1e13181389f505e8c2db0c0738244ef311e93",
+              "seam_locally_bound_offline": true,
+              "source_part": "A",
+              "target_part": "B",
+              "typed_boundary_sha256": "c71a81d7d1fa8cf762f14e64a3236c55c5ab1faeea6772317198dc508649f793"
+            },
+            {
+              "edge": "B_LINK",
+              "head": "BLOW",
+              "native_far_key": 2871296,
+              "physical_s5": 2871301,
+              "receiver": "BJ",
+              "record_sha256": "1223b7d62b6235a7f4a90c3e231f98783ea038b645a89dd1c18ba11d9a3ae8e5",
+              "seam_locally_bound_offline": false,
+              "source_part": "B",
+              "target_part": "B",
+              "typed_boundary_sha256": "db4d6b1bbb2eef4f7c95c76fc980dcd5699f2fac333b266b909601623c5aa914"
+            },
+            {
+              "edge": "GREEN",
+              "head": "BJ",
+              "native_far_key": 4294967294,
+              "physical_s5": 2871296,
+              "receiver": "CJ",
+              "record_sha256": "e5a5b73f15f69475e77276ae1ab88cbdbe246d8fffcaefe2425f030a395bbead",
+              "seam_locally_bound_offline": true,
+              "source_part": "B",
+              "target_part": "C",
+              "typed_boundary_sha256": "820bd9f8614cefef92a31a4799de8144fa7eb46ac1e4fa10ea722659af9bcf5b"
+            },
+            {
+              "edge": "C_THROUGH",
+              "head": "CJ",
+              "native_far_key": 2875393,
+              "physical_s5": 2875393,
+              "receiver": "CEND",
+              "record_sha256": "8a95b8e432825423f8206471036a1d5ce1c608a5ef9203a004185804e02f88e1",
+              "seam_locally_bound_offline": false,
+              "source_part": "C",
+              "target_part": "C",
+              "typed_boundary_sha256": "0aba1e4f12af5746f1ac6fe43d0cf062970a42fee3a6d3f9a2fcbb94f1ec23eb"
+            }
+          ],
+          "stock_final_route_proven": false,
+          "stock_provider_used": false
+        }
+      }
+    },
+    "live_external_provider": false,
+    "scope": "detached unmodified numeric consumer only",
+    "source_fingerprints": {
+      "coredll_text_sha256": "9b40d4590d2157926ef78380c96da22e475a5ee916f6d1f255faa919f135c03f",
+      "harness_sha256": "9f78fc2ffa3fd2114b21f28fa65c35fa824f227546a0b7a310dc3cbd9f7621e8",
+      "nav_data_sha256": "f8c2a55f0897b13d03681c89619e9d83874d4c622ab776fccf43de476addcbe3",
+      "nav_ro_sha256": "87de7ed999f8a2daa6b453095e388db9296d6714050f3d2abb304caf70df8751",
+      "nav_text_sha256": "91d33ac02d82dc109e65d83c87e44a00cba02887fb14e6e5b136eb16db0a35a9"
+    },
+    "totals": {
+      "cost_reads": 960,
+      "direction_reads": 448,
+      "dispatches": 480,
+      "gates": 1440,
+      "mode2_mode8_external_pairs": 48,
+      "typed_anchor_matches": 240
+    }
+  },
+  "new_gates_promoted": [],
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega016-author-road-v1",
+  "scope": "FICTIONAL DECODED ROAD TRANSACTION; NON_DRIVABLE",
+  "semantic_sha256": "df4ecbc21618b0976484038215d318f5b49aae7b1546dcad9f8e6b2173357089",
+  "source_coverage": [
+    {
+      "binding": null,
+      "record_id": "node/1012/2",
+      "source": {
+        "id": 1012,
+        "members": [],
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "type": "node",
+        "version": 2
+      },
+      "status": "barrier-policy-unconfirmed"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "RED",
+          0
+        ]
+      ],
+      "record_id": "relation/3000/2",
+      "source": {
+        "id": 3000,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2005,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "N",
+          0
+        ]
+      ],
+      "record_id": "relation/3001/2",
+      "source": {
+        "id": 3001,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "N",
+          0
+        ],
+        [
+          "BLUE",
+          0
+        ]
+      ],
+      "record_id": "relation/3002/2",
+      "source": {
+        "id": 3002,
+        "members": [
+          [
+            "way",
+            2002,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2004,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "BLOW",
+        [
+          "BLUE",
+          1
+        ],
+        [
+          "B_LINK",
+          0
+        ]
+      ],
+      "record_id": "relation/3003/2",
+      "source": {
+        "id": 3003,
+        "members": [
+          [
+            "way",
+            2004,
+            "from"
+          ],
+          [
+            "node",
+            1007,
+            "via"
+          ],
+          [
+            "way",
+            2007,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_straight_on",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "CJ",
+        [
+          "GREEN",
+          1
+        ],
+        [
+          "C_WRONG",
+          0
+        ]
+      ],
+      "record_id": "relation/3004/2",
+      "source": {
+        "id": 3004,
+        "members": [
+          [
+            "way",
+            2012,
+            "from"
+          ],
+          [
+            "node",
+            1013,
+            "via"
+          ],
+          [
+            "way",
+            2014,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3010/8",
+      "source": {
+        "id": 3010,
+        "members": [
+          [
+            "way",
+            2008,
+            "from"
+          ],
+          [
+            "way",
+            2007,
+            "via"
+          ],
+          [
+            "way",
+            2012,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 8
+      },
+      "status": "via-way-history-not-local"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3011/9",
+      "source": {
+        "id": 3011,
+        "members": [
+          [
+            "way",
+            2001,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction:conditional": "no_right_turn @ (Mo-Fr 07:00-09:00)",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 9
+      },
+      "status": "scope-conditional-or-exempt"
+    },
+    {
+      "binding": [
+        "RED",
+        0
+      ],
+      "record_id": "way/2005/3",
+      "source": {
+        "id": 2005,
+        "members": [],
+        "tags": {
+          "oneway": "-1"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "direction-veto-projected"
+    },
+    {
+      "binding": null,
+      "record_id": "way/2011/3",
+      "source": {
+        "id": 2011,
+        "members": [],
+        "tags": {
+          "access": "destination",
+          "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "access-policy-unconfirmed"
+    },
+    {
+      "binding": [
+        "GREEN",
+        1
+      ],
+      "record_id": "way/2012/3",
+      "source": {
+        "id": 2012,
+        "members": [],
+        "tags": {
+          "oneway": "yes"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "direction-veto-projected"
+    }
+  ],
+  "source_policy_complete": false,
+  "source_sha256": "42d1fc049e4ad34128b382ed6d0a6a629bf3ca0068f6c69e09037a4eed329fec",
+  "traffic_permission_proven": false,
+  "unresolved_source_ids": [
+    "node/1012/2",
+    "relation/3010/8",
+    "relation/3011/9",
+    "way/2011/3"
+  ]
+}
