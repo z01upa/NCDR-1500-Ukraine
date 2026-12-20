@@ -1,0 +1,321 @@
+{
+  "author_s8_is_fictional": true,
+  "base_commit": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "coincident_target_key_with_foreign_edition_rejected": true,
+  "fixture_sha256": "d2af8b9d03c4608586dacd1815a23019520e47543ac735e48e28b9e8892cec83",
+  "gates_promoted": [],
+  "held_source_identities": [
+    [
+      "node",
+      1012,
+      2
+    ],
+    [
+      "relation",
+      3010,
+      8
+    ],
+    [
+      "relation",
+      3011,
+      9
+    ],
+    [
+      "way",
+      2011,
+      3
+    ]
+  ],
+  "layouts": {
+    "A": {
+      "common_disabled_edition_sha256": "4bb75bd735287ddb5e32349a978f747c91f97bf59b6a363990798242ba4daf59",
+      "comparison_not_vehicle_permission": true,
+      "edge_pieces": [
+        {
+          "clipped_piece_units": 1041,
+          "direction_side": 0,
+          "first_offset": 1041,
+          "last_offset": 2082,
+          "logical_edge": "FEED",
+          "physical_owner_key": 2867200,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 2082,
+          "typed_arrival": [
+            2000,
+            0,
+            0
+          ],
+          "typed_departure": [
+            1430,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 1096,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 1096,
+          "logical_edge": "BLUE",
+          "physical_owner_key": 2867204,
+          "receiving_replica_key": 2871296,
+          "stored_full_edge_units": 1096,
+          "typed_arrival": [
+            2300,
+            0,
+            -3
+          ],
+          "typed_departure": [
+            2000,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 913,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 913,
+          "logical_edge": "B_LINK",
+          "physical_owner_key": 2871298,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 913,
+          "typed_arrival": [
+            2550,
+            0,
+            0
+          ],
+          "typed_departure": [
+            2300,
+            0,
+            -3
+          ]
+        },
+        {
+          "clipped_piece_units": 914,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 914,
+          "logical_edge": "GREEN",
+          "physical_owner_key": 2871303,
+          "receiving_replica_key": 2875392,
+          "stored_full_edge_units": 914,
+          "typed_arrival": [
+            2800,
+            10,
+            0
+          ],
+          "typed_departure": [
+            2550,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 365,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 365,
+          "logical_edge": "C_THROUGH",
+          "physical_owner_key": 2875393,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 730,
+          "typed_arrival": [
+            3000,
+            10,
+            0
+          ],
+          "typed_departure": [
+            2800,
+            10,
+            0
+          ]
+        }
+      ],
+      "immutable_revision_sha256": "c65b4ae4948f3f0a6df6575d52c645a0f674556ba1fb658576bb0b539fc61158",
+      "independent_result_sha256": "78402dd45b5d81bbbf8a95c66e0c387eb5b3a97c42d2aca00000fa73276e9bd5",
+      "logical_path": [
+        "FEED",
+        "BLUE",
+        "B_LINK",
+        "GREEN",
+        "C_THROUGH"
+      ],
+      "negative_reverse_and_held_via_way_no_vertex_simple_solution": true,
+      "one_count_per_logical_seam": true,
+      "opposite_frontage_distinct_s8_identity_same_route": true,
+      "opposite_frontage_same_position_zero_metric": true,
+      "removing_held_via_way_would_false_allow_control": true,
+      "road_physical_graph_sha256": "c65b4ae4948f3f0a6df6575d52c645a0f674556ba1fb658576bb0b539fc61158",
+      "source_address": [
+        "WEST_EVEN",
+        100,
+        0,
+        2867200,
+        1041
+      ],
+      "source_and_target_distinct_physical_s8_owners": true,
+      "source_and_target_street_rd": 0,
+      "sum_unclipped_stored_metric_units": 5735,
+      "target_address": [
+        "THROUGH_EVEN",
+        324,
+        0,
+        2875393,
+        365
+      ],
+      "total_clipped_stored_metric_units": 4329
+    },
+    "B": {
+      "common_disabled_edition_sha256": "30df8eb65c7d12747f114d763dc54cc6fba2754633abcb836d9c50d343120b5e",
+      "comparison_not_vehicle_permission": true,
+      "edge_pieces": [
+        {
+          "clipped_piece_units": 1041,
+          "direction_side": 0,
+          "first_offset": 1041,
+          "last_offset": 2082,
+          "logical_edge": "FEED",
+          "physical_owner_key": 2867206,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 2082,
+          "typed_arrival": [
+            2000,
+            0,
+            0
+          ],
+          "typed_departure": [
+            1430,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 1096,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 1096,
+          "logical_edge": "BLUE",
+          "physical_owner_key": 2867202,
+          "receiving_replica_key": 2871303,
+          "stored_full_edge_units": 1096,
+          "typed_arrival": [
+            2300,
+            0,
+            -3
+          ],
+          "typed_departure": [
+            2000,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 913,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 913,
+          "logical_edge": "B_LINK",
+          "physical_owner_key": 2871301,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 913,
+          "typed_arrival": [
+            2550,
+            0,
+            0
+          ],
+          "typed_departure": [
+            2300,
+            0,
+            -3
+          ]
+        },
+        {
+          "clipped_piece_units": 914,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 914,
+          "logical_edge": "GREEN",
+          "physical_owner_key": 2871296,
+          "receiving_replica_key": 2875394,
+          "stored_full_edge_units": 914,
+          "typed_arrival": [
+            2800,
+            10,
+            0
+          ],
+          "typed_departure": [
+            2550,
+            0,
+            0
+          ]
+        },
+        {
+          "clipped_piece_units": 365,
+          "direction_side": 0,
+          "first_offset": 0,
+          "last_offset": 365,
+          "logical_edge": "C_THROUGH",
+          "physical_owner_key": 2875393,
+          "receiving_replica_key": null,
+          "stored_full_edge_units": 730,
+          "typed_arrival": [
+            3000,
+            10,
+            0
+          ],
+          "typed_departure": [
+            2800,
+            10,
+            0
+          ]
+        }
+      ],
+      "immutable_revision_sha256": "b7407bf60dbf352e047049d445a896c307af10d192589a1c93b7af3ad815162f",
+      "independent_result_sha256": "d568b78c3e67ec824877a327f7b6d9d352a94dbd657b92c641f2acd2f0b504e0",
+      "logical_path": [
+        "FEED",
+        "BLUE",
+        "B_LINK",
+        "GREEN",
+        "C_THROUGH"
+      ],
+      "negative_reverse_and_held_via_way_no_vertex_simple_solution": true,
+      "one_count_per_logical_seam": true,
+      "opposite_frontage_distinct_s8_identity_same_route": true,
+      "opposite_frontage_same_position_zero_metric": true,
+      "removing_held_via_way_would_false_allow_control": true,
+      "road_physical_graph_sha256": "b7407bf60dbf352e047049d445a896c307af10d192589a1c93b7af3ad815162f",
+      "source_address": [
+        "WEST_EVEN",
+        100,
+        0,
+        2867206,
+        1041
+      ],
+      "source_and_target_distinct_physical_s8_owners": true,
+      "source_and_target_street_rd": 0,
+      "sum_unclipped_stored_metric_units": 5735,
+      "target_address": [
+        "THROUGH_EVEN",
+        324,
+        0,
+        2875393,
+        365
+      ],
+      "total_clipped_stored_metric_units": 4329
+    }
+  },
+  "logical_path_and_clipping_invariant_across_distinct_physical_layouts": true,
+  "media_created": false,
+  "native_SetDestination_or_RouteCalculation": false,
+  "native_provider": false,
+  "physical_acceptance": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "route_calculation_live": false,
+  "route_finalization_complete": false,
+  "schema": "omega017-lab-address-partial-route-v1",
+  "scope": "independent vertex-simple diagnostic under conservative toy rules; stored S5 length units, not native cost/time/permission or drivable output",
+  "wire_reader_sha256": "e3d61f8a9bf915c923a93ea1b06e43cf34b83d3909c6e68adea7e8561b2aab24",
+  "wrong_physical_revision_and_disabled_edition_rejected": true
+}

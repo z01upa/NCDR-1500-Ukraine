@@ -1,0 +1,64 @@
+{
+  "base": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "factory": {
+    "byte_compare_sha256": "711b787e1b3f652580b3ac69cf93320952b5248cc4cfeb077d381f665f608bed",
+    "full_sha256": "f901a345efc346c53fd8a23ad8d7e06c1e1aacf6d7c69ddfff35cba3b8fb3dfd",
+    "root_seed": 997,
+    "same_unmodified_acceptance_matrix": true,
+    "seeds": [
+      437,
+      757,
+      997
+    ]
+  },
+  "new_tests": 115,
+  "replays": {
+    "navigation/NAV-ENDPOINT-FRONTIER-017.json": {
+      "independently_reproduced": true,
+      "sha256": "b6498a2d108f35f3a794c3f9f556b91fd2581649ba472b5e173907151bccc947"
+    },
+    "platform/R2D-CF-IRQ-017.json": {
+      "independently_reproduced": true,
+      "sha256": "f655766dcd7d6b3257bab5d3706139fbe077473b40c24419f42421c8ca150723"
+    },
+    "provider/PROVIDER-ORDINARY-APIS-017.json": {
+      "independently_reproduced": true,
+      "sha256": "d09542606f7d5743cc0e2a60598685262270d68acb7e2e4df4adb2374ab81763"
+    },
+    "provider/PROVIDER-SOURCE-PLAN-017.json": {
+      "independently_reproduced": true,
+      "sha256": "547528c95e64c20dfa476c67885ebeb052ff5c127974854b9d1712dbf58a18e3"
+    }
+  },
+  "scope": "Independent coordinator repeat, no live acceptance",
+  "tests": {
+    "atlas": {
+      "sha256": "6033d989d192857a243e6f7a10f614e1edd81e6e03ad4505b75951dac6b09827",
+      "tests": 13
+    },
+    "integration": {
+      "sha256": "5fe59bccbb64bfd2a9050ffc2ce762c7a78882c3f0f4bfac9e54f751667f6f75",
+      "tests": 12
+    },
+    "navigation": {
+      "sha256": "e727d2fea6ab3d7950da0b3c055939fa7616e780a371126aa292a2083820965f",
+      "tests": 19
+    },
+    "platform": {
+      "sha256": "a1ef333bc554c02fb98a5bf9d05a12a7ca018e8c2a9125b030f8a82a6f4546e4",
+      "tests": 14
+    },
+    "provider": {
+      "sha256": "663a17d6977d64e66dd9e4e6dbda8de134c1b86320bf295b6b7102d6f4f32397",
+      "tests": 22
+    },
+    "resources": {
+      "sha256": "66e2461b4dd2fe4b0796edc07d6bb6fe3fdca14fd8d1d1286d7848194c0b4c39",
+      "tests": 14
+    },
+    "road": {
+      "sha256": "8f0ea4ea4aca8e7aa0e950cc439f6b5271c5c47c3d8070dc784a4ec7bfb83a95",
+      "tests": 21
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "application_built_or_loaded_for_this_ce": false,
+  "base": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "default_probe_does_not_import_identity_names": true,
+  "exports": {
+    "CloseHandle": {
+      "named_export_present": true,
+      "ordinal": 553
+    },
+    "CreateFileW": {
+      "named_export_present": true,
+      "ordinal": 168
+    },
+    "GetCurrentProcessId": {
+      "named_export_present": false,
+      "ordinal": null
+    },
+    "GetCurrentThreadId": {
+      "named_export_present": false,
+      "ordinal": null
+    },
+    "GetFileAttributesW": {
+      "named_export_present": true,
+      "ordinal": 166
+    },
+    "GetFileSize": {
+      "named_export_present": true,
+      "ordinal": 172
+    },
+    "GetLastError": {
+      "named_export_present": true,
+      "ordinal": 516
+    },
+    "ReadFile": {
+      "named_export_present": true,
+      "ordinal": 170
+    },
+    "SetFilePointer": {
+      "named_export_present": true,
+      "ordinal": 173
+    }
+  },
+  "image_sha256": "ed2f3546e83130e03e8e8ef713540417e56e4dd7eebd313cba1065408e4d7906",
+  "independent_readers": 2,
+  "legacy_export_check_sha256": "0d253f22a30adfb3e86393b09458414ea60d6dfd06578bf8cfd288da1d6ee214",
+  "live_system_executed": false,
+  "matching_sdk_could_supply_another_documented_definition": "unverified",
+  "new_gates_promoted": [],
+  "release": "BLOCKER 001 / NO_GO",
+  "restoration_manifest_sha256": "28d16d1263eaef12020d708438ea5e19b13966ddaa2adcc6df7d8d1d21f2f595",
+  "schema": "omega017.provider-ordinary-export-inventory.v1",
+  "scope": "static public COREDLL names only; no runtime ID observation"
+}

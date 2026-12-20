@@ -1,0 +1,639 @@
+{
+  "H26_or_original_edited": false,
+  "base_commit": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "controls": {
+    "independent_positive": {
+      "fixture_survey_claims": 4,
+      "same_xy_different_signed_S4": true,
+      "six_arm_head_has_all_four_RDs": true,
+      "travel_allowed_is_not_inferred": true
+    },
+    "negative_controls": {
+      "contradicted_doorway_side": "no local exact midpoint / approached storage side",
+      "held_via_way_not_projectable": "held policy must stay unprojected",
+      "mixed_binary_layout": "mixed physical S5 layout",
+      "same_XY_competing_approach": "competing doorway on another surveyed approach",
+      "shape_valid_wrong_S8_singleton": "S8 differs from explicit source survey",
+      "stale_same_geometry_S7_owner": "physical S7 road owner not in exact source",
+      "unattested_S8_row": "S8 differs from explicit source survey",
+      "unsupported_address_suffix": "unproved exact address declaration"
+    }
+  },
+  "full_MP0_or_ISO_created": false,
+  "full_route_calculation": false,
+  "gates_promoted": [],
+  "layout_reports": {
+    "A": {
+      "addresses": [
+        {
+          "claim": "WEST_EVEN",
+          "doorway_xy": [
+            1715,
+            10
+          ],
+          "edge": "FEED",
+          "number": 100,
+          "offset": 1041,
+          "ordinal": 0,
+          "parcel": 700,
+          "part": "A",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2867200,
+          "side": 0,
+          "street_id": "WEST_GATE",
+          "xy": [
+            1715,
+            0
+          ]
+        },
+        {
+          "claim": "WEST_ODD",
+          "doorway_xy": [
+            1715,
+            -10
+          ],
+          "edge": "FEED",
+          "number": 101,
+          "offset": 1041,
+          "ordinal": 0,
+          "parcel": 700,
+          "part": "A",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2867200,
+          "side": 1,
+          "street_id": "WEST_GATE",
+          "xy": [
+            1715,
+            0
+          ]
+        },
+        {
+          "claim": "ORCHARD_EVEN",
+          "doorway_xy": [
+            2290,
+            81
+          ],
+          "edge": "B_SPUR",
+          "number": 234,
+          "offset": 295,
+          "ordinal": 3,
+          "parcel": 701,
+          "part": "B",
+          "position_class": 4,
+          "rd": 3,
+          "s5_key": 2871299,
+          "side": 0,
+          "street_id": "RED_ORCHARD",
+          "xy": [
+            2300,
+            81
+          ]
+        },
+        {
+          "claim": "THROUGH_EVEN",
+          "doorway_xy": [
+            2900,
+            20
+          ],
+          "edge": "C_THROUGH",
+          "number": 324,
+          "offset": 365,
+          "ordinal": 1,
+          "parcel": 702,
+          "part": "C",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2875393,
+          "side": 0,
+          "street_id": "WEST_GATE",
+          "xy": [
+            2900,
+            10
+          ]
+        }
+      ],
+      "binding_sha256": "9139b66f159c8709fc08cb36d0710e9526ce53a37f1317c793edd50af0cc4973",
+      "common_prefix_sha256": "4093b1e26f3ee493bc568ec9fb12e63892176e4b069da4f1573dd859cf72ccd0",
+      "denied_local_pairs": 8,
+      "edition_sha256": "4bb75bd735287ddb5e32349a978f747c91f97bf59b6a363990798242ba4daf59",
+      "marker_vetoes_in_physical_copies": 4,
+      "monotone_X_S0": true,
+      "page_sha256": {
+        "A": "b6773643f57d4fd9663176bb76902811c853597c9b889406438b594387509d1e",
+        "B": "f33d75250affa9762e6d6b5e28d03143dbb9318790f05a43d3e21658c66ac6e6",
+        "C": "aed5ab860907308d594acb64bc8a0a5382cfffd7474d0c4d904f30e0d2981e82"
+      },
+      "physical_s4_heads": 16,
+      "physical_s5": 18,
+      "physical_s7": 18,
+      "physical_s8": 4,
+      "revision_sha256": "c65b4ae4948f3f0a6df6575d52c645a0f674556ba1fb658576bb0b539fc61158",
+      "s4_continuation_rows": 1,
+      "sections": {
+        "A": {
+          "S4": "c5bda6ecc902af1506c891b6adb0af570b45a60d43cbc7eeaa615239921f848a",
+          "S5": "7ec2c1d16f4144424eb87f20c7806193380113ae7d949679d1bc14ced1b2afaa",
+          "S7": "87eef4bc376815fbb9a01f43c498872e77b2a7507285014e4147b7b6af746767",
+          "S8": "2ce9a9339da46244ccb5bbb95abafb46dc36766a9d3f67526829303832746dad"
+        },
+        "B": {
+          "S4": "611e4279632260772c08d105f05e2947dae037d1a32c6a686292f1bba2be3e44",
+          "S5": "d7c611dd959126727c6d50e911229eee2a23adcb03544bb36a90a4bf6b057bc5",
+          "S7": "c6db9e65bb2766ce4041c644aba51aeff75387dd59f20848efd2e032723dd372",
+          "S8": "7b1c83d8390673b30902a70e20dfab490e31cdb9b771e07450daa4cef3a68a9a"
+        },
+        "C": {
+          "S4": "e03fc96a278ae71f2cc6d86c928fd79ecbda82679ec6e92fa04f1e12737cc0ca",
+          "S5": "63c6685bb6507b49c2540c5d6fb893e15a002e9bf34b2ef90e3a87dc919795b2",
+          "S7": "95e6ced8a7a0fcbb982713c87275be30a557dcab0a8212a697d78b02ef9ed001",
+          "S8": "49a31c9c6aa64cfa7df48a7bd2a2224ee98cd06c551be3b9d1fd21dcccc4aff1"
+        }
+      },
+      "strict_legacy_geometry_projection": true,
+      "unique_reciprocal_pairs": 3
+    },
+    "B": {
+      "addresses": [
+        {
+          "claim": "WEST_EVEN",
+          "doorway_xy": [
+            1715,
+            10
+          ],
+          "edge": "FEED",
+          "number": 100,
+          "offset": 1041,
+          "ordinal": 6,
+          "parcel": 700,
+          "part": "A",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2867206,
+          "side": 0,
+          "street_id": "WEST_GATE",
+          "xy": [
+            1715,
+            0
+          ]
+        },
+        {
+          "claim": "WEST_ODD",
+          "doorway_xy": [
+            1715,
+            -10
+          ],
+          "edge": "FEED",
+          "number": 101,
+          "offset": 1041,
+          "ordinal": 6,
+          "parcel": 700,
+          "part": "A",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2867206,
+          "side": 1,
+          "street_id": "WEST_GATE",
+          "xy": [
+            1715,
+            0
+          ]
+        },
+        {
+          "claim": "ORCHARD_EVEN",
+          "doorway_xy": [
+            2290,
+            81
+          ],
+          "edge": "B_SPUR",
+          "number": 234,
+          "offset": 295,
+          "ordinal": 4,
+          "parcel": 701,
+          "part": "B",
+          "position_class": 4,
+          "rd": 3,
+          "s5_key": 2871300,
+          "side": 0,
+          "street_id": "RED_ORCHARD",
+          "xy": [
+            2300,
+            81
+          ]
+        },
+        {
+          "claim": "THROUGH_EVEN",
+          "doorway_xy": [
+            2900,
+            20
+          ],
+          "edge": "C_THROUGH",
+          "number": 324,
+          "offset": 365,
+          "ordinal": 1,
+          "parcel": 702,
+          "part": "C",
+          "position_class": 4,
+          "rd": 0,
+          "s5_key": 2875393,
+          "side": 0,
+          "street_id": "WEST_GATE",
+          "xy": [
+            2900,
+            10
+          ]
+        }
+      ],
+      "binding_sha256": "b701b1fe8eff6bcab78b14e9ab2e1cfed40b6ae70c8099d16d5521252d1b0ed5",
+      "common_prefix_sha256": "0bb1841af72e46a074123c991bf75bc8f489b142b98fb6fc303c2e0b195165da",
+      "denied_local_pairs": 8,
+      "edition_sha256": "30df8eb65c7d12747f114d763dc54cc6fba2754633abcb836d9c50d343120b5e",
+      "marker_vetoes_in_physical_copies": 4,
+      "monotone_X_S0": true,
+      "page_sha256": {
+        "A": "463dc3fbc3c2ca58fa6cd40db1ace7b89ea886e496b715b92ed5ba2981249fe2",
+        "B": "bb51fad8577320cb5ea72bf5f613c6685f3c9ce284c81369fbc45b4a959baf6d",
+        "C": "be0fc11a7517c8f1558c7291e776edc06824b87aff62bcf3d455b3db5410d2db"
+      },
+      "physical_s4_heads": 16,
+      "physical_s5": 18,
+      "physical_s7": 18,
+      "physical_s8": 4,
+      "revision_sha256": "b7407bf60dbf352e047049d445a896c307af10d192589a1c93b7af3ad815162f",
+      "s4_continuation_rows": 1,
+      "sections": {
+        "A": {
+          "S4": "72028fb1ffa5a8f2ea091cbe9dab73a28c2ea40da25862ea38dd15eff1dfca00",
+          "S5": "535fc33a5d11fb809e59facb8172ceef75f46edf929bacefbeb98656deedbc5b",
+          "S7": "df4ea34ecbd3b932e4807b50afde65b612f505fe1bca8dcf1c476fd557a75e96",
+          "S8": "12fb942ce722a1eb0e780bcf8da1748e2c887009026704f219e0262ec07522c8"
+        },
+        "B": {
+          "S4": "445dd2eff5f256a35c94d86bde84871c8ab623ec8761374d374dbcd01f9ea986",
+          "S5": "e31a9c6ef34d8db24d8d01971c74b930cce864b030411d4c2dd425376ec15e9c",
+          "S7": "7db1bcd165e805534e1960405284fc4742612768b356909be2eb7aa0082f2a3e",
+          "S8": "2c87427df3eccdb02194585b0bbfbacbb01236bfadb5fd6d1f4537d57c872116"
+        },
+        "C": {
+          "S4": "42360b006e721d98798a0ea0e41f7678d6efe5a474a914cebfdb78a6dd80e2b6",
+          "S5": "c828667c4424a6274efb5e8d40bffc82669d0aa2707f08fc865a97e1b5d12d56",
+          "S7": "1f3c51d8e1ccba214f20b90eb9ed5226435883b86781168450a98d1549ff8855",
+          "S8": "49a31c9c6aa64cfa7df48a7bd2a2224ee98cd06c551be3b9d1fd21dcccc4aff1"
+        }
+      },
+      "strict_legacy_geometry_projection": true,
+      "unique_reciprocal_pairs": 3
+    }
+  },
+  "live_atlas": false,
+  "live_provider": false,
+  "logical_edges": 15,
+  "named_road_count": 4,
+  "native": null,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega017-unified-road-receipt-v1",
+  "scope": "FICTIONAL DECODED ROAD TRANSACTION; NON_DRIVABLE",
+  "source_coverage": [
+    {
+      "binding": null,
+      "record_id": "node/1012/2",
+      "source": {
+        "id": 1012,
+        "members": [],
+        "tags": {
+          "access": "private",
+          "barrier": "gate"
+        },
+        "type": "node",
+        "version": 2
+      },
+      "status": "barrier-policy-unconfirmed"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "RED",
+          0
+        ]
+      ],
+      "record_id": "relation/3000/2",
+      "source": {
+        "id": 3000,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2005,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "FEED",
+          1
+        ],
+        [
+          "N",
+          0
+        ]
+      ],
+      "record_id": "relation/3001/2",
+      "source": {
+        "id": 3001,
+        "members": [
+          [
+            "way",
+            2000,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "JOIN",
+        [
+          "N",
+          0
+        ],
+        [
+          "BLUE",
+          0
+        ]
+      ],
+      "record_id": "relation/3002/2",
+      "source": {
+        "id": 3002,
+        "members": [
+          [
+            "way",
+            2002,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2004,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "BLOW",
+        [
+          "BLUE",
+          1
+        ],
+        [
+          "B_LINK",
+          0
+        ]
+      ],
+      "record_id": "relation/3003/2",
+      "source": {
+        "id": 3003,
+        "members": [
+          [
+            "way",
+            2004,
+            "from"
+          ],
+          [
+            "node",
+            1007,
+            "via"
+          ],
+          [
+            "way",
+            2007,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "only_straight_on",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": [
+        "CJ",
+        [
+          "GREEN",
+          1
+        ],
+        [
+          "C_WRONG",
+          0
+        ]
+      ],
+      "record_id": "relation/3004/2",
+      "source": {
+        "id": 3004,
+        "members": [
+          [
+            "way",
+            2012,
+            "from"
+          ],
+          [
+            "node",
+            1013,
+            "via"
+          ],
+          [
+            "way",
+            2014,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 2
+      },
+      "status": "local-pair-projected"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3010/8",
+      "source": {
+        "id": 3010,
+        "members": [
+          [
+            "way",
+            2008,
+            "from"
+          ],
+          [
+            "way",
+            2007,
+            "via"
+          ],
+          [
+            "way",
+            2012,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 8
+      },
+      "status": "via-way-history-not-local"
+    },
+    {
+      "binding": null,
+      "record_id": "relation/3011/9",
+      "source": {
+        "id": 3011,
+        "members": [
+          [
+            "way",
+            2001,
+            "from"
+          ],
+          [
+            "node",
+            1002,
+            "via"
+          ],
+          [
+            "way",
+            2002,
+            "to"
+          ]
+        ],
+        "tags": {
+          "restriction:conditional": "no_right_turn @ (Mo-Fr 07:00-09:00)",
+          "type": "restriction"
+        },
+        "type": "relation",
+        "version": 9
+      },
+      "status": "scope-conditional-or-exempt"
+    },
+    {
+      "binding": [
+        "RED",
+        0
+      ],
+      "record_id": "way/2005/3",
+      "source": {
+        "id": 2005,
+        "members": [],
+        "tags": {
+          "oneway": "-1"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "direction-veto-projected"
+    },
+    {
+      "binding": null,
+      "record_id": "way/2011/3",
+      "source": {
+        "id": 2011,
+        "members": [],
+        "tags": {
+          "access": "destination",
+          "motor_vehicle:conditional": "no @ (sunset-sunrise)"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "access-policy-unconfirmed"
+    },
+    {
+      "binding": [
+        "GREEN",
+        1
+      ],
+      "record_id": "way/2012/3",
+      "source": {
+        "id": 2012,
+        "members": [],
+        "tags": {
+          "oneway": "yes"
+        },
+        "type": "way",
+        "version": 3
+      },
+      "status": "direction-veto-projected"
+    }
+  ],
+  "source_policy_complete": false,
+  "source_sha256": "d2af8b9d03c4608586dacd1815a23019520e47543ac735e48e28b9e8892cec83",
+  "traffic_permission_proven": false,
+  "unresolved_source_ids": [
+    "node/1012/2",
+    "relation/3010/8",
+    "relation/3011/9",
+    "way/2011/3"
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "cold_oem_windows_ce": false,
+  "common_observations": {
+    "actual_device_nien_asserted": {
+      "authored_code_sha256": "3ea83397aa8b24cc9f322314dfb7b2aae867354eeffcee935a7ebaa205e4a1f0",
+      "drive_present": true,
+      "events_before_late_unmask": 0,
+      "identify_bytes": 512,
+      "identify_payload_sha256": "fc7e1ad3c096d2162b34dac240dd247ef16a4b6dd8adfd28ed29788b6dea77e0",
+      "identify_word0": "0x85c0",
+      "irq_events": [],
+      "observed_words": {
+        "alt_status_first": 0,
+        "alt_status_second": 0,
+        "case": 3,
+        "commands_sent": 1,
+        "completed": 1,
+        "device_nien_write": 2,
+        "event_first": 0,
+        "event_second": 0,
+        "handler_primary_status_reads": 0,
+        "identify_words": 256,
+        "interrupts_before_second_phase": 0,
+        "interrupts_total": 0,
+        "magic": 1900627523,
+        "mask_after_first_phase": 512,
+        "mask_final": 512,
+        "mask_initial": 512,
+        "primary_status_ack": 0,
+        "signature": 60180,
+        "status_after_transfer": 80,
+        "status_initial": 80,
+        "status_payload_final": 88,
+        "status_payload_initial": 88
+      }
+    },
+    "alternate_status_then_primary_ack": {
+      "authored_code_sha256": "27ec58ef458f54ac9a266945941be8cb4cc95252615fb10e79b510d9102a29eb",
+      "drive_present": true,
+      "events_before_late_unmask": 2,
+      "identify_bytes": 512,
+      "identify_payload_sha256": "fc7e1ad3c096d2162b34dac240dd247ef16a4b6dd8adfd28ed29788b6dea77e0",
+      "identify_word0": "0x85c0",
+      "irq_events": [
+        "0x220",
+        "0x220"
+      ],
+      "observed_words": {
+        "alt_status_first": 88,
+        "alt_status_second": 88,
+        "case": 4,
+        "commands_sent": 1,
+        "completed": 1,
+        "device_nien_write": 0,
+        "event_first": 544,
+        "event_second": 544,
+        "handler_primary_status_reads": 1,
+        "identify_words": 256,
+        "interrupts_before_second_phase": 2,
+        "interrupts_total": 2,
+        "magic": 1900627523,
+        "mask_after_first_phase": 512,
+        "mask_final": 512,
+        "mask_initial": 512,
+        "primary_status_ack": 88,
+        "signature": 60180,
+        "status_after_transfer": 80,
+        "status_initial": 80,
+        "status_payload_final": 88,
+        "status_payload_initial": 88
+      }
+    },
+    "correct_fpga_and_device_enable": {
+      "authored_code_sha256": "db227dfbe4e03401c0ea2c90982e5d46c7ead0318ce9e6879cbd74d8bbcb0e79",
+      "drive_present": true,
+      "events_before_late_unmask": 1,
+      "identify_bytes": 512,
+      "identify_payload_sha256": "fc7e1ad3c096d2162b34dac240dd247ef16a4b6dd8adfd28ed29788b6dea77e0",
+      "identify_word0": "0x85c0",
+      "irq_events": [
+        "0x220"
+      ],
+      "observed_words": {
+        "alt_status_first": 88,
+        "alt_status_second": 0,
+        "case": 0,
+        "commands_sent": 1,
+        "completed": 1,
+        "device_nien_write": 0,
+        "event_first": 544,
+        "event_second": 0,
+        "handler_primary_status_reads": 1,
+        "identify_words": 256,
+        "interrupts_before_second_phase": 1,
+        "interrupts_total": 1,
+        "magic": 1900627523,
+        "mask_after_first_phase": 512,
+        "mask_final": 512,
+        "mask_initial": 512,
+        "primary_status_ack": 88,
+        "signature": 60180,
+        "status_after_transfer": 80,
+        "status_initial": 80,
+        "status_payload_final": 88,
+        "status_payload_initial": 88
+      }
+    },
+    "no_atapi_device": {
+      "authored_code_sha256": "db227dfbe4e03401c0ea2c90982e5d46c7ead0318ce9e6879cbd74d8bbcb0e79",
+      "drive_present": false,
+      "identify_bytes": 0,
+      "irq_events": [],
+      "observed_words": {
+        "alt_status_first": 0,
+        "alt_status_second": 0,
+        "case": 0,
+        "commands_sent": 0,
+        "completed": 2,
+        "device_nien_write": 0,
+        "event_first": 0,
+        "event_second": 0,
+        "handler_primary_status_reads": 0,
+        "identify_words": 0,
+        "interrupts_before_second_phase": 0,
+        "interrupts_total": 0,
+        "magic": 1900627523,
+        "mask_after_first_phase": 0,
+        "mask_final": 0,
+        "mask_initial": 512,
+        "primary_status_ack": 0,
+        "signature": 0,
+        "status_after_transfer": 0,
+        "status_initial": 0,
+        "status_payload_final": 0,
+        "status_payload_initial": 0
+      }
+    },
+    "unmask_already_pending_command": {
+      "authored_code_sha256": "af2318471ddcf4f06fac3cd187809cc706186e00ad48666459b9510bc0d474f8",
+      "drive_present": true,
+      "events_before_late_unmask": 0,
+      "identify_bytes": 512,
+      "identify_payload_sha256": "fc7e1ad3c096d2162b34dac240dd247ef16a4b6dd8adfd28ed29788b6dea77e0",
+      "identify_word0": "0x85c0",
+      "irq_events": [
+        "0x220"
+      ],
+      "observed_words": {
+        "alt_status_first": 88,
+        "alt_status_second": 0,
+        "case": 2,
+        "commands_sent": 1,
+        "completed": 1,
+        "device_nien_write": 0,
+        "event_first": 544,
+        "event_second": 0,
+        "handler_primary_status_reads": 1,
+        "identify_words": 256,
+        "interrupts_before_second_phase": 0,
+        "interrupts_total": 1,
+        "magic": 1900627523,
+        "mask_after_first_phase": 256,
+        "mask_final": 512,
+        "mask_initial": 256,
+        "primary_status_ack": 88,
+        "signature": 60180,
+        "status_after_transfer": 80,
+        "status_initial": 80,
+        "status_payload_final": 88,
+        "status_payload_initial": 88
+      }
+    },
+    "wrong_fpga_card_detect_mask": {
+      "authored_code_sha256": "3677a160bd145610f902dd8d4928a3ada29245fb8aba7cc166e4240885444b5f",
+      "drive_present": true,
+      "events_before_late_unmask": 0,
+      "identify_bytes": 512,
+      "identify_payload_sha256": "fc7e1ad3c096d2162b34dac240dd247ef16a4b6dd8adfd28ed29788b6dea77e0",
+      "identify_word0": "0x85c0",
+      "irq_events": [],
+      "observed_words": {
+        "alt_status_first": 0,
+        "alt_status_second": 0,
+        "case": 1,
+        "commands_sent": 1,
+        "completed": 1,
+        "device_nien_write": 0,
+        "event_first": 0,
+        "event_second": 0,
+        "handler_primary_status_reads": 0,
+        "identify_words": 256,
+        "interrupts_before_second_phase": 0,
+        "interrupts_total": 0,
+        "magic": 1900627523,
+        "mask_after_first_phase": 256,
+        "mask_final": 256,
+        "mask_initial": 256,
+        "primary_status_ack": 0,
+        "signature": 60180,
+        "status_after_transfer": 80,
+        "status_initial": 80,
+        "status_payload_final": 88,
+        "status_payload_initial": 88
+      }
+    }
+  },
+  "empty_machine_queries": 2,
+  "exact_base": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "fixture": {
+    "authored_flash_code_sha256": "db227dfbe4e03401c0ea2c90982e5d46c7ead0318ce9e6879cbd74d8bbcb0e79",
+    "code_bytes": 5740,
+    "directly_started_cpu_bare_metal": true,
+    "runner_source_sha256": "c6949bd75b761d2c4f7acc9dc9d4db66747229b880a918411d9537d8c93620f1",
+    "single_varying_flash_byte_at": "0x800",
+    "software": "initiates only standard IDENTIFY PACKET, no media",
+    "source_dependency_sha256": "20edd22de2b92dcf2490d55026d00d225f8707475994ab0d46500192438bd8b8",
+    "source_sha256": "129268542b90005ca22c33ddfcb169ca4fc25b1d0349c7c99243bb7ca3205be0"
+  },
+  "hypothesis": {
+    "Linux_or_POLLED_IDE_proof_entails_OEM_IRQ_delivery": "unsupported",
+    "observed_board_non_equivalence_suffices_to_explain_isolated_010_exception": "not tested; remains unresolved",
+    "switching_CPU_model_or_QEMU_version_replaces_R2D_with_Siemens_platform": "refuted for tested configurations"
+  },
+  "live_data_manager": false,
+  "live_w32a": false,
+  "new_gate_credits": [],
+  "oem_dependency_graph": {
+    "acceptance_delta": [],
+    "earlier_detached_stop_cause": "unresolved; static/fresh board mismatch is not an explanation of the 010 exception",
+    "earliest_undemonstrated_platform_input": "documented_reset_handoff",
+    "historical_order": [
+      {
+        "evidence": "undemonstrated input; transported NV image is not reset",
+        "point": "reset/handoff"
+      },
+      {
+        "evidence": "static board register intents and detached prefixes",
+        "point": "GENESIS early boundaries"
+      },
+      {
+        "evidence": "local ROM metadata and boot-state components, no genuine W32A handle",
+        "point": "OMEGA008/009"
+      },
+      {
+        "evidence": "last verified isolated OEM state: real NK scheduler dispatch, thread identity read by unchanged guest consumer",
+        "point": "OMEGA010"
+      },
+      {
+        "evidence": "arithmetic/FPU/SH4 Linux/POSIX controls are independent; no further continuous OEM boot stage verified",
+        "point": "OMEGA011\u2013016"
+      }
+    ],
+    "live_ce": false,
+    "live_data_manager": false,
+    "live_w32a": false,
+    "minimum_legitimate_unlock": {
+      "cold_path": "an authorized board-specific BSP/configuration or a read-only independently verified reset-to-NK handoff witness for this board revision, with initial memory/BSC and actual early peripheral side effects, not guessed replies",
+      "optical_path_additional": "matched optical/controller event and aperture evidence in the same OEM revision, then real CDFS/HFSD and Data Manager",
+      "runtime_path": "a lawfully accessible already-booting matched OEM CE session with a supported read-only observation interface; for W32A acceptance first establish genuine normal thread and service identities and full ROM read lifecycle in that same session"
+    },
+    "necessary_for_common_provider": [
+      "documented_reset_handoff",
+      "platform_side_effects",
+      "same_oem_scheduler_thread",
+      "same_oem_filesys_and_w32a",
+      "separate_oem_atapi_transport_and_event",
+      "same_oem_cdfs_hfsd",
+      "same_oem_data_manager",
+      "same_oem_route_or_atlas"
+    ],
+    "nodes": {
+      "documented_reset_handoff": {
+        "evidence": [
+          "reset"
+        ],
+        "observed_scope": "no preserved witness of actual reset, existing Area 3 RAM/handoff is not reset",
+        "prerequisites": [],
+        "status": "open"
+      },
+      "exact_oem_rom_open_read_close_reopen": {
+        "evidence": [
+          "rom",
+          "filesys",
+          "provider"
+        ],
+        "observed_scope": "offline 64-byte and 6663-byte reference pins; no live file object witness",
+        "prerequisites": [
+          "same_oem_filesys_and_w32a"
+        ],
+        "status": "open"
+      },
+      "platform_side_effects": {
+        "evidence": [
+          "reset",
+          "bus",
+          "optical"
+        ],
+        "observed_scope": "OEM pre-MMU transactions known as code intents, not measured board replies",
+        "prerequisites": [
+          "documented_reset_handoff"
+        ],
+        "status": "open"
+      },
+      "same_oem_cdfs_hfsd": {
+        "evidence": [
+          "optical",
+          "filesys",
+          "provider"
+        ],
+        "observed_scope": "a standard ATA interrupt is not device activation, a mounted CDFS volume, or an HFSD handle",
+        "prerequisites": [
+          "same_oem_filesys_and_w32a",
+          "separate_oem_atapi_transport_and_event"
+        ],
+        "status": "open"
+      },
+      "same_oem_data_manager": {
+        "evidence": [
+          "provider",
+          "integration"
+        ],
+        "observed_scope": "native original region and resources not observed opened in one session",
+        "prerequisites": [
+          "same_oem_cdfs_hfsd"
+        ],
+        "status": "open"
+      },
+      "same_oem_filesys_and_w32a": {
+        "evidence": [
+          "filesys",
+          "provider",
+          "integration"
+        ],
+        "observed_scope": "normal service start and class/slot linkage are bounded historical pieces; no live publishing",
+        "prerequisites": [
+          "same_oem_scheduler_thread"
+        ],
+        "status": "open"
+      },
+      "same_oem_route_or_atlas": {
+        "evidence": [
+          "route_cut",
+          "atlas_cut",
+          "provider",
+          "integration"
+        ],
+        "observed_scope": "no genuine provider-session/current-thread proof or Atlas surface",
+        "prerequisites": [
+          "same_oem_data_manager",
+          "same_oem_scheduler_thread"
+        ],
+        "status": "open"
+      },
+      "same_oem_scheduler_thread": {
+        "evidence": [
+          "metadata",
+          "pre_thread",
+          "nk"
+        ],
+        "observed_scope": "010 detached guest did produce a process/thread, dispatch and genuine thread consumer; cold continuation unverified and exception cause unknown",
+        "prerequisites": [
+          "platform_side_effects"
+        ],
+        "status": "open"
+      },
+      "separate_oem_atapi_transport_and_event": {
+        "evidence": [
+          "optical",
+          "r2d"
+        ],
+        "observed_scope": "static OEM taskfile, control, mask and callback match neither the ordinary R2D device placement nor its measured event code",
+        "prerequisites": [
+          "platform_side_effects"
+        ],
+        "status": "open"
+      }
+    },
+    "oem_optical_software_expectations": {
+      "actual_oem_event_delivery_measured": false,
+      "atapi_software_event_key": "0x300",
+      "control_physical": "0x16000000",
+      "display_software_event_key": "0x220",
+      "mask_register_physical": "0x12800000",
+      "taskfile_physical": "0x14000000"
+    },
+    "reference_scope": {
+      "full_sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+      "full_size": 6663,
+      "live_run": false,
+      "prefix_size": 64,
+      "reference_path": "\\Windows\\LK841_17.fnt"
+    },
+    "release": "BLOCKER 001 / NO_GO",
+    "sources": {
+      "atlas_cut": {
+        "path": "omega_absolute_015/atlas/ATLAS-CONTEXT-015.json",
+        "sha256": "3d131cc4aadb306af82d5a6c380fd16b6aa4620ecd8aa7725283afd40f48ed1c"
+      },
+      "bus": {
+        "path": "genesis_003/bus_contract.json",
+        "sha256": "6bacf2d070998187008cdba3f74890555eff2f991df60db2abf2239d89367734"
+      },
+      "filesys": {
+        "path": "genesis_002/filesys.lifecycle.json",
+        "sha256": "4fee8d1318bdb786753fe39588f56ff3c39de5a8d29b3160ccea74e7db7857f7"
+      },
+      "fpu": {
+        "path": "omega_absolute_013/sh4/FPU-COMPARISON-013.json",
+        "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a"
+      },
+      "integration": {
+        "path": "omega_absolute_016/integration/RUNTIME-BOUNDARY-016.json",
+        "sha256": "22edd29d7ea358baa32e7efcb1b20f4bcf866f06ffe1405ee4acb718d5deafea"
+      },
+      "linux_threads": {
+        "path": "omega_absolute_016/platform/LINUX-R2D-THREADS-016.json",
+        "sha256": "c2a9b29a83672d012835c85983fc7a505e10e526af1377812d8a819fccfc51f4"
+      },
+      "mac_l": {
+        "path": "omega_absolute_011/sh4/SH4-CONFORMANCE-011.json",
+        "sha256": "89bde6c912783487a477c83952d2df5c93b014dde9fe387210d9936955dc5b1a"
+      },
+      "mac_w": {
+        "path": "omega_absolute_012/sh4/MACW-BACKPORTS-012.json",
+        "sha256": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7"
+      },
+      "metadata": {
+        "path": "omega_absolute_008/system-storage/STOCK-STORAGE-008.json",
+        "sha256": "34fd2d8a1fa1fe1c4fa2c31d31ea7f62451d5e79d02f529d38286bf67318125c"
+      },
+      "nk": {
+        "path": "omega_absolute_010/system-core/QEMU-CORE-010.json",
+        "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4"
+      },
+      "optical": {
+        "path": "genesis_003/board_dependencies.json",
+        "sha256": "f1214f44de1a8c39ac6a3727535af7d2818d8842f91aa67e71d0fd293e3deb24"
+      },
+      "pre_thread": {
+        "path": "omega_absolute_009/system-storage/STORAGE-CHAIN-009.json",
+        "sha256": "292a317f3011c941e46b068ded4dd2dfe75d38c8761d69f79643cc9f2920fd95"
+      },
+      "provider": {
+        "path": "omega_absolute_016/provider/PROVIDER-DEPENDENCIES-016.json",
+        "sha256": "469893a94c65bc750d33b8acfd1e66a05f43bb0afbf694bd6e9ff26aae77b71f"
+      },
+      "r2d": {
+        "path": "genesis_003/r2d_board_map.json",
+        "sha256": "560d5bdeeed05518bcc9f052ddd1b9d8446af9088457176b3e3f3b17173d7c87"
+      },
+      "reset": {
+        "path": "genesis_003/reset.stock.json",
+        "sha256": "467049b9d00a2a7734ad9d6b6063516d8a592561f4a43e38ebff623c85b14a04"
+      },
+      "rom": {
+        "path": "omega_absolute_006/ROM-REFERENCE.json",
+        "sha256": "c986cfd437d6254257a47baff290e4e8d1282e56c4a7f2c181d6dd965776b57f"
+      },
+      "route_cut": {
+        "path": "omega_absolute_015/navigation/NAV-RETAINED-ROUTE-015.json",
+        "sha256": "4ea3696735f5741cf902199e321bf0542e2f286d03fb03586aabfd2f137631e5"
+      },
+      "standard_vfs": {
+        "path": "omega_absolute_015/system/LINUX-R2D-FILE-015.json",
+        "sha256": "aee78e4a4fdaf2375cff1863cc3dcf2ce24ae2c8232e16484c40e1aa6f35a5bd"
+      }
+    }
+  },
+  "optical_difference": {
+    "actual_oem_event_delivery_measured": false,
+    "atapi_software_event_key": "0x300",
+    "control_physical": "0x16000000",
+    "different_apertures_and_event_key": true,
+    "display_software_event_key": "0x220",
+    "mask_register_physical": "0x12800000",
+    "observed_r2d_event": "0x220",
+    "static_oem_event_key_is_not_measured_physical_delivery": true,
+    "taskfile_physical": "0x14000000"
+  },
+  "qemu_versions": {
+    "10.0.13": {
+      "binary_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "none_has_supported_windows": false,
+      "r2d_models": {
+        "sh7750r": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0xa0000000"
+        },
+        "sh7751r": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0xa0000000"
+        },
+        "sh7785": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0xa0000000"
+        }
+      },
+      "supported_cpu_models": [
+        "sh7750r",
+        "sh7751r",
+        "sh7785"
+      ],
+      "supported_machines": [
+        "none",
+        "r2d"
+      ],
+      "version_string": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)"
+    },
+    "11.1.4": {
+      "binary_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "none_has_supported_windows": false,
+      "r2d_models": {
+        "sh7750r": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0x0"
+        },
+        "sh7751r": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0x0"
+        },
+        "sh7785": {
+          "case_count": 6,
+          "cases_equal_to_common_observations": true,
+          "reset_pc": "0x0"
+        }
+      },
+      "supported_cpu_models": [
+        "sh7750r",
+        "sh7751r",
+        "sh7785"
+      ],
+      "supported_machines": [
+        "none",
+        "r2d"
+      ],
+      "version_string": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)"
+    }
+  },
+  "r2d_physical_map": {
+    "oem_atapi_control_aperture": {
+      "address": "0x16000000",
+      "bytes": 2,
+      "region": null
+    },
+    "oem_atapi_mask_aperture": {
+      "address": "0x12800000",
+      "bytes": 1,
+      "region": null
+    },
+    "oem_atapi_task_aperture": {
+      "address": "0x14000000",
+      "bytes": 2,
+      "region": null
+    },
+    "oem_early_read_area4": {
+      "address": "0x12000000",
+      "bytes": 1,
+      "region": null
+    },
+    "oem_early_read_area6": {
+      "address": "0x19800000",
+      "bytes": 1,
+      "region": null
+    },
+    "oem_early_serial_like": {
+      "address": "0x11000001",
+      "bytes": 1,
+      "region": null
+    },
+    "r2d_flash_at_phys_0": {
+      "address": "0x0",
+      "bytes": 2,
+      "region": "r2d.flash"
+    },
+    "r2d_fpga_irq_mask": {
+      "address": "0x4000000",
+      "bytes": 2,
+      "region": "r2d-fpga"
+    },
+    "r2d_ide_control": {
+      "address": "0x1400080c",
+      "bytes": 2,
+      "region": "ide-mmio.2"
+    },
+    "r2d_ide_taskfile": {
+      "address": "0x14001000",
+      "bytes": 16,
+      "region": "ide-mmio.1"
+    },
+    "r2d_ordinary_result_ram": {
+      "address": "0xc008000",
+      "bytes": 768,
+      "region": "r2d.sdram"
+    }
+  },
+  "r2d_vm_runs": 36,
+  "schema": "OMEGA017.r2d-board-contract.v1",
+  "status": "BLOCKER 001 / NO_GO"
+}

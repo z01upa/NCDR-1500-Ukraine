@@ -1,0 +1,340 @@
+{
+  "accepted_gates": [],
+  "base_commit": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "city_names": [
+    "WESTWARD LAB",
+    "REGISTERED EMPTY LAB",
+    "MIDDLE LAB",
+    "EASTWARD LAB"
+  ],
+  "common_disabled_sha256": "0bb1841af72e46a074123c991bf75bc8f489b142b98fb6fc303c2e0b195165da",
+  "copied_original_identity": false,
+  "corner_rows": 8,
+  "edition_sha256": "30df8eb65c7d12747f114d763dc54cc6fba2754633abcb836d9c50d343120b5e",
+  "exact_s8_rows_in_graph": 4,
+  "exact_typed_s5_count": 18,
+  "files": {
+    "CTY.NON_DRIVABLE.logical": {
+      "bytes": 806,
+      "sha256": "14211aec86fd08a0f1632004537cbf0b3acb406906567dfd9172144f1b578a31"
+    },
+    "IL.NON_DRIVABLE.zip1": {
+      "bytes": 212,
+      "sha256": "290697764b8a987cfb80ea359e7005e36ff624bc1fb142a0f32bae520bc00af1"
+    },
+    "IOF.NON_DRIVABLE.zip1": {
+      "bytes": 129,
+      "sha256": "aa6942b2d2ad6250f23306d4dbb09a475c03628fdfed000f87afcc220350e213"
+    },
+    "PDX.NON_DRIVABLE.zip1": {
+      "bytes": 589,
+      "sha256": "a79dd5fc608ae68e88c8f473d1f895ec65e2083ee2d3e6fe9466be78ebb8e5c5"
+    },
+    "RD.NON_DRIVABLE.logical": {
+      "bytes": 334,
+      "sha256": "0699a807da5500369f01f2501d965593bb55ba3bd75f4f050f98cbb4fb70366a"
+    },
+    "TYP.NON_DRIVABLE.zip1": {
+      "bytes": 136,
+      "sha256": "d1eb8fb456ababa6d8abfd355748b9f72d0b52f51c860280d152e8c663f78bf6"
+    }
+  },
+  "graph_pages_sha256": {
+    "700": "463dc3fbc3c2ca58fa6cd40db1ace7b89ea886e496b715b92ed5ba2981249fe2",
+    "701": "bb51fad8577320cb5ea72bf5f613c6685f3c9ce284c81369fbc45b4a959baf6d",
+    "702": "be0fc11a7517c8f1558c7291e776edc06824b87aff62bcf3d455b3db5410d2db"
+  },
+  "implicit_corners_emitted": false,
+  "installed": false,
+  "intent_sha256": "1c859cb47cc059be98cf465a324f55c9086b2630b2e633af51798b3574611cd4",
+  "iso_created": false,
+  "logical_sha256": {
+    "CTY": "14211aec86fd08a0f1632004537cbf0b3acb406906567dfd9172144f1b578a31",
+    "IL": "ed2879457f93373915958bb718886ebc8bbfac1b03286659267270eec7e54888",
+    "IOF": "fee753b192f614c50ebbc7dd43baec426fc51310fa0d04f27d161f715b7ea531",
+    "PDX": "667f82263e9c072b5637c0a3d94e92e33f1dd55b1e889f91d0630135eb6eb105",
+    "RD": "0699a807da5500369f01f2501d965593bb55ba3bd75f4f050f98cbb4fb70366a",
+    "TYP": "91662601f7c67f636151b6b21b74e0acfe2cd635c01e4bef7e641e51f4063fec"
+  },
+  "mapping_negative_controls": {
+    "bad_IL_pointer_rejected": true,
+    "foreign_common_header_rejected": true,
+    "missing_s8_side_rejected": true,
+    "other_Typ_label_rejected": true,
+    "same_XY_foreign_typed_S5_rejected": true,
+    "same_shape_other_selector_rejected": true,
+    "zip1_trailing_byte_rejected": true
+  },
+  "original_readonly_control": {
+    "cty_physical_sha256": "c18a135b1ae7c1bca715bd426a01bff2d508bf34e4b961163581b535898e7da7",
+    "header_and_row_data_copied": false,
+    "independent_primary_bounded_count": 1,
+    "mp0_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a",
+    "native_primary_bounded_control": {
+      "actual_comparator_calls": 6,
+      "actual_comparator_steps": 207,
+      "actual_row_decode_steps": 54,
+      "actual_row_filter_steps": 7,
+      "category": 4170,
+      "decoded_row_calls": 1,
+      "exact_city_rows_selected": 1,
+      "kind": "pinned_BeNeLux_original_positive",
+      "mode": 1,
+      "projection_steps": 72,
+      "query_equals_bucket_key": true,
+      "rows_in_candidate": 1,
+      "selection_branch": "0x11bc2b6"
+    },
+    "pdx_physical_sha256": "40e21b32ecf63790e93cff080601e60b949e162287abe120d8e2a0a0059d7726",
+    "source_iso_sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "zip1_pages": [
+      6581,
+      1885
+    ]
+  },
+  "output_roles": [
+    "CTY",
+    "IL",
+    "IOF",
+    "PDX",
+    "RD",
+    "TYP"
+  ],
+  "pdx_primary_secondary_rows": [
+    9,
+    8
+  ],
+  "pdx_selectors_inferred": false,
+  "real_civic_approach_emitted": false,
+  "revision_sha256": "b7407bf60dbf352e047049d445a896c307af10d192589a1c93b7af3ad815162f",
+  "role_counts": {
+    "CTY": 4,
+    "IL": 8,
+    "IOF": 4,
+    "PDX": 0,
+    "RD": 4,
+    "TYP": 3
+  },
+  "schema": "omega017-named-road-resource-pack-v1",
+  "sites": {
+    "EAST-CHECK": {
+      "physical_s5": 2875393,
+      "rd": 0,
+      "s8_number": 324,
+      "s8_side": 0,
+      "xy": [
+        2900,
+        10
+      ]
+    },
+    "EAST-DEPOT": {
+      "physical_s5": 2875392,
+      "rd": 2,
+      "s8_number": null,
+      "s8_side": null,
+      "xy": [
+        2900,
+        45
+      ]
+    },
+    "MID-LOW": {
+      "physical_s5": 2871301,
+      "rd": 2,
+      "s8_number": null,
+      "s8_side": null,
+      "xy": [
+        2425,
+        0
+      ]
+    },
+    "MID-SPUR": {
+      "physical_s5": 2871300,
+      "rd": 3,
+      "s8_number": 234,
+      "s8_side": 0,
+      "xy": [
+        2300,
+        81
+      ]
+    },
+    "MID-UP": {
+      "physical_s5": 2871299,
+      "rd": 3,
+      "s8_number": null,
+      "s8_side": null,
+      "xy": [
+        2425,
+        0
+      ]
+    },
+    "WEST-EVEN": {
+      "physical_s5": 2867206,
+      "rd": 0,
+      "s8_number": 100,
+      "s8_side": 0,
+      "xy": [
+        1715,
+        0
+      ]
+    },
+    "WEST-ODD": {
+      "physical_s5": 2867206,
+      "rd": 0,
+      "s8_number": 101,
+      "s8_side": 1,
+      "xy": [
+        1715,
+        0
+      ]
+    },
+    "WEST-SHELTER": {
+      "physical_s5": 2867203,
+      "rd": 2,
+      "s8_number": null,
+      "s8_side": null,
+      "xy": [
+        1900,
+        -100
+      ]
+    }
+  },
+  "source_is_fictional": true,
+  "status": "BLOCKER 001 / NO_GO",
+  "stock_ordinary_windows": {
+    "corner_host_guard_bytes_not_on_disk": 60,
+    "corner_projection": {
+      "IL_clipped_45_byte_labels": 0,
+      "IL_rows": 8,
+      "explicit_IOF_owners": 4,
+      "state": "executed_detached_unchanged_stock"
+    },
+    "corner_zip1": {
+      "IL": {
+        "block_count": 1,
+        "logical_sha256": "ed2879457f93373915958bb718886ebc8bbfac1b03286659267270eec7e54888",
+        "packed_member_sha256": "02794f9773acccc2c0dc4c8a48a62547b34fcd455d75427c1284ce6e6caf3029",
+        "stock_output_bytes": 308
+      },
+      "IOF": {
+        "block_count": 1,
+        "logical_sha256": "fee753b192f614c50ebbc7dd43baec426fc51310fa0d04f27d161f715b7ea531",
+        "packed_member_sha256": "d800ed64cbdfb11f629ef502dbfde4520312dc35edd617d3ee168f5792f8aaea",
+        "stock_output_bytes": 118
+      },
+      "TYP": {
+        "block_count": 1,
+        "logical_sha256": "91662601f7c67f636151b6b21b74e0acfe2cd635c01e4bef7e641e51f4063fec",
+        "packed_member_sha256": "623b6d6c7008d860f007d76987e628e0c86b057fdb491aef7aeddb33a2c74937",
+        "stock_output_bytes": 256
+      }
+    },
+    "live_file_provider_or_oem_acceptance": false,
+    "ordinary_corner_header_fields": {
+      "IL": {
+        "instructions": 62,
+        "values": [
+          0,
+          20,
+          8,
+          214
+        ]
+      },
+      "IOF": {
+        "instructions": 62,
+        "values": [
+          0,
+          21,
+          4,
+          24
+        ]
+      },
+      "RD": {
+        "instructions": 62,
+        "values": [
+          0,
+          4,
+          4,
+          334
+        ]
+      },
+      "TYP": {
+        "instructions": 62,
+        "values": [
+          0,
+          1,
+          3,
+          256
+        ]
+      }
+    },
+    "pdx_distinct_same_xy_tails": {
+      "native_delta_controls": 3,
+      "native_delta_steps": 39,
+      "private_input_wire_tails_sha256": "3c0f541d021391871c13371d5c90bc547809ecef79f4d7d4b264ae11f4441edb",
+      "stock_argument_projection_steps": 42,
+      "stock_five_word_projections": 3,
+      "stock_integer_projection_steps": 357,
+      "tail_reads": 60
+    },
+    "pdx_primary": [
+      {
+        "actual_comparator_calls": 2,
+        "actual_comparator_steps": 63,
+        "actual_row_decode_steps": 108,
+        "actual_row_filter_steps": 14,
+        "category": 9170,
+        "decoded_row_calls": 2,
+        "exact_city_rows_selected": 2,
+        "kind": "fictional_pinned_exact_west_owner",
+        "mode": 1,
+        "projection_steps": 72,
+        "query_equals_bucket_key": true,
+        "rows_in_candidate": 2,
+        "selection_branch": "0x11bc2b6"
+      },
+      {
+        "actual_comparator_calls": 2,
+        "actual_comparator_steps": 69,
+        "category": 9170,
+        "exact_city_rows_selected": 0,
+        "kind": "fictional_declared_CTY_no_primary_owner",
+        "mode": 1,
+        "negative_branch": "0x11bc2d4",
+        "rows_in_candidate": 0
+      },
+      {
+        "actual_comparator_calls": 1,
+        "actual_comparator_steps": 27,
+        "actual_row_decode_steps": 162,
+        "actual_row_filter_steps": 38,
+        "category": 9171,
+        "decoded_row_calls": 3,
+        "exact_city_rows_selected": 1,
+        "kind": "fictional_cross_CTY_bucket_numeric_filter",
+        "mode": 2,
+        "projection_steps": 72,
+        "query_equals_bucket_key": true,
+        "rows_in_candidate": 3,
+        "selection_branch": "0x11bc2b6"
+      }
+    ],
+    "pdx_secondary": {
+      "exact_comparisons": 3,
+      "miss_comparisons": 2
+    },
+    "pdx_zip1": [
+      {
+        "stock_blocks": 1,
+        "stock_output_bytes": 2027,
+        "stock_output_sha256": "667f82263e9c072b5637c0a3d94e92e33f1dd55b1e889f91d0630135eb6eb105",
+        "stored_host_passthrough": false
+      }
+    ]
+  },
+  "street_names": {
+    "0": "WEST GATE ROAD",
+    "1": "BLUE WAY AVENUE",
+    "2": "FORK FIELD LANE",
+    "3": "RED ORCHARD ROAD"
+  }
+}

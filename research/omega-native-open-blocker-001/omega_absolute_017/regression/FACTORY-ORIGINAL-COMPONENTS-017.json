@@ -1,0 +1,441 @@
+{
+  "acceptance": {
+    "criteria": 31,
+    "gates_promoted": [],
+    "historical": 17,
+    "matrix_sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965",
+    "new_full": 0,
+    "prior_scoped_only": [
+      "B01",
+      "D05"
+    ]
+  },
+  "base_commit": "ee85fdb6b2f02438f717166de725df54c5fe9ee6",
+  "controls": {
+    "A_address_pack_on_B_refused": true,
+    "A_edition_as_B_requested_pin_refused": true,
+    "A_scene_sidecar_on_B_refused": true,
+    "B_address_pack_on_A_refused": true,
+    "B_scene_sidecar_on_A_refused": true,
+    "changed_FEA_S5_lineage_rows": 76,
+    "fea_sha256": "8fa81910d45d03c9f8475b2e48ec8f66b4a35f9f1366e3a61f4c362d309dc290",
+    "no_native_or_install_credit": true,
+    "same_fea_and_rendered_frames": true,
+    "same_reviewed_names": true
+  },
+  "dag": {
+    "fea-A": [
+      "resources-A"
+    ],
+    "fea-B": [
+      "resources-B"
+    ],
+    "mixed-revision-negative": [
+      "semantic-path"
+    ],
+    "resources-A": [
+      "road"
+    ],
+    "resources-B": [
+      "road"
+    ],
+    "road": [],
+    "semantic-path": [
+      "fea-A",
+      "fea-B"
+    ]
+  },
+  "edition_closure": {
+    "A": {
+      "address_named_s7_owners": 18,
+      "address_s8_read_back": 4,
+      "all_scene_lineage_matches_typed_S7": true,
+      "edition_sha256": "4bb75bd735287ddb5e32349a978f747c91f97bf59b6a363990798242ba4daf59",
+      "fea_logical_edges": 15,
+      "fea_titles": 4,
+      "live_native_map": false,
+      "physical_s5": 18,
+      "road_names": 4,
+      "road_revision_sha256": "c65b4ae4948f3f0a6df6575d52c645a0f674556ba1fb658576bb0b539fc61158",
+      "roles": {
+        "CL": "held missing; not created or treated as optional",
+        "CT": "held missing; not created or treated as optional",
+        "CTY": "actual disabled experimental layer/role, not OEM accepted",
+        "FEA": "actual disabled experimental layer/role, not OEM accepted",
+        "IL": "actual disabled experimental layer/role, not OEM accepted",
+        "IOF": "actual disabled experimental layer/role, not OEM accepted",
+        "MP0": "bounded raw parcel pages; no accepted MP0 container",
+        "PDX": "actual disabled experimental layer/role, not OEM accepted",
+        "RD": "actual disabled experimental layer/role, not OEM accepted",
+        "RL": "held missing; not created or treated as optional",
+        "RT": "held missing; not created or treated as optional",
+        "ZONE.CFG": "held missing; not created or treated as optional"
+      },
+      "scope": "common internal lab edition binds actual address and graphic artifacts"
+    },
+    "B": {
+      "address_named_s7_owners": 18,
+      "address_s8_read_back": 4,
+      "all_scene_lineage_matches_typed_S7": true,
+      "edition_sha256": "30df8eb65c7d12747f114d763dc54cc6fba2754633abcb836d9c50d343120b5e",
+      "fea_logical_edges": 15,
+      "fea_titles": 4,
+      "live_native_map": false,
+      "physical_s5": 18,
+      "road_names": 4,
+      "road_revision_sha256": "b7407bf60dbf352e047049d445a896c307af10d192589a1c93b7af3ad815162f",
+      "roles": {
+        "CL": "held missing; not created or treated as optional",
+        "CT": "held missing; not created or treated as optional",
+        "CTY": "actual disabled experimental layer/role, not OEM accepted",
+        "FEA": "actual disabled experimental layer/role, not OEM accepted",
+        "IL": "actual disabled experimental layer/role, not OEM accepted",
+        "IOF": "actual disabled experimental layer/role, not OEM accepted",
+        "MP0": "bounded raw parcel pages; no accepted MP0 container",
+        "PDX": "actual disabled experimental layer/role, not OEM accepted",
+        "RD": "actual disabled experimental layer/role, not OEM accepted",
+        "RL": "held missing; not created or treated as optional",
+        "RT": "held missing; not created or treated as optional",
+        "ZONE.CFG": "held missing; not created or treated as optional"
+      },
+      "scope": "common internal lab edition binds actual address and graphic artifacts"
+    }
+  },
+  "installable": false,
+  "inventory": {
+    "ACCEPTANCE-008.json": {
+      "bytes": 35612,
+      "sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965"
+    },
+    "MIXED-REVISIONS-017.json": {
+      "bytes": 440,
+      "sha256": "848d39cebf7328604f0ff5d91962e2e81cc189fe2f729e56b472894cee2fd93e"
+    },
+    "ROAD-STDOUT.json": {
+      "bytes": 33307,
+      "sha256": "db023b02d755519a6177474de4086b8d6392af40bea3b738ef1a452f67f59127"
+    },
+    "ROUTE-SCENE-S8-JOIN-017.json": {
+      "bytes": 2112,
+      "sha256": "0afb545617f68138e710bc8f0de5e19086f6afe6a2b4bd3a98b771e6d29947e3"
+    },
+    "ROUTE-STDOUT.json": {
+      "bytes": 8844,
+      "sha256": "077b12f101f75d1f376aca77282d7a4b294e749de88b9b2738fd34acddc723bb"
+    },
+    "profiles/A/EDITION-CLOSURE-017.json": {
+      "bytes": 1321,
+      "sha256": "31e0545821043bb815e04ed0152e45b9195290f95ba4a95807859f3bba9aa7d5"
+    },
+    "profiles/A/FEA-STDOUT.json": {
+      "bytes": 7809,
+      "sha256": "3f9b410477c8fee48386748d6c1eb1015a23ee1ef4b9b4e22bc184e3b710694a"
+    },
+    "profiles/A/RESOURCE-STDOUT.json": {
+      "bytes": 9419,
+      "sha256": "eb5792ad8314c7a4a72fb481d773784675d6016183c7ab83934735d065b3d1d7"
+    },
+    "profiles/A/ROUTE-DIAGNOSTIC-200000.NON_DRIVABLE.png": {
+      "bytes": 1256,
+      "sha256": "7246ff6f87e2012b05f37ffb66171ebd0aa7838876be192328882beb8b7aa0a6"
+    },
+    "profiles/A/display.NON_DRIVABLE/RECEIPT.json": {
+      "bytes": 7809,
+      "sha256": "3f9b410477c8fee48386748d6c1eb1015a23ee1ef4b9b4e22bc184e3b710694a"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-100000-T0.NON_DRIVABLE.png": {
+      "bytes": 999,
+      "sha256": "695ea8f69f58512b2a37bb316d926a7473b1cb1d671953d607f5010dc6d2cca6"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-200000-T0.NON_DRIVABLE.png": {
+      "bytes": 1214,
+      "sha256": "50ed1f2bd4f29cad0a2168f7fa4f0c2661048a0b2b8a92e9ab2c4e9d8a45df0c"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-200000-T1.NON_DRIVABLE.png": {
+      "bytes": 1470,
+      "sha256": "a1ecaa33cc7df5c1a4a201411d03a8ad8cdf435b2fd763d21851ab0a122dcc8b"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-200000-T2.NON_DRIVABLE.png": {
+      "bytes": 1205,
+      "sha256": "6c02a3ab688ef45af63faa6c676dd74257dd61f60975ff29e96839a6d985001c"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-50000-T0.NON_DRIVABLE.png": {
+      "bytes": 999,
+      "sha256": "695ea8f69f58512b2a37bb316d926a7473b1cb1d671953d607f5010dc6d2cca6"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-500000-T0.NON_DRIVABLE.png": {
+      "bytes": 791,
+      "sha256": "fe7928d550626fc79a15c4deecbdb1e9ec47ae9524d96c49b6b0e4b06cfee6b4"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE-LINEAGE.json": {
+      "bytes": 30565,
+      "sha256": "0d0499fb80a6f072e9073df78f29c2e6c41dcef2509c4d2dbf5cf2b1a6de3c71"
+    },
+    "profiles/A/display.NON_DRIVABLE/SCENE.NON_DRIVABLE.fealab": {
+      "bytes": 2298,
+      "sha256": "8fa81910d45d03c9f8475b2e48ec8f66b4a35f9f1366e3a61f4c362d309dc290"
+    },
+    "profiles/A/map.NON_DRIVABLE/ATTESTATIONS.json": {
+      "bytes": 4185,
+      "sha256": "1c859cb47cc059be98cf465a324f55c9086b2630b2e633af51798b3574611cd4"
+    },
+    "profiles/A/map.NON_DRIVABLE/CTY.NON_DRIVABLE.logical": {
+      "bytes": 806,
+      "sha256": "9cb87654e94bea0c61fe48c8b4f3c2139ac1e5e28b92c6f7b2505032d855b69a"
+    },
+    "profiles/A/map.NON_DRIVABLE/IL.NON_DRIVABLE.zip1": {
+      "bytes": 212,
+      "sha256": "6f229c842441508af975fc540810b082e545cfc04eec070379a66b91cfae8107"
+    },
+    "profiles/A/map.NON_DRIVABLE/IOF.NON_DRIVABLE.zip1": {
+      "bytes": 128,
+      "sha256": "b37aef0b17cc3915e33e6d9e351e3326e325b1371798e6f5e5a56f6fc652f0bf"
+    },
+    "profiles/A/map.NON_DRIVABLE/PDX.NON_DRIVABLE.zip1": {
+      "bytes": 588,
+      "sha256": "98ff241d8873d0a3ae10444d2066e875926768a7cc0ddc51b5454e21062ebddd"
+    },
+    "profiles/A/map.NON_DRIVABLE/RD.NON_DRIVABLE.logical": {
+      "bytes": 334,
+      "sha256": "d29afc4b4a9d87ab2600060a2b4776541a3f5dba3335bff556a57940bb13d87c"
+    },
+    "profiles/A/map.NON_DRIVABLE/RECEIPT.json": {
+      "bytes": 9419,
+      "sha256": "eb5792ad8314c7a4a72fb481d773784675d6016183c7ab83934735d065b3d1d7"
+    },
+    "profiles/A/map.NON_DRIVABLE/TYP.NON_DRIVABLE.zip1": {
+      "bytes": 135,
+      "sha256": "8cf9b6a367a5d1390d1f805fb001192c3b86c9f6bc6492f3c977ba73c6efab89"
+    },
+    "profiles/B/EDITION-CLOSURE-017.json": {
+      "bytes": 1321,
+      "sha256": "f22bc3f3412ee61391717a66439b9330918c9e22fece73f66540ab69e8d7a3b7"
+    },
+    "profiles/B/FEA-STDOUT.json": {
+      "bytes": 7809,
+      "sha256": "1a9be224961f3f3eb8cf8036f76cbf0cce6c365261aaebf1ad897d800056b501"
+    },
+    "profiles/B/RESOURCE-STDOUT.json": {
+      "bytes": 9419,
+      "sha256": "4d3abe73b152277fe032a7a9d6e5e67a225a5442ce097eb74c7c9f0b05fdc30f"
+    },
+    "profiles/B/ROUTE-DIAGNOSTIC-200000.NON_DRIVABLE.png": {
+      "bytes": 1256,
+      "sha256": "7246ff6f87e2012b05f37ffb66171ebd0aa7838876be192328882beb8b7aa0a6"
+    },
+    "profiles/B/display.NON_DRIVABLE/RECEIPT.json": {
+      "bytes": 7809,
+      "sha256": "1a9be224961f3f3eb8cf8036f76cbf0cce6c365261aaebf1ad897d800056b501"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-100000-T0.NON_DRIVABLE.png": {
+      "bytes": 999,
+      "sha256": "695ea8f69f58512b2a37bb316d926a7473b1cb1d671953d607f5010dc6d2cca6"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-200000-T0.NON_DRIVABLE.png": {
+      "bytes": 1214,
+      "sha256": "50ed1f2bd4f29cad0a2168f7fa4f0c2661048a0b2b8a92e9ab2c4e9d8a45df0c"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-200000-T1.NON_DRIVABLE.png": {
+      "bytes": 1470,
+      "sha256": "a1ecaa33cc7df5c1a4a201411d03a8ad8cdf435b2fd763d21851ab0a122dcc8b"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-200000-T2.NON_DRIVABLE.png": {
+      "bytes": 1205,
+      "sha256": "6c02a3ab688ef45af63faa6c676dd74257dd61f60975ff29e96839a6d985001c"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-50000-T0.NON_DRIVABLE.png": {
+      "bytes": 999,
+      "sha256": "695ea8f69f58512b2a37bb316d926a7473b1cb1d671953d607f5010dc6d2cca6"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-500000-T0.NON_DRIVABLE.png": {
+      "bytes": 791,
+      "sha256": "fe7928d550626fc79a15c4deecbdb1e9ec47ae9524d96c49b6b0e4b06cfee6b4"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE-LINEAGE.json": {
+      "bytes": 30565,
+      "sha256": "f66b6b373fe3f01ace5bcd0b3d9b840f74e1d139f69ecf1adba74bddcd2121a0"
+    },
+    "profiles/B/display.NON_DRIVABLE/SCENE.NON_DRIVABLE.fealab": {
+      "bytes": 2298,
+      "sha256": "8fa81910d45d03c9f8475b2e48ec8f66b4a35f9f1366e3a61f4c362d309dc290"
+    },
+    "profiles/B/map.NON_DRIVABLE/ATTESTATIONS.json": {
+      "bytes": 4185,
+      "sha256": "1c859cb47cc059be98cf465a324f55c9086b2630b2e633af51798b3574611cd4"
+    },
+    "profiles/B/map.NON_DRIVABLE/CTY.NON_DRIVABLE.logical": {
+      "bytes": 806,
+      "sha256": "14211aec86fd08a0f1632004537cbf0b3acb406906567dfd9172144f1b578a31"
+    },
+    "profiles/B/map.NON_DRIVABLE/IL.NON_DRIVABLE.zip1": {
+      "bytes": 212,
+      "sha256": "290697764b8a987cfb80ea359e7005e36ff624bc1fb142a0f32bae520bc00af1"
+    },
+    "profiles/B/map.NON_DRIVABLE/IOF.NON_DRIVABLE.zip1": {
+      "bytes": 129,
+      "sha256": "aa6942b2d2ad6250f23306d4dbb09a475c03628fdfed000f87afcc220350e213"
+    },
+    "profiles/B/map.NON_DRIVABLE/PDX.NON_DRIVABLE.zip1": {
+      "bytes": 589,
+      "sha256": "a79dd5fc608ae68e88c8f473d1f895ec65e2083ee2d3e6fe9466be78ebb8e5c5"
+    },
+    "profiles/B/map.NON_DRIVABLE/RD.NON_DRIVABLE.logical": {
+      "bytes": 334,
+      "sha256": "0699a807da5500369f01f2501d965593bb55ba3bd75f4f050f98cbb4fb70366a"
+    },
+    "profiles/B/map.NON_DRIVABLE/RECEIPT.json": {
+      "bytes": 9419,
+      "sha256": "4d3abe73b152277fe032a7a9d6e5e67a225a5442ce097eb74c7c9f0b05fdc30f"
+    },
+    "profiles/B/map.NON_DRIVABLE/TYP.NON_DRIVABLE.zip1": {
+      "bytes": 136,
+      "sha256": "d1eb8fb456ababa6d8abfd355748b9f72d0b52f51c860280d152e8c663f78bf6"
+    },
+    "road.NON_DRIVABLE/A/A.NON_DRIVABLE.page": {
+      "bytes": 407,
+      "sha256": "b6773643f57d4fd9663176bb76902811c853597c9b889406438b594387509d1e"
+    },
+    "road.NON_DRIVABLE/A/B.NON_DRIVABLE.page": {
+      "bytes": 374,
+      "sha256": "f33d75250affa9762e6d6b5e28d03143dbb9318790f05a43d3e21658c66ac6e6"
+    },
+    "road.NON_DRIVABLE/A/C.NON_DRIVABLE.page": {
+      "bytes": 190,
+      "sha256": "aed5ab860907308d594acb64bc8a0a5382cfffd7474d0c4d904f30e0d2981e82"
+    },
+    "road.NON_DRIVABLE/A/binding.json": {
+      "bytes": 46476,
+      "sha256": "9139b66f159c8709fc08cb36d0710e9526ce53a37f1317c793edd50af0cc4973"
+    },
+    "road.NON_DRIVABLE/B/A.NON_DRIVABLE.page": {
+      "bytes": 407,
+      "sha256": "463dc3fbc3c2ca58fa6cd40db1ace7b89ea886e496b715b92ed5ba2981249fe2"
+    },
+    "road.NON_DRIVABLE/B/B.NON_DRIVABLE.page": {
+      "bytes": 374,
+      "sha256": "bb51fad8577320cb5ea72bf5f613c6685f3c9ce284c81369fbc45b4a959baf6d"
+    },
+    "road.NON_DRIVABLE/B/C.NON_DRIVABLE.page": {
+      "bytes": 190,
+      "sha256": "be0fc11a7517c8f1558c7291e776edc06824b87aff62bcf3d455b3db5410d2db"
+    },
+    "road.NON_DRIVABLE/B/binding.json": {
+      "bytes": 46476,
+      "sha256": "b701b1fe8eff6bcab78b14e9ab2e1cfed40b6ae70c8099d16d5521252d1b0ed5"
+    }
+  },
+  "live_atlas": false,
+  "live_ce": false,
+  "live_data_manager": false,
+  "live_w32a": false,
+  "media_created": false,
+  "native_provider": false,
+  "native_route": false,
+  "physical_acceptance": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "remaining_blockers": {
+    "Atlas_CID": "no verified stock surface, graphics service, or device frame",
+    "Data_Manager": "no live OEM mount and resource-set activation",
+    "RouteCalculation": "no live destination request or provider-backed final cost, maneuvers, distance or time",
+    "W32A_FILESYSTEM": "no live registration/descriptor with 64/full 6,663-byte origin and reopen",
+    "live_OEM_session": "missing independently verified unchanged OEM platform reset and scheduler context",
+    "physical_acceptance": "no stationary accepted device test; no ISO may be emitted",
+    "resource_coverage": "no full MP0 container or missing RT/RL/CT/CL/ZONE.CFG roles",
+    "road_policy": "fictional graph retains unrepresented source semantics; never policy-complete"
+  },
+  "role_status": {
+    "CL": "held missing; not created or treated as optional",
+    "CT": "held missing; not created or treated as optional",
+    "CTY": "actual disabled experimental layer/role, not OEM accepted",
+    "FEA": "actual disabled experimental layer/role, not OEM accepted",
+    "IL": "actual disabled experimental layer/role, not OEM accepted",
+    "IOF": "actual disabled experimental layer/role, not OEM accepted",
+    "MP0": "bounded raw parcel pages; no accepted MP0 container",
+    "PDX": "actual disabled experimental layer/role, not OEM accepted",
+    "RD": "actual disabled experimental layer/role, not OEM accepted",
+    "RL": "held missing; not created or treated as optional",
+    "RT": "held missing; not created or treated as optional",
+    "ZONE.CFG": "held missing; not created or treated as optional"
+  },
+  "schema": "omega017-shared-disabled-map-factory-v1",
+  "shared_route_and_scene": {
+    "host_comparison_only": true,
+    "layouts": {
+      "A": {
+        "attested_endpoint_marker_pixels": 10,
+        "drawn_route_edge_owners": 5,
+        "independent_route_sha256": "78402dd45b5d81bbbf8a95c66e0c387eb5b3a97c42d2aca00000fa73276e9bd5",
+        "metric_length_units": 4329,
+        "ordered_route_edge_ids": [
+          "FEED",
+          "BLUE",
+          "B_LINK",
+          "GREEN",
+          "C_THROUGH"
+        ],
+        "private_preview": {
+          "bytes": 1256,
+          "sha256": "7246ff6f87e2012b05f37ffb66171ebd0aa7838876be192328882beb8b7aa0a6"
+        },
+        "route_overlay_pixels": 120,
+        "source_target_attested_S8_and_PDX": [
+          {
+            "claim": "WEST_EVEN",
+            "house_number": 100,
+            "offset": 1041,
+            "rd": 0,
+            "s5_key": 2867200,
+            "side": 0
+          },
+          {
+            "claim": "THROUGH_EVEN",
+            "house_number": 324,
+            "offset": 365,
+            "rd": 0,
+            "s5_key": 2875393,
+            "side": 0
+          }
+        ]
+      },
+      "B": {
+        "attested_endpoint_marker_pixels": 10,
+        "drawn_route_edge_owners": 5,
+        "independent_route_sha256": "d568b78c3e67ec824877a327f7b6d9d352a94dbd657b92c641f2acd2f0b504e0",
+        "metric_length_units": 4329,
+        "ordered_route_edge_ids": [
+          "FEED",
+          "BLUE",
+          "B_LINK",
+          "GREEN",
+          "C_THROUGH"
+        ],
+        "private_preview": {
+          "bytes": 1256,
+          "sha256": "7246ff6f87e2012b05f37ffb66171ebd0aa7838876be192328882beb8b7aa0a6"
+        },
+        "route_overlay_pixels": 120,
+        "source_target_attested_S8_and_PDX": [
+          {
+            "claim": "WEST_EVEN",
+            "house_number": 100,
+            "offset": 1041,
+            "rd": 0,
+            "s5_key": 2867206,
+            "side": 0
+          },
+          {
+            "claim": "THROUGH_EVEN",
+            "house_number": 324,
+            "offset": 365,
+            "rd": 0,
+            "s5_key": 2875393,
+            "side": 0
+          }
+        ]
+      }
+    },
+    "native_route": false,
+    "release": "BLOCKER 001 / NO_GO",
+    "source_sha256": "077b12f101f75d1f376aca77282d7a4b294e749de88b9b2738fd34acddc723bb"
+  }
+}
