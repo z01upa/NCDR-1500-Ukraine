@@ -1,0 +1,107 @@
+{
+  "atlas": false,
+  "base_commit": "288cf80cd6c202a3af82839ab9ba3f97dd750842",
+  "cdfs": false,
+  "data_manager": false,
+  "evidence": "author-optical-unpolled-exchange",
+  "guest": {
+    "bytes": 3792,
+    "sha256": "249970867ab31d5f56b65b793e73ee8629ed77831554c6f2de57a8cdefeb50fa"
+  },
+  "iso_created": false,
+  "original": {
+    "bytes": 281085952,
+    "sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "unchanged": true
+  },
+  "physical": false,
+  "status": "BLOCKER 001 / NO_GO",
+  "versions": [
+    {
+      "backend_after": [
+        28672,
+        14,
+        0,
+        0
+      ],
+      "backend_before_and_during_swap": [
+        14336,
+        7,
+        0,
+        0
+      ],
+      "boot_n": 1,
+      "by_name_mp0_window": {
+        "bytes": 61,
+        "offset": 4085,
+        "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+      },
+      "cursor_would_be_current_if_event_ignored": true,
+      "guest_not_running_between_eject_and_reinsert": true,
+      "initial_pc": "0xa0000000",
+      "media_generation": [
+        1,
+        2
+      ],
+      "observed_backend_counters_order": [
+        "read_bytes",
+        "read_operations",
+        "write_bytes",
+        "write_operations"
+      ],
+      "old_cursor_rejected_as_stale": true,
+      "only_resumed_same_guest": true,
+      "real_empty_state_on_qmp": true,
+      "stale_control_read_no_sectors": true,
+      "test_unit_ready_failures": [
+        145920,
+        403456
+      ],
+      "version": "10.0.13"
+    },
+    {
+      "backend_after": [
+        28672,
+        14,
+        0,
+        0
+      ],
+      "backend_before_and_during_swap": [
+        14336,
+        7,
+        0,
+        0
+      ],
+      "boot_n": 1,
+      "by_name_mp0_window": {
+        "bytes": 61,
+        "offset": 4085,
+        "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+      },
+      "cursor_would_be_current_if_event_ignored": true,
+      "guest_not_running_between_eject_and_reinsert": true,
+      "initial_pc": "0x00000000",
+      "media_generation": [
+        1,
+        2
+      ],
+      "observed_backend_counters_order": [
+        "read_bytes",
+        "read_operations",
+        "write_bytes",
+        "write_operations"
+      ],
+      "old_cursor_rejected_as_stale": true,
+      "only_resumed_same_guest": true,
+      "real_empty_state_on_qmp": true,
+      "stale_control_read_no_sectors": true,
+      "test_unit_ready_failures": [
+        145920,
+        403456
+      ],
+      "version": "11.1.4"
+    }
+  ],
+  "w32a": false,
+  "win_ce": false
+}

@@ -1,0 +1,120 @@
+{
+  "profile": "campaign",
+  "release": "BLOCKER 001 / NO_GO",
+  "required_common_inputs": [
+    "repo_012",
+    "repo_013"
+  ],
+  "schema": "omega014-held-components-and-rebindings-v1",
+  "stages": {
+    "coarse-baseline": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_011",
+        "h26_zip",
+        "mf002_zip",
+        "benelux",
+        "decoded",
+        "modules"
+      ],
+      "scope": "rebuild inherited separate preview on strict MP0, not a new Atlas proof"
+    },
+    "corners": {
+      "after": [],
+      "inputs": [
+        "modules"
+      ],
+      "scope": "separate fictional explicit IOF+IL bodies; no OEM headers or H26 resources"
+    },
+    "graphics-binding": {
+      "after": [
+        "coarse-baseline"
+      ],
+      "inputs": [],
+      "scope": "resolve actual held/preview FEA bytes separately; no author acceptance"
+    },
+    "h26": {
+      "after": [],
+      "inputs": [
+        "repo_008",
+        "repo_009",
+        "h26_zip",
+        "mf002_zip"
+      ],
+      "scope": "unchanged strict H26 and exact eight held roles"
+    },
+    "navigation": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "modules"
+      ],
+      "scope": "stock local original-address/route component, not live RouteCalculation"
+    },
+    "original-binding": {
+      "after": [
+        "storage",
+        "navigation"
+      ],
+      "inputs": [
+        "benelux"
+      ],
+      "scope": "independently verify original medium and complete MP0 from actual bytes"
+    },
+    "resources": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "modules"
+      ],
+      "scope": "separate author-address fixtures with evidence and original numerical components"
+    },
+    "revision-control": {
+      "after": [
+        "h26"
+      ],
+      "inputs": [
+        "repo_009",
+        "mf002_zip"
+      ],
+      "scope": "real previous same-body MP0 cannot substitute for strict H26"
+    },
+    "road": {
+      "after": [],
+      "inputs": [
+        "modules"
+      ],
+      "scope": "separate fictional decoded layouts, no change to held H26 or route permissions"
+    },
+    "sh4": {
+      "after": [],
+      "inputs": [
+        "toolchain_root",
+        "comparison_root"
+      ],
+      "scope": "cooperative standalone authored fixture and independent architecture reference, no CE"
+    },
+    "storage": {
+      "after": [],
+      "inputs": [
+        "benelux",
+        "toolchain_root",
+        "comparison_root",
+        "sh4cc_root"
+      ],
+      "scope": "authored virtual optical lifecycle only, no live Windows CE storage"
+    },
+    "typed-rebinding": {
+      "after": [
+        "road",
+        "resources",
+        "corners"
+      ],
+      "inputs": [],
+      "scope": "consume actual decoded pages; keep synthetic graphs and strict H26 disjoint"
+    }
+  }
+}

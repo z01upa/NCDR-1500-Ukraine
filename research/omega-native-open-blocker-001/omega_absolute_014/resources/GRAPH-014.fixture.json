@@ -1,0 +1,217 @@
+{
+  "owners": [
+    {
+      "city": 10,
+      "rd": 0,
+      "street": "BOREAL AVENUE"
+    },
+    {
+      "city": 11,
+      "rd": 1,
+      "street": "BOREAL AVENUE"
+    },
+    {
+      "city": 10,
+      "rd": 2,
+      "street": "SKY RAMP"
+    }
+  ],
+  "parcels": [
+    {
+      "edges": [
+        {
+          "design": "east",
+          "rd": 0,
+          "source": [
+            "a",
+            "b"
+          ],
+          "storage": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "design": "blocked",
+          "rd": 0,
+          "source": [
+            "c",
+            "d"
+          ],
+          "storage": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "design": "duplicate-west",
+          "rd": 0,
+          "source": [
+            "g",
+            "h"
+          ],
+          "storage": [
+            "g",
+            "h"
+          ]
+        },
+        {
+          "design": "sparse",
+          "rd": 0,
+          "source": [
+            "i",
+            "j"
+          ],
+          "storage": [
+            "i",
+            "j"
+          ]
+        }
+      ],
+      "nodes": {
+        "a": [
+          1000,
+          50000
+        ],
+        "b": [
+          1120,
+          50000
+        ],
+        "c": [
+          1210,
+          50000
+        ],
+        "d": [
+          1330,
+          50000
+        ],
+        "g": [
+          1440,
+          50000
+        ],
+        "h": [
+          1560,
+          50000
+        ],
+        "i": [
+          1700,
+          50000
+        ],
+        "j": [
+          1820,
+          50000
+        ]
+      },
+      "parcel": 7
+    },
+    {
+      "edges": [
+        {
+          "design": "reverse",
+          "rd": 1,
+          "source": [
+            "m",
+            "n"
+          ],
+          "storage": [
+            "n",
+            "m"
+          ]
+        },
+        {
+          "design": "other-page",
+          "rd": 0,
+          "source": [
+            "o",
+            "p"
+          ],
+          "storage": [
+            "o",
+            "p"
+          ]
+        },
+        {
+          "design": "duplicate-east",
+          "rd": 0,
+          "source": [
+            "q",
+            "r"
+          ],
+          "storage": [
+            "q",
+            "r"
+          ]
+        },
+        {
+          "design": "separate-ramp",
+          "rd": 2,
+          "source": [
+            "s",
+            "t"
+          ],
+          "storage": [
+            "s",
+            "t"
+          ]
+        },
+        {
+          "design": "exact-gate",
+          "rd": 0,
+          "source": [
+            "v",
+            "w"
+          ],
+          "storage": [
+            "v",
+            "w"
+          ]
+        }
+      ],
+      "nodes": {
+        "m": [
+          1000,
+          50034
+        ],
+        "n": [
+          1120,
+          50034
+        ],
+        "o": [
+          2000,
+          50000
+        ],
+        "p": [
+          2120,
+          50000
+        ],
+        "q": [
+          2230,
+          50000
+        ],
+        "r": [
+          2350,
+          50000
+        ],
+        "s": [
+          1210,
+          50008
+        ],
+        "t": [
+          1330,
+          50008
+        ],
+        "v": [
+          2530,
+          50000
+        ],
+        "w": [
+          2650,
+          50000
+        ]
+      },
+      "parcel": 23
+    }
+  ],
+  "schema": "omega014-fictional-graph-v1",
+  "scope": "OMEGA014-FICTIONAL-NONDRIVABLE"
+}

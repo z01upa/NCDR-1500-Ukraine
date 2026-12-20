@@ -1,0 +1,314 @@
+{
+  "all_documented_words_matched": true,
+  "all_negative_controls_detected": true,
+  "base_commit": "288cf80cd6c202a3af82839ab9ba3f97dd750842",
+  "controls": {
+    "qemu-10.0.13-sh7750r": {
+      "baseline_oracle_rejected": true,
+      "exact_delta": true,
+      "expected_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "observed_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "oracle_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ]
+    },
+    "qemu-10.0.13-sh7751r": {
+      "baseline_oracle_rejected": true,
+      "exact_delta": true,
+      "expected_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "observed_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "oracle_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ]
+    },
+    "qemu-10.0.13-single-insn-tcg": {
+      "baseline_oracle_rejected": true,
+      "exact_delta": true,
+      "expected_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "observed_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "oracle_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ]
+    },
+    "qemu-11.1.4-sh7751r": {
+      "baseline_oracle_rejected": true,
+      "exact_delta": true,
+      "expected_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "observed_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ],
+      "oracle_changed_keys": [
+        "event/02/r11",
+        "event/04/r11",
+        "event/06/r11",
+        "event/07/r11",
+        "saved/a/r11"
+      ]
+    }
+  },
+  "events": 13,
+  "evidence_level": "authored-architecture-only",
+  "fresh_emulator_runs": 8,
+  "gates_promoted": [],
+  "live_ce_run": false,
+  "observed_words_per_run": 189,
+  "ordinary_handoffs": 9,
+  "os_context_credit": false,
+  "public_witnesses": {
+    "event/01/sp": "0xac00fffc",
+    "event/02/sp": "0xac011ff8",
+    "event/05/sp": "0xac013ff8",
+    "event/07/return-slot": "0x0000004d",
+    "event/11/return-slot": "0x0000005b",
+    "event/13/sp": "0xac010000",
+    "saved/a/pr": "0xa00000d0",
+    "saved/b/pr": "0xa000012a"
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "runs": {
+    "qemu-10.0.13-sh7750r/changed-task-a-r11": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7750r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "427bd52c3638718989ab908f5b3e4acd807a9e7a72ef15387c3514199c638313",
+        "flash_sha256": "2d0202113bcfb2902982b31213abfeb1926e8ef87db5a597600ebbc862ccc59a",
+        "input_sha256": "7bc6f50ffe2d952836361b5c47c980558f8078ba638a99feb7c3f73c2559e5e2"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "0b7d5c4dade52a59f5d72042b6aabe5b7d08fc039593257780b4a22f62215516",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "0bbb11bc9bac5f7f429b82b20a5da7818a8472466b4f02a1f6b5fddc8b9004fd",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-10.0.13-sh7750r/reference": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7750r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "fa224a4939e4fd7055377cc1bc5d55242b879a957028e7aed21c07c0504d057b",
+        "flash_sha256": "9f136227ac8b288b1b501462dd2c4a2b2cb8e15742a950e8fd4469a41688da81",
+        "input_sha256": "d78c47e5062e84bc289fdbbad49c60150b57a2a746e3a3e9c96e6277af87d4b1"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "a0b7aa3b161004ccd783890e2a9f83cda883c06b6d51335016e01bdfb004a86d",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "a9cf0cf94428d25ceb5a91b158055bef2671309c6fe3fbad5e0a5fe1c83c9883",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-10.0.13-sh7751r/changed-task-a-r11": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "427bd52c3638718989ab908f5b3e4acd807a9e7a72ef15387c3514199c638313",
+        "flash_sha256": "2d0202113bcfb2902982b31213abfeb1926e8ef87db5a597600ebbc862ccc59a",
+        "input_sha256": "7bc6f50ffe2d952836361b5c47c980558f8078ba638a99feb7c3f73c2559e5e2"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "0b7d5c4dade52a59f5d72042b6aabe5b7d08fc039593257780b4a22f62215516",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "0bbb11bc9bac5f7f429b82b20a5da7818a8472466b4f02a1f6b5fddc8b9004fd",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-10.0.13-sh7751r/reference": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "fa224a4939e4fd7055377cc1bc5d55242b879a957028e7aed21c07c0504d057b",
+        "flash_sha256": "9f136227ac8b288b1b501462dd2c4a2b2cb8e15742a950e8fd4469a41688da81",
+        "input_sha256": "d78c47e5062e84bc289fdbbad49c60150b57a2a746e3a3e9c96e6277af87d4b1"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "a0b7aa3b161004ccd783890e2a9f83cda883c06b6d51335016e01bdfb004a86d",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "a9cf0cf94428d25ceb5a91b158055bef2671309c6fe3fbad5e0a5fe1c83c9883",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-10.0.13-single-insn-tcg/changed-task-a-r11": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "427bd52c3638718989ab908f5b3e4acd807a9e7a72ef15387c3514199c638313",
+        "flash_sha256": "2d0202113bcfb2902982b31213abfeb1926e8ef87db5a597600ebbc862ccc59a",
+        "input_sha256": "7bc6f50ffe2d952836361b5c47c980558f8078ba638a99feb7c3f73c2559e5e2"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "0b7d5c4dade52a59f5d72042b6aabe5b7d08fc039593257780b4a22f62215516",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "0bbb11bc9bac5f7f429b82b20a5da7818a8472466b4f02a1f6b5fddc8b9004fd",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-10.0.13-single-insn-tcg/reference": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "fa224a4939e4fd7055377cc1bc5d55242b879a957028e7aed21c07c0504d057b",
+        "flash_sha256": "9f136227ac8b288b1b501462dd2c4a2b2cb8e15742a950e8fd4469a41688da81",
+        "input_sha256": "d78c47e5062e84bc289fdbbad49c60150b57a2a746e3a3e9c96e6277af87d4b1"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0xa0000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "a0b7aa3b161004ccd783890e2a9f83cda883c06b6d51335016e01bdfb004a86d",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "a9cf0cf94428d25ceb5a91b158055bef2671309c6fe3fbad5e0a5fe1c83c9883",
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-11.1.4-sh7751r/changed-task-a-r11": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "427bd52c3638718989ab908f5b3e4acd807a9e7a72ef15387c3514199c638313",
+        "flash_sha256": "2d0202113bcfb2902982b31213abfeb1926e8ef87db5a597600ebbc862ccc59a",
+        "input_sha256": "7bc6f50ffe2d952836361b5c47c980558f8078ba638a99feb7c3f73c2559e5e2"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0x00000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "0b7d5c4dade52a59f5d72042b6aabe5b7d08fc039593257780b4a22f62215516",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "0bbb11bc9bac5f7f429b82b20a5da7818a8472466b4f02a1f6b5fddc8b9004fd",
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "readonly_flash_unchanged": true
+    },
+    "qemu-11.1.4-sh7751r/reference": {
+      "authored_flash_mapped": true,
+      "cpu": "sh7751r",
+      "fixture": {
+        "binary_bytes": 532,
+        "binary_sha256": "fa224a4939e4fd7055377cc1bc5d55242b879a957028e7aed21c07c0504d057b",
+        "flash_sha256": "9f136227ac8b288b1b501462dd2c4a2b2cb8e15742a950e8fd4469a41688da81",
+        "input_sha256": "d78c47e5062e84bc289fdbbad49c60150b57a2a746e3a3e9c96e6277af87d4b1"
+      },
+      "hold_label": "0xa00000a8",
+      "initial_pc": "0x00000000",
+      "initial_sdram_zero": true,
+      "mailbox_body_sha256": "a0b7aa3b161004ccd783890e2a9f83cda883c06b6d51335016e01bdfb004a86d",
+      "mailbox_guards_intact": true,
+      "matching_words": 189,
+      "mismatch_keys": [],
+      "observation_bytes": 756,
+      "observation_sha256": "a9cf0cf94428d25ceb5a91b158055bef2671309c6fe3fbad5e0a5fe1c83c9883",
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "readonly_flash_unchanged": true
+    }
+  },
+  "schema": "omega014-sh4-coop-context-v1",
+  "scope": "integer cooperative freestanding contexts",
+  "separate_stacks": 3,
+  "sources": {
+    "component_asm_sha256": "05f41ed9cb111c55d80a984dacc9f61e0a0ead8131bc503712dd448055dc944a",
+    "fixture_asm_sha256": "f6949ccd36b951efe6090f7b0c063e7c9493ba3b59cabf682975836927a98d94",
+    "pinned_012_wrapper_sha256": "cf7c447f8ae6d9bd84f5bbf326bcbaddc5615d7a2c0b99895bc7eda76a255b78",
+    "runner_sha256": "fd6954729bf5ddaa5cd0de8577ff09713faa50f8806c788b4fe786fe1e48f5d7"
+  },
+  "system_exceptions_tested": false
+}

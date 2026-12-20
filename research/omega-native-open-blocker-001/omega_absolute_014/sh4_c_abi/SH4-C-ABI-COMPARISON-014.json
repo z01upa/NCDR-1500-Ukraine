@@ -1,0 +1,663 @@
+{
+  "all_documented_words_matched": true,
+  "all_negative_controls_detected": true,
+  "base_commit": "288cf80cd6c202a3af82839ab9ba3f97dd750842",
+  "compiler_version": "sh4-linux-gnu-gcc-14 (Debian 14.2.0-19) 14.2.0",
+  "events_per_session": 8,
+  "fresh_emulator_runs": 8,
+  "gates_promoted": [],
+  "live_ce_run": false,
+  "negative": {
+    "qemu-10.0.13/-O0": {
+      "actor_a_values_changed": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "scoped_expected_delta": true,
+      "stale_oracle_rejected": true
+    },
+    "qemu-10.0.13/-O2": {
+      "actor_a_values_changed": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "scoped_expected_delta": true,
+      "stale_oracle_rejected": true
+    },
+    "qemu-11.1.4/-O0": {
+      "actor_a_values_changed": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "scoped_expected_delta": true,
+      "stale_oracle_rejected": true
+    },
+    "qemu-11.1.4/-O2": {
+      "actor_a_values_changed": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "scoped_expected_delta": true,
+      "stale_oracle_rejected": true
+    }
+  },
+  "optimization_profiles_distinct_machine_code": true,
+  "release": "BLOCKER 001 / NO_GO",
+  "routes": 0,
+  "runs": {
+    "qemu-10.0.13/-O0/24": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746672,
+          2885746636
+        ],
+        [
+          2,
+          1,
+          24,
+          2885754856,
+          2885754816
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763060,
+          2885763024
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746672,
+          2885746636
+        ],
+        [
+          5,
+          1,
+          206,
+          2885754856,
+          2885754816
+        ],
+        [
+          6,
+          1,
+          223,
+          2885754868,
+          2885754840
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763060,
+          2885763024
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746672,
+          2885746636
+        ]
+      ],
+      "flash_sha256": "ae0973827c14f9747b827b14910908c94b85e707deeae61f72df185713008895",
+      "generated_assembly_sha256": "693d967f6e2aaf5c75b36b95458c63482907dc6c61bda9d9122a7136d121ba43",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "6695f6ba8481659868faa75da95eaf45a2e4d05a632c6f0b3556f097307e8799",
+      "program_sha256": "b7bcecf1684ef535d2c15c0e7acf46c9d535455034f00b0706fffa11a99e2a61",
+      "program_size": 1252,
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-10.0.13/-O0/25": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746672,
+          2885746636
+        ],
+        [
+          2,
+          1,
+          25,
+          2885754856,
+          2885754816
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763060,
+          2885763024
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746672,
+          2885746636
+        ],
+        [
+          5,
+          1,
+          207,
+          2885754856,
+          2885754816
+        ],
+        [
+          6,
+          1,
+          224,
+          2885754868,
+          2885754840
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763060,
+          2885763024
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746672,
+          2885746636
+        ]
+      ],
+      "flash_sha256": "da2ae441cd5f34616981ec3c0c2731a7630f187999353624bea49a5c8c951c96",
+      "generated_assembly_sha256": "142af16c792eda9629937fcb65b10b32a9310cc2179f680939a7a1467cfabcac",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "decfcf50099ff89c99d6c517aa7e5e1e825dc516d3486f732f1ae9d8e382be8b",
+      "program_sha256": "476c8e22a520e6128fb82cecfd4289b117291855936ccc0541a7d9ed5595c4e2",
+      "program_size": 1252,
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-10.0.13/-O2/24": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746652,
+          2885746632
+        ],
+        [
+          2,
+          1,
+          24,
+          2885754860,
+          2885754836
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763052,
+          2885763028
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746652,
+          2885746632
+        ],
+        [
+          5,
+          1,
+          206,
+          2885754860,
+          2885754836
+        ],
+        [
+          6,
+          1,
+          223,
+          2885754872,
+          2885754856
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763052,
+          2885763028
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746652,
+          2885746632
+        ]
+      ],
+      "flash_sha256": "2099dc838d0b170a1d4ad01ed32b238bed3e54e62f37c88c17e23d08989756ee",
+      "generated_assembly_sha256": "be1a8f7201e694884ad47c72b93cc25e91e98010630d0277c337466c7b852484",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "00a462ed302f9865faa89074c21bc720ddfafda4821d3dcb4f57daa2dc1357be",
+      "program_sha256": "9e8113a19971a041387d01e03b68ab58db28d3a97d3b72d671a70e24a060c674",
+      "program_size": 932,
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-10.0.13/-O2/25": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746652,
+          2885746632
+        ],
+        [
+          2,
+          1,
+          25,
+          2885754860,
+          2885754836
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763052,
+          2885763028
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746652,
+          2885746632
+        ],
+        [
+          5,
+          1,
+          207,
+          2885754860,
+          2885754836
+        ],
+        [
+          6,
+          1,
+          224,
+          2885754872,
+          2885754856
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763052,
+          2885763028
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746652,
+          2885746632
+        ]
+      ],
+      "flash_sha256": "7cd8099302924af5ce0c61d719d4ee392fc63eda6ab9814f016899ba353b1390",
+      "generated_assembly_sha256": "675d4b110ad5f0c45a941805e480eb3fbe2dc45259f3c3604b2b55643c32917c",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "66e0768d633f59d6a624c1ff9a8bcb181f47dab68b30dd68085e2d7e0aa38e0d",
+      "program_sha256": "578787cac09ac5d8563129eb95de2c14b87803ac80afe9983fa4fb5481fd694e",
+      "program_size": 932,
+      "qemu_executable_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "qemu_version": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-11.1.4/-O0/24": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746672,
+          2885746636
+        ],
+        [
+          2,
+          1,
+          24,
+          2885754856,
+          2885754816
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763060,
+          2885763024
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746672,
+          2885746636
+        ],
+        [
+          5,
+          1,
+          206,
+          2885754856,
+          2885754816
+        ],
+        [
+          6,
+          1,
+          223,
+          2885754868,
+          2885754840
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763060,
+          2885763024
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746672,
+          2885746636
+        ]
+      ],
+      "flash_sha256": "ae0973827c14f9747b827b14910908c94b85e707deeae61f72df185713008895",
+      "generated_assembly_sha256": "693d967f6e2aaf5c75b36b95458c63482907dc6c61bda9d9122a7136d121ba43",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "6695f6ba8481659868faa75da95eaf45a2e4d05a632c6f0b3556f097307e8799",
+      "program_sha256": "b7bcecf1684ef535d2c15c0e7acf46c9d535455034f00b0706fffa11a99e2a61",
+      "program_size": 1252,
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-11.1.4/-O0/25": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746672,
+          2885746636
+        ],
+        [
+          2,
+          1,
+          25,
+          2885754856,
+          2885754816
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763060,
+          2885763024
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746672,
+          2885746636
+        ],
+        [
+          5,
+          1,
+          207,
+          2885754856,
+          2885754816
+        ],
+        [
+          6,
+          1,
+          224,
+          2885754868,
+          2885754840
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763060,
+          2885763024
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746672,
+          2885746636
+        ]
+      ],
+      "flash_sha256": "da2ae441cd5f34616981ec3c0c2731a7630f187999353624bea49a5c8c951c96",
+      "generated_assembly_sha256": "142af16c792eda9629937fcb65b10b32a9310cc2179f680939a7a1467cfabcac",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "decfcf50099ff89c99d6c517aa7e5e1e825dc516d3486f732f1ae9d8e382be8b",
+      "program_sha256": "476c8e22a520e6128fb82cecfd4289b117291855936ccc0541a7d9ed5595c4e2",
+      "program_size": 1252,
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-11.1.4/-O2/24": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746652,
+          2885746632
+        ],
+        [
+          2,
+          1,
+          24,
+          2885754860,
+          2885754836
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763052,
+          2885763028
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746652,
+          2885746632
+        ],
+        [
+          5,
+          1,
+          206,
+          2885754860,
+          2885754836
+        ],
+        [
+          6,
+          1,
+          223,
+          2885754872,
+          2885754856
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763052,
+          2885763028
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746652,
+          2885746632
+        ]
+      ],
+      "flash_sha256": "2099dc838d0b170a1d4ad01ed32b238bed3e54e62f37c88c17e23d08989756ee",
+      "generated_assembly_sha256": "be1a8f7201e694884ad47c72b93cc25e91e98010630d0277c337466c7b852484",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "00a462ed302f9865faa89074c21bc720ddfafda4821d3dcb4f57daa2dc1357be",
+      "program_sha256": "9e8113a19971a041387d01e03b68ab58db28d3a97d3b72d671a70e24a060c674",
+      "program_size": 932,
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "stack_and_mailbox_guards_intact": true
+    },
+    "qemu-11.1.4/-O2/25": {
+      "event_rows": [
+        [
+          1,
+          0,
+          19,
+          2885746652,
+          2885746632
+        ],
+        [
+          2,
+          1,
+          25,
+          2885754860,
+          2885754836
+        ],
+        [
+          3,
+          2,
+          37,
+          2885763052,
+          2885763028
+        ],
+        [
+          4,
+          0,
+          162,
+          2885746652,
+          2885746632
+        ],
+        [
+          5,
+          1,
+          207,
+          2885754860,
+          2885754836
+        ],
+        [
+          6,
+          1,
+          224,
+          2885754872,
+          2885754856
+        ],
+        [
+          7,
+          2,
+          258,
+          2885763052,
+          2885763028
+        ],
+        [
+          8,
+          0,
+          500,
+          2885746652,
+          2885746632
+        ]
+      ],
+      "flash_sha256": "7cd8099302924af5ce0c61d719d4ee392fc63eda6ab9814f016899ba353b1390",
+      "generated_assembly_sha256": "675d4b110ad5f0c45a941805e480eb3fbe2dc45259f3c3604b2b55643c32917c",
+      "local_stable_across_handoffs": true,
+      "matches_semantic_oracle": true,
+      "physical_body_sha256": "66e0768d633f59d6a624c1ff9a8bcb181f47dab68b30dd68085e2d7e0aa38e0d",
+      "program_sha256": "578787cac09ac5d8563129eb95de2c14b87803ac80afe9983fa4fb5481fd694e",
+      "program_size": 932,
+      "qemu_executable_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "qemu_version": "QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)",
+      "stack_and_mailbox_guards_intact": true
+    }
+  },
+  "schema": "omega014-sh4-gnu-c-abi-v1",
+  "scope": "authored integer-only cooperative calls, stacks and GNU C ABI",
+  "source_sha256": {
+    "sh4_c_abi_014.c": "1f8b4c3181d9a71ac952e726b346a412721b6109286591e91f7f361aa007499f",
+    "sh4_c_abi_014.ld": "a0f3ddce0ea56433ab8b8d736300d956a352690a142a1a473df06ce9cbaf7504",
+    "sh4_c_abi_014.py": "fb0055d4b606e830be3747cdc1c5c9f313883abc83a1447a1f6feb5513fa2337",
+    "sh4_c_abi_014_start.S": "fa16941e1680e559624924fbd981acd7e98959d2973a16bb00a47ad20e94d9dd"
+  },
+  "toolchain_pins": {
+    "component": "05f41ed9cb111c55d80a984dacc9f61e0a0ead8131bc503712dd448055dc944a",
+    "runner": "fd6954729bf5ddaa5cd0de8577ff09713faa50f8806c788b4fe786fe1e48f5d7",
+    "usr/bin/sh4-linux-gnu-gcc-14": "3e84fa1bd4dc35ffab8f584ea5d5146757fee4261e14bbfff7136fb7875edcf7",
+    "usr/libexec/gcc-cross/sh4-linux-gnu/14/cc1": "b842940b5207f2dcdbb18b821dfcf0279e5673fda99fc48ab6face6d7045aa25"
+  }
+}

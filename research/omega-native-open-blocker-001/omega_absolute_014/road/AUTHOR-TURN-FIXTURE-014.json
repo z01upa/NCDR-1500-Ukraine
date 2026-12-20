@@ -1,0 +1,30 @@
+{
+  "scope": "FICTIONAL COMPONENT ONLY; NOT A ROAD PRODUCT",
+  "nodes": [
+    ["LOW", 100000, 100000, 0],
+    ["UPPER", 100000, 100000, -1],
+    ["WEST", 99950, 100000, 0],
+    ["EAST", 100060, 100000, 0],
+    ["NORTH_A", 100000, 100060, -3],
+    ["NORTH_B", 100000, 100060, -2],
+    ["UPPER_N", 100020, 100080, -1],
+    ["UPPER_S", 100020, 99920, -1],
+    ["FEED_P", 99910, 100030, 0],
+    ["FEED_Q", 99910, 99970, 0]
+  ],
+  "edges": [
+    ["W", "WEST", "LOW", 4, 0],
+    ["E", "LOW", "EAST", 5, 3],
+    ["N", "NORTH_A", "LOW", 7, 1],
+    ["R", "LOW", "NORTH_B", 10, 0],
+    ["U", "UPPER_N", "UPPER", 4, 0],
+    ["V", "UPPER", "UPPER_S", 4, 0],
+    ["P", "FEED_P", "WEST", 4, 0],
+    ["Q", "WEST", "FEED_Q", 4, 0]
+  ],
+  "layout_b": {"LOW": ["R", "E", "W", "N"], "WEST": ["P", "Q", "W"]},
+  "relations": [
+    {"id": "K1", "kind": "no_turn", "scope": "UNCONDITIONAL_CAR_LOCAL_COMPONENT", "head": "LOW", "incoming": ["W", 1], "outgoing": ["N", 1]},
+    {"id": "K2", "kind": "only_turn", "scope": "UNCONDITIONAL_CAR_LOCAL_COMPONENT", "head": "LOW", "incoming": ["E", 0], "outgoing": ["W", 1]}
+  ]
+}

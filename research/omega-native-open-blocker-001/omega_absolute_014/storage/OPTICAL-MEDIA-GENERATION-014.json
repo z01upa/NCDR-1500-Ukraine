@@ -1,0 +1,482 @@
+{
+  "authored_guest": {
+    "bytes": 5464,
+    "sha256": "798c03b12b4195eb883b9896cf771ed7141b2fc5c015ec9d8c12449d1272faab"
+  },
+  "base_commit": "288cf80cd6c202a3af82839ab9ba3f97dd750842",
+  "evidence": "authored-optical-lifecycle",
+  "independent": {
+    "db_extents": [
+      [
+        30,
+        2048
+      ],
+      [
+        37,
+        2048
+      ]
+    ],
+    "fea_cell": {
+      "level": 1,
+      "logical": 5172,
+      "logical_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+      "offset": 29155005,
+      "ordinal": 53586,
+      "rows": 65,
+      "stored": 2917,
+      "stored_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0"
+    },
+    "files": [
+      {
+        "bytes": 78,
+        "lba": 130865,
+        "prefix_bytes": 78,
+        "resource": "ZONE.CFG",
+        "sha256_prefix": "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de"
+      },
+      {
+        "bytes": 87005344,
+        "lba": 68685,
+        "prefix_bytes": 128,
+        "resource": "BNLZ.MP0",
+        "sha256_prefix": "45aa6f44f9728b6d3c8f1e6e2ae84c26f405b9273fcf3608743505977f278f46"
+      },
+      {
+        "bytes": 9113776,
+        "lba": 111169,
+        "prefix_bytes": 128,
+        "resource": "BNLZ.PDX",
+        "sha256_prefix": "ec7201c5d270a4a6c9fb1bf4d6650b290f2c1fee722aa285e72a12cd7bef63b7"
+      },
+      {
+        "bytes": 37683255,
+        "lba": 20914,
+        "prefix_bytes": 128,
+        "resource": "BNLZ.FEA",
+        "sha256_prefix": "e76e74ed22f443e2d58f978cde0e4f2f376294ef5a0f3dc9e7571a490113b90f"
+      }
+    ],
+    "mp0_window": {
+      "bytes": 61,
+      "offset": 4085,
+      "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+    }
+  },
+  "iso_created": false,
+  "live_atlas": false,
+  "live_cdfs": false,
+  "live_data_manager": false,
+  "live_filesys": false,
+  "live_w32a": false,
+  "live_windows_ce": false,
+  "original": {
+    "bytes": 281085952,
+    "sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd",
+    "unchanged": true
+  },
+  "physical": false,
+  "pre_post_equal": true,
+  "status": "BLOCKER 001 / NO_GO",
+  "versions": [
+    {
+      "absent_read10_sense": 145920,
+      "actual_eject_and_reinsert": true,
+      "backend_counters": {
+        "after": {
+          "rd_bytes": 108544,
+          "rd_operations": 53,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        },
+        "before": {
+          "rd_bytes": 51200,
+          "rd_operations": 25,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        },
+        "empty": {
+          "rd_bytes": 51200,
+          "rd_operations": 25,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        }
+      },
+      "backend_read_only": true,
+      "cpu_start_commands": 1,
+      "cursor_controls": {
+        "closed_cursor_read": 4,
+        "controls_no_read10": true,
+        "open_empty": 2,
+        "read_empty": 2,
+        "seek_empty": 2,
+        "stale_after_reinsert_read": 3,
+        "stale_after_reinsert_seek": 3,
+        "untouched_output_guard": true
+      },
+      "flash_alias_verified": true,
+      "guest_read10_sectors": 53,
+      "guest_trace_sha256": "5129a79b91109e43787c2fa6a2f4b71803b6d401f4eeb12ebd25f898450fa63a",
+      "legacy_mode01_distinguishes_state": false,
+      "legacy_mode2a_distinguishes_state": false,
+      "media_states": [
+        {
+          "configuration_sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 8,
+          "sense": 0
+        },
+        {
+          "configuration_sha256": "2145e0a4bb5edc8751c9df82243c3a9381227636c81c22186f611f7b71b9601a",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 0,
+          "sense": 145920
+        },
+        {
+          "configuration_sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 8,
+          "sense": 0
+        }
+      ],
+      "qemu_sha256": "ed81093a5dd25410ee2afbeb39dd6ace2699752316879383835c2b5eb2afeecd",
+      "snapshots": [
+        {
+          "catalog_namespace": "Primary",
+          "db": [
+            [
+              30,
+              2048
+            ],
+            [
+              37,
+              2048
+            ]
+          ],
+          "fea": [
+            29155005,
+            2917,
+            5172,
+            65
+          ],
+          "fea_logical_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+          "fea_stored_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+          "generation": 1,
+          "mp0_window": {
+            "bytes": 61,
+            "offset": 4085,
+            "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+          },
+          "named": [
+            [
+              130865,
+              78,
+              130865,
+              78
+            ],
+            [
+              68685,
+              87005344,
+              68685,
+              87005344
+            ],
+            [
+              111169,
+              9113776,
+              111169,
+              9113776
+            ],
+            [
+              20914,
+              37683255,
+              20914,
+              37683255
+            ]
+          ],
+          "prefix_sha256s": [
+            "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+            "45aa6f44f9728b6d3c8f1e6e2ae84c26f405b9273fcf3608743505977f278f46",
+            "ec7201c5d270a4a6c9fb1bf4d6650b290f2c1fee722aa285e72a12cd7bef63b7",
+            "e76e74ed22f443e2d58f978cde0e4f2f376294ef5a0f3dc9e7571a490113b90f"
+          ],
+          "sectors_after": 25,
+          "sectors_start": 0,
+          "volume": 137249
+        },
+        {
+          "catalog_namespace": "Joliet",
+          "db": [
+            [
+              30,
+              2048
+            ],
+            [
+              37,
+              2048
+            ]
+          ],
+          "fea": [
+            29155005,
+            2917,
+            5172,
+            65
+          ],
+          "fea_logical_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+          "fea_stored_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+          "generation": 2,
+          "mp0_window": {
+            "bytes": 61,
+            "offset": 4085,
+            "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+          },
+          "named": [
+            [
+              130865,
+              78,
+              130865,
+              78
+            ],
+            [
+              68685,
+              87005344,
+              68685,
+              87005344
+            ],
+            [
+              111169,
+              9113776,
+              111169,
+              9113776
+            ],
+            [
+              20914,
+              37683255,
+              20914,
+              37683255
+            ]
+          ],
+          "prefix_sha256s": [
+            "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+            "45aa6f44f9728b6d3c8f1e6e2ae84c26f405b9273fcf3608743505977f278f46",
+            "ec7201c5d270a4a6c9fb1bf4d6650b290f2c1fee722aa285e72a12cd7bef63b7",
+            "e76e74ed22f443e2d58f978cde0e4f2f376294ef5a0f3dc9e7571a490113b90f"
+          ],
+          "sectors_after": 53,
+          "sectors_start": 25,
+          "volume": 137249
+        }
+      ],
+      "starts_at_reset": "0xa0000000",
+      "vendor_mode00_sense": 336896,
+      "version": "10.0.13"
+    },
+    {
+      "absent_read10_sense": 145920,
+      "actual_eject_and_reinsert": true,
+      "backend_counters": {
+        "after": {
+          "rd_bytes": 108544,
+          "rd_operations": 53,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        },
+        "before": {
+          "rd_bytes": 51200,
+          "rd_operations": 25,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        },
+        "empty": {
+          "rd_bytes": 51200,
+          "rd_operations": 25,
+          "wr_bytes": 0,
+          "wr_operations": 0
+        }
+      },
+      "backend_read_only": true,
+      "cpu_start_commands": 1,
+      "cursor_controls": {
+        "closed_cursor_read": 4,
+        "controls_no_read10": true,
+        "open_empty": 2,
+        "read_empty": 2,
+        "seek_empty": 2,
+        "stale_after_reinsert_read": 3,
+        "stale_after_reinsert_seek": 3,
+        "untouched_output_guard": true
+      },
+      "flash_alias_verified": true,
+      "guest_read10_sectors": 53,
+      "guest_trace_sha256": "5129a79b91109e43787c2fa6a2f4b71803b6d401f4eeb12ebd25f898450fa63a",
+      "legacy_mode01_distinguishes_state": false,
+      "legacy_mode2a_distinguishes_state": false,
+      "media_states": [
+        {
+          "configuration_sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 8,
+          "sense": 0
+        },
+        {
+          "configuration_sha256": "2145e0a4bb5edc8751c9df82243c3a9381227636c81c22186f611f7b71b9601a",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 0,
+          "sense": 145920
+        },
+        {
+          "configuration_sha256": "33b4dcdda9703692297f4fa65bc65e40a42518fb1a05d7b19bddc4941475ca09",
+          "mode_sense_01_medium_type": 112,
+          "mode_sense_01_sha256": "015d995cb0302c8e58133859f8663dfc1de8f1778106f8d3a082aa0bb5f563de",
+          "mode_sense_2a_medium_type": 112,
+          "mode_sense_2a_sha256": "951e3b5f481746ef65881a83d5561f72f7b3c3f30f663943d34531bbabd1808d",
+          "profile": 8,
+          "sense": 0
+        }
+      ],
+      "qemu_sha256": "2b803ed06db66d7525a935561c2e894a1d99e4c014b563b71e0cf5bedd41487a",
+      "snapshots": [
+        {
+          "catalog_namespace": "Primary",
+          "db": [
+            [
+              30,
+              2048
+            ],
+            [
+              37,
+              2048
+            ]
+          ],
+          "fea": [
+            29155005,
+            2917,
+            5172,
+            65
+          ],
+          "fea_logical_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+          "fea_stored_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+          "generation": 1,
+          "mp0_window": {
+            "bytes": 61,
+            "offset": 4085,
+            "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+          },
+          "named": [
+            [
+              130865,
+              78,
+              130865,
+              78
+            ],
+            [
+              68685,
+              87005344,
+              68685,
+              87005344
+            ],
+            [
+              111169,
+              9113776,
+              111169,
+              9113776
+            ],
+            [
+              20914,
+              37683255,
+              20914,
+              37683255
+            ]
+          ],
+          "prefix_sha256s": [
+            "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+            "45aa6f44f9728b6d3c8f1e6e2ae84c26f405b9273fcf3608743505977f278f46",
+            "ec7201c5d270a4a6c9fb1bf4d6650b290f2c1fee722aa285e72a12cd7bef63b7",
+            "e76e74ed22f443e2d58f978cde0e4f2f376294ef5a0f3dc9e7571a490113b90f"
+          ],
+          "sectors_after": 25,
+          "sectors_start": 0,
+          "volume": 137249
+        },
+        {
+          "catalog_namespace": "Joliet",
+          "db": [
+            [
+              30,
+              2048
+            ],
+            [
+              37,
+              2048
+            ]
+          ],
+          "fea": [
+            29155005,
+            2917,
+            5172,
+            65
+          ],
+          "fea_logical_sha256": "bcc3eae4e45eb7e90c533e24b87d886e25d3c0e7ca8abfcfbbc1275f7f495edc",
+          "fea_stored_sha256": "38c314edf53d4d71505a92af970e4dcfb668961ba69d6c2e94fd43157c4acfa0",
+          "generation": 2,
+          "mp0_window": {
+            "bytes": 61,
+            "offset": 4085,
+            "sha256": "e227502d49eb8f56439b2bb83405ea98e8cf7b320c00c762bf79c514eda5b031"
+          },
+          "named": [
+            [
+              130865,
+              78,
+              130865,
+              78
+            ],
+            [
+              68685,
+              87005344,
+              68685,
+              87005344
+            ],
+            [
+              111169,
+              9113776,
+              111169,
+              9113776
+            ],
+            [
+              20914,
+              37683255,
+              20914,
+              37683255
+            ]
+          ],
+          "prefix_sha256s": [
+            "f358dd0d4f46498eec3cafed331e861430273cfb1be906b67663f6a9421fb9de",
+            "45aa6f44f9728b6d3c8f1e6e2ae84c26f405b9273fcf3608743505977f278f46",
+            "ec7201c5d270a4a6c9fb1bf4d6650b290f2c1fee722aa285e72a12cd7bef63b7",
+            "e76e74ed22f443e2d58f978cde0e4f2f376294ef5a0f3dc9e7571a490113b90f"
+          ],
+          "sectors_after": 53,
+          "sectors_start": 25,
+          "volume": 137249
+        }
+      ],
+      "starts_at_reset": "0x00000000",
+      "vendor_mode00_sense": 336896,
+      "version": "11.1.4"
+    }
+  ]
+}

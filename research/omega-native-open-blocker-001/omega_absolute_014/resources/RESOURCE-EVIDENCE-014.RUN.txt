@@ -1,0 +1,47 @@
+OMEGA 014 evidence-bound address + explicit corner bodies
+Base: 288cf80cd6c202a3af82839ab9ba3f97dd750842
+Python 3.12.16
+Two fresh separate workdirs; PYTHONHASHSEED=239 and 577; full diff -qr clean.
+Stock modules: frozen MF003/013 loaders checked section pins; no provider state supplied.
+ea8c60dc3764579a8638b7fc31d9c6a2e264038766390655dee5672e3838b0f0  S8-EVIDENCE-014.RECEIPT.json
+a5e205c649ef229f24576a180e45516aaab8b01c6f1547fea625038431578f20  CORNERS-WIRE-014.RECEIPT.json
+74e5bf6dc111544cd6fad3561a78d99c231e5804394246b894e3b43082b8462b  RESOURCE-QUERIES-014.json
+
+--- 26 unit checks ---
+test_descending_range_for_reversed_storage (test_s8_evidence_014.EvidenceCompiler.test_descending_range_for_reversed_storage) ... ok
+test_do_not_treat_geometry_as_vehicle_approach (test_s8_evidence_014.EvidenceCompiler.test_do_not_treat_geometry_as_vehicle_approach) ... ok
+test_duplicate_survey_even_for_existing_site_is_not_accepted (test_s8_evidence_014.EvidenceCompiler.test_duplicate_survey_even_for_existing_site_is_not_accepted) ... ok
+test_equal_best_distinct_singletons_fail_closed (test_s8_evidence_014.EvidenceCompiler.test_equal_best_distinct_singletons_fail_closed) ... ok
+test_independent_source_pins_before_use (test_s8_evidence_014.EvidenceCompiler.test_independent_source_pins_before_use) ... ok
+test_independent_wire_projection (test_s8_evidence_014.EvidenceCompiler.test_independent_wire_projection) ... ok
+test_keep_suffix_and_digit_aliases_unsupported (test_s8_evidence_014.EvidenceCompiler.test_keep_suffix_and_digit_aliases_unsupported) ... ok
+test_ordered_road_scope_across_parcels (test_s8_evidence_014.EvidenceCompiler.test_ordered_road_scope_across_parcels) ... ok
+test_orphan_survey_is_not_a_civic_address (test_s8_evidence_014.EvidenceCompiler.test_orphan_survey_is_not_a_civic_address) ... ok
+test_query_bound_to_both_exact_graph_and_bytes (test_s8_evidence_014.EvidenceCompiler.test_query_bound_to_both_exact_graph_and_bytes) ... ok
+test_refuse_survey_replay_for_different_civic_door (test_s8_evidence_014.EvidenceCompiler.test_refuse_survey_replay_for_different_civic_door) ... ok
+test_reversed_storage_provenance_required (test_s8_evidence_014.EvidenceCompiler.test_reversed_storage_provenance_required) ... ok
+test_same_civic_key_two_pages_stays_unresolved (test_s8_evidence_014.EvidenceCompiler.test_same_civic_key_two_pages_stays_unresolved) ... ok
+test_same_xy_do_not_launder_other_rd (test_s8_evidence_014.EvidenceCompiler.test_same_xy_do_not_launder_other_rd) ... ok
+test_withhold_unobserved_and_sparse_but_safe_midpoint_survives (test_s8_evidence_014.EvidenceCompiler.test_withhold_unobserved_and_sparse_but_safe_midpoint_survives) ... ok
+test_wrong_storage_side_fails (test_s8_evidence_014.EvidenceCompiler.test_wrong_storage_side_fails) ... ok
+test_fictional_defaults_create_bodies_not_resources (test_corners_wire_014.ExplicitCorners.test_fictional_defaults_create_bodies_not_resources) ... ok
+test_geometrically_available_alternate_still_refused (test_corners_wire_014.ExplicitCorners.test_geometrically_available_alternate_still_refused) ... ok
+test_independent_body_reader_refuses_body_relative_pointer (test_corners_wire_014.ExplicitCorners.test_independent_body_reader_refuses_body_relative_pointer) ... ok
+test_independent_full_span_no_truncated_final_row (test_corners_wire_014.ExplicitCorners.test_independent_full_span_no_truncated_final_row) ... ok
+test_input_order_and_direction_preserved (test_corners_wire_014.ExplicitCorners.test_input_order_and_direction_preserved) ... ok
+test_missing_owner_mode_never_synthesizes_implicit_hint (test_corners_wire_014.ExplicitCorners.test_missing_owner_mode_never_synthesizes_implicit_hint) ... ok
+test_physical_head_ordinal_not_an_edge_index (test_corners_wire_014.ExplicitCorners.test_physical_head_ordinal_not_an_edge_index) ... ok
+test_preserve_45byte_label_clipping_as_bytes (test_corners_wire_014.ExplicitCorners.test_preserve_45byte_label_clipping_as_bytes) ... ok
+test_same_pair_symmetrization_not_civic_evidence (test_corners_wire_014.ExplicitCorners.test_same_pair_symmetrization_not_civic_evidence) ... ok
+test_wrong_opaque_bytes_no_inference (test_corners_wire_014.ExplicitCorners.test_wrong_opaque_bytes_no_inference) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.160s
+
+OK
+
+--- CLI negatives, private copies, no writes by rejected lookup ---
+exit=2; stdout_bytes=0; refused: lookup rejected: different physical graph revision
+exit=2; stdout_bytes=0; refused: lookup rejected: unsupported house number; no suffix/zero normalization
+exit=2; stdout_bytes=0; refused: lookup rejected: mixed or modified evidence-bound parcel
+exit=2; stdout_bytes=0; refused: require fresh .NON_DRIVABLE.corners output

@@ -1,0 +1,52 @@
+{
+  "base_commit": "288cf80cd6c202a3af82839ab9ba3f97dd750842",
+  "gates_promoted": [],
+  "hypotheses": {
+    "generic_integer_cooperative_resume_differs_on_tested_profiles": {
+      "outcome": "not_observed_in_authored_fixture",
+      "observed_words_per_run": 189,
+      "receipt": "SH4-CONTEXT-COMPARISON-014.json"
+    },
+    "changing_one_actor_register_changes_unrelated_frames": {
+      "outcome": "not_observed_in_authored_fixture",
+      "predicted_and_observed_changed_words": 5
+    }
+  },
+  "historical_inputs_read_only": {
+    "010-system-stop": {
+      "path": "omega_absolute_010/system-core/QEMU-CORE-010.json",
+      "sha256": "59e4aa92bda8bdad98181012ca348c56578960c4a3990a753acc3fb101cfbff4",
+      "scope": "prior bounded execution, not a continuous cold OEM boot"
+    },
+    "011-macl": {
+      "path": "omega_absolute_011/sh4/SH4-CONFORMANCE-011.json",
+      "sha256": "89bde6c912783487a477c83952d2df5c93b014dde9fe387210d9936955dc5b1a",
+      "scope": "separate numerical discrepancy"
+    },
+    "012-macw-and-r2d-reset": {
+      "path": "omega_absolute_012/sh4/MACW-BACKPORTS-012.json",
+      "sha256": "4a537f03b4ae7fde6d4b7ac2a1829150b1d98bc5d2bb7255ce60e5cc31b57ef7",
+      "scope": "separate numerical discrepancy and upstream R2D reset observation"
+    },
+    "013-fpu": {
+      "path": "omega_absolute_013/sh4/FPU-COMPARISON-013.json",
+      "sha256": "1424f398eeda545e6ae0bf517d20a0ae5c2370565092761c431a856075cfc37a",
+      "scope": "separate finite FPU conformance, not context preservation by an OS"
+    }
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega014-sh4-compatibility-scope-v1",
+  "unconfirmed": [
+    "root cause of 010 Windows CE stop",
+    "OEM reset and startup contract",
+    "continuous Windows CE session",
+    "FILESYS",
+    "W32A",
+    "native file descriptor",
+    "64 native ROM bytes",
+    "6663 native ROM bytes",
+    "native CDFS",
+    "live Data Manager and Atlas",
+    "native route"
+  ]
+}

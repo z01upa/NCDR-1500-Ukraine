@@ -1,0 +1,112 @@
+{
+  "address_foreign_graph": {
+    "exit": 2,
+    "reason": "address graph is absent, ambiguous or belongs to another profile"
+  },
+  "asymmetric_corner": [
+    {
+      "binding": "corner-fixture",
+      "fictional_corner_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6",
+      "owner": 0,
+      "record": [
+        2,
+        126978,
+        "COPPER"
+      ],
+      "release": "BLOCKER 001 / NO_GO",
+      "target_owner": 2
+    },
+    {
+      "binding": "corner-fixture",
+      "fictional_corner_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6",
+      "owner": 2,
+      "record": null,
+      "release": "BLOCKER 001 / NO_GO",
+      "target_owner": 0
+    },
+    {
+      "binding": "corner-fixture",
+      "fictional_corner_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6",
+      "owner": 0,
+      "record": [
+        1,
+        192514,
+        "BIRCH ROAD"
+      ],
+      "release": "BLOCKER 001 / NO_GO",
+      "target_owner": 1
+    },
+    {
+      "binding": "corner-fixture",
+      "fictional_corner_graph_sha256": "e383f2632da3bf69786953556f298ff09d8fb134a053806a494efd6eb0cb23a6",
+      "owner": 1,
+      "record": [
+        0,
+        126978,
+        "ASPEN STREET"
+      ],
+      "release": "BLOCKER 001 / NO_GO",
+      "target_owner": 0
+    }
+  ],
+  "corner_foreign_graph": {
+    "exit": 2,
+    "reason": "corner query requires exact separate graph"
+  },
+  "foreign_road_graph": {
+    "exit": 2,
+    "reason": "exact source/target fictional page identities required"
+  },
+  "gates_promoted": [],
+  "negative_optical_receipt": {
+    "rejected": true,
+    "wrong_guest_digest_replaced_in_private_object_only": true
+  },
+  "old_visual_graph": {
+    "exit": 2,
+    "reason": "visual binding requires exact strict MP0"
+  },
+  "release": "BLOCKER 001 / NO_GO",
+  "release_guard_exit": 3,
+  "road_roundtrip": [
+    {
+      "binding": "road-slot",
+      "destination_page_sha256": "d14a8a688b85e4ab5f0bd3e996943b6d0227dd71d013f9c8997c10916f8e52f5",
+      "destination_slot": 2,
+      "edge": 0,
+      "head": 0,
+      "licenses_access": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "scope": "fictional-component-only",
+      "side": 1,
+      "source_page_sha256": "facd4884b14306c986f7bb3a121811ae53dd22543e82c548ee2785f95acd629f",
+      "source_slot": 0
+    },
+    {
+      "binding": "road-slot",
+      "destination_page_sha256": "facd4884b14306c986f7bb3a121811ae53dd22543e82c548ee2785f95acd629f",
+      "destination_slot": 0,
+      "edge": 0,
+      "head": 0,
+      "licenses_access": false,
+      "release": "BLOCKER 001 / NO_GO",
+      "scope": "fictional-component-only",
+      "side": 1,
+      "source_page_sha256": "d14a8a688b85e4ab5f0bd3e996943b6d0227dd71d013f9c8997c10916f8e52f5",
+      "source_slot": 2
+    }
+  ],
+  "same_output_rejected": {
+    "exit": 2,
+    "reason": "two independently created private outputs required"
+  },
+  "schema": "omega014-observed-compiler-controls-v1",
+  "stale_slot": {
+    "exit": 2,
+    "reason": "physical key or source slot belongs to a different layout"
+  },
+  "tampered_actual_road": {
+    "exit": 2,
+    "reason": "actual completed stage bytes differ: road"
+  }
+}

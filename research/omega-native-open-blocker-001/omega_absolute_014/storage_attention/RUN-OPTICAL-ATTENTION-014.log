@@ -1,0 +1,5 @@
+Base: 288cf80cd6c202a3af82839ab9ba3f97dd750842
+Toolchains: exact QEMU 10.0.13, exact QEMU 11.1.4, pinned SH4 native compiler
+Fresh standalone command: PYTHONPATH=S PYTHONHASHSEED={197,569} python3 -B optical_attention_014.py --repo R --original BNL --toolchain-root Q10 --sh4cc-root GCC --comparison-root Q11
+Independent processes before/after swap: cmp exit 0
+47ab94b4152fef663217997aeb5725bd77cea99e7b75b328c1a51d7d43dd38f0  OPTICAL-ATTENTION-014.json

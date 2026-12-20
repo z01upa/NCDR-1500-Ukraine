@@ -1,0 +1,23 @@
+Base: 288cf80cd6c202a3af82839ab9ba3f97dd750842
+Interpreter: Python 3.12.16
+Runner: medium_generation_014.py --repo R --original BNL --toolchain-root Q10 --sh4cc-root GCC --comparison-root Q11
+Independent fresh hash seeds: 149, 311; both versions booted per run; cmp status=0
+7949393a1474bb98713f82e22051802fc294295b1e6f15c5b805b5ce9f69c14a  OPTICAL-MEDIA-GENERATION-014.json
+Wrong authorized-original input negative (non-optical local source, no emulator launched):
+exit=2; stdout bytes=0
+optical_014: not the exact authorized original BeNeLux CD_7184
+9 module/functional contract tests:
+test_addressing_mirror_and_directory_bounds (test_medium_generation_014.PureContract.test_addressing_mirror_and_directory_bounds) ... ok
+test_bounded_fea_decompress_requires_entire_exact_zlib_member (test_medium_generation_014.PureContract.test_bounded_fea_decompress_requires_entire_exact_zlib_member) ... ok
+test_epoch_c_interface (test_medium_generation_014.PureContract.test_epoch_c_interface) ... ok
+test_frozen_timeline_pair (test_medium_generation_014.PureContract.test_frozen_timeline_pair) ... ok
+test_legacy_header_cannot_supply_media_state (test_medium_generation_014.PureContract.test_legacy_header_cannot_supply_media_state) ... ok
+test_mislabelled_or_discontinuous_lifetime_rejected (test_medium_generation_014.PureContract.test_mislabelled_or_discontinuous_lifetime_rejected) ... ok
+test_missing_sense_or_unguarded_cursor_rejected (test_medium_generation_014.PureContract.test_missing_sense_or_unguarded_cursor_rejected) ... ok
+test_source_window_negative (test_medium_generation_014.PureContract.test_source_window_negative) ... ok
+test_wrong_flavor_rejected_without_trying_emulator (test_medium_generation_014.PureContract.test_wrong_flavor_rejected_without_trying_emulator) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests
+
+OK
