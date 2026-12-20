@@ -1,0 +1,264 @@
+{
+  "base": "26a78bd6ee778a40bc06dcc0321feec9a4462370",
+  "conclusions": {
+    "duplicate_after_ack_in_bounded_guest_run": false,
+    "guest_ack_cleared_underflow": true,
+    "late_unmask_irq_counts_stock_patched": [
+      0,
+      1
+    ],
+    "never_started_counts": [
+      0,
+      0
+    ],
+    "patched_late_irq_intevt": "0x400",
+    "positive_control_counts": [
+      1,
+      1
+    ],
+    "timer_stopped_before_late_unmask": true
+  },
+  "fixtures": {
+    "armed_overflow": {
+      "bytes": 1604,
+      "sha256": "24b88442bb78468f92b4d70ebec48434c6f90216021d2a5db9cfd0a3de90b603"
+    },
+    "late_unmask": {
+      "bytes": 1604,
+      "sha256": "8b0c49bc77e04eb27e15a8951e23e365ee96d03a0a1cbd7fc6a233233f37674c"
+    },
+    "never_started": {
+      "bytes": 1604,
+      "sha256": "048d36649c1ecec994a8fb374ba62384f45c7642d4d050e1a83d81a4b7ae76b2"
+    }
+  },
+  "guest_source_sha256": "ab84fd08a78d389db3d80b125a1d678419c6e63ea3376b9c0ff457f1cbd16db6",
+  "host_irq_injection": false,
+  "oem_image_used": false,
+  "register_qtest": {
+    "patched": {
+      "binary_sha256": "a13a153e74fec05c484a5949a1d7cd2653b629446f6b2c23749b10f15b1163c0",
+      "enabled_overflow_then_mask_and_unmask": [
+        288,
+        256,
+        288
+      ],
+      "expected": {
+        "after_underflow_masked": 256,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 256,
+        "enable_preserve": 288,
+        "reenable_preserve": 288,
+        "write_one_does_not_set": 32
+      },
+      "expected_enabled_overflow_sequence": [
+        288,
+        256,
+        288
+      ],
+      "irq_pin_measured": false,
+      "latch_match": true,
+      "observed": {
+        "after_underflow_masked": 256,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 256,
+        "enable_preserve": 288,
+        "reenable_preserve": 288,
+        "write_one_does_not_set": 32
+      },
+      "old_source_prediction": {
+        "after_underflow_masked": 0,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 0,
+        "enable_preserve": 32,
+        "reenable_preserve": 32,
+        "write_one_does_not_set": 32
+      },
+      "scope": "AUTHORED_QEMU_REGISTER_CONTRACT_NOT_OEM",
+      "version": "QEMU emulator version 11.1.4"
+    },
+    "stock": {
+      "binary_sha256": "10c5027b3d6cc225834c26e9c1680e45e1fbd4959a07aa2fed1b73bd5ea68a2b",
+      "enabled_overflow_then_mask_and_unmask": [
+        288,
+        0,
+        32
+      ],
+      "expected": {
+        "after_underflow_masked": 256,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 256,
+        "enable_preserve": 288,
+        "reenable_preserve": 288,
+        "write_one_does_not_set": 32
+      },
+      "expected_enabled_overflow_sequence": [
+        288,
+        256,
+        288
+      ],
+      "irq_pin_measured": false,
+      "latch_match": false,
+      "observed": {
+        "after_underflow_masked": 0,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 0,
+        "enable_preserve": 32,
+        "reenable_preserve": 32,
+        "write_one_does_not_set": 32
+      },
+      "old_source_prediction": {
+        "after_underflow_masked": 0,
+        "before_underflow_masked": 0,
+        "clear_unf": 32,
+        "disable_preserve": 0,
+        "enable_preserve": 32,
+        "reenable_preserve": 32,
+        "write_one_does_not_set": 32
+      },
+      "scope": "AUTHORED_QEMU_REGISTER_CONTRACT_NOT_OEM",
+      "version": "QEMU emulator version 11.1.4"
+    }
+  },
+  "runner_source_sha256": "788e0f157f6c70af55bbe8f7347451cf82680e91d88f1fa58b2151f120fe5899",
+  "runs": {
+    "patched": {
+      "binary_sha256": "a13a153e74fec05c484a5949a1d7cd2653b629446f6b2c23749b10f15b1163c0",
+      "cases": {
+        "armed_overflow": {
+          "guest": {
+            "count": 1,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 1024,
+            "irq_ack_tcr": 33,
+            "irq_phase": 1,
+            "irq_tcr": 289,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 1,
+            "pre_enable_tcr": 33,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 55,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        },
+        "late_unmask": {
+          "guest": {
+            "count": 1,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 1024,
+            "irq_ack_tcr": 33,
+            "irq_phase": 2,
+            "irq_tcr": 289,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 0,
+            "pre_enable_tcr": 257,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 17,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        },
+        "never_started": {
+          "guest": {
+            "count": 0,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 0,
+            "irq_ack_tcr": 0,
+            "irq_phase": 0,
+            "irq_tcr": 0,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 0,
+            "pre_enable_tcr": 1,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 59,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        }
+      },
+      "version": "QEMU emulator version 11.1.4"
+    },
+    "stock": {
+      "binary_sha256": "10c5027b3d6cc225834c26e9c1680e45e1fbd4959a07aa2fed1b73bd5ea68a2b",
+      "cases": {
+        "armed_overflow": {
+          "guest": {
+            "count": 1,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 1024,
+            "irq_ack_tcr": 33,
+            "irq_phase": 1,
+            "irq_tcr": 289,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 1,
+            "pre_enable_tcr": 33,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 55,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        },
+        "late_unmask": {
+          "guest": {
+            "count": 0,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 0,
+            "irq_ack_tcr": 0,
+            "irq_phase": 0,
+            "irq_tcr": 0,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 0,
+            "pre_enable_tcr": 1,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 17,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        },
+        "never_started": {
+          "guest": {
+            "count": 0,
+            "done": 1,
+            "final_tcr": 33,
+            "final_tstr": 0,
+            "intevt": 0,
+            "irq_ack_tcr": 0,
+            "irq_phase": 0,
+            "irq_tcr": 0,
+            "magic": 808602964,
+            "phase": 2,
+            "pre_enable_count": 0,
+            "pre_enable_tcr": 1,
+            "pre_enable_tstr": 0,
+            "tcnt_before_late_unmask": 59,
+            "tcnt_load": 59
+          },
+          "reset_pc": "0x00000000"
+        }
+      },
+      "version": "QEMU emulator version 11.1.4"
+    }
+  },
+  "scope": "AUTHORED_R2D_TMU0_FUNCTIONAL_ONLY_NOT_WINDOWS_CE"
+}

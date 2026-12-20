@@ -1,0 +1,11 @@
+--- a/hw/sh4/sh7750.c
++++ b/hw/sh4/sh7750.c
+@@ -234,6 +234,8 @@
+         return s->cpu->env.pteh;
+     case SH7750_PTEL_A7:
+         return s->cpu->env.ptel;
++    case SH7750_PTEA_A7:
++        return s->cpu->env.ptea;
+     case SH7750_TTB_A7:
+         return s->cpu->env.ttb;
+     case SH7750_TEA_A7:

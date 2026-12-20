@@ -1,0 +1,20 @@
+--- a/target/sh4/helper.c
++++ b/target/sh4/helper.c
+@@ -559,7 +559,7 @@
+                (entry->sh  <<  1);
+     } else {
+         /* ITLB Data Array 2 */
+-        return (entry->tc << 1) |
++        return (entry->tc << 3) |
+                (entry->sa);
+     }
+ }
+@@ -703,7 +703,7 @@
+                (entry->wt);
+     } else {
+         /* ITLB Data Array 2 */
+-        return (entry->tc << 1) |
++        return (entry->tc << 3) |
+                (entry->sa);
+     }
+ }

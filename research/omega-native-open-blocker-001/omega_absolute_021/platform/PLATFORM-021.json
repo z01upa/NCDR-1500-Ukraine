@@ -1,0 +1,520 @@
+{
+  "acceptance": "BLOCKER 001 / NO_GO",
+  "artifact_sha256": {
+    "qemu-patched": "d81ddabcd5ab9a57717e4502a0240c1c74e35a4116382ab113aac280f99b26d4",
+    "qemu-ptea": "f8203809c6aa73b4affb2089373ab69aa7367668944474820ce37fb8ed866c15",
+    "qemu-ptea-arrays": "a13a153e74fec05c484a5949a1d7cd2653b629446f6b2c23749b10f15b1163c0",
+    "qemu-stock": "10c5027b3d6cc225834c26e9c1680e45e1fbd4959a07aa2fed1b73bd5ea68a2b"
+  },
+  "authored_guest_source_sha256": "586ebd6db340df0bb0942e754c91706c9feb3c79c7ebc1967135a55f16933d90",
+  "base": "4789125977a83f0e11e2693dffc0403a06fe910f",
+  "guest": {
+    "qemu-patchedFalse": {
+      "MMUCR_AT": 0,
+      "PTEL_V": 0,
+      "assigned_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "authored_raw_sha256": "0173ec257e71fb967642abd24dd08079da4c5f8a08ba621bd4e40e32393dfa4d",
+      "captured_UTLB_hits": 8,
+      "direct_ITLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "direct_ITLB_hits": 8,
+      "later_PTEA_read": null,
+      "loaded_UTLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "reset_pc": "0x0"
+    },
+    "qemu-ptea-arraysFalse": {
+      "MMUCR_AT": 0,
+      "PTEL_V": 0,
+      "assigned_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "authored_raw_sha256": "0173ec257e71fb967642abd24dd08079da4c5f8a08ba621bd4e40e32393dfa4d",
+      "captured_UTLB_hits": 16,
+      "direct_ITLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "direct_ITLB_hits": 16,
+      "later_PTEA_read": null,
+      "loaded_UTLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reset_pc": "0x0"
+    },
+    "qemu-ptea-arraysTrue": {
+      "MMUCR_AT": 0,
+      "PTEL_V": 0,
+      "assigned_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "authored_raw_sha256": "56f85400233e5c1ca10a908fcb695e33366df53bc991083a6b7d238101fe1405",
+      "captured_UTLB_hits": 16,
+      "direct_ITLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "direct_ITLB_hits": 16,
+      "later_PTEA_read": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "loaded_UTLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reset_pc": "0x0"
+    },
+    "qemu-pteaFalse": {
+      "MMUCR_AT": 0,
+      "PTEL_V": 0,
+      "assigned_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "authored_raw_sha256": "0173ec257e71fb967642abd24dd08079da4c5f8a08ba621bd4e40e32393dfa4d",
+      "captured_UTLB_hits": 8,
+      "direct_ITLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "direct_ITLB_hits": 8,
+      "later_PTEA_read": null,
+      "loaded_UTLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "reset_pc": "0x0"
+    },
+    "qemu-pteaTrue": {
+      "MMUCR_AT": 0,
+      "PTEL_V": 0,
+      "assigned_nibbles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "authored_raw_sha256": "56f85400233e5c1ca10a908fcb695e33366df53bc991083a6b7d238101fe1405",
+      "captured_UTLB_hits": 8,
+      "direct_ITLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "direct_ITLB_hits": 8,
+      "later_PTEA_read": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "loaded_UTLB_attr": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3,
+        2,
+        3,
+        6,
+        7,
+        6,
+        7
+      ],
+      "reset_pc": "0x0"
+    }
+  },
+  "normal_ram_regression": {
+    "qemu-patched-mmu1": {
+      "GENESIS_asm_sha256": "0faa88539292613e0802a8582946c1c13b1c955ff79eea1120e4f6e13b487098",
+      "actual_read_sequence": [
+        288576887,
+        288576887,
+        574908040,
+        574908040,
+        288576887
+      ],
+      "authored_P2_entry": true,
+      "checks": {
+        "same_address_distinct_ASID_and_repeat_switch": true,
+        "three_untranslated_alias_checks": true,
+        "translation_mode_readback": true
+      },
+      "fixture": {
+        "bytes": 9488,
+        "sha256": "b0d7dab1db300fe456e578dbebedb6b9d50e3e45e4f10e31a3ddcb2fc2598bf1"
+      },
+      "normal_completion": true
+    },
+    "qemu-patched-mmu4": {
+      "GENESIS_asm_sha256": "0faa88539292613e0802a8582946c1c13b1c955ff79eea1120e4f6e13b487098",
+      "actual_read_sequence": [
+        288576887
+      ],
+      "authored_P2_entry": true,
+      "checks": {
+        "P0_is_direct_with_AT_disabled": true,
+        "three_untranslated_alias_checks": true,
+        "translation_mode_readback": true
+      },
+      "fixture": {
+        "bytes": 9488,
+        "sha256": "63ab8221380ab78c5f3ce022a7cb84bb799fecf5dc773a0ff9b8aadf24fcee22"
+      },
+      "normal_completion": true
+    },
+    "qemu-ptea-arrays-mmu1": {
+      "GENESIS_asm_sha256": "0faa88539292613e0802a8582946c1c13b1c955ff79eea1120e4f6e13b487098",
+      "actual_read_sequence": [
+        288576887,
+        288576887,
+        574908040,
+        574908040,
+        288576887
+      ],
+      "authored_P2_entry": true,
+      "checks": {
+        "same_address_distinct_ASID_and_repeat_switch": true,
+        "three_untranslated_alias_checks": true,
+        "translation_mode_readback": true
+      },
+      "fixture": {
+        "bytes": 9488,
+        "sha256": "b0d7dab1db300fe456e578dbebedb6b9d50e3e45e4f10e31a3ddcb2fc2598bf1"
+      },
+      "normal_completion": true
+    },
+    "qemu-ptea-arrays-mmu4": {
+      "GENESIS_asm_sha256": "0faa88539292613e0802a8582946c1c13b1c955ff79eea1120e4f6e13b487098",
+      "actual_read_sequence": [
+        288576887
+      ],
+      "authored_P2_entry": true,
+      "checks": {
+        "P0_is_direct_with_AT_disabled": true,
+        "three_untranslated_alias_checks": true,
+        "translation_mode_readback": true
+      },
+      "fixture": {
+        "bytes": 9488,
+        "sha256": "63ab8221380ab78c5f3ce022a7cb84bb799fecf5dc773a0ff9b8aadf24fcee22"
+      },
+      "normal_completion": true
+    }
+  },
+  "prefix": {
+    "qemu-patched": {
+      "OEM_board_read_executed": false,
+      "ROMHDR_SHA256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "TMU_events": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "harness_initial_pc": "0x0",
+      "last_stop_pc": "0x8c1f3ee0",
+      "old_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "selected_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0x00000000"
+        }
+      ]
+    },
+    "qemu-ptea": {
+      "OEM_board_read_executed": false,
+      "ROMHDR_SHA256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "TMU_events": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "harness_initial_pc": "0x0",
+      "last_stop_pc": "0x8c1f4960",
+      "next_board_address": "0xb2000000",
+      "old_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "physical_reset_value_asserted": false,
+      "saved_model_value": 0,
+      "selected_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0x00000000"
+        }
+      ],
+      "software_ptea_at_3eea": 13
+    },
+    "qemu-ptea-arrays": {
+      "OEM_board_read_executed": false,
+      "ROMHDR_SHA256": "8b771b431dcb6a25769bb2fdec43c2805a2448d97ea91c92c4f9c623bc318b1f",
+      "TMU_events": {
+        "sh_timer_read": 0,
+        "sh_timer_start_stop": 0,
+        "sh_timer_write": 0
+      },
+      "harness_initial_pc": "0x0",
+      "last_stop_pc": "0x8c1f4960",
+      "next_board_address": "0xb2000000",
+      "old_boundary": {
+        "pc": "0x8c1f3ee0",
+        "pr": "0x8c1f495c",
+        "r1": "0xff000034",
+        "r4": "0x8d4fdbb8"
+      },
+      "physical_reset_value_asserted": false,
+      "saved_model_value": 0,
+      "selected_entries": [
+        {
+          "component_entry": "0x8c1f51e0",
+          "previous_pc": "0x00000000"
+        }
+      ],
+      "software_ptea_at_3eea": 13
+    }
+  },
+  "scope": "LAB SH7751R PCMCIA attribute metadata, with optional detached kernel prefix; not OEM boot"
+}
