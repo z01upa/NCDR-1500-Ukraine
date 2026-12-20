@@ -1,0 +1,288 @@
+{
+  "byte_identical_generation_and_objects": true,
+  "cached_rebuilds": [
+    0,
+    0
+  ],
+  "clean_read_blocks": [
+    65537,
+    1000003
+  ],
+  "costs": {
+    "build_A": {
+      "elapsed_seconds": 14.9755,
+      "peak_rss_kib_linux": 54016
+    },
+    "build_B": {
+      "elapsed_seconds": 13.5832,
+      "peak_rss_kib_linux": 55748
+    },
+    "cached_A": {
+      "elapsed_seconds": 0.2438,
+      "peak_rss_kib_linux": 18816
+    },
+    "cached_B": {
+      "elapsed_seconds": 0.2739,
+      "peak_rss_kib_linux": 20608
+    },
+    "verify_A": {
+      "elapsed_seconds": 0.2988,
+      "peak_rss_kib_linux": 20788
+    },
+    "verify_B": {
+      "elapsed_seconds": 0.3162,
+      "peak_rss_kib_linux": 20788
+    }
+  },
+  "exact_cas_bytes_per_clean_store": 170008813,
+  "generation": "242a90d44c54ec869002ec9da214bb307675efb6239b6236f8f13bfcffb72812",
+  "independent_import_receipt_equal": true,
+  "manifest": {
+    "companion_typ": "NOT_EMITTED_FOR_REAL_SOURCE",
+    "native_map_created": false,
+    "objects": {
+      "address_report": {
+        "sha256": "71a697d70754f2c3bcea449dcd309066e8536db76afcf653961550478beaa8a9",
+        "size": 1667
+      },
+      "index": {
+        "sha256": "8638789cbc8cbd3f1111f15b8bd2bf307d94520496ca11af9ca6e016f0f79ea8",
+        "size": 78872576
+      },
+      "road_report": {
+        "sha256": "75ed13c6d49a9d3cff6210d8fb05c852928e73208aad4718da3d561554d08105",
+        "size": 869
+      },
+      "road_semantics": {
+        "sha256": "99708e17c88484edf77cc17214af8b7792226476486ccb1873162c45cc37b020",
+        "size": 1589
+      },
+      "source": {
+        "sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+        "size": 91132112
+      }
+    },
+    "oem": {
+      "atlas": false,
+      "cdfs": false,
+      "cold_boot": false,
+      "data_manager": false,
+      "native_rom_bytes": null,
+      "physical_acceptance": false,
+      "route_calculation": false,
+      "w32a": false
+    },
+    "provenance": {
+      "attribution": "© OpenStreetMap contributors",
+      "coverage": "archived H26 detached union; completeness and extraction timestamp not asserted",
+      "format": "xml",
+      "license": "Open Database License (ODbL) 1.0",
+      "origin": "archive:MAP-FACTORY-002-EXACT-H26-INPUTS.zip#DUAL-SOURCE.osm",
+      "sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "snapshot_utc": null,
+      "source_bytes": 91132112
+    },
+    "real_s8_emitted": 0,
+    "release": false,
+    "resource_roles": {
+      "CL": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "CT": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "CTY": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "FEA": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "IL": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "IOF": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "MP0": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "PDX": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "RD": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "RL": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "RT": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "ZONE.CFG": "AUTHOR_SEMANTICS_UNRESOLVED"
+    },
+    "schema": "omega023-stream-generation-v1",
+    "source_layer": "IMPORTED_ONLY",
+    "stages": {
+      "addresses": {
+        "key": "2e8a68e9094df5b9f06051e33bff38d5f5f1c48f2a640ad929df0cc382568b6b",
+        "names": [
+          "address_report"
+        ]
+      },
+      "road": {
+        "key": "1bf40926097e830d092d7f93ea52b9f7e418903b36b78f115bfbbc4e1efb1e91",
+        "names": [
+          "index",
+          "road_report"
+        ]
+      },
+      "semantics": {
+        "key": "e6f9b8418a7035866c86b2890f62f5952250292d6c8de050c36a990ee1faf2ea",
+        "names": [
+          "road_semantics"
+        ]
+      }
+    },
+    "status": "BLOCKER 001 / NO_GO",
+    "version": "1.4.0-LAB"
+  },
+  "no_new_native_capability": true,
+  "platform": "Linux",
+  "python": "3.12.16",
+  "reports": {
+    "address_report": {
+      "candidate_rows": 0,
+      "counts": {
+        "driveway_components_with_entrance": 4,
+        "driveway_ways": 4028,
+        "duplicate_exact_literal_city_street_number_groups": 9,
+        "entrance_link_numbered_building_ring": 12131,
+        "entrance_link_numbered_entrance": 190,
+        "entrance_nodes": 12300,
+        "entrances_connected_to_named_road": 4,
+        "entrances_on_any_driveway_segment": 4,
+        "entrances_touching_multidriveway_component": 3,
+        "named_candidate_road_ways": 6897,
+        "numbered_buildings": 66790,
+        "numbered_nodes": 4947,
+        "numbered_nodes_on_any_driveway_segment": 0,
+        "numbered_objects": 72349,
+        "numbered_objects_linked_to_named_road_via_driveway": 0,
+        "numbered_objects_with_known_entrance": 3644,
+        "numbered_objects_with_multiple_entrance_or_contacts": 0,
+        "such_components_with_any_barrier": 1
+      },
+      "driveway_osm_access_observations": {
+        "explicit_no": 110,
+        "explicit_yes": 6,
+        "no_explicit_rule": 3789,
+        "qualified": 123
+      },
+      "incidence": "exact typed ID + contiguous ordinal; undirected topology, not permission",
+      "index_sha256": "13d0b0e16f5c32afc8aad12ffa25eb0e6915166eb9bd4db23b43aa5d627274a7",
+      "not_evaluated": [
+        "network legal defaults",
+        "routing/turn legality",
+        "travel direction",
+        "administrative owner disambiguation",
+        "vehicle dimensions",
+        "grade-separated access",
+        "independent civic/vehicle survey",
+        "physical edge, carriageway side and position"
+      ],
+      "number_forms": {
+        "other_literal_preserved": 11670,
+        "plain_even": 29915,
+        "plain_odd": 29522,
+        "suffix_preserved": 1242
+      },
+      "private_candidate_ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "real_s8_written": 0,
+      "road_navigation_accepted": false,
+      "schema": "omega023-address-topology-v1",
+      "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "status": "BLOCKER 001 / NO_GO"
+    },
+    "road_report": {
+      "counts": {
+        "node": 475847,
+        "relation": 1447,
+        "way": 92103
+      },
+      "disposition": "PRIVATE_SOURCE_ONLY_NO_NATIVE_PERMISSIONS",
+      "format": "xml",
+      "geometry_sha256": "64db20cf033183ca93a8ab359aad78f0bc40c340e97de666d7a771c3738f12c3",
+      "incomplete_restriction_relations": 0,
+      "index_sha256": "13d0b0e16f5c32afc8aad12ffa25eb0e6915166eb9bd4db23b43aa5d627274a7",
+      "membership_sha256": "cd47902e0b29c29be0377c1512e700eecff2461741ea9582fc10505ae2ffd564",
+      "metadata_sha256": "64a512a4d1378bfa25cd05e7ec4755d8dc69de152bf8fa82ea410503437d1abd",
+      "missing_refs": 0,
+      "references": 582055,
+      "root_metadata": {
+        "osm": {
+          "generator": "omega-detached-union",
+          "version": "0.6"
+        }
+      },
+      "schema": "omega023-osm-index/v1",
+      "semantics_sha256": "b9b855717be5667b4467f1cfe65faece971d856a8fe8f0b7df92e2b67c9da379",
+      "size_bytes": 91132112,
+      "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+      "versioned_objects": 569397
+    },
+    "road_semantics": {
+      "additional_basic_point_records_by_declared_role_not_wire_order": 20,
+      "overlapping_holds": {
+        "BARRIER": 1,
+        "CHECK_IMPLIED_DIRECTION": 21,
+        "CONDITIONAL": 11,
+        "NOT_ORDINARY_TRAVERSABLE_LINE": 15,
+        "OTHER_OR_ADDITIONAL_TAGS": 4,
+        "REQUIRES_ORDERED_HISTORY": 4,
+        "RETAIN_GRADE_TYPED_IDS": 837,
+        "SAME_FROM_TO_WAY": 554,
+        "SCOPED_ACCESS_OR_DIRECTION": 19,
+        "UNSUPPORTED_ARITY_OR_MEMBER_KIND": 85,
+        "VALUE_OUTSIDE_SIX_BASIC_POINT_KINDS": 617,
+        "VEHICLE_PARAMETERS": 943
+      },
+      "private_ledger_sha256": "576712500497cf09e9852bb478139fd9d8aeee2962333038820330587da85b3c",
+      "real_mp0_emitted": false,
+      "real_permissions": 0,
+      "record_count": 38591,
+      "records_by_scope": {
+        "highway_way": 24193,
+        "other_explicit_transport_feature": 679,
+        "restriction_relation": 1445,
+        "tagged_incident_node": 12274
+      },
+      "relation_shapes": {
+        "ORDERED_VIA_WAY": 4,
+        "OTHER_MEMBER_SHAPE": 85,
+        "POINT": 1333,
+        "POINT_DECLARED_ROLES_DIFFERENT_ORDER": 23
+      },
+      "road_test": false,
+      "simple_points_by_value_before_topology_or_encoding": {
+        "no_left_turn": 261,
+        "no_right_turn": 96,
+        "no_straight_on": 28,
+        "only_left_turn": 16,
+        "only_right_turn": 124,
+        "only_straight_on": 241
+      },
+      "source_directions": {
+        "BOTH": 1801,
+        "FORWARD": 1770,
+        "NOT_DECLARED": 20621,
+        "REVERSE": 1
+      },
+      "source_motorcar_claims": {
+        "EXPLICIT_ALLOW": 95,
+        "EXPLICIT_DENY": 230,
+        "RESTRICTED_OR_UNRESOLVED": 547,
+        "UNKNOWN_NO_DEFAULT_PROFILE": 23321
+      },
+      "source_policy_sha256": "ac60b54508c32901dc768a90ebcae6c68dcaa121be1bf60c19c77c4171c00764",
+      "typed_tags_present_on_records": {
+        "access": 1563,
+        "barrier": 2342,
+        "bridge": 140,
+        "conditional": 11,
+        "layer": 708,
+        "maxheight": 117,
+        "maxspeed": 3642,
+        "maxweight": 690,
+        "maxwidth": 340,
+        "motor_vehicle": 414,
+        "motorcar": 40,
+        "oneway": 3572,
+        "tunnel": 488,
+        "vehicle": 26
+      }
+    }
+  },
+  "schema": "OMEGA023/two-clean-source-generations",
+  "sqlite": "3.55.0",
+  "status": "BLOCKER 001 / NO_GO",
+  "storage_scope": "CAS bytes exclude metadata, SQLite temporary storage, staging, OS overhead and private source original",
+  "verified_sha256_for_every_object": true
+}

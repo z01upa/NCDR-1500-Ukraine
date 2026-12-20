@@ -1,0 +1,80 @@
+{
+  "schema": "omega023.oem.external-evidence.v1",
+  "base": "5a02c1584d0ba7ffebcbe4099cb7224b9961d958",
+  "verified_sources": [
+    {
+      "id": "unit_front",
+      "date": "2025-12-08",
+      "date_basis": "date of listing",
+      "origin": "https://www.kleinanzeigen.de/s-anzeige/cd-autoradio-navi-siemens-opel-astra-g-siemens-ncdr1500/3267755325-223-2123",
+      "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2dbb9a8d-9c9e-4250-be31-3875f0f03ed4?rule=%24_59.AUTO",
+      "media_type": "image/jpeg",
+      "bytes": 92700,
+      "sha256": "b50c097d2ca3f4c225f62c26232a51b1b679892c95992f4202c96c6aacb72232",
+      "observed": "SIEMENS NCDR 1500 on the front of one comparison unit; not user's device"
+    },
+    {
+      "id": "unit_label",
+      "date": "2025-12-08",
+      "date_basis": "date of listing",
+      "origin": "https://www.kleinanzeigen.de/s-anzeige/cd-autoradio-navi-siemens-opel-astra-g-siemens-ncdr1500/3267755325-223-2123",
+      "url": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4719283-f30a-44e4-869d-c35514c695fc?rule=%24_59.AUTO",
+      "media_type": "image/jpeg",
+      "bytes": 57633,
+      "sha256": "b7ccdfa662191f14d466fb0a7c8c20b4bdd1ada6a70aa257596a9545639134d7",
+      "observed": "Label and adjoining Siemens NCDR 1500 front present in same photograph: SIEMENS 313203739, GM No. 9226471, Type NCDR1500, UR6, 5WK76630. These identify the assembly, not its PCB revision."
+    },
+    {
+      "id": "opel_astra_2002",
+      "date": "2002-12-06",
+      "date_basis": "document imprint",
+      "origin": "Opel Astra price list; Opel-Team Niedersachsen archival copy",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-G-2002-12-06.pdf",
+      "media_type": "application/pdf",
+      "bytes": 664938,
+      "sha256": "f745b0dd3aa6876f67d107adeab790d5a6de111dfbae42fbac070d42028c4006",
+      "observed": "Printed p.8: the NCDR 1500 package adds glove-compartment telematics; order code UR6. Not a board schematic."
+    },
+    {
+      "id": "opel_astra_2003",
+      "date": "2003-06-26",
+      "date_basis": "document imprint",
+      "origin": "Opel Astra price list; Opel-Team Niedersachsen archival copy",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-G-2003-06-26.pdf",
+      "media_type": "application/pdf",
+      "bytes": 568819,
+      "sha256": "629d3606f62ff905d8a8d5ba82f62f8eb21d4d50b77de89b2307719352fffa85",
+      "observed": "Printed p.8: Siemens VDO NCDR 1500 and glove-compartment telematics, UR6. Brand wording alone does not show a board revision."
+    },
+    {
+      "id": "opel_servicebox",
+      "date": "2025-11",
+      "date_basis": "document revision",
+      "origin": "Opel technical documentation offer, public-servicebox.opel.com",
+      "url": "https://public-servicebox.opel.com/cgv/OV/DOCTECH_ctc_en.pdf",
+      "media_type": "application/pdf",
+      "bytes": 221051,
+      "sha256": "c770e608974cd0a57efbb3ef3d2f706d20eedb0367ac61ac32b007b7d07c5c9a",
+      "observed": "Offer separates Legacy vehicles. Catalogue access for professionals is not proof an internal circuit diagram or BSP is on file. Do not subscribe based on this alone."
+    }
+  ],
+  "unpinned_visual_control": {
+    "origin": "First-hand owner photos in a 2016-02-10 report on a Vectra B, public page viewed; desktop raw-byte request returned HTTP 403, so no exact original file SHA is claimed.",
+    "url": "https://driver.top/exp/321710/",
+    "label": "https://driver.top/images/exp/2023-03-24/6277a9f97c1205afdf0ff1ffc40945e2.webp",
+    "assembly": "display",
+    "text": "5WK7 827; GM 09 136 102; KQ; Colour",
+    "applies_to": "this specimen's display only; not a label of the radio or PCB"
+  },
+  "board_gates": {
+    "external_specimen_label": true,
+    "owner_board_revision_confirmed": false,
+    "cpu_topmark_confirmed": false,
+    "physical_0x12000000_decoder": false,
+    "reset_handoff_confirmed": false,
+    "native_board_boot_confirmed": false,
+    "new_qemu_patch_or_run": false,
+    "request_sent": false
+  },
+  "status": "BLOCKER 001 / NO_GO"
+}

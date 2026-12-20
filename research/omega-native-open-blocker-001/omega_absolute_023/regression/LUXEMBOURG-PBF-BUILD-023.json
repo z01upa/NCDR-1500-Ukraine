@@ -1,0 +1,167 @@
+{
+  "claim": "entire received public Luxembourg extract, not a verified route or author map",
+  "measurement": {
+    "block": 1048576,
+    "build_ms": 176713,
+    "peak_child_rss_kib": 127744,
+    "receipt": {
+      "generation": "0f2d986fab32eb6f25fd75c460fb9b3b3dfc9522b6459b552322da9db4aeac25",
+      "objects": {
+        "address_report": {
+          "sha256": "2648522af1026a283992acc3f312e654cefa303cb2276c746d1b65ae31bf4d99",
+          "size": 1749
+        },
+        "index": {
+          "sha256": "1e17ee22b53e47cf1a50fc40a42c29f011c80c26eae491c5f37d92bad0082122",
+          "size": 761913344
+        },
+        "road_report": {
+          "sha256": "4c32a66d7d96052e26513ebb0b75527a8ae952e70873a55131a66688dd337207",
+          "size": 1088
+        },
+        "road_semantics": {
+          "sha256": "0f3570f79458b3330e1ec19169b94bfc61fcef170bc328290e191d520a9ff5f7",
+          "size": 1642
+        },
+        "source": {
+          "sha256": "449bbefdbb3bed3800a9a77f011b3b52d5365f784390bd947f7378e88bef6023",
+          "size": 48199145
+        }
+      },
+      "rebuilt": [
+        "road",
+        "semantics",
+        "addresses"
+      ],
+      "reused": [],
+      "status": "BLOCKER 001 / NO_GO"
+    },
+    "schema": "omega023-real-cli-measurement",
+    "store_file_bytes": 810119387,
+    "verify_all": true
+  },
+  "readback": {
+    "all_objects_rehashed": true,
+    "generation": "0f2d986fab32eb6f25fd75c460fb9b3b3dfc9522b6459b552322da9db4aeac25",
+    "manifest": {
+      "companion_typ": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "native_map_created": false,
+      "objects": {
+        "address_report": {
+          "sha256": "2648522af1026a283992acc3f312e654cefa303cb2276c746d1b65ae31bf4d99",
+          "size": 1749
+        },
+        "index": {
+          "sha256": "1e17ee22b53e47cf1a50fc40a42c29f011c80c26eae491c5f37d92bad0082122",
+          "size": 761913344
+        },
+        "road_report": {
+          "sha256": "4c32a66d7d96052e26513ebb0b75527a8ae952e70873a55131a66688dd337207",
+          "size": 1088
+        },
+        "road_semantics": {
+          "sha256": "0f3570f79458b3330e1ec19169b94bfc61fcef170bc328290e191d520a9ff5f7",
+          "size": 1642
+        },
+        "source": {
+          "sha256": "449bbefdbb3bed3800a9a77f011b3b52d5365f784390bd947f7378e88bef6023",
+          "size": 48199145
+        }
+      },
+      "oem": {
+        "atlas": false,
+        "cdfs": false,
+        "cold_boot": false,
+        "data_manager": false,
+        "native_rom_bytes": null,
+        "physical_acceptance": false,
+        "route_calculation": false,
+        "w32a": false
+      },
+      "provenance": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Entire publisher extract; streaming capacity control",
+        "format": "pbf",
+        "license": "ODbL-1.0",
+        "origin": "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf",
+        "sha256": "449bbefdbb3bed3800a9a77f011b3b52d5365f784390bd947f7378e88bef6023",
+        "snapshot_utc": "2026-12-19T21:20:56Z",
+        "source_bytes": 48199145
+      },
+      "real_s8_emitted": 0,
+      "release": false,
+      "resource_roles": {
+        "CL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "CT": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "CTY": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "FEA": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "IL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "IOF": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "MP0": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "PDX": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RD": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RT": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "ZONE.CFG": "AUTHOR_SEMANTICS_UNRESOLVED"
+      },
+      "schema": "omega023-stream-generation-v1",
+      "source_layer": "IMPORTED_ONLY",
+      "stages": {
+        "addresses": {
+          "key": "6c9b55e8b5e96d2ca030c88b295104a1f6a0a2f7d32aac8591c0143d3e4ec0d0",
+          "names": [
+            "address_report"
+          ]
+        },
+        "road": {
+          "key": "385f30bdca0f6c2d10788702f7b1e7f83f7ab5f390d8a53eaa423190bd35d930",
+          "names": [
+            "index",
+            "road_report"
+          ]
+        },
+        "semantics": {
+          "key": "d50f8f6315ae972c74c8f180bc489a84b33e6614e1a1290b0bfa23a58fcca6fd",
+          "names": [
+            "road_semantics"
+          ]
+        }
+      },
+      "status": "BLOCKER 001 / NO_GO",
+      "version": "1.4.0-LAB"
+    }
+  },
+  "road_report": {
+    "counts": {
+      "node": 4269101,
+      "relation": 7320,
+      "way": 616048
+    },
+    "disposition": "PRIVATE_SOURCE_ONLY_NO_NATIVE_PERMISSIONS",
+    "format": "pbf",
+    "geometry_sha256": "ff3413fc5849d4a1a1b45fe7f43166206bceba87f0581267d8a11f8abcb5fd46",
+    "incomplete_restriction_relations": 5,
+    "index_sha256": "3e8da4413c46eb0857e1c9190171a96b415eb28448597734a5608ac1b69ba256",
+    "membership_sha256": "4a64562f017d19980cc01dd6e1db0dc861da5715c73fefaf4a2f5d84119700ef",
+    "metadata_sha256": "d44216f50b94097499092cc6cd709a0bdebe2b5890ef08371f7efbeefa8c46f3",
+    "missing_refs": 184745,
+    "references": 6824290,
+    "root_metadata": {
+      "bounds_e7": [
+        57330330,
+        494455300,
+        65322490,
+        501849600
+      ],
+      "generator": "osmium/1.16.0",
+      "osmosis_replication_base_url": "https://download.geofabrik.de/europe/luxembourg/updates",
+      "osmosis_replication_sequence_number": "5004",
+      "osmosis_replication_timestamp": "2026-12-19T21:20:56Z"
+    },
+    "schema": "omega023-osm-index/v1",
+    "semantics_sha256": "d352b792edc21e91e1fd10bad4528c1ca2b7566d8c795eb0df1fa1baf3c62a09",
+    "size_bytes": 48199145,
+    "source_sha256": "449bbefdbb3bed3800a9a77f011b3b52d5365f784390bd947f7378e88bef6023",
+    "versioned_objects": 4892469
+  }
+}

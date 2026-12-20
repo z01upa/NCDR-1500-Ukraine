@@ -1,0 +1,134 @@
+{
+  "claim": "regional extract only, not countrywide route, real author map or address",
+  "measurement": {
+    "block": 65536,
+    "build_ms": 57664,
+    "peak_child_rss_kib": 108580,
+    "receipt": {
+      "generation": "a2e0ea3a7e3488af43cdb973fc19c7aa43ed593c5c439db67e0e012e5469a68e",
+      "objects": {
+        "address_report": {
+          "sha256": "7a67a8303ad3a80f90630126af65217bf48bb32afe9904a33b624cee2f6e5ff0",
+          "size": 1716
+        },
+        "index": {
+          "sha256": "00f6a8981b3ff46b0cb47007ffbe3ef87622d7dde5349a4d2f6859002bbf51d0",
+          "size": 240693248
+        },
+        "road_report": {
+          "sha256": "c1ac6ee743dbaa137f54bb8e9199a02e20fd6548e0bd9dec8bba260542158f89",
+          "size": 954
+        },
+        "road_semantics": {
+          "sha256": "3187e806db892708d414f3f2262b49f61cd9a3b8b85d66f99736b9a710c6130a",
+          "size": 1607
+        },
+        "source": {
+          "sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+          "size": 15169803
+        }
+      },
+      "rebuilt": [
+        "road",
+        "semantics",
+        "addresses"
+      ],
+      "reused": [],
+      "status": "BLOCKER 001 / NO_GO"
+    },
+    "schema": "omega023-real-cli-measurement",
+    "store_file_bytes": 255869789,
+    "verify_all": true
+  },
+  "readback": {
+    "all_objects_rehashed": true,
+    "generation": "a2e0ea3a7e3488af43cdb973fc19c7aa43ed593c5c439db67e0e012e5469a68e",
+    "manifest": {
+      "companion_typ": "NOT_EMITTED_FOR_REAL_SOURCE",
+      "native_map_created": false,
+      "objects": {
+        "address_report": {
+          "sha256": "7a67a8303ad3a80f90630126af65217bf48bb32afe9904a33b624cee2f6e5ff0",
+          "size": 1716
+        },
+        "index": {
+          "sha256": "00f6a8981b3ff46b0cb47007ffbe3ef87622d7dde5349a4d2f6859002bbf51d0",
+          "size": 240693248
+        },
+        "road_report": {
+          "sha256": "c1ac6ee743dbaa137f54bb8e9199a02e20fd6548e0bd9dec8bba260542158f89",
+          "size": 954
+        },
+        "road_semantics": {
+          "sha256": "3187e806db892708d414f3f2262b49f61cd9a3b8b85d66f99736b9a710c6130a",
+          "size": 1607
+        },
+        "source": {
+          "sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+          "size": 15169803
+        }
+      },
+      "oem": {
+        "atlas": false,
+        "cdfs": false,
+        "cold_boot": false,
+        "data_manager": false,
+        "native_rom_bytes": null,
+        "physical_acceptance": false,
+        "route_calculation": false,
+        "w32a": false
+      },
+      "provenance": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Osmium smart extract of Kharkiv–Pisochyn; restriction members attempted, closure audited separately",
+        "format": "pbf",
+        "license": "ODbL-1.0",
+        "origin": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+        "sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+        "snapshot_utc": "2026-12-19T21:20:56Z",
+        "source_bytes": 15169803
+      },
+      "real_s8_emitted": 0,
+      "release": false,
+      "resource_roles": {
+        "CL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "CT": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "CTY": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "FEA": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "IL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "IOF": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "MP0": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "PDX": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RD": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RL": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "RT": "NOT_EMITTED_FOR_REAL_SOURCE",
+        "ZONE.CFG": "AUTHOR_SEMANTICS_UNRESOLVED"
+      },
+      "schema": "omega023-stream-generation-v1",
+      "source_layer": "IMPORTED_ONLY",
+      "stages": {
+        "addresses": {
+          "key": "c2cb7300e97790776aa4f48cfde9bbef7af77c831775659c0c5dd165b2a2a367",
+          "names": [
+            "address_report"
+          ]
+        },
+        "road": {
+          "key": "29525b679e20fbad3d287010cfb6d85becc97d506f44a36606b4a20f16c36d53",
+          "names": [
+            "index",
+            "road_report"
+          ]
+        },
+        "semantics": {
+          "key": "1b8ef531f31970fccec90bc93ce8cdac0c14be7dc235d90713d3066a9d390653",
+          "names": [
+            "road_semantics"
+          ]
+        }
+      },
+      "status": "BLOCKER 001 / NO_GO",
+      "version": "1.4.0-LAB"
+    }
+  }
+}

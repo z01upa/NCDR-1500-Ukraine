@@ -1,0 +1,73 @@
+{
+  "attribution_url": "https://www.openstreetmap.org/copyright",
+  "country_files_received": true,
+  "ukraine_countrywide_sqlite_import_claimed": false,
+  "geofabrik_luxembourg_index": "https://download.geofabrik.de/europe/luxembourg.html",
+  "geofabrik_ukraine_index": "https://download.geofabrik.de/europe/ukraine.html",
+  "schema": "omega023-source-provenance",
+  "source_rows": {
+    "H26-exact.osm": {
+      "manifest": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Exact historical H26 source, upstream date unverified",
+        "format": "xml",
+        "license": "ODbL-1.0",
+        "origin": "Pinned MF002 DUAL-SOURCE.osm",
+        "sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+        "snapshot_utc": null,
+        "source_bytes": 91132112
+      }
+    },
+    "kharkiv-pisochyn.osm.pbf": {
+      "clip_bounds": [
+        36.03,
+        49.88,
+        36.47,
+        50.12
+      ],
+      "header_generator": "osmium/1.18.0",
+      "manifest": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Osmium smart extract of Kharkiv–Pisochyn; restriction members attempted, closure audited separately",
+        "format": "pbf",
+        "license": "ODbL-1.0",
+        "origin": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+        "sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+        "snapshot_utc": "2026-12-19T21:20:56Z",
+        "source_bytes": 15169803
+      },
+      "observed_header_timestamp": "2026-12-19T21:20:56Z",
+      "parent_sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881"
+    },
+    "luxembourg.osm.pbf": {
+      "header_generator": "osmium/1.16.0",
+      "manifest": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Entire publisher extract; streaming capacity control",
+        "format": "pbf",
+        "license": "ODbL-1.0",
+        "origin": "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf",
+        "sha256": "449bbefdbb3bed3800a9a77f011b3b52d5365f784390bd947f7378e88bef6023",
+        "snapshot_utc": "2026-12-19T21:20:56Z",
+        "source_bytes": 48199145
+      },
+      "observed_header_timestamp": "2026-12-19T21:20:56Z",
+      "publisher_md5": "f1d56220210756fac9fb61113aff7a48"
+    },
+    "ukraine.osm.pbf": {
+      "header_generator": "osmium/1.16.0",
+      "manifest": {
+        "attribution": "© OpenStreetMap contributors",
+        "coverage": "Entire publisher extract; not a guarantee of complete civil road rules",
+        "format": "pbf",
+        "license": "ODbL-1.0",
+        "origin": "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+        "sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881",
+        "snapshot_utc": "2026-12-19T21:20:56Z",
+        "source_bytes": 888141800
+      },
+      "observed_header_timestamp": "2026-12-19T21:20:56Z",
+      "publisher_md5": "c52bd48cf4d5746ded8095a9b7fc90d1"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "builds": {
+    "qemu-patched": "3177ae83e1b35dc60c408dba9b6576a0def3dc6c642c26d16edbb4a689f007c1",
+    "qemu-ptea": "72feeaa13acb1b80fcf1a5822a9478a7caf313a82d4e193daaedbde27f2b374d",
+    "qemu-ptea-arrays": "28da2473e32fc186ad240ffab9923b4f89307ffb57fc6b64db3fa83577effe33",
+    "qemu-stock": "ccf0aa15a1a6d6c34703b7cf4c18c5532d12140004818384e009837143d1c52d"
+  },
+  "checks": {
+    "board-022": {
+      "actual_receipt_sha256": "2302696d95a8fb55d8a9b3493490c5af27c6a139f71e0e571ea69cc07defdc63",
+      "excluded_binary_hash_fields": [
+        "qemu_sha256"
+      ],
+      "observations_identical": true,
+      "reference_sha256": "10d6bef54541cb738f4b4dc1e372b71178646697934c95b153afac01aeb0dca7"
+    },
+    "ptea-021": {
+      "actual_receipt_sha256": "31696459618d1a3abde21df1667fd94b0b249246e1711a065759f6cc1a5c30af",
+      "excluded_binary_hash_fields": [
+        "artifact_sha256"
+      ],
+      "observations_identical": true,
+      "reference_sha256": "da488225fa4030dba1d80c833945290e1c7770f9c1197b1f23cdf351f3913d2c"
+    },
+    "sm501-022": {
+      "actual_receipt_sha256": "bdde35615d14afef644fa29649952ec733ab0b630ed763e7d7c5bcd48aa67788",
+      "excluded_binary_hash_fields": [
+        "binary_sha256"
+      ],
+      "observations_identical": true,
+      "reference_sha256": "ed0007480ae319ac04496a42d4756fec05bcf2f9a3365d0ae021aa314e0a2cc7"
+    },
+    "tmu-020": {
+      "actual_receipt_sha256": "ee71680afeb677bc1636cf1efac8987a3a47f5ab10cabbde4ee3bcb171873280",
+      "excluded_binary_hash_fields": [
+        "binary_sha256"
+      ],
+      "observations_identical": true,
+      "reference_sha256": "6b1e63d47703ccd5ba82ff2058e1b7da96ce68002fe464d012809533225973f6"
+    }
+  },
+  "scope": "QEMU 11.1.4 host rebuild and behavioral replay; no cold OEM launch"
+}
