@@ -1,0 +1,44 @@
+{
+  "binary_sha256": "977ef1d22af0ac5f9fb21149110296e57309de46a7aa470290a3bbbc2476b433",
+  "enabled_overflow_then_mask_and_unmask": [
+    288,
+    0,
+    32
+  ],
+  "expected": {
+    "after_underflow_masked": 256,
+    "before_underflow_masked": 0,
+    "clear_unf": 32,
+    "disable_preserve": 256,
+    "enable_preserve": 288,
+    "reenable_preserve": 288,
+    "write_one_does_not_set": 32
+  },
+  "expected_enabled_overflow_sequence": [
+    288,
+    256,
+    288
+  ],
+  "irq_pin_measured": false,
+  "latch_match": false,
+  "observed": {
+    "after_underflow_masked": 0,
+    "before_underflow_masked": 0,
+    "clear_unf": 32,
+    "disable_preserve": 0,
+    "enable_preserve": 32,
+    "reenable_preserve": 32,
+    "write_one_does_not_set": 32
+  },
+  "old_source_prediction": {
+    "after_underflow_masked": 0,
+    "before_underflow_masked": 0,
+    "clear_unf": 32,
+    "disable_preserve": 0,
+    "enable_preserve": 32,
+    "reenable_preserve": 32,
+    "write_one_does_not_set": 32
+  },
+  "scope": "AUTHORED_QEMU_REGISTER_CONTRACT_NOT_OEM",
+  "version": "QEMU emulator version 11.1.4"
+}
