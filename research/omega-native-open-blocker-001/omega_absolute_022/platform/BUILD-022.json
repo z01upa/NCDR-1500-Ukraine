@@ -1,0 +1,59 @@
+{
+  "binaries": {
+    "qemu-patched": {
+      "bytes": 47360344,
+      "sha256": "3632c8a8bd4be7860846dcc1e207263fae07cc7f8fc52ded7898fbc2dd7d52e4"
+    },
+    "qemu-ptea": {
+      "bytes": 47360408,
+      "sha256": "c12fe71d01d845815ff60ab643652e46ea1b3a38e179def2b3287db691a2181f"
+    },
+    "qemu-ptea-arrays": {
+      "bytes": 47360408,
+      "sha256": "09d2ab21f5cc445193015e3ceeac483ad81622ab78cb29ab45c2228ec9df0e15"
+    },
+    "qemu-stock": {
+      "bytes": 47360376,
+      "sha256": "c70dc7f715c0992b476e6a23096cd9905519aa409a4665a2fab96d53092512aa"
+    }
+  },
+  "incremental_relinks": 3,
+  "logs": {
+    "arrayread-build.log": {
+      "bytes": 231,
+      "final_stage": "[3/3] Linking target qemu-system-sh4",
+      "sha256": "88d65a836125c37dfc6db671c54ecab453b6e87b313851aa307b3bf97473886c"
+    },
+    "configure-ab2.log": {
+      "bytes": 27589,
+      "sha256": "d815d29e5bd8bc1d5e26c99e39fe540bdd7833f870cc871b1a6b49f54ef011c2"
+    },
+    "patched.log": {
+      "bytes": 221,
+      "final_stage": "[3/3] Linking target qemu-system-sh4",
+      "sha256": "e81e8dbccf13d74813c9a28d8422eab9b6fafbbc3ec6cd0b4ff1d6dde1b6ddba"
+    },
+    "ptearead-build.log": {
+      "bytes": 227,
+      "final_stage": "[3/3] Linking target qemu-system-sh4",
+      "sha256": "ba752f843f8cd58bf0de77abc1ceafc39da64caf6b857cc24693feb7d1dd77d0"
+    },
+    "stock-resume.log": {
+      "bytes": 355,
+      "final_stage": "[5/5] Linking target qemu-system-sh4",
+      "sha256": "352f588984cca64f47e74f08c4665bbfc30658e6e8f50a38ab371342291f0814"
+    },
+    "stock.log": {
+      "bytes": 120155,
+      "error": "No space left on device",
+      "sha256": "c753e83de8d26289714020a2da9db7452bd2e14318fc62f670199b8ca7ed36ce"
+    }
+  },
+  "new_independent_clean_builds": 1,
+  "no_new_emulator_patches": "correctness fixes unchanged from OMEGA 019/021",
+  "public_source": "Debian qemu_11.1.4+ds.orig.tar.xz",
+  "schema": "omega022-qemu-build-evidence-v1",
+  "source_sha256": "7997a86f528bfe016c4f6446a2a991e86ac66d5e7d45824109b561c4a18e997a",
+  "stock_build": "initial 1504-step plan interrupted by ENOSPC, resumed in same build tree; final complete link",
+  "target": "qemu-system-sh4"
+}

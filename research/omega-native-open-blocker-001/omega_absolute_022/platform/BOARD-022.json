@@ -1,0 +1,119 @@
+{
+  "acceptance": "BLOCKER 001 / NO_GO",
+  "cpu": "sh7751r",
+  "device_reads": 0,
+  "first": {
+    "qemu_sha256": "c70dc7f715c0992b476e6a23096cd9905519aa409a4665a2fab96d53092512aa",
+    "qemu_version": {
+      "major": 11,
+      "micro": 4,
+      "minor": 1
+    },
+    "sampled_flatview_entries": {
+      "04000032": {
+        "first": "04000000",
+        "last": "0400003f",
+        "region": "r2d-fpga"
+      },
+      "10000000": {
+        "first": "10000000",
+        "last": "107fffff",
+        "region": "sm501.local"
+      },
+      "107fffff": {
+        "first": "10000000",
+        "last": "107fffff",
+        "region": "sm501.local"
+      },
+      "10800000": null,
+      "11000001": null,
+      "12000000": null,
+      "12800000": null,
+      "13e00000": {
+        "first": "13e00000",
+        "last": "13e0006b",
+        "region": "sm501-system-config"
+      },
+      "13e00060": {
+        "first": "13e00000",
+        "last": "13e0006b",
+        "region": "sm501-system-config"
+      },
+      "14000000": null,
+      "1400080c": {
+        "first": "1400080c",
+        "last": "1400080f",
+        "region": "ide-mmio.2"
+      },
+      "14001000": {
+        "first": "14001000",
+        "last": "1400101f",
+        "region": "ide-mmio.1"
+      },
+      "16000000": null,
+      "19800000": null
+    },
+    "status_after": "prelaunch",
+    "status_before": "prelaunch"
+  },
+  "full_cold_boot": false,
+  "guest_executed": false,
+  "machine": "r2d",
+  "oem_response_known": false,
+  "same_tested_topology": true,
+  "schema": "omega022-stopped-flatview-v1",
+  "second": {
+    "qemu_sha256": "09d2ab21f5cc445193015e3ceeac483ad81622ab78cb29ab45c2228ec9df0e15",
+    "qemu_version": {
+      "major": 11,
+      "micro": 4,
+      "minor": 1
+    },
+    "sampled_flatview_entries": {
+      "04000032": {
+        "first": "04000000",
+        "last": "0400003f",
+        "region": "r2d-fpga"
+      },
+      "10000000": {
+        "first": "10000000",
+        "last": "107fffff",
+        "region": "sm501.local"
+      },
+      "107fffff": {
+        "first": "10000000",
+        "last": "107fffff",
+        "region": "sm501.local"
+      },
+      "10800000": null,
+      "11000001": null,
+      "12000000": null,
+      "12800000": null,
+      "13e00000": {
+        "first": "13e00000",
+        "last": "13e0006b",
+        "region": "sm501-system-config"
+      },
+      "13e00060": {
+        "first": "13e00000",
+        "last": "13e0006b",
+        "region": "sm501-system-config"
+      },
+      "14000000": null,
+      "1400080c": {
+        "first": "1400080c",
+        "last": "1400080f",
+        "region": "ide-mmio.2"
+      },
+      "14001000": {
+        "first": "14001000",
+        "last": "1400101f",
+        "region": "ide-mmio.1"
+      },
+      "16000000": null,
+      "19800000": null
+    },
+    "status_after": "prelaunch",
+    "status_before": "prelaunch"
+  }
+}

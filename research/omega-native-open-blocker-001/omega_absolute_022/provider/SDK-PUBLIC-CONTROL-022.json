@@ -1,0 +1,89 @@
+{
+  "historical_project_templates": {
+    "evc3.SH4": {
+      "driver": "shcl.exe",
+      "git_blob": "7a794c0da1aef07297925a46f10428380737849c",
+      "link_machine": "SH4",
+      "qsh4": true,
+      "sha256": "dcb41c6ff1bd002e1aec6852fb81a83783e02e3259ac999855d8c8392c0cfb65"
+    },
+    "vc6.SH3": {
+      "driver": "shcl.exe",
+      "git_blob": "5991920a177b18704aaa6f6591e208c0a81f5f1f",
+      "link_machine": "SH3",
+      "qsh4": false,
+      "sha256": "b51310cafbb74519790171c3397b2cfe203caf4355ed3a8177da9469bff6d352"
+    },
+    "vc6.SH4": {
+      "driver": "shcl.exe",
+      "git_blob": "55f2262afdc6f27f4059261973ad65c32d6e9ff4",
+      "link_machine": "SH4",
+      "qsh4": true,
+      "sha256": "66ab9e8bca486c3a6ccff56e6187d537da68ef95919ee1611569ebff2735047c"
+    }
+  },
+  "identical_import_tuples": true,
+  "image_controls": {
+    "SH3": {
+      "bytes": 108032,
+      "file_agrees_with_pe_fields": true,
+      "hold_reasons": [
+        "not explicitly little-endian SuperH-4 PE32",
+        "required probe imports missing from exact public export cross-check",
+        "additional imports require separate SDK review"
+      ],
+      "import_count": 136,
+      "imports_by_form": {
+        "name": 12,
+        "ordinal": 124
+      },
+      "imports_by_library": {
+        "COREDLL.dll": 119,
+        "WINSOCK.dll": 12,
+        "commctrl.dll": 5
+      },
+      "machine_hex": "0x1a2",
+      "minimum_subsystem": [
+        2,
+        11
+      ],
+      "passes_frozen_probe_contract": false,
+      "sections": 5,
+      "sha256": "ac032bb0618969fc72960a7b5bceab96991f7b2ddad70705aaf2718ce13ff0ba",
+      "subsystem": "WINDOWS_CE_GUI"
+    },
+    "SH4": {
+      "bytes": 108032,
+      "file_agrees_with_pe_fields": true,
+      "hold_reasons": [
+        "required probe imports missing from exact public export cross-check",
+        "additional imports require separate SDK review"
+      ],
+      "import_count": 136,
+      "imports_by_form": {
+        "name": 12,
+        "ordinal": 124
+      },
+      "imports_by_library": {
+        "COREDLL.dll": 119,
+        "WINSOCK.dll": 12,
+        "commctrl.dll": 5
+      },
+      "machine_hex": "0x1a6",
+      "minimum_subsystem": [
+        2,
+        11
+      ],
+      "passes_frozen_probe_contract": false,
+      "sections": 5,
+      "sha256": "171b21bcdef3764bbd3de73cc173cabb7d78c39ce6fbfeb4af02fa7bb2ce4c74",
+      "subsystem": "WINDOWS_CE_GUI"
+    }
+  },
+  "images_executed": false,
+  "netbsd_revision": "dadede6f0294c5ff4515161d1983fd956073d91c",
+  "real_oem_file_read": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega022.sdk-public-compiler-controls.v1",
+  "sdk_obtained": false
+}
