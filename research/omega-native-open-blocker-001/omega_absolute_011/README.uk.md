@@ -1,0 +1,15 @@
+# OMEGA ABSOLUTE 011
+
+База: `8f8da17b0b6a5df0e9b2c189e4860fc991714601`. **BLOCKER 001 / NO_GO.** Компонентний доказ не є фізичним чи наскрізним штатним прийманням. ISO не створено.
+
+## Повторити незмінні 650 тестів
+
+Потрібні Python 3.12, PyPcode 3.3.3, PyOsmium 4.2.0 і точні checkout 010–005. Приватні ROM/BeNeLux еталони готуються за [OMEGA 010](../omega_absolute_010/README.uk.md). Режим лише для читання.
+
+~~~sh
+bash replay_immutable_011.sh REPO010 REPO009 REPO008 REPO007 REPO006 REPO005 \
+  DECODED_ROM ROM_REFERENCE BNL_REFERENCE MF002_ARCHIVE NEW_LOG_DIR
+python -B public_manifest_011.py . --check
+~~~
+
+[Хеші журналів](regression/REGRESSION-650.json) і [два журнали 60 тестів OMEGA 010](regression/OMEGA010-SEMANTIC-REGRESSION.log). У кожному наборі пройшло 650 із 650, без пропусків. Це відтворення еталону, не новий функціональний доказ.
