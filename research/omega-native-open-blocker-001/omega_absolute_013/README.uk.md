@@ -25,3 +25,4 @@ python -B public_manifest_013.py . --check
 - [Інтеграція з фіксованими вхідними даними](integration/INTEGRATION-013.uk.md).
 - [Протокол для власного оригінального BeNeLux](../omega_absolute_012/integration/PHYSICAL-012.uk.md) та [форма спостережень](../omega_absolute_012/integration/OWNER-RESULT-012.uk.md), не виконані.
 - [Повторні перевірки координатора](INDEPENDENT-REPLAYS-013.json) · [маніфест SHA-256](SHA256-MANIFEST.json).
+- [Окрема перевірка від читання гостьових секторів до штатних DDI-компонентів](atlas_bridge/ATLAS-BRIDGE-013.uk.md).
