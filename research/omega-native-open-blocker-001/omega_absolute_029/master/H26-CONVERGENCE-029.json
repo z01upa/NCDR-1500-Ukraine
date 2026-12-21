@@ -1,0 +1,179 @@
+{
+  "H26_s5_slots_reidentified": false,
+  "actual_files_per_layout": {
+    "a": {
+      "snapshot.NON_DRIVABLE/DATA.PACK": "1734dcfaecee5dd8fb8c50fe1ea13a07187de76ecdfa863e3dfd6f999eea4c4a",
+      "snapshot.NON_DRIVABLE/INDEX.JSON": "20b9557385b7c04d61db969654851740e26fd262c7abc2cc3800d4ac4e831b4d",
+      "snapshot.NON_DRIVABLE/OFFLINE-EDITION.json": "0866eded4684f437a85defae11a5c6ea59dbf9cab0b1dde8d742b652978ea7d1",
+      "source-locator.NON_DRIVABLE.sqlite": "9db2ef9227a4a287bbf09f228e09f81d2c8e15b14a821e5c3446be7795c79626"
+    },
+    "b": {
+      "snapshot.NON_DRIVABLE/DATA.PACK": "0d5ef1dee64d9112726134548eed90fa830ded2bfa4a2b0256190cd7bf1deccf",
+      "snapshot.NON_DRIVABLE/INDEX.JSON": "77024b057f2d3d3d2350ae4fac046b4cdb7452c3281558cef6bd7be85ad5bae6",
+      "snapshot.NON_DRIVABLE/OFFLINE-EDITION.json": "e63dbe232de465c8b8230b985019174faa94d1e5c5c4631ff9bb5e4ed70c66ee",
+      "source-locator.NON_DRIVABLE.sqlite": "0acc5cb9adeb5b0d0eeafef50da4cf6e390ddc73d077fe235a47d54f1f18f273"
+    }
+  },
+  "all_files_byte_identical_on_repeat": true,
+  "logical_model_equal": true,
+  "perf": {
+    "1-a": {
+      "linux_process_peak_rss_kib": 298136,
+      "output_bytes": 26571177,
+      "wall_seconds": 10.059
+    },
+    "1-b": {
+      "linux_process_peak_rss_kib": 298224,
+      "output_bytes": 28446446,
+      "wall_seconds": 9.797
+    },
+    "2-a": {
+      "linux_process_peak_rss_kib": 298316,
+      "output_bytes": 26571177,
+      "wall_seconds": 9.366
+    },
+    "2-b": {
+      "linux_process_peak_rss_kib": 298244,
+      "output_bytes": 28446446,
+      "wall_seconds": 10.144
+    }
+  },
+  "physical_pack_different": true,
+  "scope": "H26 source/physical lookup and actual cohort pack, not physical device or release media",
+  "verified": {
+    "a": {
+      "companion_typ": {
+        "pin": "f9e49e31eb07201e3be42d907c2e115ed3c945194771a2fbae030315fefaec22",
+        "rows": 1,
+        "scope": "sole empty literal suffix; outside 12"
+      },
+      "complete_roles": [
+        "CL",
+        "CT",
+        "CTY",
+        "FEA",
+        "MP0",
+        "RD",
+        "RL",
+        "RT"
+      ],
+      "edition": "0866eded4684f437a85defae11a5c6ea59dbf9cab0b1dde8d742b652978ea7d1",
+      "graphics": {
+        "atlas": false,
+        "fea_sha256": "c7126294ae1cc326fc85b824c9cd34d16a335b8a303ef10f1a6c9dc44a582101",
+        "lower_rows": 116090,
+        "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+        "upper_cells": 43,
+        "upper_rows": 6383
+      },
+      "indexed": {
+        "bytes": 11751424,
+        "complete_h26_lab_roles": [
+          "CL",
+          "CT",
+          "CTY",
+          "FEA",
+          "MP0",
+          "RD",
+          "RL",
+          "RT"
+        ],
+        "confirmed_road_permissions": 0,
+        "cross_parcel_source_pairs": 1437,
+        "db_sha256": "9db2ef9227a4a287bbf09f228e09f81d2c8e15b14a821e5c3446be7795c79626",
+        "edition": "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0",
+        "fea": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+        "layout": "a",
+        "logical_sha256": "a88351c625f2aed3e06d3f72a7a32beef7689f3e51383decb3f3cbd879d02945",
+        "mp0": "379e01179badf713777e0050f3075f4c5a99b093c86126fa9bfe937b7dfdc331",
+        "named_s7": 44204,
+        "native_accepted": 0,
+        "native_interparcel_transitions": 0,
+        "physical_s5": 116090,
+        "roads": 2976,
+        "scope": "H26 HISTORICAL / LAB / NON_DRIVABLE",
+        "source_geometry": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+        "source_nodes": 106061,
+        "source_occurrences": 114653
+      },
+      "native_accepted": 0,
+      "physical_query": {
+        "city": "KHARKIV",
+        "fea_label_matches": 1,
+        "fea_stroke_matches": 48,
+        "s7": 48,
+        "street": "KOSMICHNA"
+      },
+      "release": false,
+      "scope": "historical-h26/host-only",
+      "source_edition": "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0"
+    },
+    "b": {
+      "companion_typ": {
+        "pin": "b4193ca4d6a25d038785a1d8b7eb0d0cb33ee2f2637fecd367ce8bb114bac923",
+        "rows": 1,
+        "scope": "sole empty literal suffix; outside 12"
+      },
+      "complete_roles": [
+        "CL",
+        "CT",
+        "CTY",
+        "FEA",
+        "MP0",
+        "RD",
+        "RL",
+        "RT"
+      ],
+      "edition": "e63dbe232de465c8b8230b985019174faa94d1e5c5c4631ff9bb5e4ed70c66ee",
+      "graphics": {
+        "atlas": false,
+        "fea_sha256": "c7126294ae1cc326fc85b824c9cd34d16a335b8a303ef10f1a6c9dc44a582101",
+        "lower_rows": 116090,
+        "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+        "upper_cells": 43,
+        "upper_rows": 6383
+      },
+      "indexed": {
+        "bytes": 11751424,
+        "complete_h26_lab_roles": [
+          "CL",
+          "CT",
+          "CTY",
+          "FEA",
+          "MP0",
+          "RD",
+          "RL",
+          "RT"
+        ],
+        "confirmed_road_permissions": 0,
+        "cross_parcel_source_pairs": 1437,
+        "db_sha256": "0acc5cb9adeb5b0d0eeafef50da4cf6e390ddc73d077fe235a47d54f1f18f273",
+        "edition": "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538",
+        "fea": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+        "layout": "b",
+        "logical_sha256": "a88351c625f2aed3e06d3f72a7a32beef7689f3e51383decb3f3cbd879d02945",
+        "mp0": "db81009ec858a9b8cc331041b45a5677ea448f70f89081cd34710a8b78501c80",
+        "named_s7": 44204,
+        "native_accepted": 0,
+        "native_interparcel_transitions": 0,
+        "physical_s5": 116090,
+        "roads": 2976,
+        "scope": "H26 HISTORICAL / LAB / NON_DRIVABLE",
+        "source_geometry": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+        "source_nodes": 106061,
+        "source_occurrences": 114653
+      },
+      "native_accepted": 0,
+      "physical_query": {
+        "city": "KHARKIV",
+        "fea_label_matches": 1,
+        "fea_stroke_matches": 48,
+        "s7": 48,
+        "street": "KOSMICHNA"
+      },
+      "release": false,
+      "scope": "historical-h26/host-only",
+      "source_edition": "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538"
+    }
+  }
+}

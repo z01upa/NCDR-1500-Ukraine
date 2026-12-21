@@ -1,0 +1,48 @@
+{
+  "file": "\\Windows\\LK841_17.fnt",
+  "native_bytes": 0,
+  "native_handles": 0,
+  "native_sessions": 0,
+  "observed_on_path": {
+    "clsh.exe": false,
+    "link.exe": false,
+    "shcl.exe": false
+  },
+  "offline_reference_only": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+  "qualified_target_builds": 0,
+  "release": "BLOCKER 001 / NO_GO",
+  "required": "two independent ordinary W32A sessions/read 64 + 6599 on one handle, compare 6663 bytes and EOF, close and reopen, compare all bytes, missing-file refusal",
+  "result": "BLOCKED_EXTERNAL",
+  "scope": "No qualified licensed Siemens CE 2.12 SH4 SDK/CRT/import libraries or OEM session supplied. No new search of generic SKUs; PATH alone is not qualification. No host I/O credited.",
+  "source_count": 7,
+  "sources_rechecked_not_target_builds": {
+    "provider_capture_019.c": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_019/provider/provider_capture_019.c",
+      "sha256": "1a7e82cbaa690e9b00fde76ec2deb7f4f69f18c6e3aeb91dfa8273ce80378b5d"
+    },
+    "provider_capture_019.h": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_019/provider/provider_capture_019.h",
+      "sha256": "9fe882e366bbb01becc8e8ab8a3bd5523279705c29a39ee30d682cff77024193"
+    },
+    "provider_probe_wince_021.c": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_021/provider/provider_probe_wince_021.c",
+      "sha256": "0dba16fb3d3b74d2601929a824ceb54e52ebdb225dc947f4daa2e652b9fad2f7"
+    },
+    "provider_rom_capture_021.c": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_021/provider/provider_rom_capture_021.c",
+      "sha256": "9826e6e81ca5c010bb9cd90aa7bdc857fa6f50078bb51f430c818b32f2bf84fa"
+    },
+    "provider_rom_capture_021.h": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_021/provider/provider_rom_capture_021.h",
+      "sha256": "9f367ba6c774b65f9599aba100ff99de3acef3556c8a7808161a7d9bdc755e30"
+    },
+    "provider_stream_018.c": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_018/provider/provider_stream_018.c",
+      "sha256": "cef9d2dae04acdaa85563f81f105295d1b73c869c67d257143d24f2a5ed8abb2"
+    },
+    "provider_stream_018.h": {
+      "path": "research/omega-native-open-blocker-001/omega_absolute_018/provider/provider_stream_018.h",
+      "sha256": "fd5983a1f5a7f3cd4f316f0cc6a672b263ef51331ad26ece6850c35b451ac1ac"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "historical_explicit_wire_writer": "omega_absolute_014/resources/corners_wire_014.py",
+  "writer_sha256": "90688130d72eb75a762a36f87d1b3b29329f14c57c1f1678b47474eb679a62a8",
+  "historical_physical_resource_compiler": "omega_absolute_015/resources/corners_resource_015.py",
+  "physical_writer_sha256": "75a78f446c172d0b2100fab5c3f95381e3978b638ebaa97ac7103a3b93311277",
+  "actual_H26_A_B": [
+    {
+      "candidate_pairs_per_head_by_owner": {
+        "same_city": 6475
+      },
+      "candidate_tuple_sha256": "243855861e618c7b00bd2541d361e7620d5fb5908e6ac204bd1a2c455f915e8b",
+      "different_unordered_pairs_same_city": 5964,
+      "explicit_targets_issued": 0,
+      "native": false,
+      "new_s8": 0,
+      "owner_rd_by_number_distinct_same_city_peers": {
+        "one": 536,
+        "two_or_more": 2393,
+        "zero": 47
+      },
+      "owner_record_witnesses_in_current_source": 0,
+      "pairs_with_multiple_distinct_physical_heads": 447,
+      "rd": 2976,
+      "s4_heads_by_distinct_named_rd_count": {
+        "0": 65444,
+        "1": 34855,
+        "2": 5425,
+        "3": 324,
+        "4": 13
+      },
+      "scope": "physical named S4 incidence only; candidates never IL membership",
+      "source_mp0_sha256": "379e01179badf713777e0050f3075f4c5a99b093c86126fa9bfe937b7dfdc331",
+      "source_search_sha256": "5331356297d0802ff75854f2c354a867880e41d2ecc23de665c47f4ebf85a660",
+      "why": "Same-city same-head incidence does not determine directional owner selection, explicit vs implicit row, chosen physical head, target order, or reviewed target metadata. Known explicit writer requires at least two distinct targets for each declared explicit owner. Opposite direction is never inferred."
+    },
+    {
+      "candidate_pairs_per_head_by_owner": {
+        "same_city": 6475
+      },
+      "candidate_tuple_sha256": "243855861e618c7b00bd2541d361e7620d5fb5908e6ac204bd1a2c455f915e8b",
+      "different_unordered_pairs_same_city": 5964,
+      "explicit_targets_issued": 0,
+      "native": false,
+      "new_s8": 0,
+      "owner_rd_by_number_distinct_same_city_peers": {
+        "one": 536,
+        "two_or_more": 2393,
+        "zero": 47
+      },
+      "owner_record_witnesses_in_current_source": 0,
+      "pairs_with_multiple_distinct_physical_heads": 447,
+      "rd": 2976,
+      "s4_heads_by_distinct_named_rd_count": {
+        "0": 65444,
+        "1": 34855,
+        "2": 5425,
+        "3": 324,
+        "4": 13
+      },
+      "scope": "physical named S4 incidence only; candidates never IL membership",
+      "source_mp0_sha256": "db81009ec858a9b8cc331041b45a5677ea448f70f89081cd34710a8b78501c80",
+      "source_search_sha256": "6b8a723fd030b14aceef1fbcce3892395b4ec8084b44f0ed34a7f5eb522521b0",
+      "why": "Same-city same-head incidence does not determine directional owner selection, explicit vs implicit row, chosen physical head, target order, or reviewed target metadata. Known explicit writer requires at least two distinct targets for each declared explicit owner. Opposite direction is never inferred."
+    }
+  ],
+  "explicit_contract": "Whole source-attested ordered directed lists, owner-covering count/offset per RD, target RD + typed S4 head + attested reviewed bytes + composed name. Physical incidence is necessary but not a membership decision.",
+  "implicit_contract": "No verified rule selecting implicit rather than explicit occurrence, directional order, eligible target or chosen physical head.",
+  "actual_real_IOF_files": 0,
+  "actual_real_IL_files": 0
+}

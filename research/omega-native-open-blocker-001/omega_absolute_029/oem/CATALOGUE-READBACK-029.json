@@ -1,0 +1,57 @@
+{
+  "campaign": 29,
+  "new_checks_kind": "source cross-referencing only; no native conformance checks",
+  "source": "https://astra-g.nl/tech/electrical-body-part-numbers/",
+  "command": "curl --fail --location https://astra-g.nl/tech/electrical-body-part-numbers/ | python3 verify_oem_catalogue.py",
+  "actual_source": {
+    "exit": 0,
+    "readback": {
+      "bytes": 352514,
+      "catalogue_cross_reference": true,
+      "exchange_under_non_vauxhall_scope": true,
+      "native_session_confirmed": false,
+      "pcb_revision_confirmed": false,
+      "sha256": "8843fe448f29c13dd0eb3e6ad84d3573be9632070e33e76b99fa4b683ed8737e",
+      "unique_rows": {
+        "exchange": 1,
+        "original": 1,
+        "vauxhall": 1
+      }
+    }
+  },
+  "negative_relocate_production_key_outside_target_row": {
+    "exit": 1,
+    "readback": {
+      "bytes": 352538,
+      "catalogue_cross_reference": false,
+      "exchange_under_non_vauxhall_scope": false,
+      "native_session_confirmed": false,
+      "pcb_revision_confirmed": false,
+      "sha256": "1ed5bfd09953b5af95d1ff845a321af49ac7affec34885d4be737dbe63f2d5ce",
+      "unique_rows": {
+        "exchange": 0,
+        "original": 1,
+        "vauxhall": 1
+      }
+    }
+  },
+  "negative_empty_input": {
+    "exit": 1,
+    "readback": {
+      "bytes": 0,
+      "catalogue_cross_reference": false,
+      "exchange_under_non_vauxhall_scope": false,
+      "native_session_confirmed": false,
+      "pcb_revision_confirmed": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unique_rows": {
+        "exchange": 0,
+        "original": 0,
+        "vauxhall": 0
+      }
+    }
+  },
+  "replay_negative": "Replace the unique 9226471 ASCII token by 0000000; append <footer>9226471</footer>; rerun the same reader. A page-level search would still match; the cross-reference must fail.",
+  "not_an_oem_service_manual": true,
+  "qualified_oem_sessions": 0
+}

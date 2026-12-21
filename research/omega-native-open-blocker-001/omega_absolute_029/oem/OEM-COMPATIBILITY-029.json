@@ -1,0 +1,130 @@
+{
+  "campaign": 29,
+  "base": "29b423d5a8b19c26f1e965c06665a74b7aad80c8",
+  "checked_utc_date": "2026-12-21",
+  "sources": {
+    "epc": {
+      "url": "https://astra-g.nl/tech/electrical-body-part-numbers/",
+      "bytes": 352514,
+      "sha256": "8843fe448f29c13dd0eb3e6ad84d3573be9632070e33e76b99fa4b683ed8737e",
+      "type": "Attributed copy of Opel parts catalogue, not live manufacturer VIN/serial-filtered data",
+      "locator": "Compact disc radio, item 10; compact disc radio (exchange), item 10."
+    },
+    "epc2": {
+      "url": "https://nemigaparts.com/cat_spares/epc/opel/t98/p14/43/",
+      "bytes": 50790,
+      "sha256": "46670f137f6243dc61469fd51a21bbd4b26feb4b18288ab32383c4f8a0481a3d",
+      "type": "Second presentation of the same underlying catalogue; cross-check of Opel/Vauxhall applicability on original, not independent specimen evidence",
+      "locator": "Item 10: compare non-Vauxhall and Vauxhall entries"
+    },
+    "manuals": {
+      "url": "https://www.opel-infos.de/service/kta.html",
+      "bytes": 1252623,
+      "sha256": "0c93d2cef33dbe2fd6287925d502725bdf0f233ddf3c617eee0570baeb51fe84",
+      "type": "Independent archival index, not the manuals themselves",
+      "locator": "KTA-2415/2 and KTA-2416/2, 08/2001"
+    },
+    "repair": {
+      "url": "https://www.tachopix.de/opel-astra-g-displayfehler-cid.html",
+      "bytes": 340939,
+      "sha256": "6dccbe546968c0b51ddd7810cd4af15e254d17d83dad937a24c2ed96fb3bd0c6",
+      "type": "First party only for repairer's listing; not manufacturer applicability",
+      "locator": "Service list contains 24440055, 24439378 and 24439380"
+    },
+    "prior": {
+      "url": "https://astra-g.nl/tech/instruments-part-numbers/",
+      "scope": "display item 8/9; OMEGA028 receipt. Reused, not counted as a new document."
+    },
+    "service": {
+      "url": "https://public-servicebox.opel.com/cgv/OV/DOCTECH_ctc_en.pdf",
+      "scope": "Legacy TIS/newEPC; professional information; OMEGA028 primary-source receipt."
+    },
+    "custodian": {
+      "url": "https://www.aumovio.com/en/general-information/contact.html",
+      "scope": "Possible referral to rights holder for former Siemens VDO records, NOT proof documents exist or are available."
+    }
+  },
+  "new_catalogue_observations": {
+    "head_chain": {
+      "applies_to": "Opel Astra-G EPC position 10, NCDR 1500, non-Vauxhall original line; exchange entry keyed separately on production no.",
+      "original_service_gm": "9192612",
+      "original_opel": "17 80 096",
+      "exchange_service_gm": "9192613",
+      "exchange_opel": "17 80 097",
+      "production_in_exchange_description": "9226471",
+      "core_return": "95 17 146",
+      "vauxhall_alternative_row_gm": "91157161",
+      "evidence": [
+        "epc",
+        "epc2"
+      ],
+      "not_inferred": [
+        "any particular PCB revision",
+        "one-to-one service part to installed specimen",
+        "KK/KJ fitment",
+        "rights or availability"
+      ]
+    },
+    "manual_lookup": [
+      {
+        "id": "KTA-2415/2",
+        "document_number": "09952642",
+        "edition": "08/2001",
+        "catalogued_scope": "NCDR 1500 / NCDC 2015, Graphic Info Display"
+      },
+      {
+        "id": "KTA-2416/2",
+        "document_number": "09952652",
+        "edition": "08/2001",
+        "catalogued_scope": "NCDR 1500 / NCDC 2015, Color Info Display; UR6+UV9 or UR7+UV9"
+      }
+    ],
+    "manual_scope_limit": "Locator only, no originals acquired; operator manuals are not circuit diagrams.",
+    "counterexample": {
+      "id": "24440055",
+      "co_listed_with": [
+        "24439378",
+        "24439380"
+      ],
+      "reason": "Listed with CID repairs yet EPC display row explicitly excludes colour. A page containing multiple identifiers does not document any one head/display pairing.",
+      "sources": [
+        "repair",
+        "prior"
+      ]
+    }
+  },
+  "inherited": {
+    "head_markings": [
+      "313203739",
+      "9226471",
+      "5WK76630",
+      "UR6"
+    ],
+    "observed_on_specimen_not_function_specified": [
+      "HG73C504FE / 6532672090",
+      "Lattice isp2032VE",
+      "DA-34-01A / 321000-2480A700"
+    ],
+    "catalogue_colour_candidates": [
+      {
+        "ident": "KK",
+        "service_gm": "24439380",
+        "production_in_row": "24439379"
+      },
+      {
+        "ident": "KJ",
+        "service_gm": "24439378",
+        "production_in_row": null
+      }
+    ],
+    "UR6_UV9": "Head option and colour display option are distinct; neither qualifies a PCB.",
+    "preserved_architecture": [
+      "TMU late-unmask IRQ",
+      "PTEA read",
+      "TC/SA independent ITLB/UTLB readback"
+    ]
+  },
+  "revision_paired_displays": [],
+  "new_pcb_contracts": [],
+  "oem_native_acceptance": false
+}

@@ -1,0 +1,1629 @@
+{
+  "definition": "elapsed wall time and Linux child peak RSS KiB per master compile/readback (upstream source extraction/build costs excluded). Outputs include private diagnostic sidecars; no original media. Repeated from identical pinned source inputs; evidence classified by stage.",
+  "profiles": {
+    "dnipro": {
+      "actual_layout_remapping": {
+        "a_fields": "20a424039619a02c68fc0329387b666bd975cc6c59227a0a7a7ad01a2f5183e2",
+        "b_fields": "a649317460f076dccb6db659f92659fe4af5a6a6382ae2d8d56356363256d2ab",
+        "logical_key_set_equal": true,
+        "logical_named_memberships_identical": true,
+        "named_rekeyed_s7_rows": 18076,
+        "physical_named_s7": 18176,
+        "physical_slot_rows": 207394,
+        "physically_rekeyed_slots": 206208,
+        "profile": "dnipro",
+        "real_s8": 0,
+        "stock_seams": 0
+      },
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 175460,
+          "output_bytes": 38444223,
+          "wall_seconds": 2.055
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 175428,
+          "output_bytes": 38976525,
+          "wall_seconds": 2.092
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 175456,
+          "output_bytes": 38444223,
+          "wall_seconds": 1.985
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 175460,
+          "output_bytes": 38976525,
+          "wall_seconds": 2.232
+        }
+      },
+      "differential_vs_separate_provider_compiler": {
+        "a": {
+          "equal_directory": true,
+          "physical_S7_sha256": "d8b24f1096a04c448846b2661917ee5f16f9b3e07827f23485e24db442a0b330",
+          "wire_bytes": 127232
+        },
+        "b": {
+          "equal_directory": true,
+          "physical_S7_sha256": "09a0259573dbc691b3fd5052569c26246d454edfe2eed31bf3ba2aaaeaad336f",
+          "wire_bytes": 127232
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "fresh_complete_runs": 4,
+      "layouts": {
+        "a": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "28fd050dca9a8d0b40a75d6f7f9805c8e22ded7c95086ee2cf629fb2ee1af930",
+            "lower_rows": 191432,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 33,
+            "upper_rows": 5207
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "cf2b5a5a9309d858d7f4c9d9e236f6d64df71005f02f346655e6218818c84747",
+          "layout": "a",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "dnipro",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "0b637840314f4115095efff18791e59bb3722ac10ee44e4b8aa1c3e38ea14b35",
+            "fields029": "20a424039619a02c68fc0329387b666bd975cc6c59227a0a7a7ad01a2f5183e2",
+            "geometry": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+            "layout": "a",
+            "logical_sha256": "31db24860b3aa1df4665d751377504da8ab6a662ddd0aab7f0bf46286da8c2c7",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "dnipro",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12617747,
+                  "name": "Дніпровська міська громада",
+                  "name:en": "Dnipro Urban Hromada",
+                  "place": "municipality",
+                  "version": 11
+                },
+                "name": "Дніпро",
+                "name:en": "Dnipro",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1017311,
+                  "name": "Дніпро",
+                  "name:en": "Dnipro",
+                  "place": "city",
+                  "version": 110
+                }
+              }
+            ],
+            "physical_pack_pin": "8981a857c45ab76529f448bfde054aa2f9e11e5dec3416d5658cfaad53ae21f6",
+            "physical_s7": 18176,
+            "physical_s7_reciprocal_copies": 1854,
+            "profile": "dnipro",
+            "real_s8": 0,
+            "roads": 884,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "source_named_edges": 16322,
+            "source_named_held": {},
+            "wire_sha256": "d8b24f1096a04c448846b2661917ee5f16f9b3e07827f23485e24db442a0b330"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "f7b05b2ac1297e3b39a65f1b012187a05f755c8ae7b45f4c628684e0baf4d1d8",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 884,
+            "referenced_suffixes": 1,
+            "typ_sha256": "dbdba0971efca22b0223243a24db287faa745c1a575b257718f7c0a8b74b0eda"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 58,
+              "old_s7": 53,
+              "rd_key": 0
+            }
+          ]
+        },
+        "b": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "28fd050dca9a8d0b40a75d6f7f9805c8e22ded7c95086ee2cf629fb2ee1af930",
+            "lower_rows": 191432,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 33,
+            "upper_rows": 5207
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "4a2fd1c6bc4af9cf8d52a247ec837fa53513043102887bf26b36c510f6952716",
+          "layout": "b",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "dnipro",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "0b637840314f4115095efff18791e59bb3722ac10ee44e4b8aa1c3e38ea14b35",
+            "fields029": "a649317460f076dccb6db659f92659fe4af5a6a6382ae2d8d56356363256d2ab",
+            "geometry": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+            "layout": "b",
+            "logical_sha256": "31db24860b3aa1df4665d751377504da8ab6a662ddd0aab7f0bf46286da8c2c7",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "dnipro",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12617747,
+                  "name": "Дніпровська міська громада",
+                  "name:en": "Dnipro Urban Hromada",
+                  "place": "municipality",
+                  "version": 11
+                },
+                "name": "Дніпро",
+                "name:en": "Dnipro",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1017311,
+                  "name": "Дніпро",
+                  "name:en": "Dnipro",
+                  "place": "city",
+                  "version": 110
+                }
+              }
+            ],
+            "physical_pack_pin": "976d3c13f4efe000c69f6a5502e71794f8f4c2505832bfcf4319cc41cbf2997f",
+            "physical_s7": 18176,
+            "physical_s7_reciprocal_copies": 1854,
+            "profile": "dnipro",
+            "real_s8": 0,
+            "roads": 884,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "source_named_edges": 16322,
+            "source_named_held": {},
+            "wire_sha256": "09a0259573dbc691b3fd5052569c26246d454edfe2eed31bf3ba2aaaeaad336f"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "e18fe9ddcade444cbbb7fa8d2c0febb488a1d7baa405a9112d24e8858cf3f222",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 884,
+            "referenced_suffixes": 1,
+            "typ_sha256": "36c1cf9f61692877c06b45f9eefd0e66ee149f0acbb5b66bbab6c3403109ac33"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 58,
+              "old_s7": 53,
+              "rd_key": 0
+            }
+          ]
+        }
+      },
+      "logical_equivalent": true
+    },
+    "historical-h26": {
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 298136,
+          "output_bytes": 26571177,
+          "wall_seconds": 10.059
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 298224,
+          "output_bytes": 28446446,
+          "wall_seconds": 9.797
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 298316,
+          "output_bytes": 26571177,
+          "wall_seconds": 9.366
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 298244,
+          "output_bytes": 28446446,
+          "wall_seconds": 10.144
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "layouts": {
+        "a": {
+          "companion_typ": {
+            "pin": "f9e49e31eb07201e3be42d907c2e115ed3c945194771a2fbae030315fefaec22",
+            "rows": 1,
+            "scope": "sole empty literal suffix; outside 12"
+          },
+          "complete_roles": [
+            "CL",
+            "CT",
+            "CTY",
+            "FEA",
+            "MP0",
+            "RD",
+            "RL",
+            "RT"
+          ],
+          "edition": "0866eded4684f437a85defae11a5c6ea59dbf9cab0b1dde8d742b652978ea7d1",
+          "graphics": {
+            "atlas": false,
+            "fea_sha256": "c7126294ae1cc326fc85b824c9cd34d16a335b8a303ef10f1a6c9dc44a582101",
+            "lower_rows": 116090,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 43,
+            "upper_rows": 6383
+          },
+          "indexed": {
+            "bytes": 11751424,
+            "complete_h26_lab_roles": [
+              "CL",
+              "CT",
+              "CTY",
+              "FEA",
+              "MP0",
+              "RD",
+              "RL",
+              "RT"
+            ],
+            "confirmed_road_permissions": 0,
+            "cross_parcel_source_pairs": 1437,
+            "db_sha256": "9db2ef9227a4a287bbf09f228e09f81d2c8e15b14a821e5c3446be7795c79626",
+            "edition": "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0",
+            "fea": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+            "layout": "a",
+            "logical_sha256": "a88351c625f2aed3e06d3f72a7a32beef7689f3e51383decb3f3cbd879d02945",
+            "mp0": "379e01179badf713777e0050f3075f4c5a99b093c86126fa9bfe937b7dfdc331",
+            "named_s7": 44204,
+            "native_accepted": 0,
+            "native_interparcel_transitions": 0,
+            "physical_s5": 116090,
+            "roads": 2976,
+            "scope": "H26 HISTORICAL / LAB / NON_DRIVABLE",
+            "source_geometry": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+            "source_nodes": 106061,
+            "source_occurrences": 114653
+          },
+          "native_accepted": 0,
+          "physical_query": {
+            "city": "KHARKIV",
+            "fea_label_matches": 1,
+            "fea_stroke_matches": 48,
+            "s7": 48,
+            "street": "KOSMICHNA"
+          },
+          "release": false,
+          "scope": "historical-h26/host-only",
+          "source_edition": "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0"
+        },
+        "b": {
+          "companion_typ": {
+            "pin": "b4193ca4d6a25d038785a1d8b7eb0d0cb33ee2f2637fecd367ce8bb114bac923",
+            "rows": 1,
+            "scope": "sole empty literal suffix; outside 12"
+          },
+          "complete_roles": [
+            "CL",
+            "CT",
+            "CTY",
+            "FEA",
+            "MP0",
+            "RD",
+            "RL",
+            "RT"
+          ],
+          "edition": "e63dbe232de465c8b8230b985019174faa94d1e5c5c4631ff9bb5e4ed70c66ee",
+          "graphics": {
+            "atlas": false,
+            "fea_sha256": "c7126294ae1cc326fc85b824c9cd34d16a335b8a303ef10f1a6c9dc44a582101",
+            "lower_rows": 116090,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 43,
+            "upper_rows": 6383
+          },
+          "indexed": {
+            "bytes": 11751424,
+            "complete_h26_lab_roles": [
+              "CL",
+              "CT",
+              "CTY",
+              "FEA",
+              "MP0",
+              "RD",
+              "RL",
+              "RT"
+            ],
+            "confirmed_road_permissions": 0,
+            "cross_parcel_source_pairs": 1437,
+            "db_sha256": "0acc5cb9adeb5b0d0eeafef50da4cf6e390ddc73d077fe235a47d54f1f18f273",
+            "edition": "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538",
+            "fea": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+            "layout": "b",
+            "logical_sha256": "a88351c625f2aed3e06d3f72a7a32beef7689f3e51383decb3f3cbd879d02945",
+            "mp0": "db81009ec858a9b8cc331041b45a5677ea448f70f89081cd34710a8b78501c80",
+            "named_s7": 44204,
+            "native_accepted": 0,
+            "native_interparcel_transitions": 0,
+            "physical_s5": 116090,
+            "roads": 2976,
+            "scope": "H26 HISTORICAL / LAB / NON_DRIVABLE",
+            "source_geometry": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+            "source_nodes": 106061,
+            "source_occurrences": 114653
+          },
+          "native_accepted": 0,
+          "physical_query": {
+            "city": "KHARKIV",
+            "fea_label_matches": 1,
+            "fea_stroke_matches": 48,
+            "s7": 48,
+            "street": "KOSMICHNA"
+          },
+          "release": false,
+          "scope": "historical-h26/host-only",
+          "source_edition": "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538"
+        }
+      },
+      "logical_equivalent": true
+    },
+    "kharkiv": {
+      "actual_layout_remapping": {
+        "a_fields": "82555650375fe41b6832e37bdc36b64bc1a1adcd5b8e95bdd34c0f92f17019f7",
+        "b_fields": "e515cee1572c57a7572d62ce96a7f0ba4ac39fb95794057c86720d858069c3ff",
+        "logical_key_set_equal": true,
+        "logical_named_memberships_identical": true,
+        "named_rekeyed_s7_rows": 19322,
+        "physical_named_s7": 19420,
+        "physical_slot_rows": 215793,
+        "physically_rekeyed_slots": 214956,
+        "profile": "kharkiv",
+        "real_s8": 0,
+        "stock_seams": 0
+      },
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 181696,
+          "output_bytes": 39884983,
+          "wall_seconds": 2.314
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 181828,
+          "output_bytes": 41399913,
+          "wall_seconds": 2.338
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 181792,
+          "output_bytes": 39884983,
+          "wall_seconds": 2.051
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 181668,
+          "output_bytes": 41399913,
+          "wall_seconds": 1.975
+        }
+      },
+      "differential_vs_separate_provider_compiler": {
+        "a": {
+          "equal_directory": true,
+          "physical_S7_sha256": "12fa7ea9b3d2948c12e57777222c494a49d88a8775660e4f62fcbbfc4eeb0897",
+          "wire_bytes": 135940
+        },
+        "b": {
+          "equal_directory": true,
+          "physical_S7_sha256": "5c7434e477795b6595e5847b932836fb57ce18eefd1744fed492789b58d1152d",
+          "wire_bytes": 135940
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "fresh_complete_runs": 4,
+      "layouts": {
+        "a": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "350542f1ff2e6086c1e93c41164087173945d78bd515385c05edf6245f82289f",
+            "lower_rows": 200099,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 31,
+            "upper_rows": 5466
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "d3de239103dfb5cf78280257d1e635af30e6fa6cbb88f4395d0d903c27f218d0",
+          "layout": "a",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "kharkiv",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "19f6fa6c06697c33fc674ff9b615c4968b46dc4922a30e9bc60257a19a53c281",
+            "fields029": "82555650375fe41b6832e37bdc36b64bc1a1adcd5b8e95bdd34c0f92f17019f7",
+            "geometry": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+            "layout": "a",
+            "logical_sha256": "784b5305349c9bcc04b10a21459cbb9ef2cb6488360c7846672b1fc391f01dbf",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "kharkiv",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12079098,
+                  "name": "Харківська міська громада",
+                  "name:en": "Kharkiv Urban Hromada",
+                  "place": "municipality",
+                  "version": 10
+                },
+                "name": "Харків",
+                "name:en": "Kharkiv",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 3154746,
+                  "name": "Харків",
+                  "name:en": "Kharkiv",
+                  "place": "city",
+                  "version": 82
+                }
+              }
+            ],
+            "physical_pack_pin": "6070ad8009362a38b24f4cc1ef37069d94090d497237262900106d20d5bccd5a",
+            "physical_s7": 19420,
+            "physical_s7_reciprocal_copies": 2007,
+            "profile": "kharkiv",
+            "real_s8": 0,
+            "roads": 1283,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "source_named_edges": 17413,
+            "source_named_held": {},
+            "wire_sha256": "12fa7ea9b3d2948c12e57777222c494a49d88a8775660e4f62fcbbfc4eeb0897"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "6b08e6b46a45afe27b7868824558df99d772970150e8e8668d57be9bc02e20cf",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 1283,
+            "referenced_suffixes": 1,
+            "typ_sha256": "14a60c287082385afeb64afbf4d3703b9bdad67acc7f4148cc9fd75389886a82"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 7,
+              "old_s7": 6,
+              "rd_key": 0
+            }
+          ]
+        },
+        "b": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "350542f1ff2e6086c1e93c41164087173945d78bd515385c05edf6245f82289f",
+            "lower_rows": 200099,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 31,
+            "upper_rows": 5466
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "42e24f86ec76d220d8825cc3a5170338bd57e3453a841a7a03555bcc49ddec4d",
+          "layout": "b",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "kharkiv",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "19f6fa6c06697c33fc674ff9b615c4968b46dc4922a30e9bc60257a19a53c281",
+            "fields029": "e515cee1572c57a7572d62ce96a7f0ba4ac39fb95794057c86720d858069c3ff",
+            "geometry": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+            "layout": "b",
+            "logical_sha256": "784b5305349c9bcc04b10a21459cbb9ef2cb6488360c7846672b1fc391f01dbf",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "kharkiv",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12079098,
+                  "name": "Харківська міська громада",
+                  "name:en": "Kharkiv Urban Hromada",
+                  "place": "municipality",
+                  "version": 10
+                },
+                "name": "Харків",
+                "name:en": "Kharkiv",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 3154746,
+                  "name": "Харків",
+                  "name:en": "Kharkiv",
+                  "place": "city",
+                  "version": 82
+                }
+              }
+            ],
+            "physical_pack_pin": "6e18096ac83345dbf89e301b2abd4cf59f9857e8be43db333f65252abd9cd59a",
+            "physical_s7": 19420,
+            "physical_s7_reciprocal_copies": 2007,
+            "profile": "kharkiv",
+            "real_s8": 0,
+            "roads": 1283,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "source_named_edges": 17413,
+            "source_named_held": {},
+            "wire_sha256": "5c7434e477795b6595e5847b932836fb57ce18eefd1744fed492789b58d1152d"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "95d5963dc9c5d29b92db2e70cc66454df2705b09125a494db97441465a1d5f2f",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 1283,
+            "referenced_suffixes": 1,
+            "typ_sha256": "9b770510d2a6e14a43aa9262c491de37747d2b5dc59b55c11c61805891911a5c"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 7,
+              "old_s7": 6,
+              "rd_key": 0
+            }
+          ]
+        }
+      },
+      "logical_equivalent": true
+    },
+    "kryvyi-rih": {
+      "actual_layout_remapping": {
+        "a_fields": "b474c17fbea55e20740e7e62f12ca823e996004ae7cc6831a7c1020c4f5028cc",
+        "b_fields": "f514b6ee259b78067816a7275aef48743dc00b610b7eb6bca685ce552eb2a197",
+        "logical_key_set_equal": true,
+        "logical_named_memberships_identical": true,
+        "named_rekeyed_s7_rows": 16367,
+        "physical_named_s7": 16472,
+        "physical_slot_rows": 135807,
+        "physically_rekeyed_slots": 134424,
+        "profile": "kryvyi-rih",
+        "real_s8": 0,
+        "stock_seams": 0
+      },
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 117032,
+          "output_bytes": 25354265,
+          "wall_seconds": 1.712
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 117432,
+          "output_bytes": 25558860,
+          "wall_seconds": 1.873
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 117028,
+          "output_bytes": 25354265,
+          "wall_seconds": 1.275
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 117416,
+          "output_bytes": 25558860,
+          "wall_seconds": 1.809
+        }
+      },
+      "differential_vs_separate_provider_compiler": {
+        "a": {
+          "equal_directory": true,
+          "physical_S7_sha256": "3d294a724b5f59b28f40310ea370ea42f90b6ef694884c8a4483c8f4d7a3dd96",
+          "wire_bytes": 115304
+        },
+        "b": {
+          "equal_directory": true,
+          "physical_S7_sha256": "102a9f85b76640373c0ccf8470cd72b416427936e1e373262c97bfcfb3df9b8a",
+          "wire_bytes": 115304
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "fresh_complete_runs": 4,
+      "layouts": {
+        "a": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "d448612c77c81d4b581f6f037b7e5ed47b26c7e421addc1041b9613f9eb0e433",
+            "lower_rows": 123463,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 34,
+            "upper_rows": 2804
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "c74dfadd0beee79630581205a8c164d46633b07239a77e54d03797e9c1a043f8",
+          "layout": "a",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "kryvyi-rih",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "ec81edfafa1e2eb89051b50c79dbab666544197a5bd4349c7f082a2f3bb0666d",
+            "fields029": "b474c17fbea55e20740e7e62f12ca823e996004ae7cc6831a7c1020c4f5028cc",
+            "geometry": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+            "layout": "a",
+            "logical_sha256": "14d21ba45269830e1822a44d293150f9318ab8b12cab45b89719d828c1389ca1",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "kryvyi-rih",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12578206,
+                  "name": "Криворізька міська громада",
+                  "name:en": "Kryvyi Rih Urban Hromada",
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Кривий Ріг",
+                "name:en": "Kryvyi Rih",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1821193,
+                  "name": "Кривий Ріг",
+                  "name:en": "Kryvyi Rih",
+                  "place": "city",
+                  "version": 90
+                }
+              }
+            ],
+            "physical_pack_pin": "b313d478b79a1fc469480de7482f292949471b0067e4c5899ba096c72879ab9b",
+            "physical_s7": 16472,
+            "physical_s7_reciprocal_copies": 1874,
+            "profile": "kryvyi-rih",
+            "real_s8": 0,
+            "roads": 953,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "source_named_edges": 14598,
+            "source_named_held": {},
+            "wire_sha256": "3d294a724b5f59b28f40310ea370ea42f90b6ef694884c8a4483c8f4d7a3dd96"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "4f1fa4ef5918665f24b525fb5e799a973b60438f4089f0902ba2959c5b30415c",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 953,
+            "referenced_suffixes": 1,
+            "typ_sha256": "57129e4cc3ada56a54da0bd2c2f8a06c3ade83114c992ae15f2ff8d8550d86fb"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 6,
+              "old_s7": 5,
+              "rd_key": 0
+            }
+          ]
+        },
+        "b": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "d448612c77c81d4b581f6f037b7e5ed47b26c7e421addc1041b9613f9eb0e433",
+            "lower_rows": 123463,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 34,
+            "upper_rows": 2804
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "9c6d0330b4977a3ed1ff385dc052f59500fcea62fdc6721de38a479f6dfe5d71",
+          "layout": "b",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "kryvyi-rih",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "ec81edfafa1e2eb89051b50c79dbab666544197a5bd4349c7f082a2f3bb0666d",
+            "fields029": "f514b6ee259b78067816a7275aef48743dc00b610b7eb6bca685ce552eb2a197",
+            "geometry": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+            "layout": "b",
+            "logical_sha256": "14d21ba45269830e1822a44d293150f9318ab8b12cab45b89719d828c1389ca1",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "kryvyi-rih",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12578206,
+                  "name": "Криворізька міська громада",
+                  "name:en": "Kryvyi Rih Urban Hromada",
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Кривий Ріг",
+                "name:en": "Kryvyi Rih",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1821193,
+                  "name": "Кривий Ріг",
+                  "name:en": "Kryvyi Rih",
+                  "place": "city",
+                  "version": 90
+                }
+              }
+            ],
+            "physical_pack_pin": "e9a2bdc3e4baa72d24cd4d4b22cc9b8502bf3ba43b81d9260ddb7ba55b1cdf45",
+            "physical_s7": 16472,
+            "physical_s7_reciprocal_copies": 1874,
+            "profile": "kryvyi-rih",
+            "real_s8": 0,
+            "roads": 953,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "source_named_edges": 14598,
+            "source_named_held": {},
+            "wire_sha256": "102a9f85b76640373c0ccf8470cd72b416427936e1e373262c97bfcfb3df9b8a"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "a1986568181d06d60e8cf4cdf4688c080ad350edd9cd010108096040c858b4a3",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 953,
+            "referenced_suffixes": 1,
+            "typ_sha256": "5407f891f72618a6fce0c94093eb6f98f2dca3fee3cdcd61c950cd22c527b891"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 6,
+              "old_s7": 5,
+              "rd_key": 0
+            }
+          ]
+        }
+      },
+      "logical_equivalent": true
+    },
+    "multiregion-windows": {
+      "actual_layout_remapping": {
+        "a_fields": "5f8acbe8d09f213314ebed9cc56900c738509e546ae8f0eb79709305bf29241d",
+        "b_fields": "062e4bdc76744cb9e05c06de3f961365b908e8ad8ef8c563713099f069d05fcc",
+        "logical_key_set_equal": true,
+        "logical_named_memberships_identical": true,
+        "named_rekeyed_s7_rows": 54034,
+        "physical_named_s7": 54336,
+        "physical_slot_rows": 582648,
+        "physically_rekeyed_slots": 579056,
+        "profile": "multiregion-windows",
+        "real_s8": 0,
+        "stock_seams": 0
+      },
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 464640,
+          "output_bytes": 110862187,
+          "wall_seconds": 4.972
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 464636,
+          "output_bytes": 113142041,
+          "wall_seconds": 7.171
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 464616,
+          "output_bytes": 110862187,
+          "wall_seconds": 4.917
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 464556,
+          "output_bytes": 113142041,
+          "wall_seconds": 7.257
+        }
+      },
+      "differential_vs_separate_provider_compiler": {
+        "a": {
+          "equal_directory": true,
+          "physical_S7_sha256": "77e41561355cff51237648c3f3b4b79a336d49b95278256970563f0cb7b157b9",
+          "wire_bytes": 380352
+        },
+        "b": {
+          "equal_directory": true,
+          "physical_S7_sha256": "c7cd7020e456eb636af0880f60a0fc0a70ee1ae1e6405a15a9537b8a7c1ce5ed",
+          "wire_bytes": 380352
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "fresh_complete_runs": 4,
+      "layouts": {
+        "a": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "790f724e9fc6e228324d46feae1267bafbed06f58682d18389033108cd6cb6b6",
+            "lower_rows": 536697,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 106,
+            "upper_rows": 14105
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "c5b473c5d277fac11e3c3bf32788b67eeacac87e8a2b2ebac11cb9da1e25f2fd",
+          "layout": "a",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "multiregion-windows",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 4,
+            "complete_mp0": false,
+            "directory_sha256": "7021741165a978956ce5bf8aed5d3f69c64717320b5710bed964ab0f18d4d33b",
+            "fields029": "5f8acbe8d09f213314ebed9cc56900c738509e546ae8f0eb79709305bf29241d",
+            "geometry": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330",
+            "layout": "a",
+            "logical_sha256": "f614dd44d73dfc7b68fcbdbc8b06be5ebbe93b83c3222658b27fdbc33e87b92b",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "dnipro",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12617747,
+                  "name": "Дніпровська міська громада",
+                  "name:en": "Dnipro Urban Hromada",
+                  "place": "municipality",
+                  "version": 11
+                },
+                "name": "Дніпро",
+                "name:en": "Dnipro",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1017311,
+                  "name": "Дніпро",
+                  "name:en": "Dnipro",
+                  "place": "city",
+                  "version": 110
+                }
+              },
+              {
+                "city_key": "kharkiv",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12079098,
+                  "name": "Харківська міська громада",
+                  "name:en": "Kharkiv Urban Hromada",
+                  "place": "municipality",
+                  "version": 10
+                },
+                "name": "Харків",
+                "name:en": "Kharkiv",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 3154746,
+                  "name": "Харків",
+                  "name:en": "Kharkiv",
+                  "place": "city",
+                  "version": 82
+                }
+              },
+              {
+                "city_key": "kryvyi-rih",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12578206,
+                  "name": "Криворізька міська громада",
+                  "name:en": "Kryvyi Rih Urban Hromada",
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Кривий Ріг",
+                "name:en": "Kryvyi Rih",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1821193,
+                  "name": "Кривий Ріг",
+                  "name:en": "Kryvyi Rih",
+                  "place": "city",
+                  "version": 90
+                }
+              },
+              {
+                "city_key": "pisochyn",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 10665469,
+                  "name": "Пісочинська селищна громада",
+                  "name:en": null,
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Пісочин",
+                "name:en": "Pisochyn",
+                "settlement": {
+                  "alias_source": {
+                    "id": 337538934,
+                    "role": "label",
+                    "type": "node",
+                    "version": 46
+                  },
+                  "id": 3559942,
+                  "name": "Пісочин",
+                  "name:en": "Pisochyn",
+                  "place": "town",
+                  "version": 35
+                }
+              }
+            ],
+            "physical_pack_pin": "c3ec172c650a5faf1f4c4ff96935f870d120104fdf5ecfdf3cf4610fecc884aa",
+            "physical_s7": 54336,
+            "physical_s7_reciprocal_copies": 5756,
+            "profile": "multiregion-windows",
+            "real_s8": 0,
+            "roads": 3153,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "source_named_edges": 48580,
+            "source_named_held": {},
+            "wire_sha256": "77e41561355cff51237648c3f3b4b79a336d49b95278256970563f0cb7b157b9"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "c469f5a69a31b170f399b1c0e8bbb2b9eb0f60f62dc26b42f26c0d51dadbb229",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 3153,
+            "referenced_suffixes": 1,
+            "typ_sha256": "2a5329c0a46cb93038d9df4f61d1122dadcc00332319383cb604b25a6b01e995"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 58,
+              "old_s7": 53,
+              "rd_key": 0
+            },
+            {
+              "cty_id": 1,
+              "new_s7_including_copies": 7,
+              "old_s7": 6,
+              "rd_key": 884
+            },
+            {
+              "cty_id": 2,
+              "new_s7_including_copies": 6,
+              "old_s7": 5,
+              "rd_key": 2186
+            },
+            {
+              "cty_id": 3,
+              "new_s7_including_copies": 12,
+              "old_s7": 12,
+              "rd_key": 3139
+            }
+          ]
+        },
+        "b": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "790f724e9fc6e228324d46feae1267bafbed06f58682d18389033108cd6cb6b6",
+            "lower_rows": 536697,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 106,
+            "upper_rows": 14105
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "9d2e8907bfcc2e0afdc194fed52d4373977cc9a68964c636b8ac263fa4e38087",
+          "layout": "b",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "multiregion-windows",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 4,
+            "complete_mp0": false,
+            "directory_sha256": "7021741165a978956ce5bf8aed5d3f69c64717320b5710bed964ab0f18d4d33b",
+            "fields029": "062e4bdc76744cb9e05c06de3f961365b908e8ad8ef8c563713099f069d05fcc",
+            "geometry": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330",
+            "layout": "b",
+            "logical_sha256": "f614dd44d73dfc7b68fcbdbc8b06be5ebbe93b83c3222658b27fdbc33e87b92b",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "dnipro",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12617747,
+                  "name": "Дніпровська міська громада",
+                  "name:en": "Dnipro Urban Hromada",
+                  "place": "municipality",
+                  "version": 11
+                },
+                "name": "Дніпро",
+                "name:en": "Dnipro",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1017311,
+                  "name": "Дніпро",
+                  "name:en": "Dnipro",
+                  "place": "city",
+                  "version": 110
+                }
+              },
+              {
+                "city_key": "kharkiv",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12079098,
+                  "name": "Харківська міська громада",
+                  "name:en": "Kharkiv Urban Hromada",
+                  "place": "municipality",
+                  "version": 10
+                },
+                "name": "Харків",
+                "name:en": "Kharkiv",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 3154746,
+                  "name": "Харків",
+                  "name:en": "Kharkiv",
+                  "place": "city",
+                  "version": 82
+                }
+              },
+              {
+                "city_key": "kryvyi-rih",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 12578206,
+                  "name": "Криворізька міська громада",
+                  "name:en": "Kryvyi Rih Urban Hromada",
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Кривий Ріг",
+                "name:en": "Kryvyi Rih",
+                "settlement": {
+                  "alias_source": null,
+                  "id": 1821193,
+                  "name": "Кривий Ріг",
+                  "name:en": "Kryvyi Rih",
+                  "place": "city",
+                  "version": 90
+                }
+              },
+              {
+                "city_key": "pisochyn",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 10665469,
+                  "name": "Пісочинська селищна громада",
+                  "name:en": null,
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Пісочин",
+                "name:en": "Pisochyn",
+                "settlement": {
+                  "alias_source": {
+                    "id": 337538934,
+                    "role": "label",
+                    "type": "node",
+                    "version": 46
+                  },
+                  "id": 3559942,
+                  "name": "Пісочин",
+                  "name:en": "Pisochyn",
+                  "place": "town",
+                  "version": 35
+                }
+              }
+            ],
+            "physical_pack_pin": "61df64847b4da76a2a15177406aea292e4eca0d292c171c9566f7575ff8e124f",
+            "physical_s7": 54336,
+            "physical_s7_reciprocal_copies": 5756,
+            "profile": "multiregion-windows",
+            "real_s8": 0,
+            "roads": 3153,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "source_named_edges": 48580,
+            "source_named_held": {},
+            "wire_sha256": "c7cd7020e456eb636af0880f60a0fc0a70ee1ae1e6405a15a9537b8a7c1ce5ed"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "9a97c3392c1286bb3c59f12455e956b1964979070737bcc69882c1d458d3f5f6",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 3153,
+            "referenced_suffixes": 1,
+            "typ_sha256": "64bc2af655aa8834e724c352d8cdc522a5d689e4fbb42389fc2d51499048ea58"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 58,
+              "old_s7": 53,
+              "rd_key": 0
+            },
+            {
+              "cty_id": 1,
+              "new_s7_including_copies": 7,
+              "old_s7": 6,
+              "rd_key": 884
+            },
+            {
+              "cty_id": 2,
+              "new_s7_including_copies": 6,
+              "old_s7": 5,
+              "rd_key": 2186
+            },
+            {
+              "cty_id": 3,
+              "new_s7_including_copies": 12,
+              "old_s7": 12,
+              "rd_key": 3139
+            }
+          ]
+        }
+      },
+      "logical_equivalent": true
+    },
+    "pisochyn": {
+      "actual_layout_remapping": {
+        "a_fields": "7d56f4de2e7ae88b82306f3cf6e02b2338e01eff6e7eb21f740374fd5a340b88",
+        "b_fields": "98e51084889b9b0181faa565ecffdb7193fc5547cc9e62991bb1fef7fa52b048",
+        "logical_key_set_equal": true,
+        "logical_named_memberships_identical": true,
+        "named_rekeyed_s7_rows": 218,
+        "physical_named_s7": 218,
+        "physical_slot_rows": 24399,
+        "physically_rekeyed_slots": 24186,
+        "profile": "pisochyn",
+        "real_s8": 0,
+        "stock_seams": 0
+      },
+      "benchmarks": {
+        "1-a": {
+          "linux_process_peak_rss_kib": 38592,
+          "output_bytes": 4526408,
+          "wall_seconds": 0.365
+        },
+        "1-b": {
+          "linux_process_peak_rss_kib": 38604,
+          "output_bytes": 4547026,
+          "wall_seconds": 0.36
+        },
+        "2-a": {
+          "linux_process_peak_rss_kib": 38600,
+          "output_bytes": 4526408,
+          "wall_seconds": 0.339
+        },
+        "2-b": {
+          "linux_process_peak_rss_kib": 38604,
+          "output_bytes": 4547026,
+          "wall_seconds": 0.345
+        }
+      },
+      "differential_vs_separate_provider_compiler": {
+        "a": {
+          "equal_directory": true,
+          "physical_S7_sha256": "4457a81dc4b24f8ac47125ca46c0b31830a463ce2e70a0044e133ea414f98a98",
+          "wire_bytes": 1526
+        },
+        "b": {
+          "equal_directory": true,
+          "physical_S7_sha256": "759d2f43cc813edad55536ef41d05048aa06d7474d0df25452405dd0267086e6",
+          "wire_bytes": 1526
+        }
+      },
+      "fresh_byte_equivalent_repeats": true,
+      "fresh_complete_runs": 4,
+      "layouts": {
+        "a": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "fae26b751ad58f53b3d168d3c3c67aa1296bd495fe2e707aec6ccf3422dde10b",
+            "lower_rows": 22343,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 8,
+            "upper_rows": 666
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "0d03956bfa5e2a4e603d0aaf223c7dd8249400ba03a5216e1501fa184ce555a3",
+          "layout": "a",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "pisochyn",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "56aeaed09df7034510c9736bf7f954560ca13350ecf21e9421ab214dca7df276",
+            "fields029": "7d56f4de2e7ae88b82306f3cf6e02b2338e01eff6e7eb21f740374fd5a340b88",
+            "geometry": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+            "layout": "a",
+            "logical_sha256": "2157c9060a113cbb0f5d5d016a4bebad66f919d3dfe4c2ab72524a636b6f3fbd",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "pisochyn",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 10665469,
+                  "name": "Пісочинська селищна громада",
+                  "name:en": null,
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Пісочин",
+                "name:en": "Pisochyn",
+                "settlement": {
+                  "alias_source": {
+                    "id": 337538934,
+                    "role": "label",
+                    "type": "node",
+                    "version": 46
+                  },
+                  "id": 3559942,
+                  "name": "Пісочин",
+                  "name:en": "Pisochyn",
+                  "place": "town",
+                  "version": 35
+                }
+              }
+            ],
+            "physical_pack_pin": "8eeff964a751c2e43556c1d619541073c52618ce55ccad30e90f883ac622670f",
+            "physical_s7": 218,
+            "physical_s7_reciprocal_copies": 15,
+            "profile": "pisochyn",
+            "real_s8": 0,
+            "roads": 14,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "source_named_edges": 203,
+            "source_named_held": {},
+            "wire_sha256": "4457a81dc4b24f8ac47125ca46c0b31830a463ce2e70a0044e133ea414f98a98"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "c3203a62b43f3002ee2957de2bae88d68c24da91cc4b35d4e7c529fefc04fc20",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 14,
+            "referenced_suffixes": 1,
+            "typ_sha256": "96efa6d383898dc7d4dd7e41b4cf9b36a4d004d5f975488cc6b99360188dffa2"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 12,
+              "old_s7": 12,
+              "rd_key": 0
+            }
+          ]
+        },
+        "b": {
+          "coarse": {
+            "atlas": false,
+            "fea_sha256": "fae26b751ad58f53b3d168d3c3c67aa1296bd495fe2e707aec6ccf3422dde10b",
+            "lower_rows": 22343,
+            "oracle": "parametric seam fractions, midpoint ownership, source multiplicity vs actual L0; all records",
+            "upper_cells": 8,
+            "upper_rows": 666
+          },
+          "dated_mp0": "PARTIAL_FIELDS_ONLY",
+          "edition": "50cbcff80a598f8bf7ef43aace38f0835be020a3bb7a75fcf667c4fb7a13cb0f",
+          "layout": "b",
+          "native": 0,
+          "ordinary_full_roles": [
+            "CT",
+            "CL",
+            "RT",
+            "RL",
+            "RD",
+            "CTY",
+            "FEA"
+          ],
+          "profile": "pisochyn",
+          "real_s8": 0,
+          "release": false,
+          "relocation": {
+            "cities": 1,
+            "complete_mp0": false,
+            "directory_sha256": "56aeaed09df7034510c9736bf7f954560ca13350ecf21e9421ab214dca7df276",
+            "fields029": "98e51084889b9b0181faa565ecffdb7193fc5547cc9e62991bb1fef7fa52b048",
+            "geometry": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+            "layout": "b",
+            "logical_sha256": "2157c9060a113cbb0f5d5d016a4bebad66f919d3dfe4c2ab72524a636b6f3fbd",
+            "native": 0,
+            "ordinary_civic_roles": [
+              "CT",
+              "CL",
+              "RT",
+              "RL",
+              "RD",
+              "CTY"
+            ],
+            "owners": [
+              {
+                "city_key": "pisochyn",
+                "municipality": {
+                  "alias_source": null,
+                  "id": 10665469,
+                  "name": "Пісочинська селищна громада",
+                  "name:en": null,
+                  "place": "municipality",
+                  "version": 9
+                },
+                "name": "Пісочин",
+                "name:en": "Pisochyn",
+                "settlement": {
+                  "alias_source": {
+                    "id": 337538934,
+                    "role": "label",
+                    "type": "node",
+                    "version": 46
+                  },
+                  "id": 3559942,
+                  "name": "Пісочин",
+                  "name:en": "Pisochyn",
+                  "place": "town",
+                  "version": 35
+                }
+              }
+            ],
+            "physical_pack_pin": "e384a50a32f20743a50504c99c98229e4120039c11d6fb41d76b9af9a69c9d59",
+            "physical_s7": 218,
+            "physical_s7_reciprocal_copies": 15,
+            "profile": "pisochyn",
+            "real_s8": 0,
+            "roads": 14,
+            "route_permissions": 0,
+            "schema": "029/relocated-s7/1",
+            "scope": "qualified dated detached S7→S5 ordinary fields; NOT complete MP0",
+            "search_manifest": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "source_named_edges": 203,
+            "source_named_held": {},
+            "wire_sha256": "759d2f43cc813edad55536ef41d05048aa06d7474d0df25452405dd0267086e6"
+          },
+          "route_permissions": 0,
+          "source_search_pin": "eaab13c25fca4fde14577b9fece986b67996132b4e983a7f44248dc34496823e",
+          "supplemental_typ": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 14,
+            "referenced_suffixes": 1,
+            "typ_sha256": "5bfb9e47710a16addaf0fef8ec5ca4256f9bbc4e18d9faa5ec93e9d8bbad965a"
+          },
+          "verified_search_chains": [
+            {
+              "cty_id": 0,
+              "new_s7_including_copies": 12,
+              "old_s7": 12,
+              "rd_key": 0
+            }
+          ]
+        }
+      },
+      "logical_equivalent": true
+    }
+  }
+}

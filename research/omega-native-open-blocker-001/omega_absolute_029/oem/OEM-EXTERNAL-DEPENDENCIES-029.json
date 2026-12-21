@@ -1,0 +1,42 @@
+{
+  "campaign": 29,
+  "base": "29b423d5a8b19c26f1e965c06665a74b7aad80c8",
+  "dependencies": [
+    {
+      "id": "D1",
+      "needs": "Manufacturer equipment/serial-range or service revision applicability document for head, PCB, software and graphic configuration; VIN-filtered authorized lookup may resolve installed equipment but is not a PCB schematic.",
+      "route": "Opel authorized Legacy TIS/newEPC",
+      "unblocks": "specified physical configuration, not emulation"
+    },
+    {
+      "id": "D2",
+      "needs": "Factory wiring/application sheet for the matched CID, OEM harness, optical transport and any normally participating modules; qualified intact assembly or functioning stationary stand for original media.",
+      "route": "authorized service or integrated vehicle with its existing equipment",
+      "unblocks": "external graphical observation only"
+    },
+    {
+      "id": "D3",
+      "needs": "Controlled-release revision-specific schematic/address decoder contract, device semantics at first unknown board access, reset/clock/interrupt/memory arrangement, peripheral initialization and optical/display controller contracts; provenance, document issue and applicability.",
+      "route": "rights holder/authorized developer archive",
+      "unblocks": "documented emulator modelling; not needed just to observe an intact stock system"
+    },
+    {
+      "id": "D4",
+      "needs": "Authorized CE 2.12 SH-4 BSP or existing stock target with sanctioned native observation; two independent cold starts and traceable process/thread/service evidence",
+      "route": "authorized target lab",
+      "unblocks": "native OEM system context"
+    },
+    {
+      "id": "D5",
+      "needs": "Exact Siemens exported CE 2.12 SH-4 target SDK or authorized on-site compilation: compiler, linker, actual import libs, headers, CRT, license entitlement, identified host; two clean target builds for client.",
+      "route": "licensed OEM/developer lab; no public redistribution",
+      "unblocks": "target client build in lane 2; not necessary for original operator map display"
+    }
+  ],
+  "not_obtained": [
+    "qualified physical bench",
+    "revision-linked PCB specification",
+    "licensed matching BSP or SDK",
+    "two qualified native observations"
+  ]
+}

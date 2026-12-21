@@ -1,0 +1,32 @@
+{
+  "builds": {
+    "0": {
+      "manifest_sha256": "5331356297d0802ff75854f2c354a867880e41d2ecc23de665c47f4ebf85a660",
+      "typ_sha256": "f9e49e31eb07201e3be42d907c2e115ed3c945194771a2fbae030315fefaec22",
+      "physical_bytes": 115,
+      "logical_bytes": 148,
+      "rd_rl_rows_verified": 2976,
+      "referenced_suffixes": 1,
+      "empty_literal_only": true,
+      "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+      "native": false
+    },
+    "1": {
+      "manifest_sha256": "6b8a723fd030b14aceef1fbcce3892395b4ec8084b44f0ed34a7f5eb522521b0",
+      "typ_sha256": "b4193ca4d6a25d038785a1d8b7eb0d0cb33ee2f2637fecd367ce8bb114bac923",
+      "physical_bytes": 115,
+      "logical_bytes": 148,
+      "rd_rl_rows_verified": 2976,
+      "referenced_suffixes": 1,
+      "empty_literal_only": true,
+      "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+      "native": false
+    }
+  },
+  "valid_shaped_negatives": {
+    "nonempty_suffix_changes_wire_full_name": "suffix changes a verified full literal",
+    "other_valid_edition": "wrong TYP edition/count/extent"
+  },
+  "claim": "one explicitly empty suffix only, not native TYP, glyph or TYP for full new catalogues",
+  "outside_denominator_12": true
+}

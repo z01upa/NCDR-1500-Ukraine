@@ -1,0 +1,142 @@
+{
+  "classification": "REPLAY_BASELINE_NOT_NEW_FUNCTIONAL_TEST",
+  "different_edge_identity_proven_by_pack_hash": false,
+  "different_packed_bytes_between_editions": true,
+  "editions": {
+    "a": {
+      "bytes": 3287313,
+      "files": {
+        "DATA.PACK": [
+          3285884,
+          "eaf84de4aa446386262328f12d8468d8bd7b1f1fc1cf837e73f60f7b790d3ebe"
+        ],
+        "INDEX.JSON": [
+          1053,
+          "618e7934993588195795fe33663959a1293f60b3ca2a69697eec645758db1d44"
+        ],
+        "OFFLINE-EDITION.json": [
+          376,
+          "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0"
+        ]
+      },
+      "identical_repeats": true
+    },
+    "b": {
+      "bytes": 5162582,
+      "files": {
+        "DATA.PACK": [
+          5161153,
+          "d719a89b1ef877f19cd1a3afdb1cc439c5944f37714e6da0ffb80f77c8af2b25"
+        ],
+        "INDEX.JSON": [
+          1053,
+          "4a7122b7b90f6d096f5f8ac98f08b081c24922b854c48013de118b52c21b13f8"
+        ],
+        "OFFLINE-EDITION.json": [
+          376,
+          "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538"
+        ]
+      },
+      "identical_repeats": true
+    }
+  },
+  "logical_cross_edition_check": "inherited O28 reader, executed in both clean runs",
+  "native_accepted_roles": 0,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "omega029-h26-clean-replay/v1",
+  "timings": [
+    {
+      "assemble-a": {
+        "elapsed_s": 0.099,
+        "peak_process_rss_kib_linux": 20688
+      },
+      "assemble-b": {
+        "elapsed_s": 0.124,
+        "peak_process_rss_kib_linux": 21196
+      },
+      "fea-a": {
+        "elapsed_s": 1.07,
+        "peak_process_rss_kib_linux": 138072
+      },
+      "fea-b": {
+        "elapsed_s": 1.113,
+        "peak_process_rss_kib_linux": 138144
+      },
+      "mp0": {
+        "elapsed_s": 5.46,
+        "peak_process_rss_kib_linux": 419564
+      },
+      "search-a": {
+        "elapsed_s": 1.545,
+        "peak_process_rss_kib_linux": 241532
+      },
+      "search-b": {
+        "elapsed_s": 1.679,
+        "peak_process_rss_kib_linux": 243256
+      },
+      "street-a": {
+        "elapsed_s": 3.748,
+        "peak_process_rss_kib_linux": 193756
+      },
+      "street-b": {
+        "elapsed_s": 3.774,
+        "peak_process_rss_kib_linux": 195636
+      },
+      "view-a": {
+        "elapsed_s": 0.37,
+        "peak_process_rss_kib_linux": 28928
+      },
+      "view-b": {
+        "elapsed_s": 0.353,
+        "peak_process_rss_kib_linux": 28924
+      }
+    },
+    {
+      "assemble-a": {
+        "elapsed_s": 0.112,
+        "peak_process_rss_kib_linux": 20688
+      },
+      "assemble-b": {
+        "elapsed_s": 0.122,
+        "peak_process_rss_kib_linux": 21196
+      },
+      "fea-a": {
+        "elapsed_s": 1.191,
+        "peak_process_rss_kib_linux": 137952
+      },
+      "fea-b": {
+        "elapsed_s": 1.287,
+        "peak_process_rss_kib_linux": 138400
+      },
+      "mp0": {
+        "elapsed_s": 5.828,
+        "peak_process_rss_kib_linux": 419624
+      },
+      "search-a": {
+        "elapsed_s": 1.942,
+        "peak_process_rss_kib_linux": 241416
+      },
+      "search-b": {
+        "elapsed_s": 1.584,
+        "peak_process_rss_kib_linux": 243276
+      },
+      "street-a": {
+        "elapsed_s": 3.958,
+        "peak_process_rss_kib_linux": 193756
+      },
+      "street-b": {
+        "elapsed_s": 4.402,
+        "peak_process_rss_kib_linux": 195852
+      },
+      "view-a": {
+        "elapsed_s": 0.344,
+        "peak_process_rss_kib_linux": 28924
+      },
+      "view-b": {
+        "elapsed_s": 0.378,
+        "peak_process_rss_kib_linux": 28628
+      }
+    }
+  ],
+  "two_clean_runs": true
+}

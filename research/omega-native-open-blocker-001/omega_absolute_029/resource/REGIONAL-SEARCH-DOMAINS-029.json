@@ -1,0 +1,1284 @@
+{
+  "all_native": false,
+  "all_s8": 0,
+  "evidence": {
+    "dnipro": {
+      "checks": {
+        "S8": 0,
+        "ambiguous_bilingual_results_retained": 0,
+        "cross_owner_exact_Ukrainian_homonyms": 0,
+        "foreign_owner_negative_queries": 1768,
+        "logical_street_records": 884,
+        "native": false,
+        "physical_editions": [
+          {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "a6e41925f28a11da732bf3dbfce58514d25e9e6e7a52f4b527bafd1f67469849",
+            "manifest_sha256": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "native": false,
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322,
+            "s8": 0
+          },
+          {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "a6e41925f28a11da732bf3dbfce58514d25e9e6e7a52f4b527bafd1f67469849",
+            "manifest_sha256": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "native": false,
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322,
+            "s8": 0
+          }
+        ],
+        "physical_keys_changed_across_layouts": 16322,
+        "physical_s7_per_edition": 16322,
+        "profile": "dnipro",
+        "valid_bilingual_queries": 3536
+      },
+      "editions": {
+        "a": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "a",
+            "manifest": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "owners": {
+              "dnipro": 884
+            },
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 884,
+            "referenced_suffixes": 1,
+            "typ_sha256": "dbdba0971efca22b0223243a24db287faa745c1a575b257718f7c0a8b74b0eda"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "e63619e62509a050ddbae5531f034a572bd3659c308df8dc0d4d55a1117e1964",
+            "CT.NON_DRIVABLE.zip1": "20500dbaf96170ca84d7bb649427c7b632afbc64b9f66546614fbb8c8c91a311",
+            "CTY.NON_DRIVABLE.zip1": "c2f57eaae2a8d1aef22134be8991f565251d6d279e0185ef4e6f199bcb140ef0",
+            "EDITION.json": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "RD.NON_DRIVABLE.raw": "1766ace0f844c1962fe242bef74bccda72cb1739fecd430500c160786aef3a49",
+            "RL.NON_DRIVABLE.zip1": "94be781496105f712c73c82314d5b33db7d66d8c8e2e193e2db85cbb280eaec3",
+            "RT.NON_DRIVABLE.zip1": "85c143e5b31823e402228652c2452e6ce76c93a166e48df0b5bf723b35bd725c",
+            "S7-spans.json": "7258fadf30acd909c18993a4612602a2009b1170d336bc73227797adb59f30eb",
+            "S7.fragment": "8e71605b1215aefefcc25d4f4dc5e1a29187c6c1915206c855058d021fffda45",
+            "unicode-source.private.json": "0bdbeba30eab497ba5f15a283ce6b702172c71b786977dc2f1bc3c205385b451"
+          },
+          "search_bytes": 351586,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 4.502,
+              "log_sha256": "1122c92cd3a27b4e1c40961c9c55ad25767e25200fb7cc7a92a1e4a032b342f0",
+              "peak_rss_kib": 38700,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.909,
+              "log_sha256": "007709b875685ae2fa9a4f26eb12c587439e3dcabed7745dbaec648446f6db76",
+              "peak_rss_kib": 66732,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.259,
+              "log_sha256": "acba081ba134d365786abd332037dc51a8f1317689afec2b21ebd1dd2a1efaea",
+              "peak_rss_kib": 30908,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.097,
+              "log_sha256": "25f03e31e9b2629afd5e44114aa728ce3f997e4fe113b5d453377ca9c754060f",
+              "peak_rss_kib": 19192,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 4.168,
+              "log_sha256": "1122c92cd3a27b4e1c40961c9c55ad25767e25200fb7cc7a92a1e4a032b342f0",
+              "peak_rss_kib": 38724,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.515,
+              "log_sha256": "007709b875685ae2fa9a4f26eb12c587439e3dcabed7745dbaec648446f6db76",
+              "peak_rss_kib": 66748,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.328,
+              "log_sha256": "acba081ba134d365786abd332037dc51a8f1317689afec2b21ebd1dd2a1efaea",
+              "peak_rss_kib": 31016,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.092,
+              "log_sha256": "25f03e31e9b2629afd5e44114aa728ce3f997e4fe113b5d453377ca9c754060f",
+              "peak_rss_kib": 19288,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "a6e41925f28a11da732bf3dbfce58514d25e9e6e7a52f4b527bafd1f67469849",
+            "manifest_sha256": "435666000c1ff87ead31a337065a7763bc066a33748d0c9f0b2f41a2d2efbc5d",
+            "native": false,
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322,
+            "s8": 0
+          }
+        },
+        "b": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "b",
+            "manifest": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "owners": {
+              "dnipro": 884
+            },
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 884,
+            "referenced_suffixes": 1,
+            "typ_sha256": "36c1cf9f61692877c06b45f9eefd0e66ee149f0acbb5b66bbab6c3403109ac33"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "1f999ccb39ffdcd7b79c02fe3c2877fbe91d83faee99626bd139ca56fbcb9a33",
+            "CT.NON_DRIVABLE.zip1": "3c532e6c3608c95d098258e0c9c75154dc8b5043bd2984a64d4dc227b8d78414",
+            "CTY.NON_DRIVABLE.zip1": "0571d58251e5c91ac3da2f25781624307e935b15c9cdf537e236da80c5038043",
+            "EDITION.json": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "RD.NON_DRIVABLE.raw": "59466da7f1194c9351daccceee6ca6d4c0e83775fc893d814c9dc1d4bc390e95",
+            "RL.NON_DRIVABLE.zip1": "37b2de6f630a53047b99eb7cb4deba5e7689ba3f731beb8d56fad9ebca2e0a49",
+            "RT.NON_DRIVABLE.zip1": "dedd334af939eb79f3b72a41cd4bcea7b5686c921b18811a7d09cd8a1c8c2190",
+            "S7-spans.json": "1c2dee875dd684cd4677e28803b2b1f03b1e7f8cc3b00f8d26cdfd77695d45ed",
+            "S7.fragment": "2c863f0fa6e7f5821ca53f22693b8e9b2bb90c298a01fad0c998b3666e6f218d",
+            "unicode-source.private.json": "0bdbeba30eab497ba5f15a283ce6b702172c71b786977dc2f1bc3c205385b451"
+          },
+          "search_bytes": 351589,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 3.975,
+              "log_sha256": "2cc9c10d562c94fa8dac3060722d8f5d87069856d5f3cf84462a5cf3b54c65c8",
+              "peak_rss_kib": 38712,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.94,
+              "log_sha256": "66cc41879d6e30c0ed9b67b9e29f49f90b525f100e7d343cb36de365ea8b5842",
+              "peak_rss_kib": 66712,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.318,
+              "log_sha256": "1f396d78e80fdcac5547430a3ca02db3d7fc61b0cdb5c651ca691a094ce43dc7",
+              "peak_rss_kib": 30892,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.114,
+              "log_sha256": "a838bdeb229cb81f28ed7d587c53b84b953db5c82e4bffc4e4e29254f10a66c2",
+              "peak_rss_kib": 19196,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 4.884,
+              "log_sha256": "2cc9c10d562c94fa8dac3060722d8f5d87069856d5f3cf84462a5cf3b54c65c8",
+              "peak_rss_kib": 38700,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.838,
+              "log_sha256": "66cc41879d6e30c0ed9b67b9e29f49f90b525f100e7d343cb36de365ea8b5842",
+              "peak_rss_kib": 66544,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.261,
+              "log_sha256": "1f396d78e80fdcac5547430a3ca02db3d7fc61b0cdb5c651ca691a094ce43dc7",
+              "peak_rss_kib": 30896,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.09,
+              "log_sha256": "a838bdeb229cb81f28ed7d587c53b84b953db5c82e4bffc4e4e29254f10a66c2",
+              "peak_rss_kib": 19300,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "a6e41925f28a11da732bf3dbfce58514d25e9e6e7a52f4b527bafd1f67469849",
+            "manifest_sha256": "636e236f80f6933fbee288f12d6886944c3f946cc0d3bdf17e87075a6c3004f4",
+            "native": false,
+            "profile": "dnipro",
+            "rd": 884,
+            "s7": 16322,
+            "s8": 0
+          }
+        }
+      }
+    },
+    "kharkiv": {
+      "checks": {
+        "S8": 0,
+        "ambiguous_bilingual_results_retained": 0,
+        "cross_owner_exact_Ukrainian_homonyms": 0,
+        "foreign_owner_negative_queries": 2566,
+        "logical_street_records": 1283,
+        "native": false,
+        "physical_editions": [
+          {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "5ab88fd3deeb231422d4327fcac22db479aab91ef274b4a2090a553e651bb72b",
+            "manifest_sha256": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "native": false,
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413,
+            "s8": 0
+          },
+          {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "5ab88fd3deeb231422d4327fcac22db479aab91ef274b4a2090a553e651bb72b",
+            "manifest_sha256": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "native": false,
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413,
+            "s8": 0
+          }
+        ],
+        "physical_keys_changed_across_layouts": 17413,
+        "physical_s7_per_edition": 17413,
+        "profile": "kharkiv",
+        "valid_bilingual_queries": 5132
+      },
+      "editions": {
+        "a": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "a",
+            "manifest": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "owners": {
+              "kharkiv": 1283
+            },
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 1283,
+            "referenced_suffixes": 1,
+            "typ_sha256": "14a60c287082385afeb64afbf4d3703b9bdad67acc7f4148cc9fd75389886a82"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "07221f9a6ed0f06eacbbb8d5f0703926453c49a25c9b16302895a06a0731ab43",
+            "CT.NON_DRIVABLE.zip1": "390e194458790d325a9fa9d74e7f0d00457ce48de2f182c3e6e51c88a46f328c",
+            "CTY.NON_DRIVABLE.zip1": "1eee68962ca8b1592ba0b726f83208fe525131b07de6fe555329c0250e6a5dd4",
+            "EDITION.json": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "RD.NON_DRIVABLE.raw": "e79b8847ef8ab23747afba271e765ab0f30ac01c8318bfa185109784cbc6f5c6",
+            "RL.NON_DRIVABLE.zip1": "2d55d439c1d7f519bb88086ae73a473f0c451802203b1510014157d0febd3280",
+            "RT.NON_DRIVABLE.zip1": "ee47e353c85a327f4ff024ed6eb7aee7c754240dffc2add4dbd0bc3f1318b409",
+            "S7-spans.json": "20f675fef650393794ea15ca0ee3773d358dc5e0d1acad118951e538f52ccbb6",
+            "S7.fragment": "3df5a42c1d89041d3b110754248a4722ffbe06bef8f0805a6125c2fbeba21f1f",
+            "unicode-source.private.json": "f59c2318f4ebaeaffbf2a30e0ea10b731af486436295c0b48387827eb00fecc2"
+          },
+          "search_bytes": 443774,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 5.224,
+              "log_sha256": "479b0d7d5c1924a84bbe5844204dc10d0815fbc3f718d082b60c8bd5b37b330c",
+              "peak_rss_kib": 38988,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.349,
+              "log_sha256": "2e7e84135a05003b13d4ba3becec2d488ed059f74f8c16fb8cbd522592e9c2d1",
+              "peak_rss_kib": 67344,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.456,
+              "log_sha256": "9eeef449de4a57358af24fcfaa191a098411f4a9e0b9e8cc2220241bb8e5e227",
+              "peak_rss_kib": 33016,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.1,
+              "log_sha256": "ac3af30ea48b2a99c09ca13d20d9e1d3ad27672d8d94b130154cc8b80804b30b",
+              "peak_rss_kib": 19192,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 4.359,
+              "log_sha256": "479b0d7d5c1924a84bbe5844204dc10d0815fbc3f718d082b60c8bd5b37b330c",
+              "peak_rss_kib": 38876,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.688,
+              "log_sha256": "2e7e84135a05003b13d4ba3becec2d488ed059f74f8c16fb8cbd522592e9c2d1",
+              "peak_rss_kib": 67472,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.361,
+              "log_sha256": "9eeef449de4a57358af24fcfaa191a098411f4a9e0b9e8cc2220241bb8e5e227",
+              "peak_rss_kib": 32964,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.1,
+              "log_sha256": "ac3af30ea48b2a99c09ca13d20d9e1d3ad27672d8d94b130154cc8b80804b30b",
+              "peak_rss_kib": 19300,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "5ab88fd3deeb231422d4327fcac22db479aab91ef274b4a2090a553e651bb72b",
+            "manifest_sha256": "6cd49f52242237ad498b6d9764c6ddd13d48b60237949dd70f63df674c87026d",
+            "native": false,
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413,
+            "s8": 0
+          }
+        },
+        "b": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "b",
+            "manifest": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "owners": {
+              "kharkiv": 1283
+            },
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 1283,
+            "referenced_suffixes": 1,
+            "typ_sha256": "9b770510d2a6e14a43aa9262c491de37747d2b5dc59b55c11c61805891911a5c"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "e0dec348f458965d18ad958e8e45c30edb5dcad648e930b3940e3ec66ff816b0",
+            "CT.NON_DRIVABLE.zip1": "e301669030113e90c987842e53f3a118f8cf3eeb0e49a45fb0968f181dd112ca",
+            "CTY.NON_DRIVABLE.zip1": "96667d4a464cb8835df914a147b56d681dcfd62674eab2c734ebee813fc92482",
+            "EDITION.json": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "RD.NON_DRIVABLE.raw": "a57abe9c32479333669621d8d553d7ecb29ca229d51057b6fce2bf3d6a24f626",
+            "RL.NON_DRIVABLE.zip1": "5d8f2370412144112174dc39bea1257aba5ff9c5cba0cfcef5bc4aaf9aee01d2",
+            "RT.NON_DRIVABLE.zip1": "ae7160fa036d8534ce4602991bbd9b6e4158be3b0b93117991dbabeb872aa5fc",
+            "S7-spans.json": "54bc1d23ce00574012c87bf1665faaf5c53df8d36dba14a7700e90bbee6bcbe2",
+            "S7.fragment": "b1e8ffb6eceb0c21e98fe4c5de44faae5afc29bda1ecf98f9b875088467983b9",
+            "unicode-source.private.json": "f59c2318f4ebaeaffbf2a30e0ea10b731af486436295c0b48387827eb00fecc2"
+          },
+          "search_bytes": 443736,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 5.025,
+              "log_sha256": "717ed0aae84120a17ac7652f8280da6fe6910c22731bc416e019dfa4672de5c8",
+              "peak_rss_kib": 38924,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.441,
+              "log_sha256": "97ebca6ce45fc94af7fbd140abd7802166737cfcb0334e78c65fbabf3bb12d78",
+              "peak_rss_kib": 67492,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.456,
+              "log_sha256": "bf9182b41e5c86ebe2657b01fe1d94d39e7efbefe2b66d14d2c50f06e0d8e098",
+              "peak_rss_kib": 32888,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.073,
+              "log_sha256": "5222a155c46e161f6dda522e402852cb4b2e2c8c91c53c4eb008e47808aade71",
+              "peak_rss_kib": 19188,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 4.452,
+              "log_sha256": "717ed0aae84120a17ac7652f8280da6fe6910c22731bc416e019dfa4672de5c8",
+              "peak_rss_kib": 38876,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 2.855,
+              "log_sha256": "97ebca6ce45fc94af7fbd140abd7802166737cfcb0334e78c65fbabf3bb12d78",
+              "peak_rss_kib": 67472,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.333,
+              "log_sha256": "bf9182b41e5c86ebe2657b01fe1d94d39e7efbefe2b66d14d2c50f06e0d8e098",
+              "peak_rss_kib": 33224,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.096,
+              "log_sha256": "5222a155c46e161f6dda522e402852cb4b2e2c8c91c53c4eb008e47808aade71",
+              "peak_rss_kib": 19296,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "5ab88fd3deeb231422d4327fcac22db479aab91ef274b4a2090a553e651bb72b",
+            "manifest_sha256": "cfb7e3c6360a63dcbb07235e5e5888d516e95fb6def7527516cfea70809c887a",
+            "native": false,
+            "profile": "kharkiv",
+            "rd": 1283,
+            "s7": 17413,
+            "s8": 0
+          }
+        }
+      }
+    },
+    "kryvyi-rih": {
+      "checks": {
+        "S8": 0,
+        "ambiguous_bilingual_results_retained": 0,
+        "cross_owner_exact_Ukrainian_homonyms": 0,
+        "foreign_owner_negative_queries": 1906,
+        "logical_street_records": 953,
+        "native": false,
+        "physical_editions": [
+          {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "60a6d25a07068de439abbf3fdaadade598f7d0fb8297cce298f23813f526c2da",
+            "manifest_sha256": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "native": false,
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598,
+            "s8": 0
+          },
+          {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "60a6d25a07068de439abbf3fdaadade598f7d0fb8297cce298f23813f526c2da",
+            "manifest_sha256": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "native": false,
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598,
+            "s8": 0
+          }
+        ],
+        "physical_keys_changed_across_layouts": 14598,
+        "physical_s7_per_edition": 14598,
+        "profile": "kryvyi-rih",
+        "valid_bilingual_queries": 3812
+      },
+      "editions": {
+        "a": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "a",
+            "manifest": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "owners": {
+              "kryvyi-rih": 953
+            },
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 953,
+            "referenced_suffixes": 1,
+            "typ_sha256": "57129e4cc3ada56a54da0bd2c2f8a06c3ade83114c992ae15f2ff8d8550d86fb"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "f96ec922abc32f1eaa4913ed038025a54e6f54b5b36bcb5a69b0913f503ab385",
+            "CT.NON_DRIVABLE.zip1": "7d75d2baea2b905ea183cb26075ac3ca768792408c5990645d52e6fe5f4ccaca",
+            "CTY.NON_DRIVABLE.zip1": "f3b6c686b70ecf39d1c8778c6cd8eed4b97dd4a590799bb6b9d17c7ac73445da",
+            "EDITION.json": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "RD.NON_DRIVABLE.raw": "1cd292f48df9ad45bd699be6df06be77d9402beb5932411c333ba5d00ae17ffc",
+            "RL.NON_DRIVABLE.zip1": "bf036b2bd721b201a44317fcc77865faac471a8f61105ec6b1977c8f52fad2b6",
+            "RT.NON_DRIVABLE.zip1": "ed463218decc7f5ab3728e02374c9013c2095c20da90112faf2949d0e4122d7d",
+            "S7-spans.json": "fcd0e0cb1143e88b7d14b99af48b688a7b1eb4e0dc11c88522372a20084b2f29",
+            "S7.fragment": "60c42d61e06abcce0122dae61270fa09c03286dde146f4c7d0257e246724acb1",
+            "unicode-source.private.json": "4a0d335a8de12928e36c3dc351be0df1831e8186e4037da72a88c2f00605622d"
+          },
+          "search_bytes": 330640,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 2.358,
+              "log_sha256": "01dd344397bc023da7f22ef6de13f053fa262f1e576a9461fc1e8f2033d73892",
+              "peak_rss_kib": 36864,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.737,
+              "log_sha256": "656271c2f824f08d655505f01b5f8d4f9b5d1c4852af51a4a37eb5100dc8de0b",
+              "peak_rss_kib": 63500,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.257,
+              "log_sha256": "9943ec7f5c3ec4eeb357ac5b1cdab52e54b9555b7cac1b8b62f680b9b6513d06",
+              "peak_rss_kib": 30192,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.063,
+              "log_sha256": "6b595e97b151b9da52168ed714cca383d2789afa4a8fca68aecc0358bf573b12",
+              "peak_rss_kib": 19296,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 3.008,
+              "log_sha256": "01dd344397bc023da7f22ef6de13f053fa262f1e576a9461fc1e8f2033d73892",
+              "peak_rss_kib": 36708,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.578,
+              "log_sha256": "656271c2f824f08d655505f01b5f8d4f9b5d1c4852af51a4a37eb5100dc8de0b",
+              "peak_rss_kib": 63860,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.355,
+              "log_sha256": "9943ec7f5c3ec4eeb357ac5b1cdab52e54b9555b7cac1b8b62f680b9b6513d06",
+              "peak_rss_kib": 30356,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.094,
+              "log_sha256": "6b595e97b151b9da52168ed714cca383d2789afa4a8fca68aecc0358bf573b12",
+              "peak_rss_kib": 19056,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "60a6d25a07068de439abbf3fdaadade598f7d0fb8297cce298f23813f526c2da",
+            "manifest_sha256": "c43b46babe1e12395335e9a7e5090c9e6e29332319be724d6aacb75289d0639d",
+            "native": false,
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598,
+            "s8": 0
+          }
+        },
+        "b": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "b",
+            "manifest": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "owners": {
+              "kryvyi-rih": 953
+            },
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 953,
+            "referenced_suffixes": 1,
+            "typ_sha256": "5407f891f72618a6fce0c94093eb6f98f2dca3fee3cdcd61c950cd22c527b891"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "f8b9f889e635cbdc74b22a03c7d82754e4f0d2430f5cd8bb529bdc959cdb4ed5",
+            "CT.NON_DRIVABLE.zip1": "1f55c68dd4d481741134214add983afb022a67c5ebc5d7bc9298a089929dc92f",
+            "CTY.NON_DRIVABLE.zip1": "e7b8b236d78a442d03669c58b06d68ccdec138903a370c3eb117ac7b805005cc",
+            "EDITION.json": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "RD.NON_DRIVABLE.raw": "a43e73e60bc5c2ae7ba72b3a6b6ad9447809d6774ccd814430154fae2a59c7b2",
+            "RL.NON_DRIVABLE.zip1": "ed0f948b7daa7a1c00087794e9747cea141974aebddea71c11c7cc758392ed35",
+            "RT.NON_DRIVABLE.zip1": "b14313e7c6fb0b9512cb847eed8fd34461b1dd7de7c024ff60d38deaff7f0bd5",
+            "S7-spans.json": "c14a207a8e3ba2dbecbd9747a18b6478b4ff19fe5668da7d311095b9df2c4919",
+            "S7.fragment": "e48655a55e7cbc027d499976afb38cfd00f427352bd500f3cf51c62d40727793",
+            "unicode-source.private.json": "4a0d335a8de12928e36c3dc351be0df1831e8186e4037da72a88c2f00605622d"
+          },
+          "search_bytes": 330544,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 2.435,
+              "log_sha256": "477d01fe586e4b752855ebab90ed738462a834913f55a8793e9c105508cb5414",
+              "peak_rss_kib": 36896,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.706,
+              "log_sha256": "f5a215f7ee96bb9310de8e1930aa228b4af332da8b439d1a68ba1eda3ef61bc1",
+              "peak_rss_kib": 63392,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.244,
+              "log_sha256": "c9f657c0573d1adb5c633ef3c98513b17ea4196f265971387894cac914574165",
+              "peak_rss_kib": 30324,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.088,
+              "log_sha256": "3ac6fc321f78efbec8363917bbc435d476b1771f76a283cbad48bdb065dcfc1f",
+              "peak_rss_kib": 19296,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 2.874,
+              "log_sha256": "477d01fe586e4b752855ebab90ed738462a834913f55a8793e9c105508cb5414",
+              "peak_rss_kib": 36832,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 1.576,
+              "log_sha256": "f5a215f7ee96bb9310de8e1930aa228b4af332da8b439d1a68ba1eda3ef61bc1",
+              "peak_rss_kib": 63476,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.206,
+              "log_sha256": "c9f657c0573d1adb5c633ef3c98513b17ea4196f265971387894cac914574165",
+              "peak_rss_kib": 30484,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.085,
+              "log_sha256": "3ac6fc321f78efbec8363917bbc435d476b1771f76a283cbad48bdb065dcfc1f",
+              "peak_rss_kib": 19052,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "60a6d25a07068de439abbf3fdaadade598f7d0fb8297cce298f23813f526c2da",
+            "manifest_sha256": "46a9781fb8d6ed74faaff922ec51748eed3a32a9dfa167fe886ae6e84cdfb452",
+            "native": false,
+            "profile": "kryvyi-rih",
+            "rd": 953,
+            "s7": 14598,
+            "s8": 0
+          }
+        }
+      }
+    },
+    "multiregion-windows": {
+      "checks": {
+        "S8": 0,
+        "ambiguous_bilingual_results_retained": 0,
+        "cross_owner_exact_Ukrainian_homonyms": 323,
+        "foreign_owner_negative_queries": 6306,
+        "logical_street_records": 3153,
+        "native": false,
+        "physical_editions": [
+          {
+            "city_domains": 4,
+            "layout": "a",
+            "logical_bindings_sha256": "f0a3b8402ecd801427a959024e0368a4308ef10caec66742f38ae9c974d0ca15",
+            "manifest_sha256": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "native": false,
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580,
+            "s8": 0
+          },
+          {
+            "city_domains": 4,
+            "layout": "b",
+            "logical_bindings_sha256": "f0a3b8402ecd801427a959024e0368a4308ef10caec66742f38ae9c974d0ca15",
+            "manifest_sha256": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "native": false,
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580,
+            "s8": 0
+          }
+        ],
+        "physical_keys_changed_across_layouts": 48580,
+        "physical_s7_per_edition": 48580,
+        "profile": "multiregion-windows",
+        "valid_bilingual_queries": 12612
+      },
+      "editions": {
+        "a": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "a",
+            "manifest": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "owners": {
+              "dnipro": 884,
+              "kharkiv": 1302,
+              "kryvyi-rih": 953,
+              "pisochyn": 14
+            },
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 3153,
+            "referenced_suffixes": 1,
+            "typ_sha256": "2a5329c0a46cb93038d9df4f61d1122dadcc00332319383cb604b25a6b01e995"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "148aeb03e2315a72f2ae3fe75863b7cc963383056321967a82daaff277f55259",
+            "CT.NON_DRIVABLE.zip1": "fee8914021920a712a2128e29786e999341b81514d4d4209a9ad7f4ac821d9b0",
+            "CTY.NON_DRIVABLE.zip1": "fed7612b6bf90c4e24daea32cc687bf7d138126d78c970388e1f913492de8fed",
+            "EDITION.json": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "RD.NON_DRIVABLE.raw": "749d7069335aff67cc514dbc01320784430bae9fe0b0af8246017181b2d98301",
+            "RL.NON_DRIVABLE.zip1": "c33b5e949bfe62d5aa15925e78e686e664dea7539ac47a00c149246d6eac2c72",
+            "RT.NON_DRIVABLE.zip1": "87257d97bf02a45af31246692200a70288f3ea43ac5ac4360faf20a31fbac05a",
+            "S7-spans.json": "818916a1525c60cdd380b389f8ddab18a9f82560b830f1f7210e0d7d9fa77443",
+            "S7.fragment": "34f32c4aa5ef3fa14180b3bbbbe9458a15c8f9e38a29d2f6af2395dafc1d66a6",
+            "unicode-source.private.json": "0b189e9d58490c93f7d4e736ff5814a810b63ee32c613165c8026f9cbd60c34d"
+          },
+          "search_bytes": 1135402,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 13.292,
+              "log_sha256": "57dbc7fca4fbbb50ea7de01bd68009559a2858fa81facbebfb7334d6a0a0d2eb",
+              "peak_rss_kib": 79084,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 5.87,
+              "log_sha256": "61cd694751aa943f7a6f67bd04d19b94df13962ca7844a41f1ea82b35e524f2c",
+              "peak_rss_kib": 92300,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.592,
+              "log_sha256": "e0d078ac6199a36df0c2477f4075efc51affb606f18f600c4f312377fdf30156",
+              "peak_rss_kib": 55568,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.084,
+              "log_sha256": "460d978b9eba2efcea506f9039addb83fd6be7a4922cd19327ef2351be31122d",
+              "peak_rss_kib": 19704,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 13.351,
+              "log_sha256": "57dbc7fca4fbbb50ea7de01bd68009559a2858fa81facbebfb7334d6a0a0d2eb",
+              "peak_rss_kib": 79128,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 6.462,
+              "log_sha256": "61cd694751aa943f7a6f67bd04d19b94df13962ca7844a41f1ea82b35e524f2c",
+              "peak_rss_kib": 92288,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.811,
+              "log_sha256": "e0d078ac6199a36df0c2477f4075efc51affb606f18f600c4f312377fdf30156",
+              "peak_rss_kib": 55332,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.088,
+              "log_sha256": "460d978b9eba2efcea506f9039addb83fd6be7a4922cd19327ef2351be31122d",
+              "peak_rss_kib": 19676,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 4,
+            "layout": "a",
+            "logical_bindings_sha256": "f0a3b8402ecd801427a959024e0368a4308ef10caec66742f38ae9c974d0ca15",
+            "manifest_sha256": "e47c5f1d8f1d4cfe7d58ffcbb627d65d74d00529a9a8d620be42dbe394db78d6",
+            "native": false,
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580,
+            "s8": 0
+          }
+        },
+        "b": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "b",
+            "manifest": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "owners": {
+              "dnipro": 884,
+              "kharkiv": 1302,
+              "kryvyi-rih": 953,
+              "pisochyn": 14
+            },
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 3153,
+            "referenced_suffixes": 1,
+            "typ_sha256": "64bc2af655aa8834e724c352d8cdc522a5d689e4fbb42389fc2d51499048ea58"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "2ea0b55feb0288f3643733aecc2cc8ed963b91df9d9f9295d29dbcf527e6a172",
+            "CT.NON_DRIVABLE.zip1": "9f0bd75d3c8deb97949b76801a3da0729aecccc22744040aa09ba7d879d5510b",
+            "CTY.NON_DRIVABLE.zip1": "71f2df0a770242601986f4b80a1f8f7c3fc1a418424458abcef189979406afb8",
+            "EDITION.json": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "RD.NON_DRIVABLE.raw": "828c9807090100774c99aa21468c211dc81cdbc5db036f55b9f7176cfca9d73e",
+            "RL.NON_DRIVABLE.zip1": "75b7a4df9b57a53c266c905cd0d4297c29ae345ea3003a7403daeb5e58e7027f",
+            "RT.NON_DRIVABLE.zip1": "283a387ffefdc0287968c296dcf2b833d5a269b041a607db78558a81edc52b49",
+            "S7-spans.json": "d0d767e511f0fb9499731ca2e0b701dab93f35ef21fd60c1e495677f00b7c061",
+            "S7.fragment": "f1252e775486da9033fb3c7045bd4e1717e3d89e2da299dc22024f081969e200",
+            "unicode-source.private.json": "0b189e9d58490c93f7d4e736ff5814a810b63ee32c613165c8026f9cbd60c34d"
+          },
+          "search_bytes": 1134949,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 13.444,
+              "log_sha256": "a5968dd20a22ac7d01af2185f79ebaca4ee66ddda0445538f92fb1351be82a25",
+              "peak_rss_kib": 79120,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 5.614,
+              "log_sha256": "a058d1e9337ed0ceeefd4f620ac9691ba2c9bba5f96f5f34311cabb773c126ef",
+              "peak_rss_kib": 92280,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.602,
+              "log_sha256": "0558b40f428597165b0fc58ea4f9375d39be0d7217397599274f1ca7f16ef75d",
+              "peak_rss_kib": 55716,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.065,
+              "log_sha256": "ab8aaaec96246b1763d2cd2e31bcf16a47eb7a61f913b10419fb7959a241dc62",
+              "peak_rss_kib": 19684,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 11.69,
+              "log_sha256": "a5968dd20a22ac7d01af2185f79ebaca4ee66ddda0445538f92fb1351be82a25",
+              "peak_rss_kib": 79128,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 6.631,
+              "log_sha256": "a058d1e9337ed0ceeefd4f620ac9691ba2c9bba5f96f5f34311cabb773c126ef",
+              "peak_rss_kib": 92296,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.77,
+              "log_sha256": "0558b40f428597165b0fc58ea4f9375d39be0d7217397599274f1ca7f16ef75d",
+              "peak_rss_kib": 55640,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.085,
+              "log_sha256": "ab8aaaec96246b1763d2cd2e31bcf16a47eb7a61f913b10419fb7959a241dc62",
+              "peak_rss_kib": 19676,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 4,
+            "layout": "b",
+            "logical_bindings_sha256": "f0a3b8402ecd801427a959024e0368a4308ef10caec66742f38ae9c974d0ca15",
+            "manifest_sha256": "ed0ec26a3a6ae47d325f8428d199bfb6fb7f3314f1f86b9720001f0e339f9c08",
+            "native": false,
+            "profile": "multiregion-windows",
+            "rd": 3153,
+            "s7": 48580,
+            "s8": 0
+          }
+        }
+      }
+    },
+    "pisochyn": {
+      "checks": {
+        "S8": 0,
+        "ambiguous_bilingual_results_retained": 0,
+        "cross_owner_exact_Ukrainian_homonyms": 0,
+        "foreign_owner_negative_queries": 28,
+        "logical_street_records": 14,
+        "native": false,
+        "physical_editions": [
+          {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "e836976621a95b99e8196eb4f4ac1a8c51deeb02eeb5b9931d3e9d563189b81f",
+            "manifest_sha256": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "native": false,
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203,
+            "s8": 0
+          },
+          {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "e836976621a95b99e8196eb4f4ac1a8c51deeb02eeb5b9931d3e9d563189b81f",
+            "manifest_sha256": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "native": false,
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203,
+            "s8": 0
+          }
+        ],
+        "physical_keys_changed_across_layouts": 203,
+        "physical_s7_per_edition": 203,
+        "profile": "pisochyn",
+        "valid_bilingual_queries": 56
+      },
+      "editions": {
+        "a": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "a",
+            "manifest": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "owners": {
+              "pisochyn": 14
+            },
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 14,
+            "referenced_suffixes": 1,
+            "typ_sha256": "96efa6d383898dc7d4dd7e41b4cf9b36a4d004d5f975488cc6b99360188dffa2"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "e99fd166b0a649bbbdf84bbcd91733c1881bf0b47c88ed7c7069624ac21d0670",
+            "CT.NON_DRIVABLE.zip1": "d9e04a2f0d6d797a8d41dde5f2e8893edb7092f31de06b64089f7a81f5905023",
+            "CTY.NON_DRIVABLE.zip1": "61833c6a88f3b1bb654bb97d00c27965de9f4abe0c3baf90710c3667f524a747",
+            "EDITION.json": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "RD.NON_DRIVABLE.raw": "04298991d8a01206d527e968e724eab5f3d3b20161cbb39dc6c751bc2cd0df67",
+            "RL.NON_DRIVABLE.zip1": "8bab621b5bcee686111eb6a6c620b589d25b743d6c41acb0a70033ad03bfb664",
+            "RT.NON_DRIVABLE.zip1": "d6aaf6dd4f3c860d848b2b9325965309bec3c3b93678cb35d338e518bf77781f",
+            "S7-spans.json": "5281f42673f92f35d3a6b6afcc1e15c9422497ae9e228bca8034dce5d718cd33",
+            "S7.fragment": "072df488dc92f932fa856fb3d1d09b6259e2c2aab5a8c3edf6f0872eff6ade1e",
+            "unicode-source.private.json": "4ef39e6aab75efd442b09b9eb88fcf846ae2dcc39f7f9c100f503badf2208847"
+          },
+          "search_bytes": 7378,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 0.579,
+              "log_sha256": "f5dd6c43d7f270aa23738d74846cd23030dc2aa3da43c971897a6cd16cdcb3d6",
+              "peak_rss_kib": 24328,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 0.347,
+              "log_sha256": "ecd39021e132ff6abec6e2d8b21b89ae0f961e5c85c0415d2a478ff9bda25501",
+              "peak_rss_kib": 55072,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.106,
+              "log_sha256": "ae33ad31d3bb7a606be6d196599ccc5cf0bf81f2b7e732b1c0b12a51a8975ca8",
+              "peak_rss_kib": 19784,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.096,
+              "log_sha256": "f853473799f75e751f50378d1c1ef7220675785c6288d9ce198ac1cc0c626671",
+              "peak_rss_kib": 19184,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 0.664,
+              "log_sha256": "f5dd6c43d7f270aa23738d74846cd23030dc2aa3da43c971897a6cd16cdcb3d6",
+              "peak_rss_kib": 24272,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 0.398,
+              "log_sha256": "ecd39021e132ff6abec6e2d8b21b89ae0f961e5c85c0415d2a478ff9bda25501",
+              "peak_rss_kib": 55072,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.092,
+              "log_sha256": "ae33ad31d3bb7a606be6d196599ccc5cf0bf81f2b7e732b1c0b12a51a8975ca8",
+              "peak_rss_kib": 19788,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.083,
+              "log_sha256": "f853473799f75e751f50378d1c1ef7220675785c6288d9ce198ac1cc0c626671",
+              "peak_rss_kib": 19180,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "a",
+            "logical_bindings_sha256": "e836976621a95b99e8196eb4f4ac1a8c51deeb02eeb5b9931d3e9d563189b81f",
+            "manifest_sha256": "348acb40f8612f5d2e5398464764fe6b2b981be06c5b038ac15966b952f084e6",
+            "native": false,
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203,
+            "s8": 0
+          }
+        },
+        "b": {
+          "build": {
+            "checks": "pending independent readback",
+            "held_domains": [],
+            "layout": "b",
+            "manifest": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "owners": {
+              "pisochyn": 14
+            },
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203
+          },
+          "clean_builds_comparison": "ALL actual field, search and TYP files byte-identical",
+          "companion": {
+            "cross_resource_scope": "RD+RL exact full labels; no PDX/IOF/IL coverage",
+            "empty_literal_only": true,
+            "logical_bytes": 148,
+            "manifest_sha256": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "native": false,
+            "physical_bytes": 115,
+            "rd_rl_rows_verified": 14,
+            "referenced_suffixes": 1,
+            "typ_sha256": "5bfb9e47710a16addaf0fef8ec5ca4256f9bbc4e18d9faa5ec93e9d8bbad965a"
+          },
+          "files_counts_cleaned_twice": {
+            "companion": 1,
+            "fields": 5,
+            "search_and_trace": 10
+          },
+          "files_sha256": {
+            "CL.NON_DRIVABLE.zip1": "d5d355342c273cd2db24f12830f6648d7575296c3696624e19cd00e27f444e22",
+            "CT.NON_DRIVABLE.zip1": "244bbc5cc9dcd4d93d598f2dfd7bb68f3d7d6746c49a88be5792dbf3c504ef81",
+            "CTY.NON_DRIVABLE.zip1": "4df976c26b817b94327e49e5eda016fcfeca1053c1294a6d0ee62cc1b0bdf7ed",
+            "EDITION.json": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "RD.NON_DRIVABLE.raw": "51d4556f05d9b5f84364eb5d2245ea3dba07c585e180c65be1f5ba7d8ec210b4",
+            "RL.NON_DRIVABLE.zip1": "2c8eddb2de39879c48065cea920a8fe66a2932862c5b61815830769c45ed353f",
+            "RT.NON_DRIVABLE.zip1": "c8139640da11f63a8ac1d50536cecbcce4a27d4e60bbe8b1dd258d88b6929d63",
+            "S7-spans.json": "74d0f7f13683b78bd1810dc574953aed8b02325eae63c849f930f80e250ab4a3",
+            "S7.fragment": "cdf59f9d0ee2938565a788cbc86fec226d5b5462630dbe58ddcefd19ceaf1605",
+            "unicode-source.private.json": "4ef39e6aab75efd442b09b9eb88fcf846ae2dcc39f7f9c100f503badf2208847"
+          },
+          "search_bytes": 7374,
+          "timings_clean_pass_1": [
+            {
+              "elapsed_seconds": 0.669,
+              "log_sha256": "c765340bc81dd5fed88ea6cdc8f2e26290e608c7a67e13d8643808a437466375",
+              "peak_rss_kib": 24068,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 0.63,
+              "log_sha256": "50b4e39700fbeb1c376a5c2ee67aa4ddadbf3d6a9069cf510388d4716ca48e8e",
+              "peak_rss_kib": 55076,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.097,
+              "log_sha256": "cd8429f627f39c3a226bd977fdc81e86bb726f027eb7000c5df10e61067c0699",
+              "peak_rss_kib": 19784,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.075,
+              "log_sha256": "6c0f0ddb517da70db215910f7b00f4d0893518adec3bb02ea0c99635f37195fe",
+              "peak_rss_kib": 19192,
+              "stage": "typ"
+            }
+          ],
+          "timings_clean_pass_2": [
+            {
+              "elapsed_seconds": 0.644,
+              "log_sha256": "c765340bc81dd5fed88ea6cdc8f2e26290e608c7a67e13d8643808a437466375",
+              "peak_rss_kib": 24068,
+              "stage": "field"
+            },
+            {
+              "elapsed_seconds": 0.372,
+              "log_sha256": "50b4e39700fbeb1c376a5c2ee67aa4ddadbf3d6a9069cf510388d4716ca48e8e",
+              "peak_rss_kib": 55064,
+              "stage": "build"
+            },
+            {
+              "elapsed_seconds": 0.08,
+              "log_sha256": "cd8429f627f39c3a226bd977fdc81e86bb726f027eb7000c5df10e61067c0699",
+              "peak_rss_kib": 19788,
+              "stage": "verify"
+            },
+            {
+              "elapsed_seconds": 0.075,
+              "log_sha256": "6c0f0ddb517da70db215910f7b00f4d0893518adec3bb02ea0c99635f37195fe",
+              "peak_rss_kib": 19184,
+              "stage": "typ"
+            }
+          ],
+          "verified": {
+            "city_domains": 1,
+            "layout": "b",
+            "logical_bindings_sha256": "e836976621a95b99e8196eb4f4ac1a8c51deeb02eeb5b9931d3e9d563189b81f",
+            "manifest_sha256": "21b422ef276991e68f0e5e79b42d3251e7e78177b10035a36850e1db7cb636de",
+            "native": false,
+            "profile": "pisochyn",
+            "rd": 14,
+            "s7": 203,
+            "s8": 0
+          }
+        }
+      }
+    }
+  },
+  "scope": "Complete private author-domain CT/CL/RT/RL/RD/CTY; detached S7/S5/S0. Four settlement/municipality owners in merged profile; not continuous intercity coverage. No full dated MP0 nor route permissions here.",
+  "source_attribution": "© OpenStreetMap contributors; ODbL 1.0; Geofabrik, 2026-12-19T21:20:56Z"
+}

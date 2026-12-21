@@ -1,0 +1,46 @@
+{
+  "baseline": "29b423d5a8b19c26f1e965c06665a74b7aad80c8",
+  "scope": "repacked altered authored lab resources have fresh outer hashes; the fault must be observed during physical parse or cross-resource lookup. Not a test on a device.",
+  "tests": [
+    {
+      "control": "strip-all-sidecars",
+      "observed": "physical results identical without neutral data, producer FEA index or SEARCH manifest",
+      "satisfied": true
+    },
+    {
+      "control": "missing-rt",
+      "observed": "RT",
+      "satisfied": true
+    },
+    {
+      "control": "invalid-root-child-directory",
+      "observed": "invalid child directory",
+      "satisfied": true
+    },
+    {
+      "control": "false-rl-rd-key",
+      "observed": "bad RL reference/padding",
+      "satisfied": true
+    },
+    {
+      "control": "false-cl-rt-offset",
+      "observed": "seek outside logical member",
+      "satisfied": true
+    },
+    {
+      "control": "wrong-real-rd-envelope",
+      "observed": "RD envelope differs from actual named S5",
+      "satisfied": true
+    },
+    {
+      "control": "real-mp0-of-edition-b",
+      "observed": "unbound MP0 generation",
+      "satisfied": true
+    },
+    {
+      "control": "real-cl-of-edition-b",
+      "observed": "mixed civic edition",
+      "satisfied": true
+    }
+  ]
+}

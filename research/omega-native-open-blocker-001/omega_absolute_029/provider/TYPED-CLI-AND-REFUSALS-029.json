@@ -1,0 +1,43 @@
+{
+  "host_only": true,
+  "native_acceptance": false,
+  "rejected_on_new_edition_assembly": [
+    {
+      "activated": false,
+      "actual": "supported only for fully accounted, no-held issued search subset, non-native",
+      "control": "wrong-s7-parent-edition"
+    },
+    {
+      "activated": false,
+      "actual": "supported only for fully accounted, no-held issued search subset, non-native",
+      "control": "wrong-typed-slot-generation"
+    },
+    {
+      "activated": false,
+      "actual": "wrong search declaration",
+      "control": "issuer-manifest-mismatch"
+    }
+  ],
+  "typed_physical_cli": [
+    {
+      "city": "PISOCHYN",
+      "command": "typed_physical_query_029.py find BASE PACK PIN CITY STREET",
+      "exit_code": 0,
+      "layout": "b",
+      "physical_slot_occurrences": 12,
+      "profile": "pisochyn",
+      "scope": "TYPED_S7_TO_S0_S2_VIA_PARTIAL_S5",
+      "street": "VESELYI LANE"
+    },
+    {
+      "city": "DNIPRO",
+      "command": "typed_physical_query_029.py find BASE PACK PIN CITY STREET",
+      "exit_code": 0,
+      "layout": "b",
+      "physical_slot_occurrences": 58,
+      "profile": "multiregion-windows",
+      "scope": "TYPED_S7_TO_S0_S2_VIA_PARTIAL_S5",
+      "street": "YEVPATORIISKA STREET"
+    }
+  ]
+}

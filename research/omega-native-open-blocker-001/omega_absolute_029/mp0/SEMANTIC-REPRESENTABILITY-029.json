@@ -1,0 +1,138 @@
+{
+  "historical_strict_missing_unique_arms": 7,
+  "historical_strict_rules_missing": 12,
+  "profiles": {
+    "h26": {
+      "logical_digest": "b85d05d366e4ed54a84f8426a728ff1ff4fd2ac278fa710708255e20c1f17a5f",
+      "native_s4_s5_rule_encoding": 0,
+      "new_actual_S5_spans_and_typed_joins": {
+        "ALL_S5_SPANS_AND_TYPED_JOINS": 786,
+        "BOUND_ORDERED_VIA_WAY/ALL_S5_SPANS_AND_TYPED_JOINS": 2,
+        "BOUND_VIA_NODE/ALL_S5_SPANS_AND_TYPED_JOINS": 784,
+        "all_joins_with_emitted_compact_heads": 6,
+        "joins_with_emitted_compact_heads": 6
+      },
+      "partial_s4_spans": {
+        "degree_1": 8963,
+        "degree_2": 84552,
+        "incomplete_scoped_incidence": 247,
+        "unqualified_arm_order_arity": 24634
+      },
+      "physical_S4_transport": {
+        "A": "a3962c127ce3f6b0a682a250a648cb1b471879eef98a4c3e97adb88e0b164409",
+        "B": "d61e0b861f38f16dcbb73ca92d8da4a627d036da98846037ae6cd17686cef373"
+      },
+      "physical_rule_map": {
+        "A": "a54a8751e84409ea7fb44f5b6468dfcc95ff56a37b6114d2d93c941f1477961f",
+        "B": "d6bccfb9baf85e1496df9b59044159458ab88b29bdd279c5655b62f245261eed"
+      },
+      "source_formal_automaton": {
+        "blocked_by_reason": {
+          "AMBIGUOUS_INTERIOR_ARM": 1,
+          "AMBIGUOUS_REPEATED_WAY": 553,
+          "BOUND_ORDERED_VIA_WAY": 2,
+          "BOUND_VIA_NODE": 784,
+          "INCOMPLETE_RELATION_CLOSURE": 5,
+          "NONUNIQUE_OR_ABSENT_TYPED_JOIN": 10,
+          "QUALIFIED_OR_UNSUPPORTED_RELATION": 4,
+          "SELF_INTERSECTION_OR_LOOP_REQUIRES_ARM_EVIDENCE": 1,
+          "UNSUPPORTED_ROLES": 85
+        },
+        "bound": 786,
+        "geometry_sha256": "31c551f3443d0fdc5b4beb63e70b82f3505135802e2d85585db6d9fa6e821b55",
+        "interactions": {
+          "active_rule_conflict": 0,
+          "cross_rule_candidates": 113,
+          "touches_held_source_relation": 390
+        },
+        "ledger_sha256": "d8f9e5bcc4a9f42e32fae701759ffd21bdcd997b133b8f5f497924e02537d4dc",
+        "machine_sha256": "d037263253c0f20c75b0f640f756cc79ddeccf0d3b4122353d977c229e866172",
+        "native_encoding": false,
+        "prefix_states": 1545,
+        "profile": "h26",
+        "referenced_directed_edges": 14110,
+        "relation_count": 1445,
+        "results": {
+          "BLOCKED": 411,
+          "HELD": 375
+        },
+        "road_permissions": 0,
+        "schema": "omega026/joint-source-machine/1",
+        "scope": "Source-only logical automaton on selected restriction members. Coverage incomplete even without an explicit hold. No open road, native identity or real route.",
+        "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+        "stored_components": null,
+        "topology_sha256": "92e10d8e3fa60c24455346211c71b355f0162b8799927ba9df67bb7b22e05fe7",
+        "unbound": 659,
+        "unlocalizable_held": 0
+      }
+    },
+    "union": {
+      "logical_digest": "d621b6c653943f3582be05171289d558af78d9594444cf499c56aaa94aebfdd6",
+      "native_s4_s5_rule_encoding": 0,
+      "new_actual_S5_spans_and_typed_joins": {
+        "ALL_S5_SPANS_AND_TYPED_JOINS": 1299,
+        "BOUND_ORDERED_VIA_WAY/ALL_S5_SPANS_AND_TYPED_JOINS": 9,
+        "BOUND_VIA_NODE/ALL_S5_SPANS_AND_TYPED_JOINS": 1290,
+        "all_joins_with_emitted_compact_heads": 19,
+        "joins_with_emitted_compact_heads": 23
+      },
+      "partial_s4_spans": {
+        "degree_1": 25646,
+        "degree_2": 322956,
+        "incomplete_scoped_incidence": 1083,
+        "unqualified_arm_order_arity": 122799
+      },
+      "physical_S4_transport": {
+        "A": "8a9aa0d52c4236015a649654ca620a250fb21fb0bdd998ccaa332c6c562b23ae",
+        "B": "b09a3b9839c89a270e5662943ff088923c62f6d6073ddb30e7157a4649f51b77"
+      },
+      "physical_rule_map": {
+        "A": "4fe953c8883bda04a79f4da614e4a47cc56d67a093561eda2622b98954bb3c95",
+        "B": "f0a6465d3767d317fd6ef62dcc929a7482f20b6ee69c171108e8fadb835fefb4"
+      },
+      "source_formal_automaton": {
+        "blocked_by_reason": {
+          "AMBIGUOUS_INTERIOR_ARM": 2,
+          "AMBIGUOUS_REPEATED_WAY": 863,
+          "BOUND_ORDERED_VIA_WAY": 9,
+          "BOUND_VIA_NODE": 1290,
+          "INCOMPLETE_RELATION_CLOSURE": 9,
+          "NONUNIQUE_OR_ABSENT_TYPED_JOIN": 16,
+          "QUALIFIED_OR_UNSUPPORTED_RELATION": 17,
+          "SELF_INTERSECTION_OR_LOOP_REQUIRES_ARM_EVIDENCE": 3,
+          "UNSUPPORTED_ROLES": 183,
+          "VIA_NODE_DIFFERS_FROM_TYPED_JOIN": 2
+        },
+        "bound": 1299,
+        "geometry_sha256": "0b10ee5b70c7e9a20e62396f781489920e2ecd5ef98068aa1998faf7bc29dd2b",
+        "interactions": {
+          "active_rule_conflict": 0,
+          "cross_rule_candidates": 190,
+          "touches_held_source_relation": 680
+        },
+        "ledger_sha256": "f5c1460522261f24e0b6fbeec0de5acffd1b66932f07a4e270007539c728dc35",
+        "machine_sha256": "c5a00eeded58ee9239d7154752a8272de3b0eec13453319e66ec1d87035e0081",
+        "native_encoding": false,
+        "prefix_states": 2574,
+        "profile": "multiregion-windows",
+        "referenced_directed_edges": 24482,
+        "relation_count": 2394,
+        "results": {
+          "BLOCKED": 609,
+          "HELD": 690
+        },
+        "road_permissions": 0,
+        "schema": "omega026/joint-source-machine/1",
+        "scope": "Source-only logical automaton on selected restriction members. Coverage incomplete even without an explicit hold. No open road, native identity or real route.",
+        "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+        "stored_components": null,
+        "topology_sha256": "cf5a49faae1f3c99264a8f300ac86e8f1605938d1b5c6b7b6d695f74c62b9571",
+        "unbound": 1095,
+        "unlocalizable_held": 47
+      }
+    }
+  },
+  "scope": "The 12 strict failures are not promoted: current partial-field layout is a different structure. Source-only unknown states stay HELD. Active S4 masks encode endpoint incidence, not allowed movement. Degree-two arm order is a LAB convention only.",
+  "source_permissions_added": 0,
+  "stock_rules_emitted": 0
+}
