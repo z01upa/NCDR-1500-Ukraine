@@ -1,0 +1,94 @@
+{
+  "negative": {
+    "edition_sha256": "28567bcd06a790cb343a23acf990e6c837c2ecbad97cc8db26735f4c53b19e47",
+    "guard": {
+      "acceptance_025_sha256": "ce16acd98293f32be9a273657b8a3930ea5b025061af3ecd56e83e16e970dd94",
+      "complete_FEA": false,
+      "complete_MP0": false,
+      "driving": false,
+      "gates": 31,
+      "historical_gates": 17,
+      "installable": false,
+      "lab_scope_only": true,
+      "live_W32A": false,
+      "native_Atlas": false,
+      "native_rom_bytes": null,
+      "native_route": false,
+      "new_gate_promotions": [],
+      "real_S8": 0,
+      "release": false,
+      "status": "BLOCKER 001 / NO_GO"
+    },
+    "parent_edition_sha256": "189d12b33cbd803dce648d88522a788aa1458cce56f0ff506659cc60cbf5c44c",
+    "readback": {
+      "all_bytes_verified": true,
+      "bytes": 3111,
+      "files": 7,
+      "range_order_and_cursor_verified": true,
+      "streams_sha256": "baeda711827186e910835c47693457eb1b70a62cd1709de78e6815066348d753"
+    },
+    "requested": {
+      "city": "KHARKIV",
+      "street": "KOSMICHNAZ"
+    },
+    "result": {
+      "city_with_street_hits": 0,
+      "exact_city_hits": 1,
+      "hits": [],
+      "house_target": false,
+      "native_search": false,
+      "scope": "detached historic author spellings only",
+      "vehicle_access": false
+    }
+  },
+  "positive": {
+    "edition_sha256": "28567bcd06a790cb343a23acf990e6c837c2ecbad97cc8db26735f4c53b19e47",
+    "guard": {
+      "acceptance_025_sha256": "ce16acd98293f32be9a273657b8a3930ea5b025061af3ecd56e83e16e970dd94",
+      "complete_FEA": false,
+      "complete_MP0": false,
+      "driving": false,
+      "gates": 31,
+      "historical_gates": 17,
+      "installable": false,
+      "lab_scope_only": true,
+      "live_W32A": false,
+      "native_Atlas": false,
+      "native_rom_bytes": null,
+      "native_route": false,
+      "new_gate_promotions": [],
+      "real_S8": 0,
+      "release": false,
+      "status": "BLOCKER 001 / NO_GO"
+    },
+    "parent_edition_sha256": "189d12b33cbd803dce648d88522a788aa1458cce56f0ff506659cc60cbf5c44c",
+    "readback": {
+      "all_bytes_verified": true,
+      "bytes": 3111,
+      "files": 7,
+      "range_order_and_cursor_verified": true,
+      "streams_sha256": "baeda711827186e910835c47693457eb1b70a62cd1709de78e6815066348d753"
+    },
+    "requested": {
+      "city": "KHARKIV",
+      "street": "KOSMICHNA"
+    },
+    "result": {
+      "city_with_street_hits": 1,
+      "exact_city_hits": 1,
+      "hits": [
+        {
+          "distinct_graphic_cells": 2,
+          "historical_cty_slot": 0,
+          "historical_rd_slot": 1106,
+          "s7_current_slots": 18,
+          "s7_to_type20_sha256": "f8304bc91bdcb0e582e44f3e2a1a07ac7f7bd19cb6897b432478d8842482d265"
+        }
+      ],
+      "house_target": false,
+      "native_search": false,
+      "scope": "detached historic author spellings only",
+      "vehicle_access": false
+    }
+  }
+}

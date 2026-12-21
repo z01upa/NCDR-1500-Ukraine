@@ -1,0 +1,63 @@
+{
+  "baseline": "733822af890e0636ee65020ea46c6a6c63a920cf",
+  "checked": "2026-12-21",
+  "documents": {
+    "aumovio_contact": "https://www.aumovio.com/en/general-information/contact.html",
+    "aumovio_vdo_referral_basis": "https://www.aumovio.com/en/company/press/press-releases/20251120-vdo-relaunch.html",
+    "hitachi_hg73c_family_july1997": "https://www.hitachi.com/New/cnews/E/1997/970715B.html",
+    "hitachi_hg73c_family_oct1997": "https://www.hitachi.com/New/cnews/E/1997/971002B.html",
+    "lattice_datasheet": "https://www.latticesemi.com/~/media/LatticeSemi/Documents/DataSheets/ispLSI/ispLSI2032VEDataSheet.PDF",
+    "lattice_device_archive": "https://www.latticesemi.com/en/Support/MatureAndDiscontinuedDevices/ispLSI2000VE",
+    "lattice_support": "https://www.latticesemi.com/Home/Support/TechnicalSupport.aspx",
+    "opel_legacy_catalogue": "https://public.servicebox-parts.com/cgv/OV/DOCTECH_ctc_en.pdf",
+    "opel_referral": "https://www.opel.ua/tools/contact.html",
+    "specimen": "https://images.omegaowners.com/images/guides/sat_nav_laser/IMG_0887.JPG",
+    "specimen_origin": "https://www.omegaowners.com/forum/index.php?topic=127181.0"
+  },
+  "hardware_modified": false,
+  "hg73c_finding": {
+    "counterexample": "Family prefix alone cannot identify a particular CPU or associate a board register. A separate processor on the head PCB is not excluded.",
+    "documented_family": "Hitachi identifies HG73C as a cell-based ASIC family capable of incorporating an SH-3 (SH7708) or H8S CPU core. The two documents come from one publisher.",
+    "next_discriminator": "Applicable assembly BOM and issuer-controlled cross-reference for the full customer part to its functional specification and role on the relevant PCB.",
+    "part_specific_scope": "Neither document is a datasheet for the observed HG73C504FE / 6532672090; neither establishes the installed CPU, core, mask, memory map, or device function.",
+    "source_dates": [
+      "1997-07-15",
+      "1997-10-02"
+    ],
+    "source_level": "manufacturer, family only"
+  },
+  "inputs": {
+    "OEM-COMPONENTS.json": "a1f1734a53e3d465363c215a9708cfd5db90209133cb3b2496e552d69fa4c4b5",
+    "OEM-EXECUTION-STATUS.json": "2b8e4472e32d97ae48dce9e8a25d58f8a4649f14618df1326b57b51c952cf320",
+    "QEMU-AUTHORED-REPLAY.json": "3fd34bc368dd8cc221e7877302ccfaf4d5e97098935189e1b69ecd2f2ed813a2",
+    "QEMU-BUILD-RECEIPTS.json": "3bf39b53abc02fa431b2455aa2474626b086b84d4688065b70def536d4e0787f",
+    "QEMU-FACTORIAL.json": "b3d74d440e37c40cefbe8e2608f0c4d7d40317c84455125b69062776edb87415",
+    "SOURCE-REFERENCES.json": "d222fb08d7dbfd90c8fb8d56e24518eee763799faba3654f22a414cec8ceea0b"
+  },
+  "obtained_public_docs_as_redistributable_files": [],
+  "paid_access": false,
+  "public_search_scope": [
+    "OEM exact identifiers 5WK76630, HG73C504FE, DA-34-01A combined with schematic, revision or service manual; no qualifying public board document identified in examined results",
+    "Lattice original datasheet (rev.11 Aug 2006, printed pp.11–15) and device archive: one part family supports multiple package choices. Indexed vendor text, no direct PDF digest claimed.",
+    "Stellantis/Opel technical documentation offer (Nov 2025, pp.4–5): O-06 TIS2WEB/newEPC and O-10A parts-only are separate Legacy services; no identified service product confirms board internals or Windows CE Export SDK.",
+    "AUMOVIO 2025 VDO aftermarket announcement supports asking for a referral, not a claim of archive custody."
+  ],
+  "schema": "omega026.platform-evidence.v1",
+  "specimen": {
+    "chip_select_attribution": null,
+    "exact_orderable_part": null,
+    "independent_manual_lower_count": 11,
+    "interpretation": "One comparison specimen fits the 44-lead TQFP candidate. Multiple visible rows do not constitute independent boards. Cable occlusion precludes a full 44-pin census.",
+    "numeric_lower_count": 11,
+    "numeric_upper_count": 11,
+    "owner_board_revision": null,
+    "primary_source_package_variants": [
+      "TQFP44",
+      "TQFP48",
+      "PLCC44",
+      "caBGA49"
+    ],
+    "receipt": "PHOTO-MEASUREMENT-026.json",
+    "source_sha256": "91215d82e6fa2d62c66ea6bfb197cb9eb37b1b32efd90e7719c8583813eb5d76"
+  }
+}

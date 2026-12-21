@@ -1,0 +1,85 @@
+{
+  "baseline": "733822af890e0636ee65020ea46c6a6c63a920cf",
+  "factorial_sha256": "b3d74d440e37c40cefbe8e2608f0c4d7d40317c84455125b69062776edb87415",
+  "records": [
+    {
+      "applicability": "generic QEMU SH7751R only",
+      "evidence_or_required_observation": "16 values read on the PTEA-capable builds; no unsupported read attempted otherwise",
+      "id": "sh4-ptea",
+      "limit": "Does not identify CPU/stepping on physical Siemens.",
+      "state": "CONFIRMED_FOR_EXERCISED_CONTRACT"
+    },
+    {
+      "applicability": "generic QEMU SH7751R only",
+      "evidence_or_required_observation": "Readback of separate TC:SA: 8/16 stock vs 16/16 for each ITLB and UTLB with array patch",
+      "id": "sh4-itlb-utlb",
+      "limit": "No claim of full MMU certification.",
+      "state": "CONFIRMED_FOR_EXERCISED_CONTRACT"
+    },
+    {
+      "applicability": "generic R2D only",
+      "evidence_or_required_observation": "Late unmask delivered one IRQ (0x400) on each patched combination, zero on each unpatched",
+      "id": "tmu-irq",
+      "limit": "Neither clock parameters nor IRQ wiring of Siemens demonstrated.",
+      "state": "CONFIRMED_FOR_EXERCISED_CONTRACT"
+    },
+    {
+      "applicability": "component fixture",
+      "evidence_or_required_observation": "Isolated kernel component ran on synthetic SH-4; R2D has usable RAM.",
+      "id": "cpu-and-ram",
+      "limit": "Chip marking, physical board DRAM geometry and initial state unknown. Hitachi identifies alternative SH-3/H8S options for the HG73C family, not the core of HG73C504FE. A revision-linked BOM and customer-part specification, not a guessed CPU swap, are required.",
+      "state": "PARTIALLY_CONFIRMED"
+    },
+    {
+      "applicability": "photographed comparison hardware",
+      "evidence_or_required_observation": "Two matching head labels; one published assembly has an isp2032VE with 11 visible lower leads; fits 44-TQFP.",
+      "id": "head-and-logic",
+      "limit": "No BOM/board-revision crosswalk. No electrical function deduced.",
+      "state": "PARTIALLY_CONFIRMED"
+    },
+    {
+      "applicability": "documented SH7751R CPU vs observed R2D address inventory",
+      "evidence_or_required_observation": "In comparison CPU, P2 0xb2000000 -> Area 4 physical 0x12000000; stock R2D has no responder for this location.",
+      "id": "area4",
+      "limit": "No OEM byte observed; absent R2D device is not an explanation of a physical unit failure.",
+      "state": "MISMATCH_WITH_R2D"
+    },
+    {
+      "applicability": "Siemens head PCB revision",
+      "evidence_or_required_observation": "Need board identification, reset/clock/SDRAM/chip-select configuration and documented behavior at first external access.",
+      "id": "board-reset-memory-select",
+      "limit": "Do not provide guessed values.",
+      "state": "VENDOR_SPECIFICATION_REQUIRED"
+    },
+    {
+      "applicability": "Siemens optical assembly vs R2D",
+      "evidence_or_required_observation": "Transport identifier and separate ribbons observed. Prior R2D IDE controls are for IDE only; previously observed IRQ model mismatch.",
+      "id": "optical",
+      "limit": "OEM electrical interface, interrupts, user media availability and CDFS not verified.",
+      "state": "MISMATCH_WITH_R2D"
+    },
+    {
+      "applicability": "Siemens graphics and display path",
+      "evidence_or_required_observation": "R2D SM501 is a tested reference device, not a confirmed Siemens BOM component.",
+      "id": "display",
+      "limit": "No revision-specific display controller or native surface.",
+      "state": "VENDOR_SPECIFICATION_REQUIRED"
+    },
+    {
+      "applicability": "physical or qualified reference fixture",
+      "evidence_or_required_observation": "Need normal reset and initialization with two independent sessions on a matched platform; no fixture or sufficient documented emulation model available.",
+      "id": "native-cold-boot",
+      "limit": "Current comparison code prefix is not a boot.",
+      "state": "AUTHORIZED_PLATFORM_REQUIRED"
+    },
+    {
+      "applicability": "CE 2.12 SH-4",
+      "evidence_or_required_observation": "Need live processes/threads and FILESYS/W32A, then native CDFS and catalog consumers.",
+      "id": "native-services",
+      "limit": "No native filesystem context, Data Manager, route or Atlas handoff.",
+      "state": "AUTHORIZED_PLATFORM_REQUIRED"
+    }
+  ],
+  "reexecuted_qemu_in_026": false,
+  "schema": "omega026.hardware-contracts.v1"
+}
