@@ -1,0 +1,79 @@
+{
+  "logical_claims_sha256": "57ddf8beebe73885a3224b3ca719ac29690eaaa23d698641178da38e45b5550c",
+  "native_oem_sessions": 0,
+  "negatives": [
+    "mixed CL.fragment",
+    "mixed RT.fragment",
+    "mixed RL.fragment",
+    "valid foreign generation"
+  ],
+  "osm_xml_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+  "physical_search_subset": "14-byte CT and RT tries; CTY/RD ordinals, CL offsets and RL ranges. No headers or OEM validity claim.",
+  "prior_street_chain_intersection": {
+    "kharkiv": {
+      "distinct_literal_keys": 25,
+      "historic_rd": 1106,
+      "route_targets": 0,
+      "total_claims": 63
+    },
+    "pisochyn": {
+      "distinct_literal_keys": 5,
+      "historic_rd": 2877,
+      "route_targets": 0,
+      "total_claims": 5
+    }
+  },
+  "private_records_published": 0,
+  "readback": {
+    "ambiguous_groups_preserved": 1532,
+    "claim_objects_per_layout": 11251,
+    "exact_literal_queries_per_layout": 7504,
+    "ukrainian_domain_aliases_queried_per_layout": 735
+  },
+  "real_s8": 0,
+  "release": "BLOCKER 001 / NO_GO",
+  "route_targets": 0,
+  "schema": "omega026b-civic-wire-readback/1",
+  "scope": {
+    "claims": 11251,
+    "domains": 2,
+    "duplicates": 1532,
+    "keys": 7504,
+    "rd_slots": 733
+  },
+  "source_archive_sha256": "a5ffd7ad50fa88d5d7a687bded1161c9364b3f7f5f29209da11ef565b59edf36",
+  "source_snapshot": "STRICT HISTORIC H26 (not December 19)",
+  "stationary_stopping_points": 0,
+  "two_distinct_layouts": {
+    "A_sha256": "12ac3261271f6b1c155167764f90b647def1bc9240e4cbb0406dc43328d33b2e",
+    "B_sha256": "45811ed647f89e966fdd3381c2f66d567f7dc8f7631fc2de85d07083487f1d1b",
+    "changed_files": [
+      "CL.fragment",
+      "RT.fragment",
+      "RL.fragment"
+    ],
+    "member_sizes": {
+      "CL.fragment": 88,
+      "CT.fragment": 42,
+      "RL.fragment": 44713,
+      "RT.fragment": 21780,
+      "civic.sqlite": 352256
+    },
+    "verified_file_sha256": {
+      "A": {
+        "CL.fragment": "fa78c3f59d49cd4c1a069ad861e6cbc945c0fc21531017e84d4f94079d4f172d",
+        "CT.fragment": "40678fa0869489a8feb85891f8e5788c8ba809e83e339a70fd0c8b0da135df15",
+        "RL.fragment": "77ec0f6c97239cbd7616aa72605e9b0ffd31e0f37494691e92bf992adab73741",
+        "RT.fragment": "0daf6c4738e3060448a1d6d759ea433b3dd21af42343c5d9bfa92b0c2e6af0a2",
+        "civic.sqlite": "5aaa8627e948110c14f8e9d9dcdb6ed0068a10555bc95917d36bc514d91e75d6"
+      },
+      "B": {
+        "CL.fragment": "528ad903f85e7f6f345737c57f6ac7efb97f6a71fc571d4e72ee01a813bf33b2",
+        "CT.fragment": "40678fa0869489a8feb85891f8e5788c8ba809e83e339a70fd0c8b0da135df15",
+        "RL.fragment": "e44f8d804379eade31ba2d5fdf237efecc97bfa973e20933c28bc2254b06df47",
+        "RT.fragment": "6306ef8e1c73de212ccafaec044c8c09fdce8b4b27eaf97bb2153ca9f507af40",
+        "civic.sqlite": "5aaa8627e948110c14f8e9d9dcdb6ed0068a10555bc95917d36bc514d91e75d6"
+      }
+    }
+  }
+}

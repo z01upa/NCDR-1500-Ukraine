@@ -1,0 +1,48 @@
+{
+  "active_after_retry": {
+    "bytes": 364746,
+    "members": 75,
+    "pin": "7bf9b600694e1a4c495799bea07d7f2dfb3fdc82a99a8e9c02e3044b8dde4161",
+    "slot": "public-evidence",
+    "status": {
+      "OEM": "OEM_BLOCKED_EXTERNAL",
+      "native": "NATIVE_FORMAT_UNVERIFIED",
+      "physical": "PHYSICAL_NO_GO",
+      "release": false
+    }
+  },
+  "actual_sigkill_after_uncommitted_members": 21,
+  "additional_rejections": [
+    "incomplete source",
+    "same-size altered resource",
+    "foreign generation member",
+    "wrong manifest pin"
+  ],
+  "cache_corruption_refused": true,
+  "distinct_generations_after_concurrency": 2,
+  "initial": {
+    "bytes": 1145161,
+    "members": 132,
+    "pin": "ebcdb1cb44e3117b1dc8f387a330a718f4ab3f99ae59f32073f574824911c28e",
+    "slot": "public-evidence",
+    "status": {
+      "OEM": "OEM_BLOCKED_EXTERNAL",
+      "native": "NATIVE_FORMAT_UNVERIFIED",
+      "physical": "PHYSICAL_NO_GO",
+      "release": false
+    }
+  },
+  "no_acceptance_iso": true,
+  "old_logical_state_unchanged_after_each_failure": true,
+  "prior_still_readable": true,
+  "quota_failure": "SQLITE_FULL, enforced by SQLite page quota; not exhaustion of host filesystem",
+  "refused_promotions": [
+    "native",
+    "OEM",
+    "physical"
+  ],
+  "scope": "exact committed public evidence/code bytes; not private editions, SDK or OEM",
+  "sha256_final_logical_state": "608f23960f74275d1e3be0ee80999e5e4f2668c153a3b00b672bcddcdc629774",
+  "sha256_initial_logical_state": "a2dc07ec28d3331de48a3b221c7885dcd890f21775d3225f6427a3da7d438be9",
+  "two_parallel_processes_same_output": true
+}

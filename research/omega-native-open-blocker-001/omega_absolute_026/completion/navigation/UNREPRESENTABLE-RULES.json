@@ -1,0 +1,17 @@
+{
+  "count": 1095,
+  "private_row_level_ledger_sha256": "f5c1460522261f24e0b6fbeec0de5acffd1b66932f07a4e270007539c728dc35",
+  "reasons": {
+    "AMBIGUOUS_INTERIOR_ARM": 2,
+    "AMBIGUOUS_REPEATED_WAY": 863,
+    "INCOMPLETE_RELATION_CLOSURE": 9,
+    "NONUNIQUE_OR_ABSENT_TYPED_JOIN": 16,
+    "QUALIFIED_OR_UNSUPPORTED_RELATION": 17,
+    "SELF_INTERSECTION_OR_LOOP_REQUIRES_ARM_EVIDENCE": 3,
+    "UNSUPPORTED_ROLES": 183,
+    "VIA_NODE_DIFFERS_FROM_TYPED_JOIN": 2
+  },
+  "reproduce": "joint_rules_026.py --private-ledger",
+  "scope": "unbound under conservative SOURCE model, not proof of inherent OEM unrepresentability",
+  "source": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552"
+}

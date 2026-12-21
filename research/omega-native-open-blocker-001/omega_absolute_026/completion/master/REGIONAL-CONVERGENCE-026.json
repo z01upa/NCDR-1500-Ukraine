@@ -1,0 +1,148 @@
+{
+  "OEM": "OEM_BLOCKED_EXTERNAL",
+  "geometry": "GEOMETRY_READY within five declared windows only",
+  "inputs_sha256": {
+    "025/geometry/REGIONAL-BUILD-RECEIPTS.json": "ec5405e813791328a55c2169d229403a1a41aaefd71a67621be770701c888236",
+    "025/geometry/SOURCE-COMPLETENESS.json": "28db500feb640025587d2d6b3e818048c4cc34501593f3d1ce904ecfa7c3a32f",
+    "026/geometry/REGIONAL-FIELD-TWINS.json": "bfc4ed7663862cc12b70864aa7f763015a9978816a731b98aa7425326b19081f",
+    "026/navigation/REGIONAL-STROKE-RECEIPTS.json": "4c4e4e48a1ffdca51749d5be8d908ff0633ef85962df499f4481fe13416b911d",
+    "026/platform/OEM-EXECUTION-STATUS.json": "b801336714696f6efbee05d35698e98cf4ea119bdda25ebd4b8a69e05d357558",
+    "026/provider/SDK-NATIVE-QUALIFICATION.json": "ff204e1de4288e068afb18feee2edce6fd3e0a72ddad70cf6d58dd50acb8e943",
+    "026/regression/MASTER-FIVE-TWINS-026.json": "e378b21a222d0a8b7fe22c5c575fcd80a2b63ad0e6aaf1fd9684680f091c4100",
+    "026/resources/RESOURCE-STATUS.json": "19c088e76f13363e9e23efbf68ee25949be42c56042b9f32d2753d18cee3c604"
+  },
+  "native": "NATIVE_FORMAT_UNVERIFIED",
+  "never_promote_across_scopes": true,
+  "not_an_intercity_corridor": true,
+  "omissions_at_025": {
+    "missing_target_state_sha256": "e781b417ddcaeb03f9a1fda5ae8cd2799a17ce09aa28917c4fad50303f5f0c55",
+    "ref_occurrences_missing_from_pinned_national": 2425,
+    "ref_occurrences_omitted_locally_present_nationally": 49040,
+    "unique_targets_missing_from_pinned_national": 2275,
+    "unique_targets_omitted_locally_present_nationally": 26374
+  },
+  "physical": "PHYSICAL_NO_GO",
+  "real_S8": 0,
+  "regions": {
+    "dnipro": {
+      "closed_s4_one_way": 0,
+      "detached_fea_all_ways": 191432,
+      "detached_s5_one_way": 8,
+      "geometry_segments": 191600,
+      "held_fea_all_ways": {
+        "COLLAPSED_E5": 168
+      },
+      "held_s4_one_way": 9,
+      "one_way_sample_payload_bytes": 1552740,
+      "regional_fea_bytes": 1932848,
+      "regional_fea_read": {
+        "elapsed_s": 1.675,
+        "peak_rss_linux_kib": 16864
+      },
+      "regional_fea_write": {
+        "elapsed_s": 1.265,
+        "peak_rss_linux_kib": 18012
+      },
+      "source_geometry_sha256": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+      "way_id": 4422341,
+      "whole_resource_count_new": 0
+    },
+    "kharkiv": {
+      "closed_s4_one_way": 8,
+      "detached_fea_all_ways": 200099,
+      "detached_s5_one_way": 18,
+      "geometry_segments": 200436,
+      "held_fea_all_ways": {
+        "COLLAPSED_E5": 337
+      },
+      "held_s4_one_way": 11,
+      "one_way_sample_payload_bytes": 1646965,
+      "regional_fea_bytes": 1916719,
+      "regional_fea_read": {
+        "elapsed_s": 2.128,
+        "peak_rss_linux_kib": 16676
+      },
+      "regional_fea_write": {
+        "elapsed_s": 1.528,
+        "peak_rss_linux_kib": 18020
+      },
+      "source_geometry_sha256": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+      "way_id": 89503763,
+      "whole_resource_count_new": 0
+    },
+    "kryvyi-rih": {
+      "closed_s4_one_way": 0,
+      "detached_fea_all_ways": 123463,
+      "detached_s5_one_way": 8,
+      "geometry_segments": 123534,
+      "held_fea_all_ways": {
+        "COLLAPSED_E5": 71
+      },
+      "held_s4_one_way": 9,
+      "one_way_sample_payload_bytes": 841504,
+      "regional_fea_bytes": 1336984,
+      "regional_fea_read": {
+        "elapsed_s": 1.204,
+        "peak_rss_linux_kib": 16808
+      },
+      "regional_fea_write": {
+        "elapsed_s": 0.868,
+        "peak_rss_linux_kib": 17888
+      },
+      "source_geometry_sha256": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+      "way_id": 25950684,
+      "whole_resource_count_new": 0
+    },
+    "multiregion-windows": {
+      "closed_s4_one_way": 8,
+      "detached_fea_all_ways": 536697,
+      "detached_s5_one_way": 18,
+      "geometry_segments": 537291,
+      "held_fea_all_ways": {
+        "COLLAPSED_E5": 594
+      },
+      "held_s4_one_way": 11,
+      "one_way_sample_payload_bytes": 4082478,
+      "regional_fea_bytes": 8173079,
+      "regional_fea_read": {
+        "elapsed_s": 4.923,
+        "peak_rss_linux_kib": 20136
+      },
+      "regional_fea_write": {
+        "elapsed_s": 3.938,
+        "peak_rss_linux_kib": 18016
+      },
+      "source_geometry_sha256": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330",
+      "way_id": 89503763,
+      "whole_resource_count_new": 0
+    },
+    "pisochyn": {
+      "closed_s4_one_way": 21,
+      "detached_fea_all_ways": 22343,
+      "detached_s5_one_way": 27,
+      "geometry_segments": 22361,
+      "held_fea_all_ways": {
+        "COLLAPSED_E5": 18
+      },
+      "held_s4_one_way": 7,
+      "one_way_sample_payload_bytes": 152234,
+      "regional_fea_bytes": 238801,
+      "regional_fea_read": {
+        "elapsed_s": 0.316,
+        "peak_rss_linux_kib": 16676
+      },
+      "regional_fea_write": {
+        "elapsed_s": 0.203,
+        "peak_rss_linux_kib": 17632
+      },
+      "source_geometry_sha256": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+      "way_id": 23297170,
+      "whole_resource_count_new": 0
+    }
+  },
+  "resources": "RESOURCE_LAB_READY (detached fields only)",
+  "scope": "reconciliation of two previously published independently hashed measurement sets; not a new regional compile",
+  "semantics": "SEMANTICS_PARTIAL",
+  "source": "SOURCE_READY for pinned source bytes, not all references",
+  "whole_new_resources": 0
+}

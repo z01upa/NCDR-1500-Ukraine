@@ -1,0 +1,69 @@
+{
+  "builds": [
+    {
+      "logical_policy": {
+        "rebuilt": true,
+        "sha256": "319af9af662a00e02c8d93798af7998bf1d6919a7ae2db494fc9edcb8b4e88e4"
+      },
+      "typed_topology": {
+        "rebuilt": true,
+        "sha256": "de3e08ed840292242df9bba18f1139eac6c99dd2334cc2bc778c8256f996cbff"
+      }
+    },
+    {
+      "logical_policy": {
+        "rebuilt": true,
+        "sha256": "7b5e0c367f4b0094fb6f0ef7917249ce40d6fcab3bde6947f7fe9bd961a2edbc"
+      },
+      "typed_topology": {
+        "rebuilt": false,
+        "sha256": "de3e08ed840292242df9bba18f1139eac6c99dd2334cc2bc778c8256f996cbff"
+      }
+    },
+    {
+      "logical_policy": {
+        "rebuilt": false,
+        "sha256": "7b5e0c367f4b0094fb6f0ef7917249ce40d6fcab3bde6947f7fe9bd961a2edbc"
+      },
+      "typed_topology": {
+        "rebuilt": false,
+        "sha256": "de3e08ed840292242df9bba18f1139eac6c99dd2334cc2bc778c8256f996cbff"
+      }
+    }
+  ],
+  "change_no_to_only": [
+    "BLOCKED",
+    "NO_BLOCKER_IN_SCOPE",
+    "NO_BLOCKER_IN_SCOPE"
+  ],
+  "checks": 450,
+  "controls": {
+    "conflict": {
+      "BLOCKED": 1,
+      "HELD": 16,
+      "NO_BLOCKER_IN_SCOPE": 73
+    },
+    "denied_direction_and_incomplete": {
+      "BLOCKED": 78,
+      "HELD": 12
+    },
+    "ordered_no": {
+      "BLOCKED": 1,
+      "HELD": 4,
+      "NO_BLOCKER_IN_SCOPE": 85
+    },
+    "ordered_only": {
+      "BLOCKED": 13,
+      "HELD": 3,
+      "NO_BLOCKER_IN_SCOPE": 74
+    },
+    "overlapping_suffix": {
+      "BLOCKED": 61,
+      "HELD": 4,
+      "NO_BLOCKER_IN_SCOPE": 25
+    }
+  },
+  "real_routes": 0,
+  "scope": "Fictional source-rule replay, typed topology only; not an OEM encoding or driving instruction",
+  "walks": 86
+}

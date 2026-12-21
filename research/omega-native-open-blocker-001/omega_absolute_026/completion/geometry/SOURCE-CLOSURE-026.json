@@ -1,0 +1,136 @@
+{
+  "attribution": "\u00a9 OpenStreetMap contributors; ODbL 1.0; Geofabrik",
+  "full_missing_set_recovered": false,
+  "historical_o25_absent_from_country_occurrences": 2425,
+  "historical_o25_missing_occurrences": 51465,
+  "historical_o25_present_nationally_occurrences": 49040,
+  "independent_source_origin": {
+    "method": "separate pyosmium reads, C-level ID filter on union of both exact input files; ordered refs and roles, tags, all exposed metadata and E7 coordinates compared",
+    "scopes": [
+      {
+        "missing_in_country": 0,
+        "objects_checked": 12918,
+        "recovered_objects_checked": 7451,
+        "scope": "road",
+        "typed_ids_checked": 12918
+      },
+      {
+        "missing_in_country": 0,
+        "objects_checked": 1280,
+        "recovered_objects_checked": 0,
+        "scope": "restriction",
+        "typed_ids_checked": 1280
+      }
+    ]
+  },
+  "max_child_peak_rss_kib": 3079748,
+  "national_index_materialized": false,
+  "schema": "omega026-scoped-source-recovery/v1",
+  "scopes": {
+    "restriction": {
+      "readback": {
+        "check": "libosmium OPL readback",
+        "closed": 64,
+        "missing": {},
+        "native": false,
+        "objects": {
+          "n": 1115,
+          "r": 64,
+          "w": 101
+        },
+        "recovered": {},
+        "roots": 64
+      },
+      "receipt": {
+        "absent_from_national": {},
+        "closed": 64,
+        "complete_geometry_for_scope": true,
+        "complete_national_routing": false,
+        "cross_boundary_roots": 0,
+        "direct_occurrences": 190,
+        "eligible": 2619,
+        "max_members": 128,
+        "max_nodes": 100000,
+        "max_roots": 64,
+        "mp0": false,
+        "national_sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881",
+        "native_permissions": 0,
+        "node_occurrences": 1190,
+        "output_sha256": {
+          "restored.opl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "scoped-closure.opl": "e7fb59b2839b88d7220bd9e94bc9f320b9cf03f346eb6ae2c8b0ff1ec6601780"
+        },
+        "recovered_unique": {},
+        "region_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+        "schema": "typed-source-closure/1",
+        "scope": "restriction",
+        "scoped_unique": {
+          "n": 1115,
+          "r": 64,
+          "w": 101
+        },
+        "selected": 64,
+        "skipped": {},
+        "source_only": true
+      },
+      "wall_seconds": 17.686
+    },
+    "road": {
+      "readback": {
+        "check": "libosmium OPL readback",
+        "closed": 49,
+        "missing": {},
+        "native": false,
+        "objects": {
+          "n": 11907,
+          "r": 49,
+          "w": 962
+        },
+        "recovered": {
+          "n": 6904,
+          "w": 547
+        },
+        "roots": 49
+      },
+      "receipt": {
+        "absent_from_national": {},
+        "closed": 49,
+        "complete_geometry_for_scope": true,
+        "complete_national_routing": false,
+        "cross_boundary_roots": 28,
+        "direct_occurrences": 974,
+        "eligible": 49,
+        "max_members": 128,
+        "max_nodes": 100000,
+        "max_roots": 64,
+        "mp0": false,
+        "national_sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881",
+        "native_permissions": 0,
+        "node_occurrences": 12863,
+        "output_sha256": {
+          "restored.opl": "fe4377b9d5701419f9bd457850da8d80c037bf6f46b74f6b1e607d42d3e3d35c",
+          "scoped-closure.opl": "d19d0fe1e5e5b67dbcaa9fe13f2caf76b04bea9486579d74520ba9f93441d3a4"
+        },
+        "recovered_unique": {
+          "n": 6904,
+          "w": 547
+        },
+        "region_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+        "schema": "typed-source-closure/1",
+        "scope": "road",
+        "scoped_unique": {
+          "n": 11907,
+          "r": 49,
+          "w": 962
+        },
+        "selected": 49,
+        "skipped": {
+          "oversize_nested_or_empty": 12
+        },
+        "source_only": true
+      },
+      "wall_seconds": 16.053
+    }
+  },
+  "snapshot_utc": "2026-12-19T21:20:56Z"
+}
