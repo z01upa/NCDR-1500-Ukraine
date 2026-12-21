@@ -1,0 +1,19 @@
+{
+ "schema":"omega025/blocker-dependencies-1",
+ "status":"BLOCKER 001 / NO_GO",
+ "historical_gate_requirements_unmodified":true,
+ "preconditions":{
+  "merge_final_025":["verified_024_report_manifest_commit"],
+  "oem_cold_boot":["right_revision_board_decode_reset_memory_irq_contract","lawful_executable_platform"],
+  "qualification_build":["licensed_CE_2.12_SH4_target_export_SDK_and_ABI","compiler_linker_CRT_imports"],
+  "live_client_run":["oem_cold_boot","qualification_build","unmodified_system_session"],
+  "W32A_complete_6663":["live_client_run","FILESYS_APISet20","two_independent_native_sessions"],
+  "Data_Manager":["W32A_complete_6663","genuine_CDFS_original_BeNeLux_mount","23_resource_original_readback"],
+  "Siemens_RouteCalculation":["Data_Manager","real_SetDestination_and_finalize"],
+  "Siemens_Atlas":["Data_Manager","real_surface_frame_and_provenance"],
+  "author_map":["proved_author_format_and_identity_without_copied_OEM_values","proved_native_driving_semantics","proved_address_attachment","unresolved_ZONE_CFG_and_ABC_contract"],
+  "physical_release":["historical_31_criteria_and_17_GATE","Siemens_RouteCalculation","Siemens_Atlas","author_map","independent_stationary_acceptance","separate_release_authorization"]
+ },
+ "independent_laboratory_progress":["pinned_source","region_extraction","neutral_geometry","source_policy","source_civic_catalogue","typed_label_catalogue","diagnostic_raster","repeatable_non_release_generations"],
+ "lab_to_native_auto_promotion":false
+}

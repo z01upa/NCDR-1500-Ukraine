@@ -1,0 +1,327 @@
+{
+  "bit_order": [
+    "TMU",
+    "PTEA-read",
+    "TC-SA-array-read"
+  ],
+  "execution_order": [
+    "111",
+    "011",
+    "001",
+    "101",
+    "100",
+    "000",
+    "010",
+    "110"
+  ],
+  "first_clean_build": "111",
+  "oem_runs": 0,
+  "other_builds": "incremental clean-source changes; same build directory; distinct final binaries",
+  "patches": {
+    "qemu-tmu-pending-candidate.patch": "27dc289b2331a29f6b1228d88cf608733c4c37117b4c6a3b8e211cb19ee8889e",
+    "sh4-array2-tc-readback.patch": "fc255258d908ae13a016b4c408504a7fce484bae0f7eb80d46ba32e70bc2d9b9",
+    "sh4-ptea-readback.patch": "1578b3aa0dd04c08dc1e83fdccbba58f17598225be1da8f000bd003e61303ec5"
+  },
+  "ptea_absent": "no unsupported PTEA read was attempted when the readback patch was absent",
+  "runs": {
+    "000": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": null
+        }
+      },
+      "binary_sha256": "909dc55f4feaf128249c74f2c9840c137dc0325ae1f4a2de621e4bb6d050786b",
+      "build_log_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+      "build_s": 1.11,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 0,
+          "irq": 0
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "001": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": null
+        }
+      },
+      "binary_sha256": "a8ef87ed7b1d321f13f3e4e783f38bb74be8864f90195a9af42c3229884b557d",
+      "build_log_sha256": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2",
+      "build_s": 1.28,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 0,
+          "irq": 0
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "010": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": null
+        },
+        "True": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": [
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "binary_sha256": "ee445b36e1359ae3518768cdd57c8504a54f3c3d27fc81ca8e034cbe34ff8dce",
+      "build_log_sha256": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2",
+      "build_s": 1.11,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 0,
+          "irq": 0
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "011": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": null
+        },
+        "True": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": [
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "binary_sha256": "e0b5a35ee153e1da07e5fff4f6774d8b8b95f3590991483203b4147ebfc68586",
+      "build_log_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+      "build_s": 1.08,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 0,
+          "irq": 0
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "100": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": null
+        }
+      },
+      "binary_sha256": "8190cedf072c24dedbb1f60c91335858b7402868e1c1ae2852c1dd814d9e9a45",
+      "build_log_sha256": "18f73581c587446474e186e53ed4958ece531df92d5bb8b6a2b21c134680df6c",
+      "build_s": 1.08,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "101": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": null
+        }
+      },
+      "binary_sha256": "22840d1b5285cd3350b3b25f6a72279a4e17815019dd91c368b3728db89b52fd",
+      "build_log_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+      "build_s": 1.26,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "110": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": null
+        },
+        "True": {
+          "captured_UTLB_hits": 8,
+          "direct_ITLB_hits": 8,
+          "later_PTEA_read": [
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "binary_sha256": "9fb0587b6f1f51dcbdfe2c88fe00f12b0bf64104acbfc4114c4f5e503dadbc00",
+      "build_log_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+      "build_s": 1.55,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    },
+    "111": {
+      "attributes": {
+        "False": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": null
+        },
+        "True": {
+          "captured_UTLB_hits": 16,
+          "direct_ITLB_hits": 16,
+          "later_PTEA_read": [
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "binary_sha256": "95ca34dac2a183cad87b11b7d9b1f9aa5260946c978135cd3c3e49e49ea87c53",
+      "build_log_sha256": "e061fbb08165d7926553f524ade7f01871c4a7aff897b2386b16a7ccc51d7cc6",
+      "build_s": 81.18,
+      "timer": {
+        "armed_overflow": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "late_unmask": {
+          "intevt": 1024,
+          "irq": 1
+        },
+        "never_started": {
+          "intevt": 0,
+          "irq": 0
+        }
+      }
+    }
+  },
+  "schema": "omega025.qemu.factorial.v1",
+  "source_sha256": "7997a86f528bfe016c4f6446a2a991e86ac66d5e7d45824109b561c4a18e997a",
+  "wall_seconds": 103.53
+}

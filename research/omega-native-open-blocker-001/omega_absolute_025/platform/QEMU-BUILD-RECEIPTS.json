@@ -1,0 +1,202 @@
+{
+  "authored_replay_sha256": [
+    "3fd34bc368dd8cc221e7877302ccfaf4d5e97098935189e1b69ecd2f2ed813a2",
+    "3fd34bc368dd8cc221e7877302ccfaf4d5e97098935189e1b69ecd2f2ed813a2"
+  ],
+  "baseline_validated": "bc5c6e368c446a980572bd31c7e8dd1705e39399",
+  "cpu_logical_available": 9,
+  "distinct_factorial_binaries": 8,
+  "factorial_sha256": "b3d74d440e37c40cefbe8e2608f0c4d7d40317c84455125b69062776edb87415",
+  "factorial_states": 8,
+  "gcc": "Debian 14.2.0-19",
+  "independent_clean_builds": [
+    "stock on tree A",
+    "cumulative all three patches on freshly extracted tree B"
+  ],
+  "kernel_arch": "Linux x86_64",
+  "logs": {
+    "ab3/111.log": {
+      "bytes": 113687,
+      "last_ninja_lines": [
+        "[1502/1504] Compiling C object libqemu-sh4-softmmu.a.p/target_sh4_translate.c.o",
+        "[1503/1504] Compiling C object libcommon.a.p/fpu_softfloat.c.o",
+        "[1504/1504] Linking target qemu-system-sh4"
+      ],
+      "sha256": "e061fbb08165d7926553f524ade7f01871c4a7aff897b2386b16a7ccc51d7cc6"
+    },
+    "arrayread-build.log": {
+      "bytes": 231,
+      "last_ninja_lines": [
+        "[1/5] Generating qemu-version.h with a custom command (wrapped by meson to capture output)",
+        "[2/3] Compiling C object libqemu-sh4-softmmu.a.p/target_sh4_helper.c.o",
+        "[3/3] Linking target qemu-system-sh4"
+      ],
+      "sha256": "88d65a836125c37dfc6db671c54ecab453b6e87b313851aa307b3bf97473886c"
+    },
+    "patched.log": {
+      "bytes": 189,
+      "last_ninja_lines": [
+        "[1/5] Generating qemu-version.h with a custom command (wrapped by meson to capture output)",
+        "[2/3] Compiling C object libsystem.a.p/hw_timer_sh_timer.c.o",
+        "[3/3] Linking target qemu-system-sh4"
+      ],
+      "sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+    },
+    "ptearead-build.log": {
+      "bytes": 227,
+      "last_ninja_lines": [
+        "[1/5] Generating qemu-version.h with a custom command (wrapped by meson to capture output)",
+        "[2/3] Compiling C object libqemu-sh4-softmmu.a.p/hw_sh4_sh7750.c.o",
+        "[3/3] Linking target qemu-system-sh4"
+      ],
+      "sha256": "ba752f843f8cd58bf0de77abc1ceafc39da64caf6b857cc24693feb7d1dd77d0"
+    },
+    "stock.log": {
+      "bytes": 113687,
+      "last_ninja_lines": [
+        "[1502/1504] Compiling C object libqemu-sh4-softmmu.a.p/target_sh4_translate.c.o",
+        "[1503/1504] Compiling C object libcommon.a.p/fpu_softfloat.c.o",
+        "[1504/1504] Linking target qemu-system-sh4"
+      ],
+      "sha256": "0cdffd89b588d91d7b74f8e3dfb1031e46f79a9e7640545de80cf38e1fa6df0d"
+    }
+  },
+  "path_A_jobs": {
+    "PTEA_and_arrays": 4,
+    "stock_and_TMU": 8
+  },
+  "path_B_jobs": 6,
+  "paths_note": "Different independent debug paths may yield distinct binaries; compare functional receipts, not ELF hashes across different build paths.",
+  "private_build_work_disk_bytes_allocated_at_measurement": 1580802048,
+  "published_ninja_logs": {
+    "bodies": {
+      "ab3/000.log": {
+        "original_bytes": 189,
+        "original_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+        "published_bytes": 189,
+        "sha256_of_published_body": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+      },
+      "ab3/001.log": {
+        "original_bytes": 195,
+        "original_sha256": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2",
+        "published_bytes": 195,
+        "sha256_of_published_body": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2"
+      },
+      "ab3/010.log": {
+        "original_bytes": 195,
+        "original_sha256": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2",
+        "published_bytes": 195,
+        "sha256_of_published_body": "282b8c773acc5262794941befa7e002878d5609ce64ade2b9ecad24164a264c2"
+      },
+      "ab3/011.log": {
+        "original_bytes": 189,
+        "original_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+        "published_bytes": 189,
+        "sha256_of_published_body": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+      },
+      "ab3/100.log": {
+        "original_bytes": 199,
+        "original_sha256": "18f73581c587446474e186e53ed4958ece531df92d5bb8b6a2b21c134680df6c",
+        "published_bytes": 199,
+        "sha256_of_published_body": "18f73581c587446474e186e53ed4958ece531df92d5bb8b6a2b21c134680df6c"
+      },
+      "ab3/101.log": {
+        "original_bytes": 189,
+        "original_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+        "published_bytes": 189,
+        "sha256_of_published_body": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+      },
+      "ab3/110.log": {
+        "original_bytes": 189,
+        "original_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+        "published_bytes": 189,
+        "sha256_of_published_body": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+      },
+      "ab3/111.log": {
+        "original_bytes": 113687,
+        "original_sha256": "e061fbb08165d7926553f524ade7f01871c4a7aff897b2386b16a7ccc51d7cc6",
+        "published_bytes": 113687,
+        "sha256_of_published_body": "e061fbb08165d7926553f524ade7f01871c4a7aff897b2386b16a7ccc51d7cc6"
+      },
+      "arrayread-build.log": {
+        "original_bytes": 231,
+        "original_sha256": "88d65a836125c37dfc6db671c54ecab453b6e87b313851aa307b3bf97473886c",
+        "published_bytes": 231,
+        "sha256_of_published_body": "88d65a836125c37dfc6db671c54ecab453b6e87b313851aa307b3bf97473886c"
+      },
+      "patched.log": {
+        "original_bytes": 189,
+        "original_sha256": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d",
+        "published_bytes": 189,
+        "sha256_of_published_body": "47b4f4f7ab627c2e1d13ac247f99b2e2a194e6096c6917ccbb2d51ae949e203d"
+      },
+      "ptearead-build.log": {
+        "original_bytes": 227,
+        "original_sha256": "ba752f843f8cd58bf0de77abc1ceafc39da64caf6b857cc24693feb7d1dd77d0",
+        "published_bytes": 227,
+        "sha256_of_published_body": "ba752f843f8cd58bf0de77abc1ceafc39da64caf6b857cc24693feb7d1dd77d0"
+      },
+      "stock.log": {
+        "original_bytes": 113687,
+        "original_sha256": "0cdffd89b588d91d7b74f8e3dfb1031e46f79a9e7640545de80cf38e1fa6df0d",
+        "published_bytes": 113687,
+        "sha256_of_published_body": "0cdffd89b588d91d7b74f8e3dfb1031e46f79a9e7640545de80cf38e1fa6df0d"
+      }
+    },
+    "file": "QEMU-BUILD-LOGS.txt",
+    "sha256": "f0ad5202c0e9e23c3a1f2b57d85c6f475c9e06f8d95014c09dd689364b4a8426"
+  },
+  "qemu_version": "11.1.4",
+  "replay_scope": "two independent invocations with identical binaries. TMU and MMU authored ROM-free tests; R2D IDE IDENTIFY with no medium. No native Siemens run.",
+  "schema": "omega025.qemu.receipts.v1",
+  "source_apt_packages_sha256": {
+    "binutils-sh4-linux-gnu_2.44-3_amd64.deb": "9ae1397e431be6b07e63287799d07e791454820bd03406f88fc6f3adee1fbd8c",
+    "device-tree-compiler_1.7.2-2+b1_amd64.deb": "1d2ee77671eb76db21ad455a0e0211ece67f57c6d12b7501b92876bbcea390d6",
+    "libblkid-dev_2.41.5-0+deb13u1_amd64.deb": "775bc91f7a265d21cdfc6b710813017b2366e5c5bb665cd2e6979af5dd8a03a8",
+    "libblkid1_2.41.5-0+deb13u1_amd64.deb": "81535f3c2c0efc732965907c8749103a0a26377c761622c9ce39b4c92dcde52f",
+    "libfdt1_1.7.2-2+b1_amd64.deb": "8e37034d7864807ae2063efcc82fc79aad59069546212e6e0908ed67f9f7e107",
+    "libffi-dev_3.4.8-2_amd64.deb": "76b2b80193a656733e1408ebec5371334be5fd48eb5f50ab99d6baf6081d0f1b",
+    "libffi8_3.4.8-2_amd64.deb": "0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68",
+    "libgio-2.0-dev_2.84.4-3~deb13u5_amd64.deb": "a9bbd748ddd40a08b336e8d6b1755e698957ac640d081ddc4c330b716c6b89c3",
+    "libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2",
+    "libglib2.0-dev_2.84.4-3~deb13u5_amd64.deb": "ad98b1a769da55a8007ea9953306b0deb6092205d4fac8d915e2bd83d4ecc8a5",
+    "libmount-dev_2.41.5-0+deb13u1_amd64.deb": "2bef03b918e927648c6552143e17e82aa7ed2a4ce180fabd07a7d1cac7ff8686",
+    "libmount1_2.41.5-0+deb13u1_amd64.deb": "6d00f45f2e80e078e906e3eedecd3ba6913e39fef49bff361ee583f17f00ec05",
+    "libpcre2-8-0_10.46-1~deb13u3_amd64.deb": "e226f661d918f04daf38cdbc4806b7ed7d6ef95c7eb0ade692fc350e31970040",
+    "libpcre2-dev_10.46-1~deb13u3_amd64.deb": "6740621a0062e4b4cdeaa12a51f03ed0a3de0a04b949c8fa6a92c5f4c3c6b127",
+    "libpixman-1-0_0.44.0-3_amd64.deb": "3862c87596f6b4b60fc916395fd69aa10af28a875a8e5c081a8cf30ddd120bd6",
+    "libpixman-1-dev_0.44.0-3_amd64.deb": "091478a78864d25257788473a36b9545ae2e0bc3f621bad3c229090b54b67e1e",
+    "libselinux1-dev_3.8.1-1_amd64.deb": "0107595c65dd5cfe7ce3643d400e7b2be2c2528bcd110ad5af8605711a858921",
+    "libselinux1_3.8.1-1_amd64.deb": "68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5",
+    "libsepol-dev_3.8.1-1_amd64.deb": "c085881d0546f6d539909f5710d7a3243aeb24338f6dc455b0ef6199f45bd753",
+    "libsepol2_3.8.1-1_amd64.deb": "3595d2d3a6d24695e7953f4f00cdfe6974c9242d9a8dfee8998e77fbf7b2ba09",
+    "libsysprof-capture-4-dev_48.0-2_amd64.deb": "3cb76e124187700f5977a0acb914b3f82b2bd28105fce6f1cf2a34497b234af2",
+    "libzstd1_1.5.7+dfsg-1_amd64.deb": "2f6a2aeacfc925eba8b00ac9139bc4bfccf8cacb09eb93de067074b26948eef9",
+    "zlib1g-dev_1%3a1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb": "88ebb839a7a54c97dceb647e2a2bfa2451d6f440801ceef3d56f654022637eb9",
+    "zlib1g_1%3a1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb": "8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb"
+  },
+  "source_tarball_sha256": "7997a86f528bfe016c4f6446a2a991e86ac66d5e7d45824109b561c4a18e997a",
+  "source_tarball_url": "https://deb.debian.org/debian/pool/main/q/qemu/qemu_11.1.4+ds.orig.tar.xz",
+  "target": "sh4-softmmu",
+  "total_ram_mib": 9967,
+  "variant_path_A": {
+    "qemu-patched": {
+      "bytes": 47360256,
+      "sha256": "bd4e85edf065ca9c3f8d74784671272346a2307b89c70e75622b2d05b3eb4022"
+    },
+    "qemu-ptea": {
+      "bytes": 47360320,
+      "sha256": "ff1ff2b9c55b364f640eb75a1fd2b1b6d33d45a51e5d25a57919d2f72ab9d77f"
+    },
+    "qemu-ptea-arrays": {
+      "bytes": 47360320,
+      "sha256": "7e0744cdc22bb4686522150066d0204dc917947699650cfa189b06b0f87fa77e"
+    },
+    "qemu-stock": {
+      "bytes": 47360288,
+      "sha256": "824fb40487690e6adaa58a51bb8d018ff4e92533e61f645ed3247672686c54ae"
+    }
+  },
+  "wall_seconds_clean_cumulative_compile_only": 81.18,
+  "wall_seconds_factorial": 103.53
+}

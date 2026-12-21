@@ -1,0 +1,24 @@
+{
+  "acceptance": [
+    "Two independently started authorized sessions",
+    "Real FILESYS/W32A provider and observable current-thread identity",
+    "Per session: same genuine handle reads 64 + 6599 from the ROM path; compare to independent authorized reference",
+    "EOF, close, reopen, full contents of both opens equal; genuine missing-file failure"
+  ],
+  "blocked_by": [
+    "qualified_board",
+    "qualified_sdk",
+    "client_target_build"
+  ],
+  "expected_logical_bytes": 6663,
+  "expected_offline_sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+  "gate": "NOT_PASSED",
+  "kind": "native-acceptance",
+  "native_handles": 0,
+  "native_rom_bytes": 0,
+  "native_sessions": 0,
+  "provenance": "no observed OEM sessions in this pass",
+  "registered": false,
+  "release": "BLOCKER 001 / NO_GO",
+  "stock_filesys": false
+}

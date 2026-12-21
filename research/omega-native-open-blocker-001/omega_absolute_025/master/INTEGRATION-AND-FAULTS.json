@@ -1,0 +1,167 @@
+{
+  "faults": {
+    "corrupt_blob": "REJECTED",
+    "pin": "ValueError",
+    "space": "OSError"
+  },
+  "interrupted_before_publication": true,
+  "original_generation": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc",
+  "original_generation_intact": {
+    "deep": {
+      "civic_entry_digest": "239ec39e836a2936c464d2cd3fbc329502189fe5a67ae15efa9c272b4747304c",
+      "geometry": "486dd408215634f28a2266db46e03ea52008ba2f83c56c94bc8841547836c5e6",
+      "independent_render_rgb_sha256": "6f1914c95c72dfd33098385568bf62f6cd3468c81e78c668fc41e5eded83c1c6",
+      "logical_segments": 110,
+      "policy_rows": 72,
+      "real_s8": 0,
+      "road_labels": 9,
+      "source_rules": 1
+    },
+    "generation": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc",
+    "independent_opens": 8,
+    "physical_hashes_verified": 10,
+    "release": false,
+    "status": "BLOCKER 001 / NO_GO"
+  },
+  "original_outputs": {
+    "addresses.sqlite": {
+      "sha256": "4a71bb651c8047d7c848a7ec0ff955273cca73f2559f54f030dcde202579412c",
+      "size": 24576
+    },
+    "diagnostic.png": {
+      "sha256": "98e695f363b4997c53797c35b6322a88218098281ccf58ff833e1e97a3e5e1ef",
+      "size": 24709
+    },
+    "edition.json": {
+      "sha256": "ec61627289c73d17bb61180431f1fe273c50d18bc813a62e39a8f23aec671617",
+      "size": 1690
+    },
+    "frame.json": {
+      "sha256": "817c349d39e2dfeb0be6fa78701c4af05b8738a1f45b433b1353aa0138a6b410",
+      "size": 1044
+    },
+    "geometry.sqlite": {
+      "sha256": "5a6ba6d6ea96e5530bcec63623d4caa3a609b254e5a4b5475c2b7b3a152e9e83",
+      "size": 110592
+    },
+    "navigation.json": {
+      "sha256": "fd38230a7ed2821ccfb74e80b010f04b87536227dc9d180472159494a1982d4a",
+      "size": 590
+    },
+    "policy.jsonl": {
+      "sha256": "15a139c5bd437a6035093e29e9abd7f5827a24636ac58c4f3e8fee923bc0a70a",
+      "size": 8932
+    },
+    "provider-audit.json": {
+      "sha256": "5f9dca79845295278aa962e3e1d1be39976b44f236ba795467a55017a2b3705b",
+      "size": 3166
+    },
+    "resources/RESOURCE-READINESS.json": {
+      "sha256": "9067bdf56633eb65019707a5a2b49e2c4b6e39fcc297e7938602d23d170b7084",
+      "size": 3800
+    },
+    "resources/road-catalogue.sqlite": {
+      "sha256": "f0d3a0bc44a3dc3c78c16097deb412680fb80ab6fae837065001bfdc01593739",
+      "size": 8192
+    }
+  },
+  "peak_single_child_rss_kib_linux": 38852,
+  "physical": false,
+  "recovered_owned_orphans": 1,
+  "repeat_rebuilt": [],
+  "runner_rss_kib_linux": 41060,
+  "same_store_concurrent_rebuilt_counts": [
+    0,
+    7
+  ],
+  "scope": "bounded real archival geographic control; mutation checks are not new source data",
+  "seconds_suite": 5.4778,
+  "seconds_twins": [
+    1.22258,
+    1.2204
+  ],
+  "status": "BLOCKER 001 / NO_GO",
+  "twins": {
+    "different_products": [],
+    "identical_generations": true,
+    "identical_products": 10,
+    "left": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc",
+    "release": false,
+    "right": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc"
+  },
+  "variants": {
+    "civic": {
+      "difference": {
+        "different_products": [
+          "addresses.sqlite",
+          "diagnostic.png",
+          "edition.json",
+          "frame.json",
+          "geometry.sqlite",
+          "navigation.json",
+          "provider-audit.json",
+          "resources/RESOURCE-READINESS.json"
+        ],
+        "identical_generations": false,
+        "identical_products": 2,
+        "left": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc",
+        "release": false,
+        "right": "2d1288adb614fe55ce24fc309c525640eebb6064d5dc60db25db8285ac9cab9e"
+      },
+      "fixture_not_an_osm_edit": true,
+      "matches_independent_clean": true,
+      "rebuilt": [
+        "geometry",
+        "addresses",
+        "navigation",
+        "resources",
+        "render",
+        "offline-open"
+      ],
+      "reused": [
+        "semantics"
+      ],
+      "selective_detail": {
+        "geometry": "same spatial projection; retained segment/parcel tables, refreshed edition and policy",
+        "render": "same verified view geometry, glyphs and camera; reused pixels; resealed PNG source provenance"
+      }
+    },
+    "rule": {
+      "difference": {
+        "different_products": [
+          "addresses.sqlite",
+          "diagnostic.png",
+          "edition.json",
+          "frame.json",
+          "geometry.sqlite",
+          "navigation.json",
+          "policy.jsonl",
+          "provider-audit.json",
+          "resources/RESOURCE-READINESS.json"
+        ],
+        "identical_generations": false,
+        "identical_products": 1,
+        "left": "d4d0c8c92230fcbd924627d27574dc9ee33ccaa57f0e46899f31e1ca4e255dfc",
+        "release": false,
+        "right": "e898fd5661af896eb61cab72629a486558e993ea9cdecfffb6bf3a7a44aa63ab"
+      },
+      "fixture_not_an_osm_edit": true,
+      "matches_independent_clean": true,
+      "rebuilt": [
+        "geometry",
+        "addresses",
+        "semantics",
+        "navigation",
+        "resources",
+        "render",
+        "offline-open"
+      ],
+      "reused": [],
+      "selective_detail": {
+        "addresses": "same civic claim and geometry inputs; retained all search entries/terms, refreshed edition",
+        "geometry": "same spatial projection; retained segment/parcel tables, refreshed edition and policy",
+        "render": "same verified view geometry, glyphs and camera; reused pixels; resealed PNG source provenance"
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "components": [
+    {
+      "confirmed_function": "head unit assembly, not PCB revision",
+      "evidence": [
+        "label2025",
+        "label2014",
+        "opel_2002"
+      ],
+      "id": "external-head",
+      "manufacturer": "Siemens, as labelled",
+      "marking": "313203739 / GM 9226471 / NCDR1500 / UR6 / 5WK76630",
+      "revision": null,
+      "unknown": [
+        "installed owner unit revision",
+        "internal population per hardware revision"
+      ]
+    },
+    {
+      "confirmed_function": "physical assembly in one photographic sequence",
+      "evidence": [
+        "ribbon",
+        "lattice"
+      ],
+      "id": "head-pcb",
+      "manufacturer": null,
+      "marking": "main board under optical mechanism",
+      "revision": null,
+      "unknown": [
+        "PCB part number and revision",
+        "boot memory implementation"
+      ]
+    },
+    {
+      "confirmed_function": "populated semiconductor; matched vendor/customer number pair, not a functional identification",
+      "evidence": [
+        "lattice",
+        "hitachi"
+      ],
+      "id": "marked-custom",
+      "manufacturer": null,
+      "marking": "SIEMENS / 6532672090 / HG73C504FE / 0413 JAPAN",
+      "revision": null,
+      "unknown": [
+        "function",
+        "bus connection",
+        "manufacturer of silicon",
+        "register semantics"
+      ]
+    },
+    {
+      "confirmed_function": "programmable logic family ispLSI 2032VE on one photographed unit",
+      "evidence": [
+        "lattice",
+        "lattice_spec"
+      ],
+      "id": "programmable-logic",
+      "manufacturer": "Lattice Semiconductor",
+      "marking": "Lattice / isp2032VE",
+      "revision": null,
+      "unknown": [
+        "full order code",
+        "programmed logic",
+        "board routing",
+        "any relation to CS4 or optical control"
+      ]
+    },
+    {
+      "confirmed_function": "optical transport, separate assembly and flex interconnects",
+      "evidence": [
+        "optical",
+        "ribbon"
+      ],
+      "id": "optical-mechanism",
+      "manufacturer": null,
+      "marking": "DA-34-01A / 321000-2480A700",
+      "revision": null,
+      "unknown": [
+        "electrical protocol",
+        "interrupt wiring",
+        "register map"
+      ]
+    },
+    {
+      "confirmed_function": "separate telematics module in glove compartment in price list",
+      "evidence": [
+        "opel_2002"
+      ],
+      "id": "telematics",
+      "manufacturer": null,
+      "marking": "UR6 package",
+      "revision": null,
+      "unknown": [
+        "owner specimen fitment"
+      ]
+    },
+    {
+      "confirmed_function": "separate colour display, lower confidence: historic unpinned photo observation",
+      "evidence": [
+        "board023"
+      ],
+      "id": "external-display",
+      "manufacturer": null,
+      "marking": "5WK7 827 / 09 136 102 / KQ / Colour (other specimen)",
+      "revision": null,
+      "unknown": [
+        "applicability to owner revision",
+        "graphics controller"
+      ]
+    },
+    {
+      "confirmed_function": "SH7751R is a comparison model, not a confirmed board BOM item",
+      "evidence": [
+        "renesas",
+        "q23"
+      ],
+      "id": "cpu",
+      "manufacturer": null,
+      "marking": "no confirmed physical topmark",
+      "revision": null,
+      "unknown": [
+        "installed processor part and stepping",
+        "clock",
+        "reset configuration"
+      ]
+    }
+  ],
+  "schema": "omega025.platform.inventory.v1"
+}

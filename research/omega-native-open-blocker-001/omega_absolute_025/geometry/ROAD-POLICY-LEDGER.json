@@ -1,0 +1,79 @@
+{
+  "applies_to": "source declaration in its real scope, not physical Siemens mask",
+  "index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+  "permissions_written": 0,
+  "regional_union": {
+    "additional_basic_point_records_by_declared_role_not_wire_order": 94,
+    "overlapping_holds": {
+      "BARRIER": 3,
+      "CHECK_IMPLIED_DIRECTION": 93,
+      "CONDITIONAL": 86,
+      "NOT_ORDINARY_TRAVERSABLE_LINE": 291,
+      "OTHER_OR_ADDITIONAL_TAGS": 19,
+      "REQUIRES_ORDERED_HISTORY": 12,
+      "RETAIN_GRADE_TYPED_IDS": 4064,
+      "SAME_FROM_TO_WAY": 939,
+      "SCOPED_ACCESS_OR_DIRECTION": 31,
+      "UNSUPPORTED_ARITY_OR_MEMBER_KIND": 192,
+      "VALUE_OUTSIDE_SIX_BASIC_POINT_KINDS": 1053,
+      "VEHICLE_PARAMETERS": 1411
+    },
+    "private_ledger_sha256": "b24f6f855c675ed1e2ae619d51db5978a892f9000157a6a6322afd1381d80430",
+    "real_mp0_emitted": false,
+    "real_permissions": 0,
+    "record_count": 208845,
+    "records_by_scope": {
+      "highway_way": 112961,
+      "other_explicit_transport_feature": 62471,
+      "restriction_relation": 2619,
+      "tagged_incident_node": 30794
+    },
+    "relation_shapes": {
+      "ORDERED_VIA_WAY": 12,
+      "OTHER_MEMBER_SHAPE": 192,
+      "POINT": 2305,
+      "POINT_DECLARED_ROLES_DIFFERENT_ORDER": 110
+    },
+    "road_test": false,
+    "simple_points_by_value_before_topology_or_encoding": {
+      "no_left_turn": 478,
+      "no_right_turn": 132,
+      "no_straight_on": 40,
+      "only_left_turn": 19,
+      "only_right_turn": 293,
+      "only_straight_on": 462
+    },
+    "source_directions": {
+      "BOTH": 2790,
+      "FORWARD": 4147,
+      "NOT_DECLARED": 106023,
+      "REVERSE": 1
+    },
+    "source_motorcar_claims": {
+      "EXPLICIT_ALLOW": 616,
+      "EXPLICIT_DENY": 761,
+      "RESTRICTED_OR_UNRESOLVED": 1357,
+      "UNKNOWN_NO_DEFAULT_PROFILE": 110227
+    },
+    "source_policy_sha256": "a9c55d562ac1ccc1ab6bdd98606db9cfacd5628a4e0536ab85ff25fe4bf9fbbd",
+    "typed_tags_present_on_records": {
+      "access": 7280,
+      "barrier": 63056,
+      "bridge": 1315,
+      "conditional": 86,
+      "layer": 4885,
+      "maxheight": 366,
+      "maxspeed": 9619,
+      "maxweight": 905,
+      "maxwidth": 417,
+      "motor_vehicle": 2448,
+      "motorcar": 1246,
+      "oneway": 8134,
+      "tunnel": 2600,
+      "vehicle": 1147
+    }
+  },
+  "schema": "omega025-window-source-policy/v1",
+  "scope": "Three spatial source masks cover four city viewports. Classes overlap; not grants to drive. Unrecognised source tags retained in canonical O23 object index.",
+  "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552"
+}

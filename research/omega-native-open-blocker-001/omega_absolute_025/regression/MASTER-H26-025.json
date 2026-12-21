@@ -1,0 +1,72 @@
+{
+  "independent_verify": {
+    "deep": {
+      "civic_entry_digest": "676212779a0e2dc1e77ffca4cbf444596012c226cee8ba63aa5850786928d3ad",
+      "geometry": "31c551f3443d0fdc5b4beb63e70b82f3505135802e2d85585db6d9fa6e821b55",
+      "independent_render_rgb_sha256": "3e34b6fdf80a413ecbe503f8c5250c4efa22e59650b81a873b3636c3a6f15a25",
+      "logical_segments": 127895,
+      "policy_rows": 54069,
+      "real_s8": 0,
+      "road_labels": 7013,
+      "source_rules": 1445
+    },
+    "generation": "b2ebc27e8505851bca4473fe676d4f1e5a648067da3317db12ce545297f69cf0",
+    "independent_opens": 8,
+    "physical_hashes_verified": 10,
+    "release": false,
+    "status": "BLOCKER 001 / NO_GO"
+  },
+  "products": {
+    "addresses.sqlite": {
+      "sha256": "03e95e2ba7dca50e27e6b9f2c5abe26badfd7d178cc1d0822e36693a0f773655",
+      "size": 14299136
+    },
+    "diagnostic.png": {
+      "sha256": "a08d8a961b8c20e84346c1c4888fb536a3d186ee97e547cd42d991ab46745ff2",
+      "size": 186146
+    },
+    "edition.json": {
+      "sha256": "a2ddec597535afc5b5f8ed05c9654f301ee0b848d10f59300589b7b0e3f03198",
+      "size": 1701
+    },
+    "frame.json": {
+      "sha256": "854911314901927239b17b1bef112b10058c1f8682684c8023e95333f80b91b7",
+      "size": 1045
+    },
+    "geometry.sqlite": {
+      "sha256": "601ebfc5d2ea46fb90dcbe68c7fb78b86cc5bcb363564594845c8168ef1bcb26",
+      "size": 43642880
+    },
+    "navigation.json": {
+      "sha256": "ae17b39340150a9c94022f87c7baa11e87c893f9371935f027098eafaf6f2526",
+      "size": 907
+    },
+    "policy.jsonl": {
+      "sha256": "a663880065650a105ba9cf4800c3b1c504579974978373865db5fdf1daae28f4",
+      "size": 6715535
+    },
+    "provider-audit.json": {
+      "sha256": "1b72d001578f301d67a13ef57f57733b1e9a0d38aeadb1fe2775d17b682bfd0c",
+      "size": 3190
+    },
+    "resources/RESOURCE-READINESS.json": {
+      "sha256": "f048ece298ffe49b44e9e59fc608813bd058314b972c742cc8d2130bb2581480",
+      "size": 3803
+    },
+    "resources/road-catalogue.sqlite": {
+      "sha256": "f0d7e94a793b4c245460c2c0e043dd7b3373f40e7befe7f44141f15337ea8dbb",
+      "size": 397312
+    }
+  },
+  "scope": "exact historical H26; no live or installable claims",
+  "source_cli_generation": "242a90d44c54ec869002ec9da214bb307675efb6239b6236f8f13bfcffb72812",
+  "source_index_matches_standalone": true,
+  "twin_compare": {
+    "different_products": [],
+    "identical_generations": true,
+    "identical_products": 10,
+    "left": "b2ebc27e8505851bca4473fe676d4f1e5a648067da3317db12ce545297f69cf0",
+    "release": false,
+    "right": "b2ebc27e8505851bca4473fe676d4f1e5a648067da3317db12ce545297f69cf0"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "boundary": "Inputs named here are evidence requirements; not every geographic profile emits every ordinary role.",
+  "companion": "TYP",
+  "release": "BLOCKER 001 / NO_GO",
+  "required_evidence_or_consumers": {
+    "CL": [
+      "proven CTY owner",
+      "RT root"
+    ],
+    "CT": [
+      "confirmed admin search owners",
+      "CL ranges"
+    ],
+    "CTY": [
+      "independent locality owners and names"
+    ],
+    "FEA": [
+      "exact MP0",
+      "FEA stroke classes",
+      "scale",
+      "glyphs and anchor grid"
+    ],
+    "IL": [
+      "explicit direction",
+      "typed S4/S5/S7",
+      "owner/neighbor RD",
+      "IOF"
+    ],
+    "IOF": [
+      "explicit source owner directions",
+      "IL offsets",
+      "typed S4/S5/S7"
+    ],
+    "MP0": [
+      "parcel catalogue",
+      "road arms",
+      "physical references",
+      "turn/access encoding"
+    ],
+    "PDX": [
+      "primary and secondary selectors",
+      "CTY",
+      "RD/TYP",
+      "MP0 S5/S8"
+    ],
+    "RD": [
+      "MP0 S7 ranges",
+      "TYP naming cohort"
+    ],
+    "RL": [
+      "RD street ordinals",
+      "CTY owners",
+      "TYP",
+      "S7"
+    ],
+    "RT": [
+      "CT/CL administrative owner",
+      "RL intervals"
+    ],
+    "TYP": [
+      "ordinary name extension types",
+      "RD"
+    ],
+    "ZONE.CFG": [
+      "ABC",
+      "CT",
+      "CL",
+      "CTY",
+      "RD",
+      "RT",
+      "RL",
+      "IOF",
+      "IL",
+      "PDX"
+    ]
+  },
+  "roles": [
+    "MP0",
+    "RT",
+    "FEA",
+    "PDX",
+    "RD",
+    "CTY",
+    "RL",
+    "IOF",
+    "IL",
+    "CT",
+    "CL",
+    "ZONE.CFG"
+  ],
+  "schema": "omega025-resource-prerequisites/1",
+  "unresolved_current_real_encoding": {
+    "CL": "must not invent a CL record per CTY; no real RT roots",
+    "CT": "no proven real search-tree owners",
+    "CTY": "locality names do not prove OEM administrative record ownership",
+    "FEA": "diagnostic labels are not a wire FEA or Atlas surface",
+    "IL": "geometric incidence does not prove directed or implicit civic junction",
+    "IOF": "explicit directional groups and ordered IL not known for real owners",
+    "MP0": "neutral real geometry is not OEM physical or routing encoding",
+    "PDX": "no per-catalogue selector provenance or real S8",
+    "RD": "no target MP0 S7 physical label ranges for real ways",
+    "RL": "no verified real RD/CTY/S7 physical binding",
+    "RT": "no real wire administrative-owner to RL domain",
+    "TYP": "no proven wire name-extension repertoire for real source names",
+    "ZONE.CFG": "ten declarations do not prove remaining fields, author values or native optionality"
+  }
+}

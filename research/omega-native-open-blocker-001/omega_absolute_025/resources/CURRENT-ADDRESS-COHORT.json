@@ -1,0 +1,78 @@
+{
+  "bytes": 16646144,
+  "candidate_join": {
+    "OEM_ENCODING_CONFIRMED": "UNCONFIRMED",
+    "PEDESTRIAN_CONNECTION": "SOURCE_TOPOLOGICAL_CANDIDATE_ONLY",
+    "POSITION_CONFIRMED": "UNCONFIRMED",
+    "SIDE_CONFIRMED": "UNCONFIRMED",
+    "VEHICLE_ACCESS": "UNCONFIRMED",
+    "address_digest": "44959da91dc9f987d84cc6d7ebdf2e25c5784f3be0a94e323a3fd933e9d09c2d",
+    "candidate_rows": 38,
+    "chain_sha256": "a0d024dca82a9922aed1fd8adb39d4a7f0190318423627ca6e4cc7c863c65528",
+    "distinct_address_objects": 18,
+    "multiple_chains": 9,
+    "real_s8": 0,
+    "route_targets": 0,
+    "schema": "omega025-joined-pedestrian-evidence/1",
+    "single_chain": 9,
+    "source_sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748"
+  },
+  "civic_sqlite_sha256": "525a807b40c4676434088f9a3cd0531b92eea5abe650ecfca12945db32df3cf4",
+  "count_of_objects_by_candidate_chain_count": {
+    "1": 9,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "6": 1
+  },
+  "current_catalogue": {
+    "bbox_e7": null,
+    "counts": {
+      "address": 74622,
+      "settlement": 240,
+      "street": 10793
+    },
+    "entry_digest": "44959da91dc9f987d84cc6d7ebdf2e25c5784f3be0a94e323a3fd933e9d09c2d",
+    "profile": "legacy-kharkiv-pisochyn-023",
+    "real_s8": 0,
+    "schema": "omega025-civic-catalogue/1",
+    "scope": "PRIVATE_CIVIC_SEARCH_ONLY",
+    "source_attribution_url": "https://www.openstreetmap.org/copyright",
+    "source_index_sha256": "34ee86424a546d917ec2fe1dd9c4f52659dceb03bb6c1cd813b00c5e68527adf",
+    "source_license": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+    "source_sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+    "term_digest": "97dd5362b26fefc37a740b84d31b3d8330e8f16177b0b4dca43338426a029fff"
+  },
+  "elapsed_seconds": 70.548,
+  "historical_claims": {
+    "claims": {
+      "all_source_fields_same": 10969,
+      "changed_any_tag": 277,
+      "changed_object_version": 279,
+      "changed_or_incomplete_geometry": 5,
+      "claims": 11251,
+      "present": 11251
+    },
+    "current_source_sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748",
+    "historical_source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+    "keys": {
+      "all_claims_same_own_fields_and_geometry": 7242,
+      "duplicates": 1532,
+      "keys": 7504
+    },
+    "limits": [
+      "absence from extract does not prove deletion",
+      "same own tags, version and exact ordered node coordinates do not prove stable street/admin owner, driveway or vehicle rights",
+      "duplicates kept; exact historic search domain not reassigned to new roads"
+    ],
+    "mapped_cohort_sha256": "57ddf8beebe73885a3224b3ca719ac29690eaaa23d698641178da38e45b5550c",
+    "real_s8_written": 0,
+    "schema": "omega023-historical-address-key-repeat-v1"
+  },
+  "independent_lookup_for_each_address": true,
+  "osm_utc": "2026-12-19T21:20:56Z",
+  "schema": "omega025-current-cohort-integration/1",
+  "scope": "public aggregate ONLY",
+  "source_index_sha256": "34ee86424a546d917ec2fe1dd9c4f52659dceb03bb6c1cd813b00c5e68527adf",
+  "source_sha256": "a60a488a1b9ca568bcbed72b86eb8b495fe2afbdad873db458cdb9dfdf2c7748"
+}

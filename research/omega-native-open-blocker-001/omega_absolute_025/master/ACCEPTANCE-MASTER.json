@@ -1,0 +1,1312 @@
+{
+  "driving": false,
+  "gates": {
+    "A01": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "rom-preflight": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/native-rom/ROM-PROBE-OFFLINE.json",
+          "scope": "host ROM-oracle and probe preflight only",
+          "sha256": "d0b28b0a539f330dfe0d6595a902f4dc5635c7499982e9f41c89e96ca6f6eb18"
+        }
+      },
+      "evidence_level": "system",
+      "experiment_requirement": "True FILESYS CreateAPISet and RegisterAPISet slot 20 in one fresh, unmodified guest.",
+      "historical_dependent_gate_ids": [
+        2
+      ],
+      "historical_prerequisite_gate_ids": [],
+      "id": "A01",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        1
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "rom-preflight"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "True FILESYS CreateAPISet and RegisterAPISet slot 20 in one fresh, unmodified guest.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Live W32A registration"
+    },
+    "A02": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "rom-preflight": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/native-rom/ROM-PROBE-OFFLINE.json",
+          "scope": "host ROM-oracle and probe preflight only",
+          "sha256": "d0b28b0a539f330dfe0d6595a902f4dc5635c7499982e9f41c89e96ca6f6eb18"
+        }
+      },
+      "evidence_level": "system",
+      "experiment_requirement": "Real handle from that session; first 64 pinned bytes, also EOF, closure and re-open.",
+      "historical_dependent_gate_ids": [
+        3
+      ],
+      "historical_prerequisite_gate_ids": [
+        1
+      ],
+      "id": "A02",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        2
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "rom-preflight"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Real handle from that session; first 64 pinned bytes, also EOF, closure and re-open.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native ROM file read"
+    },
+    "A03": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "atapi-r2d": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/emulation/ALT-R2D-OPTICAL.json",
+          "scope": "device-model experiment while guest paused, not Windows CE",
+          "sha256": "af7963d677637e1803b46eb79baaabc822dacc14d10642dde3c480f9c11cc94c"
+        }
+      },
+      "evidence_level": "system",
+      "experiment_requirement": "Stock file/provider reads pinned original p80 bytes and returns the exact count; ATAPI sectors alone do not qualify.",
+      "historical_dependent_gate_ids": [
+        4,
+        7
+      ],
+      "historical_prerequisite_gate_ids": [
+        2
+      ],
+      "id": "A03",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        3
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "atapi-r2d"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock file/provider reads pinned original p80 bytes and returns the exact count; ATAPI sectors alone do not qualify.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native BeNeLux read"
+    },
+    "A04": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "system",
+      "experiment_requirement": "Live Data Manager publishes and activates the original region after genuine reads and checks.",
+      "historical_dependent_gate_ids": [
+        5,
+        6,
+        7
+      ],
+      "historical_prerequisite_gate_ids": [
+        3
+      ],
+      "id": "A04",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        4
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Live Data Manager publishes and activates the original region after genuine reads and checks.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Original region registration"
+    },
+    "A05": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "system",
+      "experiment_requirement": "Unchanged stock provider opens full author resources and returns their bytes with Kharkiv and Pisochyn identity witnessed; header leaf alone does not qualify.",
+      "historical_dependent_gate_ids": [
+        8,
+        9,
+        10
+      ],
+      "historical_prerequisite_gate_ids": [
+        3,
+        4,
+        7
+      ],
+      "id": "A05",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        7,
+        8
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Unchanged stock provider opens full author resources and returns their bytes with Kharkiv and Pisochyn identity witnessed; header leaf alone does not qualify.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native author opening"
+    },
+    "B01": {
+      "actual_result": "Caller-owned RGB565 alpha and rectangle primitives only, inherited from OMEGA 007; not a surface, CID or Atlas frame.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "passed_scoped",
+      "evidence": {
+        "ddi-alpha": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/subsystem/STOCK-DDI-PIXELS.json",
+          "scope": "stock CPU primitive and isolated command-word controls",
+          "sha256": "795561bbb8edfe319a031fcdf24649a50cb10de695f763f7a2efa89e209a3de1"
+        },
+        "ddi-fill": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/subsystem/STOCK-DDI-FILL.json",
+          "scope": "stock CPU rectangle with guarded caller-owned destination",
+          "sha256": "43bf0806204a1a02c440f8117ba0c7f5fb365d91ba850999fbd9cde687cd69b2"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Unchanged stock graphics leaf makes verified pixel writes with positive and negative controls.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [],
+      "id": "B01",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "passed_scoped",
+      "required_observation": "Unchanged stock graphics leaf makes verified pixel writes with positive and negative controls.",
+      "scope": "Caller-owned RGB565 alpha and rectangle primitives only, inherited from OMEGA 007; not a surface, CID or Atlas frame.",
+      "scoped_evidence_ids": [
+        "ddi-alpha",
+        "ddi-fill"
+      ],
+      "status": "passed_scoped",
+      "title": "Reproducible graphics primitive"
+    },
+    "B02": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "ddi-fill": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/subsystem/STOCK-DDI-FILL.json",
+          "scope": "stock CPU rectangle with guarded caller-owned destination",
+          "sha256": "43bf0806204a1a02c440f8117ba0c7f5fb365d91ba850999fbd9cde687cd69b2"
+        },
+        "video-r2d": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/emulation/ALT-R2D-VIDEO.json",
+          "scope": "synthetic full-machine boot, not a stock map frame",
+          "sha256": "1a24e7e838650580f8e9b080ce5dfc3663ace5b5d108214b27823e60e63c6034"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Construct, attach, describe, paint, read back and release a working stock-compatible surface; caller-owned rectangles alone are insufficient.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [],
+      "id": "B02",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [],
+      "nearby_nonqualifying_evidence_ids": [
+        "ddi-fill",
+        "video-r2d"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Construct, attach, describe, paint, read back and release a working stock-compatible surface; caller-owned rectangles alone are insufficient.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Working graphics surface"
+    },
+    "B03": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "ddi-alpha": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/subsystem/STOCK-DDI-PIXELS.json",
+          "scope": "stock CPU primitive and isolated command-word controls",
+          "sha256": "795561bbb8edfe319a031fcdf24649a50cb10de695f763f7a2efa89e209a3de1"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Stock Atlas produces and presents traceable pixels from decoded original map data, not an isolated fill or command buffer.",
+      "historical_dependent_gate_ids": [
+        9
+      ],
+      "historical_prerequisite_gate_ids": [
+        4
+      ],
+      "id": "B03",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        5
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "ddi-alpha"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock Atlas produces and presents traceable pixels from decoded original map data, not an isolated fill or command buffer.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Original Atlas frame"
+    },
+    "B04": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "fea-native-cells": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/graph-atlas/GRAPH-LOD-NATIVE-MF007.json",
+          "scope": "unchanged isolated native geometry/decode and selector controls",
+          "sha256": "c0efc7887e71108ce4a30b63d84849e54216c74282461692b4c7ab318a8e25f0"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Stock Atlas presents frame pixels bound to an exact author Kharkiv graph and geometry source.",
+      "historical_dependent_gate_ids": [
+        15
+      ],
+      "historical_prerequisite_gate_ids": [
+        5,
+        8
+      ],
+      "id": "B04",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        9
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "fea-native-cells"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock Atlas presents frame pixels bound to an exact author Kharkiv graph and geometry source.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Kharkiv Atlas frame"
+    },
+    "B05": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "fea-native-cells": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/graph-atlas/GRAPH-LOD-NATIVE-MF007.json",
+          "scope": "unchanged isolated native geometry/decode and selector controls",
+          "sha256": "c0efc7887e71108ce4a30b63d84849e54216c74282461692b4c7ab318a8e25f0"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Stock Atlas presents frame pixels bound to an exact author Pisochyn graph and geometry source.",
+      "historical_dependent_gate_ids": [
+        15
+      ],
+      "historical_prerequisite_gate_ids": [
+        5,
+        8
+      ],
+      "id": "B05",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        9
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "fea-native-cells"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock Atlas presents frame pixels bound to an exact author Pisochyn graph and geometry source.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Pisochyn Atlas frame"
+    },
+    "B06": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Record actual CID output from stock device with the media, run and rendered map linked.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [],
+      "id": "B06",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Record actual CID output from stock device with the media, run and rendered map linked.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Stock CID output"
+    },
+    "C01": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "pdx-holdout": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/address-navigation/PDX-CE-NEGATIVE-CONTROLS.json",
+          "scope": "structural PDX exception holdout; no stock full address",
+          "sha256": "c6618c1de3a5fe19c316fe5861da7499c47f106da60c19e9a476ecdfda9b9ab6"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Known city, street, and sourced house number returned by the relevant stock lookup chain, not test injection.",
+      "historical_dependent_gate_ids": [
+        11
+      ],
+      "historical_prerequisite_gate_ids": [
+        8
+      ],
+      "id": "C01",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        10
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "pdx-holdout"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Known city, street, and sourced house number returned by the relevant stock lookup chain, not test injection.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native full address lookup"
+    },
+    "C02": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "pdx-holdout": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/address-navigation/PDX-CE-NEGATIVE-CONTROLS.json",
+          "scope": "structural PDX exception holdout; no stock full address",
+          "sha256": "c6618c1de3a5fe19c316fe5861da7499c47f106da60c19e9a476ecdfda9b9ab6"
+        }
+      },
+      "evidence_level": "component",
+      "experiment_requirement": "Stock results resolve to exact audited S5 in the same data revision with position and direction verified.",
+      "historical_dependent_gate_ids": [
+        12
+      ],
+      "historical_prerequisite_gate_ids": [
+        10
+      ],
+      "id": "C02",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        11
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "pdx-holdout"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock results resolve to exact audited S5 in the same data revision with position and direction verified.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Address bound to physical edge"
+    },
+    "C03": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "component",
+      "experiment_requirement": "Stock RouteCalculation returns an independently verified connected original-graph edge sequence.",
+      "historical_dependent_gate_ids": [
+        12
+      ],
+      "historical_prerequisite_gate_ids": [
+        4
+      ],
+      "id": "C03",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        6
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock RouteCalculation returns an independently verified connected original-graph edge sequence.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Original control route"
+    },
+    "C04": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "component",
+      "experiment_requirement": "Stock RouteCalculation returns independently verified author-graph edges between controlled endpoints.",
+      "historical_dependent_gate_ids": [
+        13,
+        14
+      ],
+      "historical_prerequisite_gate_ids": [
+        6,
+        11
+      ],
+      "id": "C04",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        12
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock RouteCalculation returns independently verified author-graph edges between controlled endpoints.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Author native route"
+    },
+    "C05": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "component",
+      "experiment_requirement": "Actual maneuver records and directions witnessed against a verified stock route.",
+      "historical_dependent_gate_ids": [
+        14
+      ],
+      "historical_prerequisite_gate_ids": [
+        12
+      ],
+      "id": "C05",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        13
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Actual maneuver records and directions witnessed against a verified stock route.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native maneuvers"
+    },
+    "C06": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "component",
+      "experiment_requirement": "Actual stock prompt selection and audible output tied to that maneuver.",
+      "historical_dependent_gate_ids": [
+        14
+      ],
+      "historical_prerequisite_gate_ids": [
+        12
+      ],
+      "id": "C06",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        13
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Actual stock prompt selection and audible output tied to that maneuver.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Voice"
+    },
+    "C07": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "component",
+      "experiment_requirement": "Stock verified control itineraries between Kharkiv, Dnipro and Kryvyi Rih; separate from host oracle.",
+      "historical_dependent_gate_ids": [
+        15
+      ],
+      "historical_prerequisite_gate_ids": [
+        12,
+        13
+      ],
+      "id": "C07",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        14
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Stock verified control itineraries between Kharkiv, Dnipro and Kryvyi Rih; separate from host oracle.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Native intercity routing"
+    },
+    "D01": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "factory-write": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-REPLAY.json",
+          "scope": "typed held writer inventory",
+          "sha256": "2e6c8de8b3f16684e24b73cd92b0f315ad1614eb75a06690786132140881d81d"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Full road, metric, supported address/turn, and regional metadata contracts with independent readback.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D01",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "factory-write"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Full road, metric, supported address/turn, and regional metadata contracts with independent readback.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Complete author MP0"
+    },
+    "D02": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "fea-native-cells": {
+          "level": "component",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/graph-atlas/GRAPH-LOD-NATIVE-MF007.json",
+          "scope": "unchanged isolated native geometry/decode and selector controls",
+          "sha256": "c0efc7887e71108ce4a30b63d84849e54216c74282461692b4c7ab318a8e25f0"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "All required geometry, scales and metadata generated from one pinned graph with independent readback.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D02",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "fea-native-cells"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "All required geometry, scales and metadata generated from one pinned graph with independent readback.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Complete author FEA"
+    },
+    "D03": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "factory-write": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-REPLAY.json",
+          "scope": "typed held writer inventory",
+          "sha256": "2e6c8de8b3f16684e24b73cd92b0f315ad1614eb75a06690786132140881d81d"
+        },
+        "pdx-holdout": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/address-navigation/PDX-CE-NEGATIVE-CONTROLS.json",
+          "scope": "structural PDX exception holdout; no stock full address",
+          "sha256": "c6618c1de3a5fe19c316fe5861da7499c47f106da60c19e9a476ecdfda9b9ab6"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Full author address indexing, intersections, current source identity and physical edge references.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D03",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "factory-write",
+        "pdx-holdout"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Full author address indexing, intersections, current source identity and physical edge references.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Complete address system"
+    },
+    "D04": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "factory-read": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-READBACK.json",
+          "scope": "two held regional capsules independently compared",
+          "sha256": "1f00fc27efe6bd11dce4f857769c76fdee3aa2aaaa1c1bace01ac89179716731"
+        },
+        "factory-write": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-REPLAY.json",
+          "scope": "typed held writer inventory",
+          "sha256": "2e6c8de8b3f16684e24b73cd92b0f315ad1614eb75a06690786132140881d81d"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Twelve authored payloads in a single graph edition, cross-checked without mixing baselines.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D04",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "factory-write",
+        "factory-read"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Twelve authored payloads in a single graph edition, cross-checked without mixing baselines.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Coherent 12-resource set"
+    },
+    "D05": {
+      "actual_result": "Pinned held regional profile and bounded Kryvyi Rih tile; no ISO, universal-city coverage or navigation claim. Inherited from OMEGA 007.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "passed_scoped",
+      "evidence": {
+        "factory-read": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-READBACK.json",
+          "scope": "two held regional capsules independently compared",
+          "sha256": "1f00fc27efe6bd11dce4f857769c76fdee3aa2aaaa1c1bace01ac89179716731"
+        },
+        "factory-write": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/integration/FACTORY-007-EXACT-REPLAY.json",
+          "scope": "typed held writer inventory",
+          "sha256": "2e6c8de8b3f16684e24b73cd92b0f315ad1614eb75a06690786132140881d81d"
+        },
+        "tile-replay": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/osm-controls/PBF-KRYVYI-RIH-TILE-READBACK.json",
+          "scope": "disabled partial city tile reproducibility only",
+          "sha256": "920a94d609e83d46084297d224c64e8c27d7a2f7940c23df5ca4c533bc1fcbe3"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Two clean builds of one declared regional profile are byte-identical with independent readback.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D05",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "passed_scoped",
+      "required_observation": "Two clean builds of one declared regional profile are byte-identical with independent readback.",
+      "scope": "Pinned held regional profile and bounded Kryvyi Rih tile; no ISO, universal-city coverage or navigation claim. Inherited from OMEGA 007.",
+      "scoped_evidence_ids": [
+        "factory-read",
+        "factory-write",
+        "tile-replay"
+      ],
+      "status": "passed_scoped",
+      "title": "Deterministic regional compilation"
+    },
+    "D06": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "tile-replay": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/osm-controls/PBF-KRYVYI-RIH-TILE-READBACK.json",
+          "scope": "disabled partial city tile reproducibility only",
+          "sha256": "920a94d609e83d46084297d224c64e8c27d7a2f7940c23df5ca4c533bc1fcbe3"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Multiple-city joined full graph, invariant checks, independent readback and reproducible capacity metrics.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "D06",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "tile-replay"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Multiple-city joined full graph, invariant checks, independent readback and reproducible capacity metrics.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Scalable interregional compilation"
+    },
+    "D07": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "media-layout": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/ORIGINAL-MEDIA-LAYOUT.json",
+          "scope": "host read-only media layout analysis, not physical disc or stock CDFS",
+          "sha256": "7e4795faf5c4087c2683150e2c3e2c28d899cd8379ebbfb71e29b91a79e9f358"
+        }
+      },
+      "evidence_level": "laboratory",
+      "experiment_requirement": "Separately approved image generation with a reproducible media contract and independent readback; host lower bound alone does not qualify.",
+      "historical_dependent_gate_ids": [
+        16
+      ],
+      "historical_prerequisite_gate_ids": [
+        9,
+        14,
+        16
+      ],
+      "id": "D07",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        15,
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "media-layout"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Separately approved image generation with a reproducible media contract and independent readback; host lower bound alone does not qualify.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Universal ISO generator"
+    },
+    "E01": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {
+        "media-layout": {
+          "level": "laboratory",
+          "path_at_base": "research/omega-native-open-blocker-001/omega_absolute_007/ORIGINAL-MEDIA-LAYOUT.json",
+          "scope": "host read-only media layout analysis, not physical disc or stock CDFS",
+          "sha256": "7e4795faf5c4087c2683150e2c3e2c28d899cd8379ebbfb71e29b91a79e9f358"
+        }
+      },
+      "evidence_level": "physical",
+      "experiment_requirement": "Approved stationary read on a stock NCDR 1500 using identifiable, healthy original control media.",
+      "historical_dependent_gate_ids": [
+        17
+      ],
+      "historical_prerequisite_gate_ids": [
+        15
+      ],
+      "id": "E01",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        16
+      ],
+      "nearby_nonqualifying_evidence_ids": [
+        "media-layout"
+      ],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Approved stationary read on a stock NCDR 1500 using identifiable, healthy original control media.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Good original media readable"
+    },
+    "E02": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Separately approved stationary read of an eligible authored candidate on a stock NCDR 1500.",
+      "historical_dependent_gate_ids": [
+        17
+      ],
+      "historical_prerequisite_gate_ids": [
+        15
+      ],
+      "id": "E02",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        16
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Separately approved stationary read of an eligible authored candidate on a stock NCDR 1500.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Author medium readable"
+    },
+    "E03": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Visible author map on the physical CID, with identity tied to the same run.",
+      "historical_dependent_gate_ids": [
+        17
+      ],
+      "historical_prerequisite_gate_ids": [
+        15
+      ],
+      "id": "E03",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        16
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Visible author map on the physical CID, with identity tied to the same run.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Physical author map display"
+    },
+    "E04": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Verified full author address result entered and observed on the real unit.",
+      "historical_dependent_gate_ids": [
+        17
+      ],
+      "historical_prerequisite_gate_ids": [
+        15
+      ],
+      "id": "E04",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        16
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Verified full author address result entered and observed on the real unit.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Physical address search"
+    },
+    "E05": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Verify actual route display/result on the real unit in separately approved stationary test.",
+      "historical_dependent_gate_ids": [
+        17
+      ],
+      "historical_prerequisite_gate_ids": [
+        15
+      ],
+      "id": "E05",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        16
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Verify actual route display/result on the real unit in separately approved stationary test.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Physical route calculation"
+    },
+    "E06": {
+      "actual_result": "No qualifying session or new independently attested gate receipt in this campaign.",
+      "blocker": "Full criterion not demonstrated; require original observation and independent positive/negative replay.",
+      "current_status": "not_confirmed",
+      "evidence": {},
+      "evidence_level": "physical",
+      "experiment_requirement": "Separately approved release and physical acceptance with documented result. Never inferred from stationary test or laboratory output.",
+      "historical_dependent_gate_ids": [],
+      "historical_prerequisite_gate_ids": [
+        16
+      ],
+      "id": "E06",
+      "independent_check": "Rehash evidence bytes below and confirm recorded scope; perform the specified observation in the required context before any status change.",
+      "lab_results_do_not_promote": true,
+      "mapped_historical_gate_ids": [
+        17
+      ],
+      "nearby_nonqualifying_evidence_ids": [],
+      "new_qualifying_result": false,
+      "previous_status": "not_confirmed",
+      "required_observation": "Separately approved release and physical acceptance with documented result. Never inferred from stationary test or laboratory output.",
+      "scope": null,
+      "scoped_evidence_ids": [],
+      "status": "not_confirmed",
+      "title": "Physical practical navigation"
+    }
+  },
+  "historical_contract": {
+    "path": "research/omega-native-open-blocker-001/omega_absolute_008/release-engineering/ACCEPTANCE-008.json",
+    "sha256": "02445f3766d6b49f6b1e1408c6c8fecb08bb7935cb3bf027fbc2dc07084dc965"
+  },
+  "historical_crosswalk": [
+    {
+      "former_gate": 1,
+      "former_name": "W32A registration",
+      "former_prerequisites": [],
+      "former_required_observation": "Real CreateAPISet identity and completed RegisterAPISet slot 20, captured in a fresh unmodified guest",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A01"
+      ]
+    },
+    {
+      "former_gate": 2,
+      "former_name": "ROM file read",
+      "former_prerequisites": [
+        1
+      ],
+      "former_required_observation": "Real handle and 64 bytes from offset 0 of the pinned ROM file in the same session; close and reopen observed",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A02"
+      ]
+    },
+    {
+      "former_gate": 3,
+      "former_name": "Original BeNeLux open",
+      "former_prerequisites": [
+        2
+      ],
+      "former_required_observation": "Original optical media and real file/provider read, verified against the pinned p80 read-only reference",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A03"
+      ]
+    },
+    {
+      "former_gate": 4,
+      "former_name": "Original region registered",
+      "former_prerequisites": [
+        3
+      ],
+      "former_required_observation": "Data Manager publishes live original region after checks; file open alone is insufficient",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A04"
+      ]
+    },
+    {
+      "former_gate": 5,
+      "former_name": "Original Atlas frame",
+      "former_prerequisites": [
+        4
+      ],
+      "former_required_observation": "Actual pixels from original stock Atlas surface with frame provenance",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "B03"
+      ]
+    },
+    {
+      "former_gate": 6,
+      "former_name": "Original native route",
+      "former_prerequisites": [
+        4
+      ],
+      "former_required_observation": "Original stock route with verified destination, graph and route records",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C03"
+      ]
+    },
+    {
+      "former_gate": 7,
+      "former_name": "Author resources opened",
+      "former_prerequisites": [
+        3,
+        4
+      ],
+      "former_required_observation": "Stock provider opens full author MP0 and FEA; header leaf is insufficient",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A05"
+      ]
+    },
+    {
+      "former_gate": 8,
+      "former_name": "Kharkiv and Pisochyn registration",
+      "former_prerequisites": [
+        7
+      ],
+      "former_required_observation": "Live region identity and provider activation on both author areas",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A05"
+      ]
+    },
+    {
+      "former_gate": 9,
+      "former_name": "Author Atlas frame",
+      "former_prerequisites": [
+        5,
+        8
+      ],
+      "former_required_observation": "Stock Atlas produces verified pixels for Kharkiv and Pisochyn",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "former_gate": 10,
+      "former_name": "Full address search",
+      "former_prerequisites": [
+        8
+      ],
+      "former_required_observation": "Stock return includes the requested locality, street and source-backed house number",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C01"
+      ]
+    },
+    {
+      "former_gate": 11,
+      "former_name": "Address to physical edge",
+      "former_prerequisites": [
+        10
+      ],
+      "former_required_observation": "Stock destination points to the audited physical key in that exact graph, with position verified",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C02"
+      ]
+    },
+    {
+      "former_gate": 12,
+      "former_name": "Author native route",
+      "former_prerequisites": [
+        6,
+        11
+      ],
+      "former_required_observation": "Stock route returns a verified connected edge sequence on author data",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C04"
+      ]
+    },
+    {
+      "former_gate": 13,
+      "former_name": "Maneuvers and voice",
+      "former_prerequisites": [
+        12
+      ],
+      "former_required_observation": "Confirmed stock maneuver outputs and corresponding played voice prompts",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "former_gate": 14,
+      "former_name": "Intercity routing",
+      "former_prerequisites": [
+        12,
+        13
+      ],
+      "former_required_observation": "Verified stock routes for instructed intercity controls",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C07"
+      ]
+    },
+    {
+      "former_gate": 15,
+      "former_name": "Acceptance ISO",
+      "former_prerequisites": [
+        9,
+        14
+      ],
+      "former_required_observation": "Separate approved acceptance profile and reproducible image with layout readback",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "D07"
+      ]
+    },
+    {
+      "former_gate": 16,
+      "former_name": "Physical acceptance",
+      "former_prerequisites": [
+        15
+      ],
+      "former_required_observation": "Approved stationary test on untouched vehicle unit, separately recorded",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ]
+    },
+    {
+      "former_gate": 17,
+      "former_name": "Universal compilation",
+      "former_prerequisites": [
+        16
+      ],
+      "former_required_observation": "Independent region build and acceptance with versioned source, provenance and regression results",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "E06"
+      ]
+    }
+  ],
+  "iso": false,
+  "limited_historical_passes": [
+    "B01",
+    "D05"
+  ],
+  "new_full_gates": 0,
+  "physical_gates_confirmed": 0,
+  "release": false,
+  "schema": "omega025-acceptance/v1",
+  "status": "BLOCKER 001 / NO_GO"
+}

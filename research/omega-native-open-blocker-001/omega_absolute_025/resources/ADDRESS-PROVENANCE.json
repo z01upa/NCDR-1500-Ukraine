@@ -1,0 +1,81 @@
+{
+  "H26": {
+    "bbox_e7": null,
+    "counts": {
+      "address": 72349,
+      "settlement": 4,
+      "street": 7013
+    },
+    "db_bytes": 14344192,
+    "entry_digest": "676212779a0e2dc1e77ffca4cbf444596012c226cee8ba63aa5850786928d3ad",
+    "peak_rss_kib": 19968,
+    "profile": "h26-exact",
+    "real_s8": 0,
+    "schema": "omega025-civic-catalogue/1",
+    "scope": "PRIVATE_CIVIC_SEARCH_ONLY",
+    "seconds": 9.373,
+    "source_attribution_url": "https://www.openstreetmap.org/copyright",
+    "source_index_sha256": "13d0b0e16f5c32afc8aad12ffa25eb0e6915166eb9bd4db23b43aa5d627274a7",
+    "source_license": "© OpenStreetMap contributors, ODbL 1.0",
+    "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+    "term_digest": "6f825c62c702a7037c0737bc8d6834e3904c8bb089002eb7e81db6262179e8ab"
+  },
+  "addresses_with_complete_node_or_way_geometry": 72349,
+  "addresses_with_explicit_region_or_subcity_tags": 646,
+  "distinct_settlement_terms": 65,
+  "independent_h26_twin": {
+    "byte_equal": true,
+    "bytes": 14344192,
+    "peak_rss_kib": 19788,
+    "seconds": 15.098,
+    "sha256": "af319ea997ed50f9644fd3fb4c579c1d5ce881e431b49873a8ba4c3f111b2e62"
+  },
+  "old_cohort": {
+    "claims_in_h26": 11251,
+    "duplicate_groups": 1532,
+    "historical_index_sha256": "d022d85579c4c54e359c4ad74db09dbd56ceb8d4df3f052a99e0d7d853e11155",
+    "keys_in_historical_admin_domain": 7504,
+    "kharkiv_kosmichna_locality_scoped_query": {
+      "ambiguous": true,
+      "distinct_keys": 25,
+      "route_targets": 0,
+      "total_claims": 63
+    },
+    "retained_typed_claim_housenumber_matches": 11251,
+    "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741"
+  },
+  "private_claim_rows_published": false,
+  "queries": {
+    "{\"category\":\"address\",\"street\":\"Космічна вулиця\"}": {
+      "ambiguous": true,
+      "route_targets": 0,
+      "total": 64,
+      "truncated": true
+    },
+    "{\"category\":\"settlement\",\"city\":\"Харків\"}": {
+      "ambiguous": true,
+      "route_targets": 0,
+      "total": 2,
+      "truncated": false
+    },
+    "{\"category\":\"street\",\"prefix\":true,\"street\":\"Космічна\"}": {
+      "ambiguous": true,
+      "route_targets": 0,
+      "total": 7,
+      "truncated": false
+    },
+    "{\"category\":\"street\",\"street\":\"Космічна вулиця\"}": {
+      "ambiguous": true,
+      "route_targets": 0,
+      "total": 7,
+      "truncated": false
+    }
+  },
+  "real_s8_emitted": 0,
+  "real_vehicle_access_confirmed": 0,
+  "schema": "omega025-civic-aggregate/1",
+  "search_catalogue_sha256": "af319ea997ed50f9644fd3fb4c579c1d5ce881e431b49873a8ba4c3f111b2e62",
+  "source_numbers_containing_non_digits": 12911,
+  "source_objects_with_explicit_city_street_and_house": 479,
+  "street_ways_with_only_ukrainian_primary_name": 2
+}

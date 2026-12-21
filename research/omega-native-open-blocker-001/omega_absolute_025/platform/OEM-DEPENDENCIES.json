@@ -1,0 +1,87 @@
+{
+  "exclusions": [
+    "presence of CPLD is not decoder identification",
+    "generic_r2d alone must not satisfy native_cold_boot",
+    "absence of an OEM reference byte is not permission to substitute a guess"
+  ],
+  "meaning": "Prerequisites for the documented emulation path, not a claim that no supervised physical acceptance path exists.",
+  "nodes": [
+    {
+      "key": "housing",
+      "requires": [],
+      "state": "OBSERVED_2_COMPARISON_UNITS"
+    },
+    {
+      "key": "pcb_revision",
+      "requires": [
+        "housing"
+      ],
+      "state": "BLOCKED_EXTERNAL"
+    },
+    {
+      "key": "reset_ram_handoff",
+      "requires": [
+        "pcb_revision"
+      ],
+      "state": "BLOCKED_EXTERNAL"
+    },
+    {
+      "key": "chip_select_and_state_at_0x12000000",
+      "requires": [
+        "pcb_revision"
+      ],
+      "state": "BLOCKED_EXTERNAL"
+    },
+    {
+      "key": "peripheral_and_interrupt_routing",
+      "requires": [
+        "pcb_revision"
+      ],
+      "state": "BLOCKED_EXTERNAL"
+    },
+    {
+      "key": "generic_r2d",
+      "requires": [],
+      "state": "LAB_ONLY"
+    },
+    {
+      "key": "native_cold_boot",
+      "requires": [
+        "reset_ram_handoff",
+        "chip_select_and_state_at_0x12000000",
+        "peripheral_and_interrupt_routing"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "key": "scheduler_filesys_w32a",
+      "requires": [
+        "native_cold_boot"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "key": "native_cdfs",
+      "requires": [
+        "scheduler_filesys_w32a",
+        "peripheral_and_interrupt_routing"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "key": "data_manager",
+      "requires": [
+        "native_cdfs"
+      ],
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "key": "native_consumers",
+      "requires": [
+        "data_manager"
+      ],
+      "state": "NOT_OBSERVED"
+    }
+  ],
+  "schema": "omega025.platform.deps.v1"
+}

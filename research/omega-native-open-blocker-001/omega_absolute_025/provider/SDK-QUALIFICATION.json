@@ -1,0 +1,37 @@
+{
+  "available_author_sources": 7,
+  "exact_entitled_sku_and_tool_versions_for_this_board": "UNVERIFIED",
+  "external_contacts_sent": false,
+  "historic_product_bundles": {
+    "Professional Kit": "one Platform Builder licence and 1000 runtime licences at launch",
+    "Standard Kit": "one Platform Builder licence and 250 runtime licences at launch",
+    "qualification": "product families, not Siemens SDK SKU or present entitlement",
+    "source": "Microsoft 1999-09-28 announcement"
+  },
+  "historical_tool_hint": "shcl.exe /Qsh4 and /machine:SH4 historically appear; not a Siemens toolchain qualification",
+  "not_obtained": [
+    "Siemens OEM Export SDK",
+    "qualified build host",
+    "authorized native execution context"
+  ],
+  "public_sources": [
+    {
+      "publisher": "Microsoft",
+      "reference": "https://news.microsoft.com/source/1999/09/28/microsoft-announces-availability-of-windows-ce-platform-builder-2-12/",
+      "supports": "Platform Builder 2.12 Export SDK feature, not availability of the Siemens export"
+    },
+    {
+      "publisher": "Microsoft",
+      "reference": "https://learn.microsoft.com/en-us/visualstudio/subscriptions/software-download-list",
+      "supports": "subscriber entitlements vary; this is not confirmation this SDK is offered"
+    }
+  ],
+  "qualification_not_global_unavailability_claim": true,
+  "required": [
+    "authoritative board/revision SDK export or documented ABI-equivalent export",
+    "entitled compatible IDE/compiler/linker and authentic windows.h, CRT, coredll import library",
+    "ordinary authorized board or independently justified equivalent deployment and observation environment"
+  ],
+  "status": "BLOCKED_EXTERNAL",
+  "target": "Siemens NCDR 1500, Windows CE 2.12, SH4"
+}

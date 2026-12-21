@@ -1,0 +1,67 @@
+{
+  "coverage_complete": true,
+  "edges": [
+    {
+      "key": "F",
+      "source": "in",
+      "status": "CONTROL",
+      "target": "join"
+    },
+    {
+      "key": "V1",
+      "source": "join",
+      "status": "CONTROL",
+      "target": "mid"
+    },
+    {
+      "key": "V2",
+      "source": "mid",
+      "status": "CONTROL",
+      "target": "out"
+    },
+    {
+      "key": "T",
+      "source": "out",
+      "status": "CONTROL",
+      "target": "end"
+    },
+    {
+      "key": "X",
+      "source": "out",
+      "status": "CONTROL",
+      "target": "side"
+    },
+    {
+      "key": "ALT",
+      "source": "alt",
+      "status": "CONTROL",
+      "target": "join"
+    },
+    {
+      "key": "BACK",
+      "source": "out",
+      "status": "CONTROL",
+      "target": "join"
+    },
+    {
+      "key": "EARLY",
+      "source": "mid",
+      "status": "CONTROL",
+      "target": "side"
+    }
+  ],
+  "holds": [],
+  "rules": [
+    {
+      "id": "fictitious-controlled-prohibition",
+      "mode": "NO",
+      "ordered_edges": [
+        "F",
+        "V1",
+        "V2",
+        "T"
+      ]
+    }
+  ],
+  "schema": "omega025/edge-policy/1"
+}
