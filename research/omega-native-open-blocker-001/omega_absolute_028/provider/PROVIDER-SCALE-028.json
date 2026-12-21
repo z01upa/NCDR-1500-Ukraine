@@ -1,0 +1,70 @@
+{
+  "independent_process_benchmarks": [
+    {
+      "edition_pin": "da3a64b33b6fe06cb7e90b9c368d2a57fb4a8478ecc4a75667119b597c543c52",
+      "layout": "a",
+      "linux_peak_process_rss_kib": 18520,
+      "note": "Cold provider verifies SHA and takes private disk snapshots. Samples exclude admission; MP0 page reads include validation, FEA samples occupied cells; estimates are not device timings.",
+      "random_seed": 28002,
+      "sampled_reads": {
+        "FEA-cell": {
+          "logical_bytes": 172197,
+          "median_microseconds": 11.442,
+          "operations": 128,
+          "p95_microseconds": 24.687,
+          "readback_sha256": "90ddb78ef37432efd4ea9156be9b7d1e2657bf04545bf3681efb257258a7de14"
+        },
+        "MP0-page": {
+          "logical_bytes": 5244955,
+          "median_microseconds": 2750.01,
+          "operations": 128,
+          "p95_microseconds": 4409.721,
+          "readback_sha256": "ce0c2287deac9bb7a01c9c331263db74afd170f08d827c263ef91b90010d5050"
+        },
+        "RL-logical-47-byte-window": {
+          "logical_bytes": 6016,
+          "median_microseconds": 9.625,
+          "operations": 128,
+          "p95_microseconds": 17.646,
+          "readback_sha256": "4d27cd2de56b580587ffd0112cc826f3d41049449607b9f83919d9bd1520654c"
+        }
+      },
+      "snapshot_and_admission_ms": 24.398,
+      "storage_bytes": 3287311
+    },
+    {
+      "edition_pin": "6415137c3e6a5afca24a5965207d499f26bcfcc1dac7c22329857bf338e89ead",
+      "layout": "b",
+      "linux_peak_process_rss_kib": 18136,
+      "note": "Cold provider verifies SHA and takes private disk snapshots. Samples exclude admission; MP0 page reads include validation, FEA samples occupied cells; estimates are not device timings.",
+      "random_seed": 28002,
+      "sampled_reads": {
+        "FEA-cell": {
+          "logical_bytes": 172197,
+          "median_microseconds": 10.877,
+          "operations": 128,
+          "p95_microseconds": 26.229,
+          "readback_sha256": "90ddb78ef37432efd4ea9156be9b7d1e2657bf04545bf3681efb257258a7de14"
+        },
+        "MP0-page": {
+          "logical_bytes": 5259799,
+          "median_microseconds": 3227.293,
+          "operations": 128,
+          "p95_microseconds": 6036.489,
+          "readback_sha256": "b31840f8ad779fc322f30779a470dcbc7896fd91dc6d725f62eb923f8eb70b13"
+        },
+        "RL-logical-47-byte-window": {
+          "logical_bytes": 6016,
+          "median_microseconds": 9.139,
+          "operations": 128,
+          "p95_microseconds": 11.387,
+          "readback_sha256": "4dcebb20af93f43b9fc78f0e66e2d0c165652431fd3c049547dd01dbdda0b331"
+        }
+      },
+      "snapshot_and_admission_ms": 35.617,
+      "storage_bytes": 5162580
+    }
+  ],
+  "population": "two physical H26 author re-encodings; no national full MP0 supplied",
+  "schema": "o28/provider-benchmark/1"
+}

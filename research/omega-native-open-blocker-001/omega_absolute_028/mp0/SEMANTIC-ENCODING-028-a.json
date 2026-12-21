@@ -1,0 +1,35 @@
+{
+  "bound_rules": 1299,
+  "boundary_artifact": "650c7f0f3e36a8346c63c8830a3bf676722e6f5d0f4e069415308dee212a9cbe",
+  "layout": "a",
+  "ledger_sha256": "f5c1460522261f24e0b6fbeec0de5acffd1b66932f07a4e270007539c728dc35",
+  "leg_occurrences": {
+    "OWNER_GEOMETRY": 2382,
+    "TYPED_BOUNDARY_GEOMETRY": 229
+  },
+  "native_rule_encodings": 0,
+  "normalized_evidence_sha256": "235ce4cd9a92798d9942783018b32056451507e6f43735e5361d76d62bae001a",
+  "permissions_emitted": 0,
+  "reason": "Partial coordinate/type bytes establish where a source arm lies, not which transition, previous history, or access code Siemens accepts. Conditional and vehicle-context fields are not inferred.",
+  "rule_states": {
+    "SOURCE_RULE_UNBOUND": 1095,
+    "SOURCE_SEQUENCE_WITH_OWNER_GEOMETRY_NO_BOUNDARY": 1081,
+    "SOURCE_SEQUENCE_WITH_VERIFIED_TYPED_BOUNDARY_GEOMETRY": 218,
+    "via_way/SOURCE_SEQUENCE_WITH_OWNER_GEOMETRY_NO_BOUNDARY": 6,
+    "via_way/SOURCE_SEQUENCE_WITH_VERIFIED_TYPED_BOUNDARY_GEOMETRY": 3
+  },
+  "schema": "omega028/semantic-physical-geometry-bindings/1",
+  "source_dispositions": {
+    "AMBIGUOUS_INTERIOR_ARM": 2,
+    "AMBIGUOUS_REPEATED_WAY": 863,
+    "BOUND_ORDERED_VIA_WAY": 9,
+    "BOUND_VIA_NODE": 1290,
+    "INCOMPLETE_RELATION_CLOSURE": 9,
+    "NONUNIQUE_OR_ABSENT_TYPED_JOIN": 16,
+    "QUALIFIED_OR_UNSUPPORTED_RELATION": 17,
+    "SELF_INTERSECTION_OR_LOOP_REQUIRES_ARM_EVIDENCE": 3,
+    "UNSUPPORTED_ROLES": 183,
+    "VIA_NODE_DIFFERS_FROM_TYPED_JOIN": 2
+  },
+  "unbound_rules": 1095
+}

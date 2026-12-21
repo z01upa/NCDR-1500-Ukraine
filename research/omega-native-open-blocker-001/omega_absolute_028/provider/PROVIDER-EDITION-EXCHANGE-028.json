@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "case": "foreign FEA token despite identical bytes",
+      "error": "foreign edition capability",
+      "refused": true
+    },
+    {
+      "case": "foreign MP0 from other physical layout",
+      "error": "producer digest or edition differs",
+      "refused": true
+    },
+    {
+      "case": "foreign SEARCH receipt",
+      "error": "producer digest or edition differs",
+      "refused": true
+    },
+    {
+      "case": "foreign FEA occurrence ledger",
+      "error": "producer digest or edition differs",
+      "refused": true
+    },
+    {
+      "case": "foreign qualified RD",
+      "error": "producer digest or edition differs",
+      "refused": true
+    },
+    {
+      "case": "wrong generation anchor, identical FEA member",
+      "error": "wrong physical generation",
+      "refused": true
+    },
+    {
+      "case": "native service is not a provided member",
+      "error": "W32A",
+      "refused": true
+    }
+  ],
+  "distinct_test_scenarios": 7,
+  "schema": "o28/provider-real-exchange/1"
+}

@@ -1,0 +1,50 @@
+{
+  "H26_edges": {
+    "CL": [
+      "CTY",
+      "RT"
+    ],
+    "CT": [
+      "CL",
+      "CTY"
+    ],
+    "FEA": [
+      "edition MP0 geometry",
+      "RD label anchor",
+      "CTY"
+    ],
+    "MP0.S5": [
+      "MP0.S0 or MP0.S2"
+    ],
+    "RD": [
+      "CTY",
+      "S7"
+    ],
+    "RL": [
+      "RD"
+    ],
+    "RT": [
+      "RL"
+    ],
+    "S7": [
+      "MP0.S5"
+    ]
+  },
+  "dated_edges": {
+    "detached S7": [
+      "new RD",
+      "same-layout O27 S5/S0"
+    ],
+    "new CTY": [
+      "OSM city relation",
+      "OSM municipality relation"
+    ],
+    "new RD": [
+      "explicit source name:en",
+      "unambiguous source cohort",
+      "E5 extents from actual O27 S5/S0"
+    ],
+    "whole dated MP0": "WITHHELD"
+  },
+  "edition_proof": "external caller pin for SEARCH.json or EDITION.json plus full input+member byte pins"
+}

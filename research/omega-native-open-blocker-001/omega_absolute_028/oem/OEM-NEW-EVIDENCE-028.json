@@ -1,0 +1,74 @@
+{
+  "campaign": 28,
+  "base": "9fdc216319a5741e6fb004ab11736f7c62364bac",
+  "scope": "qualification of NCDR1500 Astra-G display candidates, not CPU or mainboard identity",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "epc-display",
+      "url": "https://astra-g.nl/tech/instruments-part-numbers/",
+      "issuer_or_record_origin": "Opel Astra-G EPC, attributed reproduction",
+      "hosting": "Independent archive; not an official VIN-filtered lookup",
+      "locator": "Instruments > multi-function display > illustration positions 8 and 9; compare the full row, not bare numbers",
+      "bytes": 316155,
+      "sha256": "79a7def89b6a4ff9b06d55c4d7ac6271219c0ef45a0429b22e8c214efd50f67d"
+    },
+    {
+      "id": "catalogue-scope",
+      "url": "https://www.ifz-berlin.de/cra_eng_pdf/cra_eng_TIS_EPC.pdf",
+      "issuer_or_record_origin": "Opel Automobile GmbH, Opel/Vauxhall Aftersales Europe",
+      "hosting": "Archived manufacturer publication",
+      "locator": "February 2019, Data Catalogue v3.0, PDF pp. 1–2: EPC service parts and VIN filtering, TIS workshop information",
+      "bytes": 618037,
+      "sha256": "a639c171de955163761680187d5e4fc6890b83f8ed79a2e292efb8974e03a6a8"
+    },
+    {
+      "id": "opel-legacy",
+      "url": "https://public-servicebox.opel.com/cgv/OV/DOCTECH_ctc_en.pdf",
+      "issuer_or_record_origin": "Opel",
+      "hosting": "Manufacturer website",
+      "locator": "Version December 2026 printed in fetched PDF; pp. 3–5 Legacy scope, TIS2WEB + newEPC vs parts-only and professional support",
+      "bytes": 221051,
+      "sha256": "c770e608974cd0a57efbb3ef3d2f706d20eedb0367ac61ac32b007b7d07c5c9a"
+    },
+    {
+      "id": "epc-display-es",
+      "url": "https://nemigaparts.com/es/cat_spares/epc/opel/t98/p6/10/",
+      "record_origin": "same Opel EPC, independent Spanish-language transcription, T98/P6/10 positions 8 and 9",
+      "verification": "checked rendered rows only; no byte digest; shared upstream, not independent physical evidence"
+    }
+  ],
+  "observations": [
+    {
+      "service_gm": "24439380",
+      "ident": "KK",
+      "trim": "black",
+      "opel_catalogue": "62 36 455",
+      "production_number_in_row": "24439379",
+      "class": "CATALOGUE_COLOUR_CANDIDATE"
+    },
+    {
+      "service_gm": "24439378",
+      "ident": "KJ",
+      "trim": "brown",
+      "opel_catalogue": "62 35 454",
+      "production_number_in_row": null,
+      "class": "CATALOGUE_COLOUR_CANDIDATE"
+    },
+    {
+      "service_gm": "24440055",
+      "ident": null,
+      "opel_catalogue": "62 36 460",
+      "production_number_in_row": "24439972",
+      "class": "EXCLUDED_COLOUR_IN_CITED_ROW",
+      "reason": "The entry associated with navigation/OnStar expressly excludes colour display."
+    }
+  ],
+  "inference": "Catalogue class is a filter for an authorized retrospective lookup, not proof either candidate matches GM 9226471, has compatible software, or is fitted to an individual car. Entries have independent production and service numbers. Ident/trim are not PCB or firmware revisions.",
+  "not_new": [
+    "UR6 vs UV9",
+    "Opel Legacy access channel"
+  ],
+  "new_board_level_evidence": [],
+  "new_runtime_evidence": []
+}

@@ -1,0 +1,446 @@
+{
+  "clean_repeats": [
+    {
+      "clean_run": 1,
+      "peak_process_rss_kib_linux": 419576,
+      "private_work_bytes": 17009509,
+      "receipt_sha256": "879ee2f73cbfbc711830c2ab38e85cca6cdaf12cd9f919a3b80ceb5d476bec09",
+      "step_metrics": {
+        "assemble-a": {
+          "elapsed_s": 0.111,
+          "peak_process_rss_kib_linux": 20668
+        },
+        "assemble-b": {
+          "elapsed_s": 0.107,
+          "peak_process_rss_kib_linux": 21176
+        },
+        "fea-a": {
+          "elapsed_s": 1.166,
+          "peak_process_rss_kib_linux": 136568
+        },
+        "fea-b": {
+          "elapsed_s": 1.103,
+          "peak_process_rss_kib_linux": 140244
+        },
+        "mp0": {
+          "elapsed_s": 6.588,
+          "peak_process_rss_kib_linux": 419576
+        },
+        "search-a": {
+          "elapsed_s": 1.601,
+          "peak_process_rss_kib_linux": 241628
+        },
+        "search-b": {
+          "elapsed_s": 1.659,
+          "peak_process_rss_kib_linux": 243312
+        },
+        "street-a": {
+          "elapsed_s": 3.311,
+          "peak_process_rss_kib_linux": 194352
+        },
+        "street-b": {
+          "elapsed_s": 3.829,
+          "peak_process_rss_kib_linux": 196068
+        },
+        "view-a": {
+          "elapsed_s": 0.376,
+          "peak_process_rss_kib_linux": 28764
+        },
+        "view-b": {
+          "elapsed_s": 0.336,
+          "peak_process_rss_kib_linux": 28756
+        }
+      },
+      "summed_elapsed_s": 20.187
+    },
+    {
+      "clean_run": 2,
+      "peak_process_rss_kib_linux": 419604,
+      "private_work_bytes": 17009509,
+      "receipt_sha256": "70bdc2a292c846c7f724dfe2336fe2786a1534016fb05c98845df4a181da7191",
+      "step_metrics": {
+        "assemble-a": {
+          "elapsed_s": 0.092,
+          "peak_process_rss_kib_linux": 20664
+        },
+        "assemble-b": {
+          "elapsed_s": 0.101,
+          "peak_process_rss_kib_linux": 21068
+        },
+        "fea-a": {
+          "elapsed_s": 1.102,
+          "peak_process_rss_kib_linux": 136708
+        },
+        "fea-b": {
+          "elapsed_s": 1.043,
+          "peak_process_rss_kib_linux": 140244
+        },
+        "mp0": {
+          "elapsed_s": 5.862,
+          "peak_process_rss_kib_linux": 419604
+        },
+        "search-a": {
+          "elapsed_s": 1.478,
+          "peak_process_rss_kib_linux": 241580
+        },
+        "search-b": {
+          "elapsed_s": 1.435,
+          "peak_process_rss_kib_linux": 243320
+        },
+        "street-a": {
+          "elapsed_s": 3.463,
+          "peak_process_rss_kib_linux": 194100
+        },
+        "street-b": {
+          "elapsed_s": 4.073,
+          "peak_process_rss_kib_linux": 196068
+        },
+        "view-a": {
+          "elapsed_s": 0.364,
+          "peak_process_rss_kib_linux": 28764
+        },
+        "view-b": {
+          "elapsed_s": 0.507,
+          "peak_process_rss_kib_linux": 28776
+        }
+      },
+      "summed_elapsed_s": 19.52
+    }
+  ],
+  "comparison": {
+    "different_mp0_storage": true,
+    "edition_pins": [
+      "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0",
+      "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538"
+    ],
+    "layouts": [
+      "a",
+      "b"
+    ],
+    "native": false,
+    "same_graphics": true,
+    "same_logical_map": true,
+    "same_search": true
+  },
+  "editions": {
+    "a": {
+      "asset_pins": {
+        "CL": "435cd0c345320cc44816a0c6c79b0891b8625f3a835a3ac4640ccb137f1c8fbf",
+        "CT": "3957caae54c09080b6b9560aec38230b6873ea65c0c2a4ba91690172fbd2829b",
+        "CTY": "910a85aa542f11fb3e93b613f76d1209f3214592f5e84cb1af7d561290c65587",
+        "FEA": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+        "FEA.INDEX": "79b059944cbe08db1b506555a7b9867c36caeb5a4eab8da4e83cfb33a14a8f72",
+        "MP0": "379e01179badf713777e0050f3075f4c5a99b093c86126fa9bfe937b7dfdc331",
+        "RD": "c5f3c9ffd5ec091e0ab81bd17a8ce958b90965ad90d11a5732e7fc7c6216f79e",
+        "RL": "667abdb7129f4dfb78646c6959ed528f1c3a167033a2eda204f8105a1e97b65a",
+        "RT": "13f68afc84e509928ad8fc66b6a1e9c59b35b0011c9a4ed8590859031e9b552b",
+        "SEARCH": "5331356297d0802ff75854f2c354a867880e41d2ecc23de665c47f4ebf85a660"
+      },
+      "complete_lab_roles": [
+        "CL",
+        "CT",
+        "CTY",
+        "FEA",
+        "MP0",
+        "RD",
+        "RL",
+        "RT"
+      ],
+      "fea": {
+        "label_held": 0,
+        "level_records": [
+          116090,
+          2976,
+          0,
+          0
+        ],
+        "native_atlas": false,
+        "occupied_cells": [
+          1772,
+          972,
+          0,
+          0
+        ],
+        "physical_labels": 2976,
+        "physical_strokes": 116090,
+        "scale_keys": [
+          [
+            50,
+            100,
+            200,
+            500
+          ],
+          [
+            1000,
+            2000,
+            5000
+          ],
+          [
+            10000,
+            20000
+          ],
+          [
+            50000,
+            100000,
+            200000,
+            500000
+          ]
+        ],
+        "stroke_multiset_sha256": "1880883a7ff187d6a2cdb28c7020c539844f5f1fdbf49bcad5d9ab00eae82619"
+      },
+      "layout": "a",
+      "mp0": {
+        "crosswalk_pin": "1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7",
+        "historical_reciprocal_pairs": 1437,
+        "logical_occurrences": 114653,
+        "logical_page_sha256": "996ac552af0484c84ac719fc404690753b70ff11dcc9521f850aee067fd8f772",
+        "mp0_pin": "379e01179badf713777e0050f3075f4c5a99b093c86126fa9bfe937b7dfdc331",
+        "native_accepted": false,
+        "native_interparcel_transitions": 0,
+        "parcels": 82,
+        "physical_catalogue_sha256": "04bc7f2df25533d6863172edd90a505c5f30aa12510639b07424060395239e63",
+        "physical_s5_verified": 116090,
+        "profile": "historical-h26",
+        "rd_s7_counts_sha256": "80d4d8b00cc497a5bcc43c8d6495dd5388af15a17c66a464131adb580285ea4b",
+        "s7_verified": 44204,
+        "source_geometry_pin": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+        "source_snapped_end_occurrences": 232180
+      },
+      "native_accepted_roles": [],
+      "oem": "BLOCKED_EXTERNAL",
+      "pack_pin": "adaaf2267e2f6af9aacca76dd05d834ddd0481a9e77e1192627e46a98b4f91f0",
+      "physical": "PHYSICAL_NO_GO",
+      "physical_member_bytes": 3285884,
+      "physical_member_count": 10,
+      "physical_rd_to_label": 2976,
+      "profile": "historical-h26",
+      "provider_mp0_readback": {
+        "compressed_pages": 82,
+        "file_bytes": 1572972,
+        "logical_page_bytes": 3436102,
+        "max_single_page_bytes": 63697,
+        "native_accepted": false,
+        "normalized_sections_sha256": "01fc4c26b41901757d9123040dbb8e77f0c7a0867191f09b7e0c001f25ed51cc",
+        "ordinal_page_sha256": "4a8bec7ec23aac6f6770568eb9e2497d2549f2cc21c9297f1a850bf563175d17",
+        "pages": 82,
+        "rd_domain_checked": 2976,
+        "scope": "H26_AUTHORED_STRAIGHT_ONLY",
+        "section_counts": [
+          106111,
+          0,
+          2776,
+          0,
+          106111,
+          116090,
+          0,
+          44204,
+          0,
+          0,
+          0
+        ],
+        "stored_page_bytes": 1570562
+      },
+      "query": {
+        "RD": [
+          1106
+        ],
+        "city": "KHARKIV",
+        "graphic_labels": [
+          {
+            "rd": 1106,
+            "xy": [
+              3621833,
+              5001198
+            ]
+          }
+        ],
+        "physical_S7_hits": 48,
+        "route_endpoint": false,
+        "street": "KOSMICHNA"
+      },
+      "release": false,
+      "render": {
+        "labels": 13,
+        "native_atlas": false,
+        "physical_cells_read": 24,
+        "pixel_sha256": "9a8a436e8eb9084b1d33b01360a8b959f81b9da3c208c3d2f527e247a8f89cf7",
+        "real_route": false,
+        "source": "ACTUAL_FEA_VIA_HOST_PROVIDER",
+        "street_label_matches": 1,
+        "strokes": 1570
+      },
+      "zip1_search": {
+        "checked_rd_names": 2976,
+        "checked_s7_references": 44204,
+        "logical_membership_sha256": "055ca4086590881ef75b94710055d35902a03b4c9fddbffeb49b8c617dd4d3a4",
+        "physical_cities": 2,
+        "wire_logical_sha256": {
+          "CL": "56ccee4e4715c373fda6e4cdeecb6b949be2dd41d00bc3c0bbb9ac6b3bdfabe6",
+          "CT": "dc94c11f888f7e9a029f517982318954d7861092681b9c33b71106565db5cadc",
+          "RL": "5ff0fcb067707b70fd275efa41f24db9688912395d1389ad99d08fb9733eee99",
+          "RT": "704c799b8244b3f4875a3a28f8d4a2735ea9007cf36e0bc2ac921a84a58aae46"
+        }
+      }
+    },
+    "b": {
+      "asset_pins": {
+        "CL": "af63a15fa58746dbbaa8db8f133f37105c6e4d7fa165b34fee51e3384af93cb2",
+        "CT": "1f2eab294dd7957bd4a06e30e80df6ed6ba751f3e13c6a56e378eab1cc2c1ae3",
+        "CTY": "e03222b0acde75c15f298d9798f7761b7b668de8ed490c0664715fa4146340ee",
+        "FEA": "0d85c13a0a7dae70a5ebb13415f5fdbb373688170527a909fdf4cd2af5c2d44c",
+        "FEA.INDEX": "6a9904b44da5ce41c140d34d730768f9b5ca81d2fede589ce22eff9241f37248",
+        "MP0": "db81009ec858a9b8cc331041b45a5677ea448f70f89081cd34710a8b78501c80",
+        "RD": "89959424d3587688d167d3b992e6eb03260c403b2b38b18de09559e6e8ef8a2c",
+        "RL": "c961820b83ea57fcd66e69ba4b153321b950bcc1189588a6165b198f1660387e",
+        "RT": "1e0ef50b0923e823cec63bf85f17702f3b6e4c75cee0693ae892b522412bd106",
+        "SEARCH": "6b8a723fd030b14aceef1fbcce3892395b4ec8084b44f0ed34a7f5eb522521b0"
+      },
+      "complete_lab_roles": [
+        "CL",
+        "CT",
+        "CTY",
+        "FEA",
+        "MP0",
+        "RD",
+        "RL",
+        "RT"
+      ],
+      "fea": {
+        "label_held": 0,
+        "level_records": [
+          116090,
+          2976,
+          0,
+          0
+        ],
+        "native_atlas": false,
+        "occupied_cells": [
+          1772,
+          972,
+          0,
+          0
+        ],
+        "physical_labels": 2976,
+        "physical_strokes": 116090,
+        "scale_keys": [
+          [
+            50,
+            100,
+            200,
+            500
+          ],
+          [
+            1000,
+            2000,
+            5000
+          ],
+          [
+            10000,
+            20000
+          ],
+          [
+            50000,
+            100000,
+            200000,
+            500000
+          ]
+        ],
+        "stroke_multiset_sha256": "1880883a7ff187d6a2cdb28c7020c539844f5f1fdbf49bcad5d9ab00eae82619"
+      },
+      "layout": "b",
+      "mp0": {
+        "crosswalk_pin": "1f7a77b642a6ecdd6fd221ae6cdb0674a66442c1d094ee2978274cb86c04b9e7",
+        "historical_reciprocal_pairs": 1437,
+        "logical_occurrences": 114653,
+        "logical_page_sha256": "996ac552af0484c84ac719fc404690753b70ff11dcc9521f850aee067fd8f772",
+        "mp0_pin": "db81009ec858a9b8cc331041b45a5677ea448f70f89081cd34710a8b78501c80",
+        "native_accepted": false,
+        "native_interparcel_transitions": 0,
+        "parcels": 82,
+        "physical_catalogue_sha256": "bf7272f5d9188323fc2d88b219c34e0180dc151ee06bfcc7068db173757db867",
+        "physical_s5_verified": 116090,
+        "profile": "historical-h26",
+        "rd_s7_counts_sha256": "80d4d8b00cc497a5bcc43c8d6495dd5388af15a17c66a464131adb580285ea4b",
+        "s7_verified": 44204,
+        "source_geometry_pin": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+        "source_snapped_end_occurrences": 232180
+      },
+      "native_accepted_roles": [],
+      "oem": "BLOCKED_EXTERNAL",
+      "pack_pin": "e03277fd9cccbeb22e7bd28c83fed10fd04a1b4b3f42f5ee417ea1a207d86538",
+      "physical": "PHYSICAL_NO_GO",
+      "physical_member_bytes": 5161153,
+      "physical_member_count": 10,
+      "physical_rd_to_label": 2976,
+      "profile": "historical-h26",
+      "provider_mp0_readback": {
+        "compressed_pages": 0,
+        "file_bytes": 3448208,
+        "logical_page_bytes": 3445798,
+        "max_single_page_bytes": 63877,
+        "native_accepted": false,
+        "normalized_sections_sha256": "01fc4c26b41901757d9123040dbb8e77f0c7a0867191f09b7e0c001f25ed51cc",
+        "ordinal_page_sha256": "310df583f93754ce361acf4fe11f74a8ac9b31a45ce001dd406a493cecd910da",
+        "pages": 82,
+        "rd_domain_checked": 2976,
+        "scope": "H26_AUTHORED_STRAIGHT_ONLY",
+        "section_counts": [
+          106111,
+          0,
+          2776,
+          0,
+          106111,
+          116090,
+          0,
+          44204,
+          0,
+          0,
+          0
+        ],
+        "stored_page_bytes": 3445798
+      },
+      "query": {
+        "RD": [
+          1106
+        ],
+        "city": "KHARKIV",
+        "graphic_labels": [
+          {
+            "rd": 1106,
+            "xy": [
+              3621833,
+              5001198
+            ]
+          }
+        ],
+        "physical_S7_hits": 48,
+        "route_endpoint": false,
+        "street": "KOSMICHNA"
+      },
+      "release": false,
+      "render": {
+        "labels": 13,
+        "native_atlas": false,
+        "physical_cells_read": 24,
+        "pixel_sha256": "9a8a436e8eb9084b1d33b01360a8b959f81b9da3c208c3d2f527e247a8f89cf7",
+        "real_route": false,
+        "source": "ACTUAL_FEA_VIA_HOST_PROVIDER",
+        "street_label_matches": 1,
+        "strokes": 1570
+      },
+      "zip1_search": {
+        "checked_rd_names": 2976,
+        "checked_s7_references": 44204,
+        "logical_membership_sha256": "055ca4086590881ef75b94710055d35902a03b4c9fddbffeb49b8c617dd4d3a4",
+        "physical_cities": 2,
+        "wire_logical_sha256": {
+          "CL": "afdd4056ea65d9cfcdebfd574806a3dbcb1b561c837443fd34e08d52aca2f56b",
+          "CT": "cfe6d46b5d0a1228e5914de57226c8bd9948fa93422fb3c43c5687d33139bba2",
+          "RL": "89c720f4a2be4b027df2aa729f065ae048f8a61a54e218064aae3196ee754e39",
+          "RT": "44431a81ee617e3a79616adc77886ad0cc828f6f216086e96388f1ce98b92832"
+        }
+      }
+    }
+  },
+  "scope": "two independent physical runs from qualified O27 H26 owner A vs B. Each generated both full MP0 layouts. Times exclude prior source import/owner-field generation."
+}

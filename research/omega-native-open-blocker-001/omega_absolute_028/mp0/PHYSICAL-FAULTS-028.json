@@ -1,0 +1,50 @@
+{
+  "faults": {
+    "arbitrary_drop": {
+      "reason": "physical extent",
+      "rejected": true
+    },
+    "different_edition_label": {
+      "reason": "foreign owner generation",
+      "rejected": true
+    },
+    "full_container_eof_truncated": {
+      "reason": "bad extent, gap, overlap, or parcel overflow",
+      "rejected": true
+    },
+    "geometry_metric_zeroed": {
+      "reason": "metric mismatch",
+      "rejected": true
+    },
+    "invented_native_transition": {
+      "reason": "wrong geometry or promoted status",
+      "rejected": true
+    },
+    "mix_generation_hash": {
+      "reason": "foreign owner generation",
+      "rejected": true
+    },
+    "parcel_points_inside_header": {
+      "reason": "bad extent, gap, overlap, or parcel overflow",
+      "rejected": true
+    },
+    "transfer_historic_controls_to_unqualified_source": {
+      "reason": "different historical source generation; no historical control-field transfer",
+      "rejected": true
+    },
+    "type_mask_missing": {
+      "reason": "slot/type",
+      "rejected": true
+    },
+    "typed_peer_changed": {
+      "reason": "unowned placement",
+      "rejected": true
+    },
+    "unqualified_hold": {
+      "reason": "omission or unqualified hold",
+      "rejected": true
+    }
+  },
+  "native_acceptance": false,
+  "schema": "omega028/field-faults/1"
+}

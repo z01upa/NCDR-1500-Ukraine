@@ -1,0 +1,79 @@
+{
+  "campaign": 28,
+  "base": "9fdc216319a5741e6fb004ab11736f7c62364bac",
+  "qualification": "BLOCKED_EXTERNAL",
+  "kind": "minimum evidence for the particular observation, not a manufacturer-specified minimum electrical bill of materials",
+  "catalogue_candidates": [
+    {
+      "service_gm": "24439380",
+      "ident": "KK",
+      "trim": "black",
+      "opel_catalogue": "62 36 455",
+      "production_number_in_row": "24439379",
+      "class": "CATALOGUE_COLOUR_CANDIDATE"
+    },
+    {
+      "service_gm": "24439378",
+      "ident": "KJ",
+      "trim": "brown",
+      "opel_catalogue": "62 35 454",
+      "production_number_in_row": null,
+      "class": "CATALOGUE_COLOUR_CANDIDATE"
+    },
+    {
+      "service_gm": "24440055",
+      "ident": null,
+      "opel_catalogue": "62 36 460",
+      "production_number_in_row": "24439972",
+      "class": "EXCLUDED_COLOUR_IN_CITED_ROW",
+      "reason": "The entry associated with navigation/OnStar expressly excludes colour display."
+    }
+  ],
+  "stages": [
+    {
+      "id": "visible-map",
+      "need": [
+        "authorized, already functioning stock assembly or qualified integrated stationary rig, with documented radio-display applicability, wiring and software identification for this specimen",
+        "functioning original optical mechanism; identified original BeNeLux disc (not an ISO)",
+        "original map-capable colour display and a visible map change after a fresh map open, sufficient to distinguish cached display; no change to device"
+      ],
+      "does_not_prove": [
+        "native CE threads",
+        "internal Data Manager",
+        "native graphics call stack"
+      ]
+    },
+    {
+      "id": "cold-boot",
+      "need": [
+        "revision-linked factory system specification or authorized target bench with normal stock startup evidence and repeatable native system context"
+      ],
+      "does_not_follow_from": [
+        "CID part number",
+        "UV9 option",
+        "synthetic QEMU pass",
+        "visible boot logo"
+      ]
+    },
+    {
+      "id": "emulated-hardware",
+      "need": [
+        "identified mainboard revision and CPU stepping",
+        "documented memory/reset/clock and peripheral contract for this board revision, not just external vehicle harness",
+        "normal startup with no substitutes; repeatable lifecycle of native processes and threads"
+      ],
+      "does_not_follow_from": [
+        "R2D lack of responder",
+        "E8000S host memory response",
+        "component marking"
+      ]
+    }
+  ],
+  "hardware_parts": {
+    "head": "313203739 / GM 9226471 / UR6 / 5WK76630; label identifies the head, not its PCB revision",
+    "display": "CID candidate filtered by correct donor/application and factory records; no candidate admitted",
+    "optical": "DA-34-01A / 321000-2480A700 on one specimen; not a verified media-bus model",
+    "telematics": "Separate equipment; it is unknown whether absence affects cold boot. Retain OEM-documented configuration on an existing bench rather than asserting it is optional or required."
+  },
+  "qualified_benches": 0
+}
