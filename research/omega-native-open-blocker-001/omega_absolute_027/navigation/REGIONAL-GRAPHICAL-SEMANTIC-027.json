@@ -1,0 +1,883 @@
+{
+  "dnipro": {
+    "e5": {
+      "collapsed_logical_segments": 168,
+      "collapsed_zero_length_e7": 0,
+      "consequence": "Quantization suppresses only drawing; incidence and source rules are not removed or collapsed. Way-level overlap is not a controlled turn or traversal.",
+      "distinct_affected_ways": 108,
+      "distinct_collapse_legs_in_bound_rules": 0,
+      "distinct_collapsed_nodes": 300,
+      "groups": {
+        "bound_via_node": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 381,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 381,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "bound_via_way": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 7,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 7,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "source_held": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 0,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 340,
+          "via_node_touches_collapsed_endpoint": 0
+        }
+      },
+      "impact_ledger_sha256": "51c05a3a4a6119eb10ca9f2e97337af10ed9848b3827a6e1b2bddfd54e7b2128",
+      "oem_encoding": false,
+      "permissions_added": 0,
+      "profile": "dnipro",
+      "schema": "o27/collapse-impact/1",
+      "source_automaton_ledger_sha256": "ecdc5130456fbc5f992a5591e59d9f8cce884dbcc8090f130c1a9045f9f7612d"
+    },
+    "oracle": {
+      "foreign_edition_refused": true,
+      "missing_slot_held": true,
+      "native_rules": 0,
+      "pair_outcome_sha256": "242e75026c58871004e07d40bf4cc220b087af94184e061db1756c03dd3e30d9",
+      "permissions_added": 0,
+      "physical_partial_trace_results": {
+        "BLOCKED": 111,
+        "HELD": 277
+      },
+      "profile": "dnipro",
+      "schema": "o27/physical-rule-audit/1",
+      "scope": "Source-only rules across physical slots; a shared XY is never a typed join. Cross-panel reference is not a native seam. No real route.",
+      "source_automaton_sha256": "dd190ee34e7593e2bdf41951e77cc319b66e70ce67410f01856e9f43cdfb3366",
+      "source_held_unchanged": 340,
+      "source_rules": {
+        "BOUND_ORDERED_VIA_WAY": 7,
+        "BOUND_VIA_NODE": 381
+      },
+      "typed_cross_panel_controls": {
+        "a_relations_across_panels": 39,
+        "a_seams": 39,
+        "b_relations_across_panels": 39,
+        "b_seams": 39
+      }
+    },
+    "physical_join": {
+      "changed_physical_slots": 191432,
+      "fea_records": 191432,
+      "fields": {
+        "a": {
+          "build_sha256": "c33cb82a09c7feb69a64a0b8acb518a4cc90f0a75b03de7792b45f16c5514a5d",
+          "held_both": 168,
+          "oriented_physical_joins": 191432
+        },
+        "b": {
+          "build_sha256": "99733ae9a8a07f632de4a379154da13a1c53338d176361f1ca381f15f7123433",
+          "held_both": 168,
+          "oriented_physical_joins": 191432
+        }
+      },
+      "logical_oriented_geometry_sha256": "db5e907d8d35e99e649464af72aeca652f2e0d485b0dc17cd56a92a09ff4c3d8",
+      "native_atlas": false,
+      "permissions_added": 0,
+      "private_lookup_sha256": "eb49015f35c61dc0d02f0ffa474ea96842bcd5ea131ac339c14cbb032ee03a82",
+      "profile": "dnipro",
+      "schema": "o27/physical-graphics-join/1",
+      "scope": "Every retained detached S5 points to two physically decoded S0 positions. Both editions match the directed type-20 bytes and trusted identity sidecars. No complete FEA, MP0, permissions or native consumer.",
+      "source_geometry_sha256": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+      "wire_sha256": "71369e4ce2e2266258fed7afd1c9d740f4064edfa94b94c1d0eb14a998b3dfd3"
+    },
+    "viewport": {
+      "cases": [
+        {
+          "bbox": [
+            3521487,
+            4833210,
+            3521491,
+            4833214
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "075a057b803a4855a6ebcc0e28c43ab1f9d6c87572dd5f586f43b040c458d53b",
+          "start_outside": 1,
+          "stored_bytes_read": 58,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3493300,
+            4833783,
+            3493304,
+            4833787
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "794c8c53eac8cd68c3fd97065ec9d4d33241585d8308064e04fc1e0dd64d9420",
+          "start_outside": 1,
+          "stored_bytes_read": 57,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3497486,
+            4833664,
+            3497490,
+            4833668
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 6,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "e0484b470a35c50a2cec5e04b0d85a2103938e5d7d76499fe0d08479c7d7c488",
+          "start_outside": 1,
+          "stored_bytes_read": 99,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3498005,
+            4834323,
+            3498009,
+            4834327
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 14,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "c4063bc53f579a195310b224a70aa1073c7b4f6a5dedc6648b0b80db90b9e7b1",
+          "start_outside": 1,
+          "stored_bytes_read": 186,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3520975,
+            4832698,
+            3521999,
+            4833722
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 5,
+          "decoded": 24,
+          "hits": 24,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "489ff26f8a82faa861b0086bc2b26020d5d20e50bfc111c44255e838401c4bca",
+          "start_outside": 1,
+          "stored_bytes_read": 401,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3484140,
+            4832748,
+            3484145,
+            4832753
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 0,
+          "decoded": 0,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 0,
+          "total_cells": 2320
+        },
+        {
+          "bbox": [
+            3521487,
+            4833210,
+            3521487,
+            4833210
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 58,
+          "total_cells": 2320
+        }
+      ],
+      "closed_boundaries": true,
+      "exhaustive_comparator": "rational slab clipping all physical FEA strokes",
+      "index_sha256": "008264de8a8017b885d1f772705d5859cbf4f9a709d113388abba55648794d47",
+      "native_atlas": false,
+      "profile": "dnipro",
+      "road_permissions": 0,
+      "schema": "o27/viewport-proof/v1",
+      "wire_sha256": "71369e4ce2e2266258fed7afd1c9d740f4064edfa94b94c1d0eb14a998b3dfd3"
+    }
+  },
+  "kharkiv": {
+    "e5": {
+      "collapsed_logical_segments": 337,
+      "collapsed_zero_length_e7": 4,
+      "consequence": "Quantization suppresses only drawing; incidence and source rules are not removed or collapsed. Way-level overlap is not a controlled turn or traversal.",
+      "distinct_affected_ways": 218,
+      "distinct_collapse_legs_in_bound_rules": 0,
+      "distinct_collapsed_nodes": 653,
+      "groups": {
+        "bound_via_node": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 637,
+          "exact_collapsed_leg": 0,
+          "member_from_way_has_collapse": 1,
+          "member_way_has_collapse": 1,
+          "relations": 637,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "bound_via_way": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 2,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 2,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "source_held": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 0,
+          "exact_collapsed_leg": 0,
+          "member_from_way_has_collapse": 1,
+          "member_to_way_has_collapse": 1,
+          "member_way_has_collapse": 1,
+          "relations": 587,
+          "via_node_touches_collapsed_endpoint": 0
+        }
+      },
+      "impact_ledger_sha256": "461909000b03d9162381548242c612450d9236c6a6417ae8b0a710e36307fa32",
+      "oem_encoding": false,
+      "permissions_added": 0,
+      "profile": "kharkiv",
+      "schema": "o27/collapse-impact/1",
+      "source_automaton_ledger_sha256": "36a5c05bb8f4cf67c907ad0039d66c201495b71d3beadf61bf1816cd975b267e"
+    },
+    "oracle": {
+      "foreign_edition_refused": true,
+      "missing_slot_held": true,
+      "native_rules": 0,
+      "pair_outcome_sha256": "ca74d64908e7e6d24cb86566a67efb8748ed5b6fe5b2ce5343f732959e7c2c6f",
+      "permissions_added": 0,
+      "physical_partial_trace_results": {
+        "BLOCKED": 361,
+        "HELD": 278
+      },
+      "profile": "kharkiv",
+      "schema": "o27/physical-rule-audit/1",
+      "scope": "Source-only rules across physical slots; a shared XY is never a typed join. Cross-panel reference is not a native seam. No real route.",
+      "source_automaton_sha256": "24c46d8a25763c3db626d20b312fb146e9f1b91bcf2c39aa27d046651ac36b6f",
+      "source_held_unchanged": 587,
+      "source_rules": {
+        "BOUND_ORDERED_VIA_WAY": 2,
+        "BOUND_VIA_NODE": 637
+      },
+      "typed_cross_panel_controls": {
+        "a_relations_across_panels": 120,
+        "a_seams": 120,
+        "b_relations_across_panels": 116,
+        "b_seams": 116
+      }
+    },
+    "physical_join": {
+      "changed_physical_slots": 200099,
+      "fea_records": 200099,
+      "fields": {
+        "a": {
+          "build_sha256": "64e402c7267af7558c431e0ffe2af4ed47251c5ed05e59e2ad48a26a0443a836",
+          "held_both": 337,
+          "oriented_physical_joins": 200099
+        },
+        "b": {
+          "build_sha256": "d227ac8c9283a2a62d13e6b40b3e241f90a18b5be7d5e99423e01739f27b4118",
+          "held_both": 337,
+          "oriented_physical_joins": 200099
+        }
+      },
+      "logical_oriented_geometry_sha256": "93c6c45deced967ad8b9415e9b67f4f52be84ecf252e0e02d4d16cd7b479c65b",
+      "native_atlas": false,
+      "permissions_added": 0,
+      "private_lookup_sha256": "e9c456bd7a2539a798d5dc63932afd9ab93393d7fc7c177c85f8618deb3a2968",
+      "profile": "kharkiv",
+      "schema": "o27/physical-graphics-join/1",
+      "scope": "Every retained detached S5 points to two physically decoded S0 positions. Both editions match the directed type-20 bytes and trusted identity sidecars. No complete FEA, MP0, permissions or native consumer.",
+      "source_geometry_sha256": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+      "wire_sha256": "92cdb26ad2366fa36051ae98cdcf2dfba82e6e866260b9b52c0eb2feddaf41d4"
+    },
+    "viewport": {
+      "cases": [
+        {
+          "bbox": [
+            3616334,
+            4991739,
+            3616338,
+            4991743
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 6,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "a649947e7d96625af519e46351f02a8feebce787471c330eeae034f6bf0f9361",
+          "start_outside": 1,
+          "stored_bytes_read": 97,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3618926,
+            4991903,
+            3618930,
+            4991907
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 2,
+          "decoded": 29,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "85793330061961e4e703766359e2514610b7bfff4ffcc488ca4f23ef902e16e3",
+          "start_outside": 1,
+          "stored_bytes_read": 412,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3620915,
+            4992008,
+            3620919,
+            4992012
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 2,
+          "decoded": 81,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "97feef59735951f419bf0b0862f9b84366b7bdb09717cca360989dcbf54a79a8",
+          "start_outside": 1,
+          "stored_bytes_read": 912,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3631463,
+            4991478,
+            3631467,
+            4991482
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 4,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "42c91a4ab5e0c9d08add091263a658018612a7ad31b3a31fe6354ab566bcb36b",
+          "start_outside": 1,
+          "stored_bytes_read": 72,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3615822,
+            4991227,
+            3616846,
+            4992251
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 6,
+          "decoded": 408,
+          "hits": 222,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "f0b3097c53730a2ac3ba32d0037cda7fe2816bf8f63e0decff585f98a1084d03",
+          "start_outside": 4,
+          "stored_bytes_read": 4042,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3612140,
+            4990956,
+            3612145,
+            4990961
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 0,
+          "decoded": 0,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 0,
+          "total_cells": 1620
+        },
+        {
+          "bbox": [
+            3616334,
+            4991739,
+            3616334,
+            4991739
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 1,
+          "decoded": 6,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 97,
+          "total_cells": 1620
+        }
+      ],
+      "closed_boundaries": true,
+      "exhaustive_comparator": "rational slab clipping all physical FEA strokes",
+      "index_sha256": "09428c39f80cec45038b91294d10d9b00349463c2365a79dc215cfcb74a5fe45",
+      "native_atlas": false,
+      "profile": "kharkiv",
+      "road_permissions": 0,
+      "schema": "o27/viewport-proof/v1",
+      "wire_sha256": "92cdb26ad2366fa36051ae98cdcf2dfba82e6e866260b9b52c0eb2feddaf41d4"
+    }
+  },
+  "kryvyi-rih": {
+    "e5": {
+      "collapsed_logical_segments": 71,
+      "collapsed_zero_length_e7": 0,
+      "consequence": "Quantization suppresses only drawing; incidence and source rules are not removed or collapsed. Way-level overlap is not a controlled turn or traversal.",
+      "distinct_affected_ways": 49,
+      "distinct_collapse_legs_in_bound_rules": 0,
+      "distinct_collapsed_nodes": 132,
+      "groups": {
+        "bound_via_node": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 233,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 233,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "source_held": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 0,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 148,
+          "via_node_touches_collapsed_endpoint": 0
+        }
+      },
+      "impact_ledger_sha256": "4e7d3ba2bea562aede384125e0aee6e7f5511e99a0b9be91d6c618873a323bf0",
+      "oem_encoding": false,
+      "permissions_added": 0,
+      "profile": "kryvyi-rih",
+      "schema": "o27/collapse-impact/1",
+      "source_automaton_ledger_sha256": "fd4ad61f6ee70e096e48ece50ffe846bf5ecabc159ba87bef7dc0e6cbffe8193"
+    },
+    "oracle": {
+      "foreign_edition_refused": true,
+      "missing_slot_held": true,
+      "native_rules": 0,
+      "pair_outcome_sha256": "c804b92d5969370e7f4ce0bc3374b1e069c21c7472202664b9754befcd98c8a9",
+      "permissions_added": 0,
+      "physical_partial_trace_results": {
+        "BLOCKED": 130,
+        "HELD": 103
+      },
+      "profile": "kryvyi-rih",
+      "schema": "o27/physical-rule-audit/1",
+      "scope": "Source-only rules across physical slots; a shared XY is never a typed join. Cross-panel reference is not a native seam. No real route.",
+      "source_automaton_sha256": "b1cdde7915bd0e3dadc9bb2317b7622066f57bf99129491624eb35982f7596de",
+      "source_held_unchanged": 148,
+      "source_rules": {
+        "BOUND_VIA_NODE": 233
+      },
+      "typed_cross_panel_controls": {
+        "a_relations_across_panels": 32,
+        "a_seams": 32,
+        "b_relations_across_panels": 32,
+        "b_seams": 32
+      }
+    },
+    "physical_join": {
+      "changed_physical_slots": 123462,
+      "fea_records": 123463,
+      "fields": {
+        "a": {
+          "build_sha256": "61d43939b63c9c5e43068b90a0bc900179b623d01a09b2a2a2a30fb744e76487",
+          "held_both": 71,
+          "oriented_physical_joins": 123463
+        },
+        "b": {
+          "build_sha256": "9efaf613c92a19f6007217fa84a5ad6b239d13508dbefc9562966734d8a99a8b",
+          "held_both": 71,
+          "oriented_physical_joins": 123463
+        }
+      },
+      "logical_oriented_geometry_sha256": "202b972fe4f91e9f4f01ce6b642b17c62c33deaffd9f01200ef832698270572d",
+      "native_atlas": false,
+      "permissions_added": 0,
+      "private_lookup_sha256": "1192b122245fa368641104074c3386bd57d27ffc821b46745537185a99777cdf",
+      "profile": "kryvyi-rih",
+      "schema": "o27/physical-graphics-join/1",
+      "scope": "Every retained detached S5 points to two physically decoded S0 positions. Both editions match the directed type-20 bytes and trusted identity sidecars. No complete FEA, MP0, permissions or native consumer.",
+      "source_geometry_sha256": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+      "wire_sha256": "17b7962f1e297d60b56f2ddb211a67754b255e5f93a4fdcc2bdfb6af545af047"
+    },
+    "viewport": {
+      "cases": [
+        {
+          "bbox": [
+            3357705,
+            4775151,
+            3357709,
+            4775155
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "0edf4a0c1a8eace3938c346b7671702c446e4c290aee47848260fa5e1721c86f",
+          "start_outside": 1,
+          "stored_bytes_read": 57,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3345379,
+            4782283,
+            3345383,
+            4782287
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 1,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "bbc1d928dd4913ad4b4801fd0a6796a6a2a4f08466463c657f94df2d9254f3ad",
+          "start_outside": 1,
+          "stored_bytes_read": 28,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3327027,
+            4783104,
+            3327031,
+            4783108
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 1,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "a11e8192205f1421427525af968573164c3a994184094832710173219c6df23c",
+          "start_outside": 1,
+          "stored_bytes_read": 28,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3331564,
+            4782982,
+            3331568,
+            4782986
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 31,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "4c2f0c3b117e87c07e4c1f4eee9f9f1d268f7d3588d21d586ee83e48c87b12d4",
+          "start_outside": 1,
+          "stored_bytes_read": 353,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3357193,
+            4774639,
+            3358217,
+            4775663
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "0edf4a0c1a8eace3938c346b7671702c446e4c290aee47848260fa5e1721c86f",
+          "start_outside": 1,
+          "stored_bytes_read": 57,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3325420,
+            4774380,
+            3325425,
+            4774385
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 0,
+          "decoded": 0,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 0,
+          "total_cells": 2725
+        },
+        {
+          "bbox": [
+            3357705,
+            4775151,
+            3357705,
+            4775151
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 1,
+          "decoded": 3,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 57,
+          "total_cells": 2725
+        }
+      ],
+      "closed_boundaries": true,
+      "exhaustive_comparator": "rational slab clipping all physical FEA strokes",
+      "index_sha256": "cb36e30e1a895c46e1c3bf5ff075062af9f7c31799817117c9575564b173f2b0",
+      "native_atlas": false,
+      "profile": "kryvyi-rih",
+      "road_permissions": 0,
+      "schema": "o27/viewport-proof/v1",
+      "wire_sha256": "17b7962f1e297d60b56f2ddb211a67754b255e5f93a4fdcc2bdfb6af545af047"
+    }
+  },
+  "pisochyn": {
+    "e5": {
+      "collapsed_logical_segments": 18,
+      "collapsed_zero_length_e7": 0,
+      "consequence": "Quantization suppresses only drawing; incidence and source rules are not removed or collapsed. Way-level overlap is not a controlled turn or traversal.",
+      "distinct_affected_ways": 11,
+      "distinct_collapse_legs_in_bound_rules": 0,
+      "distinct_collapsed_nodes": 35,
+      "groups": {
+        "bound_via_node": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 39,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 39,
+          "via_node_touches_collapsed_endpoint": 0
+        },
+        "source_held": {
+          "any_bound_leg_touches_typed_node": 0,
+          "bound": 0,
+          "exact_collapsed_leg": 0,
+          "member_way_has_collapse": 0,
+          "relations": 21,
+          "via_node_touches_collapsed_endpoint": 0
+        }
+      },
+      "impact_ledger_sha256": "7f5bbb5e586335f97caf7eafb0764065f57147701a82275d14f5859036026b6d",
+      "oem_encoding": false,
+      "permissions_added": 0,
+      "profile": "pisochyn",
+      "schema": "o27/collapse-impact/1",
+      "source_automaton_ledger_sha256": "47e20e5d56981965f090739bc480345ed67c4f49528a161d7d2bb58594c4788a"
+    },
+    "oracle": {
+      "foreign_edition_refused": true,
+      "missing_slot_held": true,
+      "native_rules": 0,
+      "pair_outcome_sha256": "bf0186e081eb8b28ebf59ded6fa3da42de5d20e961b67ad37642034eae0803cb",
+      "permissions_added": 0,
+      "physical_partial_trace_results": {
+        "BLOCKED": 7,
+        "HELD": 32
+      },
+      "profile": "pisochyn",
+      "schema": "o27/physical-rule-audit/1",
+      "scope": "Source-only rules across physical slots; a shared XY is never a typed join. Cross-panel reference is not a native seam. No real route.",
+      "source_automaton_sha256": "0fad05952194c55f6a5dd8ba5b280d86b3bd644d143b4c1bad4f45f2e7374d43",
+      "source_held_unchanged": 21,
+      "source_rules": {
+        "BOUND_VIA_NODE": 39
+      },
+      "typed_cross_panel_controls": {
+        "a_relations_across_panels": 5,
+        "a_seams": 5,
+        "b_relations_across_panels": 5,
+        "b_seams": 5
+      }
+    },
+    "physical_join": {
+      "changed_physical_slots": 22343,
+      "fea_records": 22343,
+      "fields": {
+        "a": {
+          "build_sha256": "95b86e7fe82e0a828b064af1ab30fb2ce7b993b5076c81e5102dcd95f7a782df",
+          "held_both": 18,
+          "oriented_physical_joins": 22343
+        },
+        "b": {
+          "build_sha256": "2d6ffcfd8e47c4de863d4f717c484d199053d15d5193978b5294b6e7f16031c5",
+          "held_both": 18,
+          "oriented_physical_joins": 22343
+        }
+      },
+      "logical_oriented_geometry_sha256": "6e327baef88775dde361ad8b93b1f2ae7e1323ccceffcaf0ec7badd86b486686",
+      "native_atlas": false,
+      "permissions_added": 0,
+      "private_lookup_sha256": "9bb4e42f5c8bb6df7b60e7f9a9124328d7e77fddd09bc3f9eba84a6ce43830b6",
+      "profile": "pisochyn",
+      "schema": "o27/physical-graphics-join/1",
+      "scope": "Every retained detached S5 points to two physically decoded S0 positions. Both editions match the directed type-20 bytes and trusted identity sidecars. No complete FEA, MP0, permissions or native consumer.",
+      "source_geometry_sha256": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+      "wire_sha256": "dcae03baeae26c4190985b999378fea1555b6391a47804077d33867e04ab2b21"
+    },
+    "viewport": {
+      "cases": [
+        {
+          "bbox": [
+            3604981,
+            4990801,
+            3604985,
+            4990805
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 5,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "8d6fbbfd57d290414ecbecb324b5900f821d53b48c95d6093d7fab8d527c8a25",
+          "start_outside": 1,
+          "stored_bytes_read": 84,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3607765,
+            4990977,
+            3607769,
+            4990981
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 1,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "0233c9227f6dd4065d67af511fa7766eeca56f60df1bef30277810fbb74435cb",
+          "start_outside": 1,
+          "stored_bytes_read": 28,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3612205,
+            4990653,
+            3612209,
+            4990657
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 20,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "1a81b77a82dac89973ee8d731928043276f7e4f670039a08ff1d0a08845845ec",
+          "start_outside": 1,
+          "stored_bytes_read": 256,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3613087,
+            4990966,
+            3613091,
+            4990970
+          ],
+          "both_ends_outside": 1,
+          "cells_read": 1,
+          "decoded": 25,
+          "hits": 1,
+          "home_cell_only_would_miss": 1,
+          "selection_sha256": "dc131145eaf10a2e111817cc7143bcf42738283de66427cffe7d2e12a318abf8",
+          "start_outside": 1,
+          "stored_bytes_read": 292,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3604469,
+            4990289,
+            3605493,
+            4991313
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 4,
+          "decoded": 27,
+          "hits": 25,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "f42734a31b3caedeced174f93edf7a043c7daeb18d80cdb1f7b27f21acb09d29",
+          "start_outside": 1,
+          "stored_bytes_read": 419,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3600364,
+            4990444,
+            3600369,
+            4990449
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 0,
+          "decoded": 0,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 0,
+          "total_cells": 393
+        },
+        {
+          "bbox": [
+            3604981,
+            4990801,
+            3604981,
+            4990801
+          ],
+          "both_ends_outside": 0,
+          "cells_read": 1,
+          "decoded": 5,
+          "hits": 0,
+          "home_cell_only_would_miss": 0,
+          "selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "start_outside": 0,
+          "stored_bytes_read": 84,
+          "total_cells": 393
+        }
+      ],
+      "closed_boundaries": true,
+      "exhaustive_comparator": "rational slab clipping all physical FEA strokes",
+      "index_sha256": "0e6baee5a1e80e59bb8aa23a22446a7a7c5e063039350b29a57b90706cb66f32",
+      "native_atlas": false,
+      "profile": "pisochyn",
+      "road_permissions": 0,
+      "schema": "o27/viewport-proof/v1",
+      "wire_sha256": "dcae03baeae26c4190985b999378fea1555b6391a47804077d33867e04ab2b21"
+    }
+  }
+}

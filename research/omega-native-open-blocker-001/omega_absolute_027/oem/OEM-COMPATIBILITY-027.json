@@ -1,0 +1,49 @@
+{
+  "baseline": "612bca6181f3af04b43d6548c45cf0c4675837d2",
+  "date": "2026-12-21",
+  "known": {
+    "comparison_photo": "HG73C504FE / 6532672090, optical DA-34-01A / 321000-2480A700, Lattice isp2032VE package candidate. None identifies the CS4 responder.",
+    "r2d": "Prior comparison platform lacks responder at physical 0x12000000; E8000S memory cannot qualify the board.",
+    "specimen": "Siemens 313203739 / GM 9226471 / NCDR1500 / UR6 / 5WK76630"
+  },
+  "model_scope": "Conditional, only for the documented SH7751R; no hardware model selected for the Siemens board.",
+  "not_established": [
+    "OEM PCB revision-to-head mapping",
+    "fitted CPU part and stepping",
+    "actual BSC settings at the observed component boundary",
+    "address decode, responding device, access contract",
+    "OEM cold-start sequence and legitimate BSP",
+    "installed display variant and controller identity"
+  ],
+  "phase": "OMEGA_027",
+  "qemu": {
+    "historical_factorial": 8,
+    "new_patches": 0,
+    "new_runs": 0,
+    "not_rerun": "No new evidence changes the emulator model or justifies retesting the earlier factorial matrix."
+  },
+  "selection": {
+    "allowed_bus_width_bits": {
+      "BYTE_CONTROL_SRAM": [
+        16,
+        32
+      ],
+      "MPX": [
+        32
+      ],
+      "NORMAL_SRAM": [
+        8,
+        16,
+        32
+      ]
+    },
+    "bcr2_width_field": "A4SZ1:0",
+    "if_MEMMODE_0": "use BCR1.MEMMPX",
+    "if_MEMMODE_1": "use BCR3.A4MPX",
+    "if_selected_MPX": "MPX regardless of A4MBC",
+    "otherwise": "BCR1.A4MBC distinguishes normal versus byte-control SRAM interface",
+    "power_on_vs_manual_reset": "BCR2 and BCR3 receive power-on values, not reinitialized by manual reset or standby. Do not substitute power-on defaults for the state at an OEM component boundary.",
+    "scope_of_width": "external bus size, not the width of a single load",
+    "source": "R01UH0457EJ0401 §§13.1–13.2, 13.2.1–13.2.3, 13.4 MPX interface"
+  }
+}

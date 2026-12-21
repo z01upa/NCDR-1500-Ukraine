@@ -1,0 +1,74 @@
+{
+  "h26": {
+    "counts": {
+      "coincident_exact_e7": 1,
+      "different_incident_way_layer_or_structure_signatures": 4,
+      "distinct_exact_e7": 125,
+      "distinct_node_ids": 126,
+      "explicit_structure_or_level_on_way": 1,
+      "junction_at_one_or_both_source_ends": 15,
+      "no_incidence_degree_above_two": 111,
+      "one_or_more_source_dead_ends": 2,
+      "restriction_mentions_owning_way_not_proof_of_edge_binding": 1,
+      "total": 126
+    },
+    "disposition": "RETAIN_ALL_LOGICAL_IDENTITIES; WITHHOLD_COLLAPSED_PHYSICAL_EDGES",
+    "distinct_incident_restrictions_by_node": 0,
+    "distinct_incident_restrictions_by_way": 2,
+    "distinct_ways": 69,
+    "geometry_sha256": "328b7370fed3a72b881ce81b99c2b1d6b0c9c966bd3e91a843f1f404dd80cdb2",
+    "note": "Every held link is topologically distinct if its source IDs differ; degree and incident structure tags are evidence, not proof of level separation, route use or permission. Counts overlap.",
+    "physical_permission_count": 0,
+    "profile": "h26",
+    "s4_merge": false,
+    "short_nonzero_oem_metric_or_graphic_contraction": "NOT ESTABLISHED; no coordinate displacement or joining",
+    "source_length_mm_range": [
+      0,
+      1074
+    ],
+    "source_sha256": "a1287adb3e052d19b1bcc6b9175062ede088e88b298b107693cd08125edec741",
+    "tag_presence_on_owning_way": {
+      "access": 2,
+      "layer": 1,
+      "motor_vehicle": 2,
+      "oneway": 19
+    }
+  },
+  "union": {
+    "counts": {
+      "coincident_exact_e7": 4,
+      "different_incident_way_layer_or_structure_signatures": 51,
+      "distinct_exact_e7": 590,
+      "distinct_node_ids": 594,
+      "explicit_structure_or_level_on_way": 64,
+      "junction_at_one_or_both_source_ends": 281,
+      "no_incidence_degree_above_two": 313,
+      "one_or_more_source_dead_ends": 24,
+      "restriction_mentions_owning_way_not_proof_of_edge_binding": 1,
+      "total": 594
+    },
+    "disposition": "RETAIN_ALL_LOGICAL_IDENTITIES; WITHHOLD_COLLAPSED_PHYSICAL_EDGES",
+    "distinct_incident_restrictions_by_node": 0,
+    "distinct_incident_restrictions_by_way": 2,
+    "distinct_ways": 386,
+    "geometry_sha256": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330",
+    "note": "Every held link is topologically distinct if its source IDs differ; degree and incident structure tags are evidence, not proof of level separation, route use or permission. Counts overlap.",
+    "physical_permission_count": 0,
+    "profile": "multiregion-windows",
+    "s4_merge": false,
+    "short_nonzero_oem_metric_or_graphic_contraction": "NOT ESTABLISHED; no coordinate displacement or joining",
+    "source_length_mm_range": [
+      0,
+      1165
+    ],
+    "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+    "tag_presence_on_owning_way": {
+      "access": 49,
+      "layer": 5,
+      "level": 59,
+      "motor_vehicle": 3,
+      "oneway": 25,
+      "tunnel": 1
+    }
+  }
+}

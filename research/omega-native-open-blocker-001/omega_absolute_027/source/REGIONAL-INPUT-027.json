@@ -1,0 +1,84 @@
+{
+  "index_receipt": {
+    "counts": {
+      "node": 3364327,
+      "relation": 13123,
+      "way": 621957
+    },
+    "disposition": "PRIVATE_SOURCE_ONLY_NO_NATIVE_PERMISSIONS",
+    "format": "pbf",
+    "geometry_sha256": "5d94aed712f8a04f90ab29e247705f5698af989359f43419669adf01663d9f9a",
+    "incomplete_restriction_relations": 0,
+    "index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+    "membership_sha256": "478e95be81d446bf06c9d3e2a7220ba28a9d4b5b27e550b7f45a3fcd1910da70",
+    "metadata_sha256": "528fc6aa8a8286cbed1ba42a6d5b5ebf77e07a699a1139e24bb0f8492c4dbdd7",
+    "missing_refs": 51465,
+    "references": 4591537,
+    "root_metadata": {
+      "generator": "osmium/1.18.0"
+    },
+    "schema": "omega023-osm-index/v1",
+    "semantics_sha256": "ea028153e7004f96ceb059c8aee045e95d77d85dc3c8cc3aa365b325c8cccd84",
+    "size_bytes": 33660910,
+    "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+    "versioned_objects": 3999407
+  },
+  "national_index_built": false,
+  "profiles_are_windows_not_corridor": true,
+  "provenance": "2026-12-19T21:20:56Z Geofabrik / © OpenStreetMap contributors / ODbL",
+  "sources": {
+    "ukraine-261219.osm.pbf": {
+      "bytes": 888141800,
+      "sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881"
+    },
+    "union.sqlite": {
+      "bytes": 176427008,
+      "sha256": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330"
+    },
+    "windows.osm.pbf": {
+      "bytes": 33660910,
+      "sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552"
+    },
+    "windows.sqlite": {
+      "bytes": 552837120,
+      "sha256": "cf2ae78abfcc3c435c057c6e05744753743c838d76063923985d22ce01a20107"
+    }
+  },
+  "union_receipt": {
+    "process_peak_rss_kib_linux": 45312,
+    "seconds": 24.536,
+    "sqlite_bytes": 176427008,
+    "sqlite_sha256": "17c8c86f2f5fb3178fd892219fb5bf8ef8dbd8975d9026c06559a269bd120330",
+    "verify": {
+      "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+      "bbox_e7": "[[361400000,499200000,363700000,500800000],[360500000,499100000,361400000,499950000],[348800000,483500000,352000000,485500000],[332800000,478400000,335400000,481500000]]",
+      "counts": {
+        "issues": 0,
+        "members": 6954,
+        "parcels": 7354,
+        "physical": 583309,
+        "points": 472562,
+        "policies": 182703,
+        "restrictions": 2394,
+        "segments": 537291,
+        "ways": 100136
+      },
+      "disposition": "LAB_NON_DRIVABLE_NOT_MP0",
+      "geometry_sha256": "0b10ee5b70c7e9a20e62396f781489920e2ecd5ef98068aa1998faf7bc29dd2b",
+      "layout": "xy",
+      "member_states": {
+        "IN_GEOMETRY": 6943,
+        "IN_SOURCE_OUTSIDE_GEOMETRY": 11
+      },
+      "mp0_emitted": false,
+      "native_permissions": 0,
+      "profile": "multiregion-windows",
+      "projection_sha256": "ed0644cbe4733f2338aa7588caf264bbe1aef6390dd4a8bb02f2bc3e41677645",
+      "role_scope": "direct restriction relation with any compiled way or node; all members in source order; nested closure not certified",
+      "schema": "omega025-neutral/v1",
+      "source_index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+      "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+      "tile_e7": "50000"
+    }
+  }
+}

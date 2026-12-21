@@ -1,0 +1,574 @@
+{
+  "native_permissions": 0,
+  "regions": {
+    "dnipro": {
+      "exact_logical_tables": {
+        "held": {
+          "rows": 168,
+          "sha256": "45e3381c05702e647692d7ac2d9188a167bd62d57753d593ab3c5f64c67aa2a4"
+        },
+        "neutral_copy_identity": {
+          "rows": 16001,
+          "sha256": "a5dd661faadfdf128f9a0b1e3b74151ae2bdd9cd2421b00736922a358f5f0d36"
+        },
+        "s5": {
+          "rows": 191432,
+          "sha256": "00ad3cd96de351f8203e2fc08cdb478c58916c2fef887c7cafb5fa221fa28ea5"
+        }
+      },
+      "geometry": {
+        "process_peak_rss_kib_linux": 45056,
+        "seconds": 12.871,
+        "sqlite_bytes": 63070208,
+        "sqlite_sha256": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+        "verify": {
+          "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+          "bbox_e7": "[[348800000,483500000,352000000,485500000]]",
+          "counts": {
+            "issues": 0,
+            "members": 2075,
+            "parcels": 2433,
+            "physical": 207601,
+            "points": 169483,
+            "policies": 68471,
+            "restrictions": 728,
+            "segments": 191600,
+            "ways": 35144
+          },
+          "disposition": "LAB_NON_DRIVABLE_NOT_MP0",
+          "geometry_sha256": "fdae7d3457de540345555cae8a337fc2eea05782658c4d9737a8a541d9c5fc7c",
+          "layout": "xy",
+          "member_states": {
+            "IN_GEOMETRY": 2074,
+            "IN_SOURCE_OUTSIDE_GEOMETRY": 1
+          },
+          "mp0_emitted": false,
+          "native_permissions": 0,
+          "profile": "dnipro",
+          "projection_sha256": "c19a26302915293be498a3cca3c9c418d0f0560ab5529d2324ad6d9ee50145da",
+          "role_scope": "direct restriction relation with any compiled way or node; all members in source order; nested closure not certified",
+          "schema": "omega025-neutral/v1",
+          "source_index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+          "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+          "tile_e7": "50000"
+        }
+      },
+      "hold_reasons": {
+        "E5_COLLAPSED_PRESERVE_DISTINCT_SOURCE_ENDPOINTS": 168
+      },
+      "measured_compilation_and_independent_readback": [
+        {
+          "build_sha256": "c33cb82a09c7feb69a64a0b8acb518a4cc90f0a75b03de7792b45f16c5514a5d",
+          "disk_bytes": 40869145,
+          "peak_rss_kib": 37244,
+          "seconds": 4.434
+        },
+        {
+          "build_sha256": "99733ae9a8a07f632de4a379154da13a1c53338d176361f1ca381f15f7123433",
+          "disk_bytes": 41049326,
+          "peak_rss_kib": 37292,
+          "seconds": 4.591
+        }
+      ],
+      "physically_moved_s5": 191432,
+      "profile": "dnipro",
+      "scope": "two independently read detached owner layouts, not a native seam or complete MP0",
+      "source_geometry_sha256": "b1fa0e59ebc288fd7287e79c43414e67dfc9bde3dbacc8a9fe2fccff871fc07c",
+      "variant_artifacts": [
+        {
+          "S0.body": {
+            "bytes": 760780,
+            "sha256": "936c80d8c972b733218baf4d84ed5d93d30a19fb315dff0fe80a3807e86a6bc3"
+          },
+          "S4.body": {
+            "bytes": 806160,
+            "sha256": "d4601104849f5ce560a3a282293541e946a6d5e2511373e6feb2f3861024a23d"
+          },
+          "S5.body": {
+            "bytes": 1531456,
+            "sha256": "a244f7c9a542bf76e04848b12695872392bc8affa4267e2f95d7e1e78dc47cf8"
+          },
+          "slots.sqlite": {
+            "bytes": 37769216,
+            "sha256": "ff0d118931d946141e620001281878b7d8b395f3a112f8c41d4ec3427083e99b"
+          }
+        },
+        {
+          "S0.body": {
+            "bytes": 760688,
+            "sha256": "b7507064a19fe07a370aeca1dbcb84b10e00e155dd1277b07b8086189e147d33"
+          },
+          "S4.body": {
+            "bytes": 806209,
+            "sha256": "326f5375ad3213e349dbff16d89cfdcc5af213fc3c9c06f2e15633e9ef67c513"
+          },
+          "S5.body": {
+            "bytes": 1531456,
+            "sha256": "1872fe4541665fdea7db7bfb7534ea7551c57bec9590e6f1bce134b3ac0aeca5"
+          },
+          "slots.sqlite": {
+            "bytes": 37949440,
+            "sha256": "265c7d4801aaa677239e85b8c492b59843a452adfed035d6400901edbdd4b119"
+          }
+        }
+      ],
+      "variant_counts": [
+        {
+          "holds": 168,
+          "panels": 2548,
+          "s0": 186373,
+          "s5": 191432,
+          "seam_occurrences": 16001
+        },
+        {
+          "holds": 168,
+          "panels": 2548,
+          "s0": 186350,
+          "s5": 191432,
+          "seam_occurrences": 16001
+        }
+      ],
+      "variant_s4": [
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 34860,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 422,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 33257,
+          "emitted": 117834
+        },
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 34871,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 423,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 33215,
+          "emitted": 117841
+        }
+      ]
+    },
+    "kharkiv": {
+      "exact_logical_tables": {
+        "held": {
+          "rows": 337,
+          "sha256": "d6c4730d5a2e0cdd9b3fe32e84a9491ffbf8bc8e6ae3106b43a2e8d71c80bff3"
+        },
+        "neutral_copy_identity": {
+          "rows": 15716,
+          "sha256": "eedb7c949f07421e0ffb78066dcd6b3c4769dc1a707e1ae5feee811a8f051a98"
+        },
+        "s5": {
+          "rows": 200099,
+          "sha256": "0b81f8b549bd6d5a7d065a14a54d6d9a8d346142467e5a21a9a38d87f15cccea"
+        }
+      },
+      "geometry": {
+        "process_peak_rss_kib_linux": 45056,
+        "seconds": 12.683,
+        "sqlite_bytes": 67211264,
+        "sqlite_sha256": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+        "verify": {
+          "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+          "bbox_e7": "[[361400000,499200000,363700000,500800000]]",
+          "counts": {
+            "issues": 0,
+            "members": 3552,
+            "parcels": 1699,
+            "physical": 216152,
+            "points": 172140,
+            "policies": 81203,
+            "restrictions": 1226,
+            "segments": 200436,
+            "ways": 43234
+          },
+          "disposition": "LAB_NON_DRIVABLE_NOT_MP0",
+          "geometry_sha256": "decdaa43946325340619acff3787a585e187f36f2c30fee78aa7d69e277dfe53",
+          "layout": "xy",
+          "member_states": {
+            "IN_GEOMETRY": 3542,
+            "IN_SOURCE_OUTSIDE_GEOMETRY": 10
+          },
+          "mp0_emitted": false,
+          "native_permissions": 0,
+          "profile": "kharkiv",
+          "projection_sha256": "26974a38baa0d4153005664234d42ecb56699e36cb842d4f5b8cc332ca9f276c",
+          "role_scope": "direct restriction relation with any compiled way or node; all members in source order; nested closure not certified",
+          "schema": "omega025-neutral/v1",
+          "source_index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+          "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+          "tile_e7": "50000"
+        }
+      },
+      "hold_reasons": {
+        "E5_COLLAPSED_PRESERVE_DISTINCT_SOURCE_ENDPOINTS": 337
+      },
+      "measured_compilation_and_independent_readback": [
+        {
+          "build_sha256": "64e402c7267af7558c431e0ffe2af4ed47251c5ed05e59e2ad48a26a0443a836",
+          "disk_bytes": 43024635,
+          "peak_rss_kib": 37556,
+          "seconds": 4.59
+        },
+        {
+          "build_sha256": "d227ac8c9283a2a62d13e6b40b3e241f90a18b5be7d5e99423e01739f27b4118",
+          "disk_bytes": 43372459,
+          "peak_rss_kib": 37320,
+          "seconds": 4.496
+        }
+      ],
+      "physically_moved_s5": 200099,
+      "profile": "kharkiv",
+      "scope": "two independently read detached owner layouts, not a native seam or complete MP0",
+      "source_geometry_sha256": "cc9b7fd7bd1e8020c00fb2c73311f36f338fbad70d0d59a273bcb3d443c025a6",
+      "variant_artifacts": [
+        {
+          "S0.body": {
+            "bytes": 783228,
+            "sha256": "bc2d7e7d3f246c6cc15118af0ac3a9783fa73d869e78a8bba913bf9bacc93ffd"
+          },
+          "S4.body": {
+            "bytes": 760425,
+            "sha256": "7e5736485dcd683b745764e70b5374a6d1bec71e84ab44989eb5d608594a0593"
+          },
+          "S5.body": {
+            "bytes": 1600792,
+            "sha256": "188a04b28f6a2f9624b1ac3cc2653bdfe78425ea31d17b44e2e6bfefc107e5fc"
+          },
+          "slots.sqlite": {
+            "bytes": 39878656,
+            "sha256": "69ad9a4b69431254abd69d17fcde9eb34e29b60ae954ca13c9b77b54d5f70231"
+          }
+        },
+        {
+          "S0.body": {
+            "bytes": 782668,
+            "sha256": "596cb37023b8058357eae8c7a391e05cfce15dfad708f97deb357d3aa4f06824"
+          },
+          "S4.body": {
+            "bytes": 760649,
+            "sha256": "8b8fe02f7c4c574e3460b6fede735ba938e751f0aa60227ad400bb4a00c59ebc"
+          },
+          "S5.body": {
+            "bytes": 1600792,
+            "sha256": "0c798ed3274f6bf99e0575807cb334754e5d3fd8dd18af96f7ce6b35ab500744"
+          },
+          "slots.sqlite": {
+            "bytes": 40226816,
+            "sha256": "1795a3da90787bcc10f05eb49a8ce0c54b9cfe0fb31b24d1c86d00f6f0d990cb"
+          }
+        }
+      ],
+      "variant_counts": [
+        {
+          "holds": 337,
+          "panels": 2034,
+          "s0": 192756,
+          "s5": 200099,
+          "seam_occurrences": 15716
+        },
+        {
+          "holds": 337,
+          "panels": 2034,
+          "s0": 192616,
+          "s5": 200099,
+          "seam_occurrences": 15716
+        }
+      ],
+      "variant_s4": [
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 39942,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 973,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 40274,
+          "emitted": 111567
+        },
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 40022,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 972,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 40023,
+          "emitted": 111599
+        }
+      ]
+    },
+    "kryvyi-rih": {
+      "exact_logical_tables": {
+        "held": {
+          "rows": 71,
+          "sha256": "2168fe824befb4405862f96d7a1803aab6295adbb7b71b9077404838202fde33"
+        },
+        "neutral_copy_identity": {
+          "rows": 12348,
+          "sha256": "6c63e5e2a1b21826798c01bd905389f31d13e28251cd6d45196e4c3104d3dd36"
+        },
+        "s5": {
+          "rows": 123463,
+          "sha256": "a4856f8b9f407a6120b5f7d0b0ae769a56c391fbf6b80f0a0fb6c87d6253a6c1"
+        }
+      },
+      "geometry": {
+        "process_peak_rss_kib_linux": 41600,
+        "seconds": 10.498,
+        "sqlite_bytes": 39231488,
+        "sqlite_sha256": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+        "verify": {
+          "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+          "bbox_e7": "[[332800000,478400000,335400000,481500000]]",
+          "counts": {
+            "issues": 0,
+            "members": 1150,
+            "parcels": 2847,
+            "physical": 135882,
+            "points": 110918,
+            "policies": 28558,
+            "restrictions": 381,
+            "segments": 123534,
+            "ways": 18804
+          },
+          "disposition": "LAB_NON_DRIVABLE_NOT_MP0",
+          "geometry_sha256": "9bacc83aa1c09ff17e3226dcc6f0de002d970ac8c455a980da59ae9494e1261d",
+          "layout": "xy",
+          "member_states": {
+            "IN_GEOMETRY": 1150
+          },
+          "mp0_emitted": false,
+          "native_permissions": 0,
+          "profile": "kryvyi-rih",
+          "projection_sha256": "92f3abb04aa2b6869403d790fedfa3d1943f3b2827b0ce0bfd3db860a4108054",
+          "role_scope": "direct restriction relation with any compiled way or node; all members in source order; nested closure not certified",
+          "schema": "omega025-neutral/v1",
+          "source_index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+          "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+          "tile_e7": "50000"
+        }
+      },
+      "hold_reasons": {
+        "E5_COLLAPSED_PRESERVE_DISTINCT_SOURCE_ENDPOINTS": 71
+      },
+      "measured_compilation_and_independent_readback": [
+        {
+          "build_sha256": "61d43939b63c9c5e43068b90a0bc900179b623d01a09b2a2a2a30fb744e76487",
+          "disk_bytes": 26413822,
+          "peak_rss_kib": 35600,
+          "seconds": 2.885
+        },
+        {
+          "build_sha256": "9efaf613c92a19f6007217fa84a5ad6b239d13508dbefc9562966734d8a99a8b",
+          "disk_bytes": 26557308,
+          "peak_rss_kib": 35600,
+          "seconds": 2.877
+        }
+      ],
+      "physically_moved_s5": 123462,
+      "profile": "kryvyi-rih",
+      "scope": "two independently read detached owner layouts, not a native seam or complete MP0",
+      "source_geometry_sha256": "d05cc78c5b65eee5be767622c355e1d45348ac9646d98a34653f105d5c2a8f69",
+      "variant_artifacts": [
+        {
+          "S0.body": {
+            "bytes": 513006,
+            "sha256": "82f73f4ae7c2f2043f81ac684f114e11f765b516de71d5ef8b94fabc14ebd09e"
+          },
+          "S4.body": {
+            "bytes": 540379,
+            "sha256": "54e839c8899f52a2a73d8d9d64624aa5932dff719c793d00e068ea819378a930"
+          },
+          "S5.body": {
+            "bytes": 987704,
+            "sha256": "0acf698c848d956e5ce697c7e7b0d3ecac2cdba4439d76224898f6c1508ec018"
+          },
+          "slots.sqlite": {
+            "bytes": 24371200,
+            "sha256": "fbb5aa61d5d059d4f7886ce0eec760df856e8a3f5c9c697eabbb740d589cce33"
+          }
+        },
+        {
+          "S0.body": {
+            "bytes": 513174,
+            "sha256": "f5d7c0c7d57fa635546bc83a7358ce992f38eab833fd8c0f52450938dac3c4c5"
+          },
+          "S4.body": {
+            "bytes": 540337,
+            "sha256": "4976a55d1ab0306995046d9bb80cce557430a7313947d83d4638d5ec79a5ce1c"
+          },
+          "S5.body": {
+            "bytes": 987704,
+            "sha256": "093fdad826d43c293db125197eb84eb6e70c5b60f19d57f6101beff7dd17d83d"
+          },
+          "slots.sqlite": {
+            "bytes": 24514560,
+            "sha256": "4b2ff4b4138dcd2bc8037ff6d49c7de266e18c5600cd74cb70ff08a761ac6458"
+          }
+        }
+      ],
+      "variant_counts": [
+        {
+          "holds": 71,
+          "panels": 2899,
+          "s0": 123903,
+          "s5": 123463,
+          "seam_occurrences": 12348
+        },
+        {
+          "holds": 71,
+          "panels": 2899,
+          "s0": 123945,
+          "s5": 123463,
+          "seam_occurrences": 12348
+        }
+      ],
+      "variant_s4": [
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 19470,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 198,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 25554,
+          "emitted": 78681
+        },
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 19433,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 194,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 25643,
+          "emitted": 78675
+        }
+      ]
+    },
+    "pisochyn": {
+      "exact_logical_tables": {
+        "held": {
+          "rows": 18,
+          "sha256": "1902c1c631035bc445c6d7420284f1ac97db5f9573131561ccb0496611806bb2"
+        },
+        "neutral_copy_identity": {
+          "rows": 2058,
+          "sha256": "f0c76795f575f8bad1cfed0c0bb74cdb88978c770930fff395c83271e6a0e3c4"
+        },
+        "s5": {
+          "rows": 22343,
+          "sha256": "e85864fe26841e830af58dbb0bb3272bca45b99de300dd38dfa1502b71431e0a"
+        }
+      },
+      "geometry": {
+        "process_peak_rss_kib_linux": 29256,
+        "seconds": 7.149,
+        "sqlite_bytes": 7098368,
+        "sqlite_sha256": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+        "verify": {
+          "attribution": "© OpenStreetMap contributors; ODbL 1.0",
+          "bbox_e7": "[[360500000,499100000,361400000,499950000]]",
+          "counts": {
+            "issues": 0,
+            "members": 180,
+            "parcels": 425,
+            "physical": 24419,
+            "points": 20696,
+            "policies": 4583,
+            "restrictions": 60,
+            "segments": 22361,
+            "ways": 3018
+          },
+          "disposition": "LAB_NON_DRIVABLE_NOT_MP0",
+          "geometry_sha256": "cd80a8af745b75f5500d07e203aaa56d32400b63aeb05401a62013bc86e24261",
+          "layout": "xy",
+          "member_states": {
+            "IN_GEOMETRY": 178,
+            "IN_SOURCE_OUTSIDE_GEOMETRY": 2
+          },
+          "mp0_emitted": false,
+          "native_permissions": 0,
+          "profile": "pisochyn",
+          "projection_sha256": "f15c2b2798d50fc794655943316a1393390ef63680e7fb71f3c041c2a4b4e6f0",
+          "role_scope": "direct restriction relation with any compiled way or node; all members in source order; nested closure not certified",
+          "schema": "omega025-neutral/v1",
+          "source_index_sha256": "575fe1fdd39a324651fca57c2cdee36bd91df76bfd03e1bb1a28f9ff9948d68d",
+          "source_sha256": "10637d1d2c66cf2f01afc09493dc42e4c4e44341fbaabc51d0d3045885291552",
+          "tile_e7": "50000"
+        }
+      },
+      "hold_reasons": {
+        "E5_COLLAPSED_PRESERVE_DISTINCT_SOURCE_ENDPOINTS": 18
+      },
+      "measured_compilation_and_independent_readback": [
+        {
+          "build_sha256": "95b86e7fe82e0a828b064af1ab30fb2ce7b993b5076c81e5102dcd95f7a782df",
+          "disk_bytes": 4789838,
+          "peak_rss_kib": 22520,
+          "seconds": 0.668
+        },
+        {
+          "build_sha256": "2d6ffcfd8e47c4de863d4f717c484d199053d15d5193978b5294b6e7f16031c5",
+          "disk_bytes": 4785732,
+          "peak_rss_kib": 22780,
+          "seconds": 0.649
+        }
+      ],
+      "physically_moved_s5": 22343,
+      "profile": "pisochyn",
+      "scope": "two independently read detached owner layouts, not a native seam or complete MP0",
+      "source_geometry_sha256": "ac4ba1a80ab29b8085f5382620e359c65475bee8927102661cf63f8141920e94",
+      "variant_artifacts": [
+        {
+          "S0.body": {
+            "bytes": 93550,
+            "sha256": "10204a4c6c883c2536127b89c98a8bde10d66e7a53097afd11be1196b5780bf0"
+          },
+          "S4.body": {
+            "bytes": 108726,
+            "sha256": "07f28848fc5d182e784bf86e97b4d16444a16ae24c8e177d72e84eac101aa175"
+          },
+          "S5.body": {
+            "bytes": 178744,
+            "sha256": "42c0acc6ca51711857c3382a194b41987cef82c1ac8b202372660f5f0e30cd70"
+          },
+          "slots.sqlite": {
+            "bytes": 4407296,
+            "sha256": "16b27013a36a1a30413b2f9f3d44c9d09322f34fc253030d6283411ff5e5281a"
+          }
+        },
+        {
+          "S0.body": {
+            "bytes": 93554,
+            "sha256": "672f75edd5d1ee937b3d65593fc2fd4cdb314854395d473b1237a19473beeba0"
+          },
+          "S4.body": {
+            "bytes": 108712,
+            "sha256": "cb6b1a23d3d94f0e5e98d50607ca8f0ddcd7b4e32af3e95afaaa6522ea514cd1"
+          },
+          "S5.body": {
+            "bytes": 178744,
+            "sha256": "c5d6f291613fb1a197e902930f5692b824a86255686446d3a41d6aceb6546e31"
+          },
+          "slots.sqlite": {
+            "bytes": 4403200,
+            "sha256": "1b4ded770dd28a44bab5c1ead3d5d5b1738426b7078ffb6e1f4bb90c6cee9d14"
+          }
+        }
+      ],
+      "variant_counts": [
+        {
+          "holds": 18,
+          "panels": 437,
+          "s0": 22732,
+          "s5": 22343,
+          "seam_occurrences": 2058
+        },
+        {
+          "holds": 18,
+          "panels": 437,
+          "s0": 22733,
+          "s5": 22343,
+          "seam_occurrences": 2058
+        }
+      ],
+      "variant_s4": [
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 2895,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 35,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 4038,
+          "emitted": 15764
+        },
+        {
+          "ARITY_OUTSIDE_CONFIRMED_1_2": 2895,
+          "E5_SHARED_BY_DISTINCT_TYPED_NODES": 35,
+          "INCIDENCE_OUTSIDE_EMITTED_PANEL": 4041,
+          "emitted": 15762
+        }
+      ]
+    }
+  },
+  "release": false,
+  "source": "Exactly pinned December 19 regional super-extract"
+}

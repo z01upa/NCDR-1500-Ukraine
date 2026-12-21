@@ -1,0 +1,88 @@
+{
+  "city_profiles": {
+    "dnipro": {
+      "graphic_holds": 168,
+      "moved_panel_slot": 191432,
+      "physical_records": 191432,
+      "source_only_physical_controls": {
+        "BLOCKED": 111,
+        "HELD": 277
+      }
+    },
+    "kharkiv": {
+      "graphic_holds": 337,
+      "moved_panel_slot": 200099,
+      "physical_records": 200099,
+      "source_only_physical_controls": {
+        "BLOCKED": 361,
+        "HELD": 278
+      }
+    },
+    "kryvyi-rih": {
+      "graphic_holds": 71,
+      "moved_panel_slot": 123462,
+      "physical_records": 123463,
+      "source_only_physical_controls": {
+        "BLOCKED": 130,
+        "HELD": 103
+      }
+    },
+    "pisochyn": {
+      "graphic_holds": 18,
+      "moved_panel_slot": 22343,
+      "physical_records": 22343,
+      "source_only_physical_controls": {
+        "BLOCKED": 7,
+        "HELD": 32
+      }
+    }
+  },
+  "classes_tested": {
+    "H26": {
+      "camera_states_identical_across_editions": true,
+      "fully_joined_fea_slots_digest": "cc5529316acad688f29f9a37107ff3431a03feba6c9443ff5f2a14ed25375efd",
+      "graphics_cells": 1971,
+      "moved_panel_slot": 127769,
+      "oriented_s5_to_type20": 127769,
+      "physical_rule_outcomes": {
+        "BLOCKED": 411,
+        "HELD": 375
+      },
+      "png_sha256": "7c342ebe3263cbbb1eb3bf77c0c27c01980d4e9bbb2e1d8edf60970641f40350",
+      "searched_street_strokes": 47,
+      "source_held_rules": 659,
+      "source_holds_e5": 126,
+      "stroke_crosses_home_cell": 11544
+    },
+    "UNION": {
+      "camera_states_identical_across_editions": true,
+      "fully_joined_fea_slots_digest": "e44047168ee314b4f289f3155a7caecc70d3a7d3fb6bc9c06a9609912599eeff",
+      "graphics_cells": 7005,
+      "moved_panel_slot": 536697,
+      "oriented_s5_to_type20": 536697,
+      "physical_rule_outcomes": {
+        "BLOCKED": 609,
+        "HELD": 690
+      },
+      "png_sha256": "30f813601844a4a27e25761cb6fe9ca12bc5f6b3e30903be376da5974888f791",
+      "searched_street_strokes": 47,
+      "source_held_rules": 1095,
+      "source_holds_e5": 594,
+      "stroke_crosses_home_cell": 44573
+    }
+  },
+  "native_atlas": false,
+  "native_format": "detached S0/S5 coordinates plus detached FEA type-20; logical crosswalk via pinned sidecars, not a complete map or acceptance",
+  "native_routecalculation": false,
+  "permissions_added": 0,
+  "release": "BLOCKER 001 / NO_GO",
+  "schema": "o27/graphic-conformance/1",
+  "unmet": [
+    "native graphic context and repeatable Atlas on original BeNeLux",
+    "native FEA enclosing resource and official registration",
+    "native SetDestination/RouteCalculation/finalization",
+    "scene displayed on a physical desktop or device",
+    "native acceptance of road permissions/S8"
+  ],
+  "whole_fea": false
+}

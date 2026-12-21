@@ -1,0 +1,69 @@
+{
+  "schema": "ncdr.027.provider-v3-conformance/1",
+  "classification": "HOST_ONLY; PHYSICAL_NO_GO",
+  "new_component": "EditionSession-based extent pack, seekable logical streams and mixed-producer admission with complete physical/FEA/replica/civic/semantic bindings",
+  "code": "regional_session_027.py",
+  "receipt_bases_verified": [
+    "612bca6181f3af04b43d6548c45cf0c4675837d2"
+  ],
+  "source_only_assertions": false,
+  "new_fixture_unit_cases": 6,
+  "fixture_largest_scoped_member_count": 324,
+  "new_actual_mixed_and_corrupt_refusals": 11,
+  "real_cohort_layouts": {
+    "historical_h26": 2,
+    "dated_four_cities": 8,
+    "combined_windows": "reported by independent master lane separately, not counted here"
+  },
+  "member_count_per_extended_generation": 23,
+  "full_reads_per_generation": "two independent EditionSession cursors and one producer file reference, all bytes",
+  "H26_bytes_each_layout": {
+    "A": 33076398,
+    "B": 33195131
+  },
+  "dated_bytes_per_complete_pass_sum": 263823005,
+  "dated_layouts_sha256_equivalent_new_clean_cli": {
+    "profile": "pisochyn",
+    "layouts": [
+      "A",
+      "B"
+    ],
+    "pins": [
+      "7ff9685cbe37e2161bacdaf45246358db93d07755c2d2f9b7a31b77e2164ccff",
+      "6a423b3fd16f24f9c3cbd0c23c126f8baeea5267abaa2a4b44b1d9839d397aa9"
+    ]
+  },
+  "sector_block_extent_eof_checks_per_dated_pair": {
+    "dnipro": [
+      171,
+      171
+    ],
+    "kharkiv": [
+      184,
+      184
+    ],
+    "kryvyi-rih": [
+      169,
+      169
+    ],
+    "pisochyn": [
+      162,
+      162
+    ]
+  },
+  "oem": {
+    "W32A": "BLOCKED_EXTERNAL",
+    "native_bytes": 0,
+    "cdfs": "NOT_OBSERVED",
+    "data_manager": "NOT_OBSERVED"
+  },
+  "limits": [
+    "Digest/extent proofs do not establish authenticity or native Siemens operation.",
+    "No newly supplied licensed CD image or CE 2.12 SH4 OEM SDK/BSP.",
+    "No civic route target or S8 and no permissions from detached fields.",
+    "City subsets overlap, not continuous intercity coverage.",
+    "Old SIGKILL/SQLITE_FULL/store and disc controls not counted as new results."
+  ],
+  "new_gate_promotions": 0,
+  "release": "BLOCKER 001 / NO_GO"
+}

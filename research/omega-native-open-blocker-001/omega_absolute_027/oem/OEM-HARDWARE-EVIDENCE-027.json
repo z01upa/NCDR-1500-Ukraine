@@ -1,0 +1,114 @@
+{
+  "baseline": "612bca6181f3af04b43d6548c45cf0c4675837d2",
+  "date": "2026-12-21",
+  "established": [
+    {
+      "claim": "UR6 is the NCDR1500 package; UR4 is NCDR1100. The colour map display is a separate UV9 option in both price lists. The underlying standard display described in the 1100/1500 rows is monochrome. UR6 alone does not identify the display on an individual vehicle.",
+      "distinction": "Same issuer across two versions, not two independent physical units; no colour-controller or motherboard identification.",
+      "scope": "German Astra vehicle equipment offering, not PCB",
+      "sources": [
+        "2002-12-06",
+        "2003-06-26"
+      ]
+    },
+    {
+      "claim": "SH7751R Area 4 interface selection uses BCR3.MEMMODE to choose the controlling field (BCR1.MEMMPX or BCR3.A4MPX); an effective MPX setting overrides the SRAM byte-control setting. BCR2 and BCR3 power-on initialization must not be attributed to a manual reset or running firmware.",
+      "distinction": "Conditional architectural contract only. No board state read, supplied, or inferred.",
+      "scope": "Reference CPU only",
+      "sources": [
+        "R01UH0457EJ0401"
+      ]
+    }
+  ],
+  "inherited": [
+    {
+      "bytes": 4196,
+      "path": "research/omega-native-open-blocker-001/omega_absolute_026/platform/OEM-EVIDENCE-026.json",
+      "sha256": "fa6702f962caf77404b06b2f433d017386bda8979764baec570d5e2c546df0db"
+    },
+    {
+      "bytes": 1506,
+      "path": "research/omega-native-open-blocker-001/omega_absolute_026/platform/PHOTO-MEASUREMENT-026.json",
+      "sha256": "7294a88336fa096ca59c9734c4db77f9fe2166cf0caee87ce08a31363c728fa5"
+    },
+    {
+      "bytes": 4458,
+      "path": "research/omega-native-open-blocker-001/omega_absolute_026/platform/HARDWARE-COMPATIBILITY-MATRIX.json",
+      "sha256": "921005437d43f3adbb1e5257fcc78f7bb11e6be807f1184d86dbe776d88685d4"
+    },
+    {
+      "bytes": 1266,
+      "path": "research/omega-native-open-blocker-001/omega_absolute_026/platform/OEM-EXECUTION-STATUS.json",
+      "sha256": "b801336714696f6efbee05d35698e98cf4ea119bdda25ebd4b8a69e05d357558"
+    },
+    {
+      "bytes": 4839,
+      "path": "research/omega-native-open-blocker-001/omega_absolute_026/completion/platform/REFERENCE-STAND-QUALIFICATION.uk.md",
+      "sha256": "040155b8c37785a77faa3bc5daa764a4b5986369fa81636d5d122a444f289f34"
+    }
+  ],
+  "negative_scope": [
+    "Search of exact Siemens/GM/type, ASIC, mechanism and programmable-logic identifiers did not locate a revision-linked OEM schematic, address-decoder specification, startup state, or lawful target BSP in the examined primary material. This is not a proof of nonexistence.",
+    "No new physical PCB photograph with an independently established revision was obtained. No photo-based upgrade of the package/role or cause of the reported read error."
+  ],
+  "not_new": [
+    "Glove-compartment telematics, identity strings of photographed heads, one optical-drive assembly, 44-lead Lattice package candidate, the basic Area 4 range, and E8000S limitations were already recorded."
+  ],
+  "phase": "OMEGA_027",
+  "sources": [
+    {
+      "bytes": 664938,
+      "cover_date": "2002-12-06",
+      "hosting": "third-party archive of manufacturer-issued price list",
+      "id": "2002-12-06",
+      "imprint_order_no": "01/01064/0201",
+      "issuer": "ADAM OPEL AG, Rüsselsheim",
+      "market": "Germany",
+      "pdf_page": 8,
+      "sha256": "f745b0dd3aa6876f67d107adeab790d5a6de111dfbae42fbac070d42028c4006",
+      "title": "Opel Astra: Preise",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-G-2002-12-06.pdf"
+    },
+    {
+      "bytes": 568819,
+      "cover_date": "2003-06-26",
+      "hosting": "third-party archive of manufacturer-issued price list",
+      "id": "2003-06-26",
+      "imprint_order_no": "01/01068/0303",
+      "issuer": "ADAM OPEL AG, Rüsselsheim",
+      "market": "Germany",
+      "pdf_page": 8,
+      "sha256": "629d3606f62ff905d8a8d5ba82f62f8eb21d4d50b77de89b2307719352fffa85",
+      "title": "Opel Astra: Preise",
+      "url": "https://www.opel-team-niedersachsen.de/media/files/Astra-G-2003-06-26.pdf"
+    },
+    {
+      "access": "Verified in the publisher-served PDF via indexed page text. No raw digest claimed.",
+      "date": "2013-09-24",
+      "id": "R01UH0457EJ0401",
+      "pdf_pages": [
+        397,
+        405,
+        411,
+        412,
+        413,
+        414,
+        526
+      ],
+      "printed_pages": [
+        343,
+        351,
+        357,
+        358,
+        359,
+        360,
+        472
+      ],
+      "revision": "4.01",
+      "sha256": null,
+      "title": "SH7751 Group, SH7751R Group User’s Manual: Hardware",
+      "url": "https://www.renesas.com/en/document/mah/sh7751-group-sh7751r-group-users-manual-hardware",
+      "vendor": "Renesas Electronics"
+    }
+  ]
+}

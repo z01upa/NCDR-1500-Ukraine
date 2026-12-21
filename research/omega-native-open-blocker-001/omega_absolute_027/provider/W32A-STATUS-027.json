@@ -1,0 +1,18 @@
+{
+  "scope": "native Windows CE only",
+  "status": "BLOCKED_EXTERNAL",
+  "evidence": {
+    "proven_sessions": 0,
+    "proven_native_opens": 0,
+    "proven_native_bytes": 0
+  },
+  "missing": [
+    "qualified Siemens CE 2.12 SH-4 ABI and lawful build tools",
+    "authorized matching OEM environment with stock FILESYS/W32A registration and normal system thread"
+  ],
+  "acceptance": "Two normal sessions, same-handle 64+6599 bytes, full comparison to independent offline reference, EOF, close and independently compare second open, normal missing-file refusal.",
+  "offline_reference_sha256": "b34d0458dcc30cc9a130520969ba66a8de5f06e3d605b61540ebf3263328c77e",
+  "host_read_is_native": false,
+  "prior_receipt_sha256": "11071d7932c582a67f8a139c636b9b77eec02c2e5b329abf5f2f78046e33f9c0",
+  "basis": "No qualifying native session received. This is not a rerun of an OEM test."
+}

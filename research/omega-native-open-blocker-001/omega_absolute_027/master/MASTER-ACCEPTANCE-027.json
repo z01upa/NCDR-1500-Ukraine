@@ -1,0 +1,253 @@
+{
+  "OEM": "OEM_BLOCKED_EXTERNAL",
+  "archived_proofs_not_new": true,
+  "criteria": {
+    "A01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        2
+      ],
+      "previous": "not_confirmed",
+      "requirement": "True FILESYS CreateAPISet and RegisterAPISet slot 20 in one fresh, unmodified guest."
+    },
+    "A02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        3
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Real handle from that session; first 64 pinned bytes, also EOF, closure and re-open."
+    },
+    "A03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        4,
+        7
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock file/provider reads pinned original p80 bytes and returns the exact count; ATAPI sectors alone do not qualify."
+    },
+    "A04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        5,
+        6,
+        7
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Live Data Manager publishes and activates the original region after genuine reads and checks."
+    },
+    "A05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        8,
+        9,
+        10
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Unchanged stock provider opens full author resources and returns their bytes with Kharkiv and Pisochyn identity witnessed; header leaf alone does not qualify."
+    },
+    "B01": {
+      "current": "passed_scoped",
+      "historical_dependent_gates": [],
+      "previous": "passed_scoped",
+      "requirement": "Unchanged stock graphics leaf makes verified pixel writes with positive and negative controls."
+    },
+    "B02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Construct, attach, describe, paint, read back and release a working stock-compatible surface; caller-owned rectangles alone are insufficient."
+    },
+    "B03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        9
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas produces and presents traceable pixels from decoded original map data, not an isolated fill or command buffer."
+    },
+    "B04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas presents frame pixels bound to an exact author Kharkiv graph and geometry source."
+    },
+    "B05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas presents frame pixels bound to an exact author Pisochyn graph and geometry source."
+    },
+    "B06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Record actual CID output from stock device with the media, run and rendered map linked."
+    },
+    "C01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        11
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Known city, street, and sourced house number returned by the relevant stock lookup chain, not test injection."
+    },
+    "C02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        12
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock results resolve to exact audited S5 in the same data revision with position and direction verified."
+    },
+    "C03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        12
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock RouteCalculation returns an independently verified connected original-graph edge sequence."
+    },
+    "C04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        13,
+        14
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock RouteCalculation returns independently verified author-graph edges between controlled endpoints."
+    },
+    "C05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        14
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Actual maneuver records and directions witnessed against a verified stock route."
+    },
+    "C06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        14
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Actual stock prompt selection and audible output tied to that maneuver."
+    },
+    "C07": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Stock verified control itineraries between Kharkiv, Dnipro and Kryvyi Rih; separate from host oracle."
+    },
+    "D01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Full road, metric, supported address/turn, and regional metadata contracts with independent readback."
+    },
+    "D02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "All required geometry, scales and metadata generated from one pinned graph with independent readback."
+    },
+    "D03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Full author address indexing, intersections, current source identity and physical edge references."
+    },
+    "D04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Twelve authored payloads in a single graph edition, cross-checked without mixing baselines."
+    },
+    "D05": {
+      "current": "passed_scoped",
+      "historical_dependent_gates": [],
+      "previous": "passed_scoped",
+      "requirement": "Two clean builds of one declared regional profile are byte-identical with independent readback."
+    },
+    "D06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Multiple-city joined full graph, invariant checks, independent readback and reproducible capacity metrics."
+    },
+    "D07": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        16
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Separately approved image generation with a reproducible media contract and independent readback; host lower bound alone does not qualify."
+    },
+    "E01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Approved stationary read on a stock NCDR 1500 using identifiable, healthy original control media."
+    },
+    "E02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Separately approved stationary read of an eligible authored candidate on a stock NCDR 1500."
+    },
+    "E03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Visible author map on the physical CID, with identity tied to the same run."
+    },
+    "E04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Verified full author address result entered and observed on the real unit."
+    },
+    "E05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "previous": "not_confirmed",
+      "requirement": "Verify actual route display/result on the real unit in separately approved stationary test."
+    },
+    "E06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "previous": "not_confirmed",
+      "requirement": "Separately approved release and physical acceptance with documented result. Never inferred from stationary test or laboratory output."
+    }
+  },
+  "historical_matrix_path": "research/omega-native-open-blocker-001/omega_absolute_025/master/ACCEPTANCE-MASTER.json",
+  "historical_matrix_sha256": "ce16acd98293f32be9a273657b8a3930ea5b025061af3ecd56e83e16e970dd94",
+  "native_format": "NATIVE_ACCEPTANCE_UNVERIFIED",
+  "new_functional_acceptance": {
+    "all_physical_paths": "Two independently decoded physical layouts per 5 dated regions + historical H26; owner, source copy, FEA physical extents and source-rule withholding.",
+    "historical_street_render": "CT/CL/RT/RL, then 47 current S7→S5→S0, then FEA cells for street viewport. No S8 or vehicle arrival.",
+    "source_still_partial": "Modern city windows incomplete at region and supplier levels. No inferred permissions.",
+    "source_to_consumer": "Full exact H26 XML to fresh A; receipts match independent A from qualified geography.",
+    "store": "Base transactional logic reused; ALL readers tested in WAL/FULL on real large generations incl. process death and quota exhaustion."
+  },
+  "new_oem_or_driving_criteria": 0,
+  "physical": "PHYSICAL_NO_GO",
+  "release": false
+}

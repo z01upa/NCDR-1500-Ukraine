@@ -1,0 +1,43 @@
+{
+  "collapsed_logical_segments": 594,
+  "collapsed_zero_length_e7": 4,
+  "consequence": "Quantization suppresses only drawing; incidence and source rules are not removed or collapsed. Way-level overlap is not a controlled turn or traversal.",
+  "distinct_affected_ways": 386,
+  "distinct_collapse_legs_in_bound_rules": 0,
+  "distinct_collapsed_nodes": 1120,
+  "groups": {
+    "bound_via_node": {
+      "any_bound_leg_touches_typed_node": 0,
+      "bound": 1290,
+      "exact_collapsed_leg": 0,
+      "member_from_way_has_collapse": 1,
+      "member_way_has_collapse": 1,
+      "relations": 1290,
+      "via_node_touches_collapsed_endpoint": 0
+    },
+    "bound_via_way": {
+      "any_bound_leg_touches_typed_node": 0,
+      "bound": 9,
+      "exact_collapsed_leg": 0,
+      "member_way_has_collapse": 0,
+      "relations": 9,
+      "via_node_touches_collapsed_endpoint": 0
+    },
+    "source_held": {
+      "any_bound_leg_touches_typed_node": 0,
+      "bound": 0,
+      "exact_collapsed_leg": 0,
+      "member_from_way_has_collapse": 1,
+      "member_to_way_has_collapse": 1,
+      "member_way_has_collapse": 1,
+      "relations": 1095,
+      "via_node_touches_collapsed_endpoint": 0
+    }
+  },
+  "impact_ledger_sha256": "ea39d204331a212ca37b3c7c35052102311b665d608ddc633bc199a410800fd5",
+  "oem_encoding": false,
+  "permissions_added": 0,
+  "profile": "multiregion-windows",
+  "schema": "o27/collapse-impact/1",
+  "source_automaton_ledger_sha256": "f5c1460522261f24e0b6fbeec0de5acffd1b66932f07a4e270007539c728dc35"
+}
