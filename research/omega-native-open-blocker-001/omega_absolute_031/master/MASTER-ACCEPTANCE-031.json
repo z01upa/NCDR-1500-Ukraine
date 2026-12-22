@@ -1,0 +1,536 @@
+{
+  "Atlas": false,
+  "Data_Manager": false,
+  "RouteCalculation": false,
+  "W32A": false,
+  "baseline": "98c33386086fafbd158c8c2d2dda1a0b578ab7c6",
+  "campaign": "OMEGA 031 / MAP FACTORY v2.6 LAB",
+  "criteria": {
+    "A01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        2
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "True FILESYS CreateAPISet and RegisterAPISet slot 20 in one fresh, unmodified guest."
+    },
+    "A02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        3
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Real handle from that session; first 64 pinned bytes, also EOF, closure and re-open."
+    },
+    "A03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        4,
+        7
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock file/provider reads pinned original p80 bytes and returns the exact count; ATAPI sectors alone do not qualify."
+    },
+    "A04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        5,
+        6,
+        7
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Live Data Manager publishes and activates the original region after genuine reads and checks."
+    },
+    "A05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        8,
+        9,
+        10
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Unchanged stock provider opens full author resources and returns their bytes with Kharkiv and Pisochyn identity witnessed; header leaf alone does not qualify."
+    },
+    "B01": {
+      "current": "passed_scoped",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "passed_scoped",
+      "requirement": "Unchanged stock graphics leaf makes verified pixel writes with positive and negative controls."
+    },
+    "B02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Construct, attach, describe, paint, read back and release a working stock-compatible surface; caller-owned rectangles alone are insufficient."
+    },
+    "B03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        9
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas produces and presents traceable pixels from decoded original map data, not an isolated fill or command buffer."
+    },
+    "B04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas presents frame pixels bound to an exact author Kharkiv graph and geometry source."
+    },
+    "B05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock Atlas presents frame pixels bound to an exact author Pisochyn graph and geometry source."
+    },
+    "B06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Record actual CID output from stock device with the media, run and rendered map linked."
+    },
+    "C01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        11
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Known city, street, and sourced house number returned by the relevant stock lookup chain, not test injection."
+    },
+    "C02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        12
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock results resolve to exact audited S5 in the same data revision with position and direction verified."
+    },
+    "C03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        12
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock RouteCalculation returns an independently verified connected original-graph edge sequence."
+    },
+    "C04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        13,
+        14
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock RouteCalculation returns independently verified author-graph edges between controlled endpoints."
+    },
+    "C05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        14
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Actual maneuver records and directions witnessed against a verified stock route."
+    },
+    "C06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        14
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Actual stock prompt selection and audible output tied to that maneuver."
+    },
+    "C07": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        15
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Stock verified control itineraries between Kharkiv, Dnipro and Kryvyi Rih; separate from host oracle."
+    },
+    "D01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Full road, metric, supported address/turn, and regional metadata contracts with independent readback."
+    },
+    "D02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "All required geometry, scales and metadata generated from one pinned graph with independent readback."
+    },
+    "D03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Full author address indexing, intersections, current source identity and physical edge references."
+    },
+    "D04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Twelve authored payloads in a single graph edition, cross-checked without mixing baselines."
+    },
+    "D05": {
+      "current": "passed_scoped",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "passed_scoped",
+      "requirement": "Two clean builds of one declared regional profile are byte-identical with independent readback."
+    },
+    "D06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Multiple-city joined full graph, invariant checks, independent readback and reproducible capacity metrics."
+    },
+    "D07": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        16
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Separately approved image generation with a reproducible media contract and independent readback; host lower bound alone does not qualify."
+    },
+    "E01": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Approved stationary read on a stock NCDR 1500 using identifiable, healthy original control media."
+    },
+    "E02": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Separately approved stationary read of an eligible authored candidate on a stock NCDR 1500."
+    },
+    "E03": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Visible author map on the physical CID, with identity tied to the same run."
+    },
+    "E04": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Verified full author address result entered and observed on the real unit."
+    },
+    "E05": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [
+        17
+      ],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Verify actual route display/result on the real unit in separately approved stationary test."
+    },
+    "E06": {
+      "current": "not_confirmed",
+      "historical_dependent_gates": [],
+      "new_native_promotion": false,
+      "previous": "not_confirmed",
+      "requirement": "Separately approved release and physical acceptance with documented result. Never inferred from stationary test or laboratory output."
+    }
+  },
+  "crosswalk_17": [
+    {
+      "former_gate": 1,
+      "former_name": "W32A registration",
+      "former_prerequisites": [],
+      "former_required_observation": "Real CreateAPISet identity and completed RegisterAPISet slot 20, captured in a fresh unmodified guest",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A01"
+      ]
+    },
+    {
+      "former_gate": 2,
+      "former_name": "ROM file read",
+      "former_prerequisites": [
+        1
+      ],
+      "former_required_observation": "Real handle and 64 bytes from offset 0 of the pinned ROM file in the same session; close and reopen observed",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A02"
+      ]
+    },
+    {
+      "former_gate": 3,
+      "former_name": "Original BeNeLux open",
+      "former_prerequisites": [
+        2
+      ],
+      "former_required_observation": "Original optical media and real file/provider read, verified against the pinned p80 read-only reference",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A03"
+      ]
+    },
+    {
+      "former_gate": 4,
+      "former_name": "Original region registered",
+      "former_prerequisites": [
+        3
+      ],
+      "former_required_observation": "Data Manager publishes live original region after checks; file open alone is insufficient",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A04"
+      ]
+    },
+    {
+      "former_gate": 5,
+      "former_name": "Original Atlas frame",
+      "former_prerequisites": [
+        4
+      ],
+      "former_required_observation": "Actual pixels from original stock Atlas surface with frame provenance",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "B03"
+      ]
+    },
+    {
+      "former_gate": 6,
+      "former_name": "Original native route",
+      "former_prerequisites": [
+        4
+      ],
+      "former_required_observation": "Original stock route with verified destination, graph and route records",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C03"
+      ]
+    },
+    {
+      "former_gate": 7,
+      "former_name": "Author resources opened",
+      "former_prerequisites": [
+        3,
+        4
+      ],
+      "former_required_observation": "Stock provider opens full author MP0 and FEA; header leaf is insufficient",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A05"
+      ]
+    },
+    {
+      "former_gate": 8,
+      "former_name": "Kharkiv and Pisochyn registration",
+      "former_prerequisites": [
+        7
+      ],
+      "former_required_observation": "Live region identity and provider activation on both author areas",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "A05"
+      ]
+    },
+    {
+      "former_gate": 9,
+      "former_name": "Author Atlas frame",
+      "former_prerequisites": [
+        5,
+        8
+      ],
+      "former_required_observation": "Stock Atlas produces verified pixels for Kharkiv and Pisochyn",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "former_gate": 10,
+      "former_name": "Full address search",
+      "former_prerequisites": [
+        8
+      ],
+      "former_required_observation": "Stock return includes the requested locality, street and source-backed house number",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C01"
+      ]
+    },
+    {
+      "former_gate": 11,
+      "former_name": "Address to physical edge",
+      "former_prerequisites": [
+        10
+      ],
+      "former_required_observation": "Stock destination points to the audited physical key in that exact graph, with position verified",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C02"
+      ]
+    },
+    {
+      "former_gate": 12,
+      "former_name": "Author native route",
+      "former_prerequisites": [
+        6,
+        11
+      ],
+      "former_required_observation": "Stock route returns a verified connected edge sequence on author data",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C04"
+      ]
+    },
+    {
+      "former_gate": 13,
+      "former_name": "Maneuvers and voice",
+      "former_prerequisites": [
+        12
+      ],
+      "former_required_observation": "Confirmed stock maneuver outputs and corresponding played voice prompts",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "former_gate": 14,
+      "former_name": "Intercity routing",
+      "former_prerequisites": [
+        12,
+        13
+      ],
+      "former_required_observation": "Verified stock routes for instructed intercity controls",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "C07"
+      ]
+    },
+    {
+      "former_gate": 15,
+      "former_name": "Acceptance ISO",
+      "former_prerequisites": [
+        9,
+        14
+      ],
+      "former_required_observation": "Separate approved acceptance profile and reproducible image with layout readback",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "D07"
+      ]
+    },
+    {
+      "former_gate": 16,
+      "former_name": "Physical acceptance",
+      "former_prerequisites": [
+        15
+      ],
+      "former_required_observation": "Approved stationary test on untouched vehicle unit, separately recorded",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ]
+    },
+    {
+      "former_gate": 17,
+      "former_name": "Universal compilation",
+      "former_prerequisites": [
+        16
+      ],
+      "former_required_observation": "Independent region build and acceptance with versioned source, provenance and regression results",
+      "former_status": "not_confirmed",
+      "not_a_promotion_rule": true,
+      "related_new_gates": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "E06"
+      ]
+    }
+  ],
+  "native_promotions": 0,
+  "new_complete_dated_MP0": false,
+  "new_evidence_does_not_change_old_native_criteria": true,
+  "new_native_permissions": 0,
+  "physical_acceptance": false,
+  "prior_matrix_sha256": "ce46a7d6d46bdf1e4c01e1d75966e5815a2210a89dbc1aebc1c4c7a8d0101577",
+  "public_receipts_sha256": {
+    "ALL-REGIONAL-FIELD-REPLAYS-031.json": "04969bfe265991cc5607a1a92887331f4f59211a00155f86b57597a35a03c7d2",
+    "CHATGPT-CONTROLS-031.json": "0818774a6814a5fcb33e9a1b32c3c909e52b51cf8d3a1af3790cc289ea98fa06",
+    "CORRIDOR-COVERAGE-031.json": "99279c9aeae244c200309d7fc3edd20fe40622af1744b6a59c9594da8cac7d2f",
+    "CORRIDOR-PROVENANCE-031.json": "bfdfd6f02a35af066c2708a91bd6367253948929e70e8bd4e5439a3da3df938e",
+    "CROSS-RESOURCE-CONFORMANCE-031.json": "2c202c9aa29d94ac95d57030afb05e7eca5cf7e5522d97302c97248bb71bf52f",
+    "MASTER-FORMAT-REGISTRY-031.json": "e055776091fc90f2f21c70847cd6e81136e5520f13f665010aae50d6e3e937f4",
+    "NEW-PHYSICAL-NEGATIVES-031.json": "1d8172b36bbd003434b28255f80fdb8f770026d6f004f9465c91b852f5e79a44",
+    "PDX-FIELD-INTEGRATION-031.json": "86ab0a8284f6554955e5b13fd86afa087c12f00ea763d7123fe7ac06732da264",
+    "REAL-ARTIFACT-ACCEPTANCE-031.json": "af631edef25b7304f60d4ffc9af916f1a4f018ee39ce0a59a92f8b3a67392fec",
+    "REGIONAL-INTEGRATION-SUMMARY-031.json": "0c058d4bb6e1f78038bfd314ed11ea49b92414a541f94e674b0d33e74c2585b8",
+    "REGIONAL-NEW-FIELDS-031.json": "2ed7d5ec7439565f40c0f07505aeaf31b1712f7c4e4290176670d247fcd05b5a",
+    "REGRESSION-031.json": "f1b8c3b13f78ebca500cd2beb1bf12f267b7d00c491efd25237f859ff2f8af62"
+  },
+  "real_S8": 0,
+  "status": "BLOCKER 001 / NO_GO"
+}

@@ -1,0 +1,89 @@
+{
+  "both_original_editions_read": true,
+  "copied_physical_rows_not_claimed_independent": true,
+  "holdout_distinct_canonical_geometries": 60,
+  "holdout_physical_rows": 117,
+  "native": false,
+  "new_original_experiment": {
+    "n": 117,
+    "raw_exact": 6,
+    "shortest_exact": 92
+  },
+  "published_reference_not_substituted_for_original": {
+    "min_L2": {
+      "MAE": 14597.444444444445,
+      "exact": 58,
+      "max_case": [
+        87142,
+        8870,
+        223,
+        450169,
+        537311
+      ],
+      "n": 117,
+      "transitions": {
+        "better": 102,
+        "lost_exact": 6,
+        "recovered_exact": 58,
+        "worse": 15
+      },
+      "within_2": 58
+    },
+    "oppose_terminal": {
+      "MAE": 16198.068376068377,
+      "exact": 48,
+      "max_case": [
+        93913,
+        8870,
+        223,
+        450169,
+        544082
+      ],
+      "n": 117,
+      "transitions": {
+        "better": 86,
+        "recovered_exact": 42,
+        "same": 21,
+        "worse": 10
+      },
+      "within_2": 48
+    },
+    "raw": {
+      "MAE": 82522.10256410256,
+      "exact": 6,
+      "max_case": [
+        228188,
+        9324,
+        2,
+        403829,
+        632017
+      ],
+      "n": 117,
+      "transitions": {
+        "same": 117
+      },
+      "within_2": 6
+    },
+    "shortest_envelope": {
+      "MAE": 1927.4102564102564,
+      "exact": 92,
+      "max_case": [
+        56593,
+        10751,
+        1,
+        684082,
+        627489
+      ],
+      "n": 117,
+      "transitions": {
+        "better": 108,
+        "recovered_exact": 86,
+        "same": 6,
+        "worse": 3
+      },
+      "within_2": 92
+    }
+  },
+  "scope": "Scandinavia exact eligible canonical shapes not in eligible BeNeLux",
+  "training_shape_exclusion_size": 87
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "LAB-only A/B matched-source but foreign physical generation; no native testing",
+  "tests": [
+    {
+      "actual_result": "REFUSED_BEFORE_FIELDS",
+      "input_layout": "a",
+      "parcels": 1,
+      "target_layout": "b"
+    },
+    {
+      "actual_result": "REFUSED_BEFORE_FIELDS",
+      "input_layout": "b",
+      "parcels": 1,
+      "target_layout": "a"
+    },
+    {
+      "actual_result": "REFUSED_BEFORE_FIELDS",
+      "input_layout": "a",
+      "parcels": 3,
+      "target_layout": "b"
+    },
+    {
+      "actual_result": "REFUSED_BEFORE_FIELDS",
+      "input_layout": "b",
+      "parcels": 3,
+      "target_layout": "a"
+    },
+    {
+      "actual_result": "REFUSED_UNWITNESSED_S4_PROMOTION",
+      "candidate_row_count": 114,
+      "layout": "a",
+      "parcels": 3
+    }
+  ]
+}

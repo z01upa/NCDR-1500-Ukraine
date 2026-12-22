@@ -1,0 +1,67 @@
+{
+  "catalogue_cardinalities_separate_census": true,
+  "cross_edition_identity_proven": false,
+  "holdouts": {
+    "CD_7178": {
+      "distinct_endpoint_pairs": 62754,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 63329,
+      "removed_training_endpoint_pairs_rows": 46,
+      "straight": 30099,
+      "with_positive_interior": 33230
+    },
+    "CD_7182": {
+      "distinct_endpoint_pairs": 63382,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 63894,
+      "removed_training_endpoint_pairs_rows": 20,
+      "straight": 22085,
+      "with_positive_interior": 41809
+    },
+    "CD_7183": {
+      "distinct_endpoint_pairs": 63308,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 63802,
+      "removed_training_endpoint_pairs_rows": 58,
+      "straight": 22840,
+      "with_positive_interior": 40962
+    },
+    "CD_7184": {
+      "distinct_endpoint_pairs": 60329,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 60861,
+      "removed_training_endpoint_pairs_rows": 20,
+      "straight": 27506,
+      "with_positive_interior": 33355
+    },
+    "CD_7185": {
+      "distinct_endpoint_pairs": 60098,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 60572,
+      "removed_training_endpoint_pairs_rows": 41,
+      "straight": 27054,
+      "with_positive_interior": 33518
+    },
+    "CD_7186": {
+      "distinct_endpoint_pairs": 64756,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 65241,
+      "removed_training_endpoint_pairs_rows": 49,
+      "straight": 16804,
+      "with_positive_interior": 48437
+    },
+    "CD_7187": {
+      "distinct_endpoint_pairs": 63261,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 63791,
+      "removed_training_endpoint_pairs_rows": 384,
+      "straight": 25022,
+      "with_positive_interior": 38769
+    },
+    "CD_7188": {
+      "distinct_endpoint_pairs": 61700,
+      "evaluated_sample_rows_after_training_endpoint_exclusion": 62250,
+      "removed_training_endpoint_pairs_rows": 1134,
+      "straight": 28763,
+      "with_positive_interior": 33487
+    }
+  },
+  "interpretation": "Single-sided empty catalogue is externally determined; mixed-parcel rank parsed by previously established bit 15 is not independent ground truth. Reject using the circular mixed-row count as a positive per-edge OEM test.",
+  "model": "previously established shape presence (bit 15) vs 31 alternatives; no learned parameters. Every member is pin-checked; overlapping undirected endpoint pairs from all training observations, including reversed rows/changed shapes, were removed from row-level holdouts. Exact within-sample independence of endpoint pairs from training only; not an IID/universal holdout.",
+  "remaining_shared_endpoint_pairs_with_training": 0,
+  "training": "EUZ-2956",
+  "unknown_prefix_model_promoted": false
+}

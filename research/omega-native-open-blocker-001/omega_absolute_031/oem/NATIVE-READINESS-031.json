@@ -1,0 +1,127 @@
+{
+  "campaign": 31,
+  "baseline": "98c33386086fafbd158c8c2d2dda1a0b578ab7c6",
+  "scope": "OEM evidence only",
+  "status": "BLOCKED_EXTERNAL",
+  "release": "BLOCKER 001 / NO_GO",
+  "qualification_as_of": "2026-12-22",
+  "qualification_basis": "Verified O29 reports plus current official product-channel documentation; no hardware or licensed target-SDK supplied to this run.",
+  "counts": {
+    "qualified_new_benches": 0,
+    "qualified_target_sdk": 0,
+    "new_target_builds": 0,
+    "documented_native_sessions": 0,
+    "accepted_authored_role_count": 0,
+    "total_authored_roles": 12
+  },
+  "stages": [
+    {
+      "id": "native_session",
+      "kind": "runtime",
+      "requires_all": [],
+      "requires_any": [
+        "physical_bench",
+        "equivalent_bench"
+      ],
+      "criterion_or_next_discriminating_observation": "Two independent  normal startups on the qualified bench, documented reset/startup and stock thread, process, service provenance; one of the qualified paths in requires_any.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "sdk",
+      "kind": "licensed_external",
+      "requires_all": [
+        "fitment"
+      ],
+      "criterion_or_next_discriminating_observation": "Entitled exact CE 2.12 SH-4 platform Export SDK or documented ABI-equivalent, versions/provenance of compiler, linker, headers, CRT and system imports. An authorized lab may retain all licensed material.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "two_builds",
+      "kind": "software_plus_external",
+      "requires_all": [
+        "sdk"
+      ],
+      "criterion_or_next_discriminating_observation": "Two clean client builds from the seven SHA-pinned sources in the qualified environment; inspect actual target PE, exports/imports, ABI and tool outputs. Distinguish timestamp variation from semantic differences.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "w32a",
+      "kind": "runtime",
+      "requires_all": [
+        "native_session",
+        "two_builds"
+      ],
+      "criterion_or_next_discriminating_observation": "Two independent ordinary FILESYS/W32A sessions. Within each, read font in sequence 64+6599 on one handle; independently verify 6663 bytes and digest, EOF, close, reopen/read again, missing-file failure. Keep ROM private.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "cdfs_original",
+      "kind": "runtime",
+      "requires_all": [
+        "w32a"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe normal optical mount of the owned/authorized original BeNeLux, freshly open original map; reconcile origin, sizes and full reads of 23 expected members against independent reference, preserving same session.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "manager",
+      "kind": "runtime",
+      "requires_all": [
+        "cdfs_original"
+      ],
+      "criterion_or_next_discriminating_observation": "Native Data Manager region registration, proper close/reopen and authentic handoff, tied to medium and single live session.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "original_search",
+      "kind": "runtime",
+      "requires_all": [
+        "manager"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe new non-history fresh address search on the original, not a retained UI result. Ordinary operator observation is not API provenance.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "stock_graphics",
+      "kind": "runtime",
+      "requires_all": [
+        "original_search"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe original FEA opened and updated graphics surface attached to the registered original edition.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "route",
+      "kind": "runtime",
+      "requires_all": [
+        "manager",
+        "original_search"
+      ],
+      "criterion_or_next_discriminating_observation": "Native original covered endpoints, SetDestination, RouteCalculation, finalized result and maneuvers/recalculation on the stationary lab target; repeat. Not an on-road route.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "atlas",
+      "kind": "runtime",
+      "requires_all": [
+        "stock_graphics"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe repeated full native Atlas render including a changed scale and actual refreshed original scene; correlate to same opened FEA.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "authorized_acceptance",
+      "kind": "external_decision",
+      "requires_all": [
+        "author_set",
+        "route",
+        "atlas"
+      ],
+      "criterion_or_next_discriminating_observation": "All existing release prerequisites, owner authorization and a stationary qualified comparison. No issued author media, ISO, or driving claim in this campaign.",
+      "scope": "unpassed in this lane"
+    }
+  ],
+  "note": "Procedure order, not a model of CE boot dependency. In particular an original device does not need an SDK to boot, and graphics is not assumed to depend on successful route calculation.",
+  "actual_native_evidence": [],
+  "lab_parent_eligible_for_native_promotion": false
+}

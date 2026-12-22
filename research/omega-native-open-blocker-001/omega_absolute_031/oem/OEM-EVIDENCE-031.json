@@ -1,0 +1,222 @@
+{
+  "base": "98c33386086fafbd158c8c2d2dda1a0b578ab7c6",
+  "campaign": 31,
+  "evidence": [
+    {
+      "does_not_prove": "Native registration, physical media or new access.",
+      "fact": "GENESIS counted eight regional discs; nonregional service disc is not an ordinary map or valid control. Resource files were catalogued, not natively accepted.",
+      "key": "genesis",
+      "level": "HISTORICAL_OFFLINE",
+      "references": [
+        "genesis"
+      ]
+    },
+    {
+      "does_not_prove": "An identified specimen revision matched to a board support package or display. A photo is evidence only about the photographed sample.",
+      "fact": "Two comparison units share unit labels Siemens 313203739, 5WK76630 and GM 9226471; exchange 9192613 / 17 80 097 differs from production and core-return 95 17 146. UR6 is the head option; UV9 the colour-display option. KK/KJ remain candidate displays.",
+      "key": "equipment",
+      "level": "PHOTO_AND_CATALOGUE",
+      "references": [
+        "catalogue",
+        "hw",
+        "boot"
+      ]
+    },
+    {
+      "does_not_prove": "A pin- or register-compatible Siemens implementation or the purpose of the programmable logic.",
+      "fact": "HG73C504FE / 6532672090 and Lattice ispLSI2032VE are sample markings; DA-34-01A / 321000-2480A700 is an optical mechanism identifier. SH7751R is a comparison platform.",
+      "key": "processor",
+      "level": "CHIP_FAMILY_AND_EMULATOR",
+      "references": [
+        "hw",
+        "bench"
+      ]
+    },
+    {
+      "does_not_prove": "Running the OS from reset on NCDR 1500. E8000S instrument memory is not Siemens peripheral identification.",
+      "fact": "Unchanged CE component in a configured SH-4 harness reached a stop before external access. No board response was read. No two cold stock Windows CE 2.12 boots, process/thread lifecycles or services were observed.",
+      "key": "ce_boot",
+      "level": "ISOLATED_OEM_COMPONENT",
+      "references": [
+        "component",
+        "boot",
+        "bench"
+      ]
+    },
+    {
+      "does_not_prove": "Siemens interrupt wiring or normal boot.",
+      "fact": "Eight historical patch combinations differentiate deferred overflow delivery: patched one IRQ (0x400), unpatched none; no TMU events in component prefix.",
+      "key": "tmu",
+      "level": "GENERIC_PLATFORM_CONTROL",
+      "references": [
+        "factorial",
+        "component"
+      ]
+    },
+    {
+      "does_not_prove": "Unknown board-specific reset or device decode.",
+      "fact": "PTEA guest write/read covers 16 values when enabled; ITLB/UTLB properties improve from 8 to 16 of 16 after TC/SA readback change.",
+      "key": "mmu_ptea_tc_sa",
+      "level": "GENERIC_PLATFORM_CONTROL",
+      "references": [
+        "factorial",
+        "hw"
+      ]
+    },
+    {
+      "does_not_prove": "Target ABI from an SH-4 marker, desktop PE, or equal imported names.",
+      "fact": "All seven original client-source hashes matched. No qualified target toolchain receipt and no independent target PE builds. The author client is not the SDK.",
+      "key": "sdk",
+      "level": "SOURCE_ONLY",
+      "references": [
+        "sdk",
+        "client",
+        "files"
+      ]
+    },
+    {
+      "does_not_prove": "Thread context, FILESYS init, or actual API byte provenance.",
+      "fact": "The full ROM font digest is known offline; no documented native handle/session or bytes via W32A.",
+      "key": "w32a",
+      "level": "REFERENCE_ONLY",
+      "references": [
+        "files",
+        "stock_029"
+      ]
+    },
+    {
+      "does_not_prove": "A fresh OEM CDFS mount, successful new device reads, or a read on this pass.",
+      "fact": "Reconciled 23 entries and 263696013 bytes in the historical host readback; two matching independent opens per entry in the archived receipt.",
+      "key": "cdfs",
+      "level": "OFFLINE_FILE_PROVIDER",
+      "references": [
+        "offline",
+        "manager"
+      ]
+    },
+    {
+      "does_not_prove": "Proof from copied resources or a directory listing.",
+      "fact": "Stock media recognition and normal region registration with graphics and route consumer handoff are separately required.",
+      "key": "data_manager",
+      "level": "UNOBSERVED",
+      "references": [
+        "manager",
+        "stock_029"
+      ]
+    },
+    {
+      "does_not_prove": "Live file operations, full stock mount, attribution to the disc/drive, or acceptance of authored media.",
+      "fact": "Historical Delft photos do not show a continuous new disc-dependent address search, removal and reopen. A read-error screen is not a diagnosis.",
+      "key": "owner_visible",
+      "level": "HISTORICAL_UI_NOT_SYSTEM_PROOF",
+      "references": [
+        "stock_observation",
+        "owner_012"
+      ]
+    },
+    {
+      "does_not_prove": "That raw scoring, offline reachability or a number on screen is a normal native route.",
+      "fact": "No native SetDestination, final route result, finalized cost, maneuvers or stock recalculation receipt.",
+      "key": "route",
+      "level": "ISOLATED_ORACLE_NOT_STOCK",
+      "references": [
+        "route",
+        "atlas"
+      ]
+    },
+    {
+      "does_not_prove": "Original frame buffer, complete stock Atlas handoff, live refresh, or supported native scales.",
+      "fact": "Independent actual-file FEA frames were recorded; zero stock frames in the formal receipt.",
+      "key": "atlas",
+      "level": "HOST_RENDER_NOT_STOCK",
+      "references": [
+        "atlas",
+        "stock_029"
+      ]
+    }
+  ],
+  "gate": "BLOCKER 001 / NO_GO",
+  "independently_reconciled_prior_receipts": {
+    "authored_source_digests": 7,
+    "new_generic_runs": 0,
+    "new_native_runs": 0,
+    "offline_receipt_bytes": 263696013,
+    "original_offline_member_receipts": 23,
+    "qemu_configuration_receipts": 8
+  },
+  "scope": "Read original public git blobs pinned to O29. No new OEM session, board experiment, firmware read/modification, SDK acquisition or release.",
+  "sources": {
+    "atlas": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/nav/ATLAS-STATUS-029.json",
+      "sha256": "78399d35f35a9fd58a6037d40730b3d94c611b40ac328f82140e91459dda2f5f"
+    },
+    "bench": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_026/completion/platform/REFERENCE-STAND-QUALIFICATION.uk.md",
+      "sha256": "040155b8c37785a77faa3bc5daa764a4b5986369fa81636d5d122a444f289f34"
+    },
+    "boot": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/platform/OEM-EXECUTION-STATUS.json",
+      "sha256": "2b8e4472e32d97ae48dce9e8a25d58f8a4649f14618df1326b57b51c952cf320"
+    },
+    "catalogue": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/oem/OEM-COMPATIBILITY-029.json",
+      "sha256": "1f2f37b2fe9d12db59c6e0263fa00bb33907a1128ecd342a774211c90d331420"
+    },
+    "client": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/provider/CLIENT-BUILD-STATUS.json",
+      "sha256": "d7319735392aa24dc8a41d143c912bd6a71a60dc04dcf49fcdd32c732d0d7402"
+    },
+    "component": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_021/platform/PLATFORM-021.json",
+      "sha256": "da488225fa4030dba1d80c833945290e1c7770f9c1197b1f23cdf351f3913d2c"
+    },
+    "factorial": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/platform/QEMU-FACTORIAL.json",
+      "sha256": "b3d74d440e37c40cefbe8e2608f0c4d7d40317c84455125b69062776edb87415"
+    },
+    "files": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/provider/W32A-STATUS-029.json",
+      "sha256": "2f2d10fb57489d6aa91c1876c2674a58dbe5aa85de674ebefb779b7480bcb60b"
+    },
+    "genesis": {
+      "repo_path": "research/omega-genesis-final/README.uk.md",
+      "sha256": "ba53ab7ee60220f601d9576b35f82dd75e09bfe48e18bcdfe46d5b8f4da0a309"
+    },
+    "hw": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/platform/OEM-PLATFORM-CONTRACT.md",
+      "sha256": "533e47d7115733a3af0e93450e8d184e5e923f7dc7665bde9ee9f77dc586fe0c"
+    },
+    "manager": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/provider/DATA-MANAGER-STATUS-029.json",
+      "sha256": "d739c238204b317b6f6cd76099f7ddd9cc92430c96d2cbfc118b133ddc5d4542"
+    },
+    "master_029": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/master/MASTER-ACCEPTANCE-029.json",
+      "sha256": "ce46a7d6d46bdf1e4c01e1d75966e5815a2210a89dbc1aebc1c4c7a8d0101577"
+    },
+    "offline": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/provider/OFFLINE-READBACK.json",
+      "sha256": "626e7583889f870567f0a049287ae3da0ecbf401c41023387e40ac0aed2942ac"
+    },
+    "owner_012": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_012/integration/PHYSICAL-012.uk.md",
+      "sha256": "1387a94573fd6fedf36120b70be0f44daac97cac8e83949e860b6d5d6149d010"
+    },
+    "route": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/navigation/NATIVE-ROUTE-STATUS.json",
+      "sha256": "4a40587b30150bdbcd04bd613145ef6f2b874e0151c5a660d85b5be705a99a4a"
+    },
+    "sdk": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_025/provider/SDK-QUALIFICATION.json",
+      "sha256": "309a3e6b0b123b6a4ec85dc809a69e7b40e852100cc29c0056b0c357b4467648"
+    },
+    "stock_029": {
+      "repo_path": "research/omega-native-open-blocker-001/omega_absolute_029/oem/OEM-EXECUTION-STATUS-029.json",
+      "sha256": "d8b9fc7c28e6a7ac9bbc095e164cc16fdad90ade6328faba2e7e6f1351bf4928"
+    },
+    "stock_observation": {
+      "repo_path": "research/omega-native-open-blocker-001/001C-STOCK-SESSION.uk.md",
+      "sha256": "3ef055ad1c701ebaf3917a8a65963c2562583dca3cfa595587cb46103d6779cd"
+    }
+  }
+}

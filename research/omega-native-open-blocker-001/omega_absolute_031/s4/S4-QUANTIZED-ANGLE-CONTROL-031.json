@@ -1,0 +1,65 @@
+{
+  "editions": {
+    "CD_7184": {
+      "counts": {
+        "exact_cw_counterexamples": 76,
+        "local_cos_128_any_phase_still_fails": 16,
+        "local_cos_128_fixed_phase_still_fails": 42,
+        "local_cos_16_any_phase_still_fails": 1,
+        "local_cos_16_fixed_phase_still_fails": 15,
+        "local_cos_256_any_phase_still_fails": 38,
+        "local_cos_256_fixed_phase_still_fails": 56,
+        "local_cos_32_any_phase_still_fails": 1,
+        "local_cos_32_fixed_phase_still_fails": 19,
+        "local_cos_512_any_phase_still_fails": 52,
+        "local_cos_512_fixed_phase_still_fails": 65,
+        "local_cos_64_any_phase_still_fails": 5,
+        "local_cos_64_fixed_phase_still_fails": 27,
+        "raw_128_any_phase_still_fails": 12,
+        "raw_128_fixed_phase_still_fails": 34,
+        "raw_16_any_phase_still_fails": 1,
+        "raw_16_fixed_phase_still_fails": 16,
+        "raw_256_any_phase_still_fails": 34,
+        "raw_256_fixed_phase_still_fails": 51,
+        "raw_32_any_phase_still_fails": 1,
+        "raw_32_fixed_phase_still_fails": 19,
+        "raw_512_any_phase_still_fails": 52,
+        "raw_512_fixed_phase_still_fails": 65,
+        "raw_64_any_phase_still_fails": 4,
+        "raw_64_fixed_phase_still_fails": 27
+      },
+      "member_sha256": "5ad008eb92031ca067cdbfae50b6d98d9865665247c64650f409f561c85bbd3a"
+    },
+    "EUZ": {
+      "counts": {
+        "exact_cw_counterexamples": 72,
+        "local_cos_128_any_phase_still_fails": 15,
+        "local_cos_128_fixed_phase_still_fails": 39,
+        "local_cos_16_any_phase_still_fails": 1,
+        "local_cos_16_fixed_phase_still_fails": 14,
+        "local_cos_256_any_phase_still_fails": 35,
+        "local_cos_256_fixed_phase_still_fails": 53,
+        "local_cos_32_any_phase_still_fails": 1,
+        "local_cos_32_fixed_phase_still_fails": 18,
+        "local_cos_512_any_phase_still_fails": 49,
+        "local_cos_512_fixed_phase_still_fails": 62,
+        "local_cos_64_any_phase_still_fails": 4,
+        "local_cos_64_fixed_phase_still_fails": 25,
+        "raw_128_any_phase_still_fails": 11,
+        "raw_128_fixed_phase_still_fails": 32,
+        "raw_16_any_phase_still_fails": 1,
+        "raw_16_fixed_phase_still_fails": 15,
+        "raw_256_any_phase_still_fails": 31,
+        "raw_256_fixed_phase_still_fails": 48,
+        "raw_32_any_phase_still_fails": 1,
+        "raw_32_fixed_phase_still_fails": 18,
+        "raw_512_any_phase_still_fails": 49,
+        "raw_512_fixed_phase_still_fails": 62,
+        "raw_64_any_phase_still_fails": 3,
+        "raw_64_fixed_phase_still_fails": 25
+      },
+      "member_sha256": "73446b326e83b96c4886a4d4406d24135705876616918e9768ae02aa53769e6e"
+    }
+  },
+  "scope": "Only originally non-tied and nonzero rays that already falsify strict clockwise order. Cyclic order of bins, ties arbitrary. any_phase is most permissive and lets each individual head choose its own phase: a surviving failure falsifies this entire specified bucket family. A rescued head is not a generative rule. Float angles; genuine equality not assumed."
+}

@@ -1,0 +1,88 @@
+{
+  "scope": "neutral-source-profile/LAB/NON_DRIVABLE",
+  "source_provider": "Geofabrik Ukraine; \u00a9 OpenStreetMap contributors, ODbL-1.0",
+  "source_sha256": "e08b4a8f88711aea8d8c9fa89b4eb161708c79a9290e30a6aee5cf748853a881",
+  "source_bytes": 888141800,
+  "snapshot_utc": "2026-12-19T21:20:56Z",
+  "old_profile_continuous": false,
+  "separating_empty_latitude_bands_degrees": [
+    [
+      48.15,
+      48.35
+    ],
+    [
+      48.55,
+      49.91
+    ]
+  ],
+  "old_windows": {
+    "kharkiv": [
+      36.14,
+      49.92,
+      36.37,
+      50.08
+    ],
+    "pisochyn": [
+      36.05,
+      49.91,
+      36.14,
+      49.995
+    ],
+    "dnipro": [
+      34.88,
+      48.35,
+      35.2,
+      48.55
+    ],
+    "kryvyi-rih": [
+      33.28,
+      47.84,
+      33.54,
+      48.15
+    ]
+  },
+  "new_profile": "filled convex envelope of four published city inspection rectangles; not a selected road, route or municipal boundary",
+  "envelope_contains_all_original_rectangles": true,
+  "selection": "sparse three-pass qualified highway incidence + direct restrictions/typed members. Nested or over-2000-member restrictions explicitly held; touching ways retained whole, including portions outside; way crossing mask with no vertex in it not guaranteed",
+  "sparse_extractor": {
+    "seed_road_ways": 179752,
+    "selected_ways": 179755,
+    "selected_nodes": 1200193,
+    "selected_restrictions": 2602,
+    "held_nested_or_large_relations": 0,
+    "written_nodes": 1200193,
+    "written_ways": 179755,
+    "written_relations": 2602
+  },
+  "output_sha256": "dac4ca8fefe190a6428fb31fec689ff64e6e346d96e395b56481309026ae2139",
+  "output_bytes": 13612100,
+  "extract_counts": {
+    "changesets": 0,
+    "nodes": 1200193,
+    "ways": 179755,
+    "relations": 2602
+  },
+  "referential_closure": {
+    "implementation": "independent pyosmium stream: exact typed set difference on actual emitted objects",
+    "closed": true,
+    "missing_unique_by_type": {
+      "node": 0,
+      "way": 0,
+      "relation": 0
+    }
+  },
+  "geometric_topology": {
+    "road_ways": 179755,
+    "all_adjacent_node_pairs": 1308883,
+    "referenced_distinct_node_ids": 1200192,
+    "undirected_components": 590,
+    "empty_or_single_node_ways": 0,
+    "restrictions": 2602,
+    "empty_restrictions": 0
+  },
+  "road_and_cartographic_semantics": "HELD: neither referential closure nor geometric connectivity proves directed access, a complete native MP0, matching physical search/FEA, or a route. No source reference is synthesized.",
+  "native": false,
+  "drivable": false,
+  "elapsed_s": 455.863,
+  "worker_maxrss_kib": 368012
+}

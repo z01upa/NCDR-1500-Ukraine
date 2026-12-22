@@ -1,0 +1,171 @@
+{
+  "campaign": 31,
+  "baseline": "98c33386086fafbd158c8c2d2dda1a0b578ab7c6",
+  "scope": "OEM evidence only",
+  "status": "BLOCKED_EXTERNAL",
+  "release": "BLOCKER 001 / NO_GO",
+  "nodes": [
+    {
+      "id": "fitment",
+      "kind": "external_document",
+      "requires_all": [],
+      "criterion_or_next_discriminating_observation": "Manufacturer applicability record for actual NCDR 1500, software family, display, harness and optical mechanism, with related PCB revision or documented reference to it; no serial or VIN in public output.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "physical_bench",
+      "kind": "hardware",
+      "requires_all": [
+        "fitment"
+      ],
+      "criterion_or_next_discriminating_observation": "Authorized lab identifies unchanged original target assembly, matched display, supply and optical path, and its standard observation capability. A parts list or a pre-existing display image is not a completed bench.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "platform_contract",
+      "kind": "external_document",
+      "requires_all": [
+        "fitment"
+      ],
+      "criterion_or_next_discriminating_observation": "If pursuing emulation, manufacturer revision-specific board contract: reset/clock, memory and device map, ordinary peripheral behavior, interrupt, optical and display controllers, boot handoff. A general processor manual is not sufficient.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "equivalent_bench",
+      "kind": "software_plus_external",
+      "requires_all": [
+        "platform_contract"
+      ],
+      "criterion_or_next_discriminating_observation": "Documented lawful target platform or BSP; objective component tests and comparison to independent factory reference results. No invented responses.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "native_session",
+      "kind": "runtime",
+      "requires_all": [],
+      "requires_any": [
+        "physical_bench",
+        "equivalent_bench"
+      ],
+      "criterion_or_next_discriminating_observation": "Two independent  normal startups on the qualified bench, documented reset/startup and stock thread, process, service provenance; one of the qualified paths in requires_any.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "sdk",
+      "kind": "licensed_external",
+      "requires_all": [
+        "fitment"
+      ],
+      "criterion_or_next_discriminating_observation": "Entitled exact CE 2.12 SH-4 platform Export SDK or documented ABI-equivalent, versions/provenance of compiler, linker, headers, CRT and system imports. An authorized lab may retain all licensed material.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "two_builds",
+      "kind": "software_plus_external",
+      "requires_all": [
+        "sdk"
+      ],
+      "criterion_or_next_discriminating_observation": "Two clean client builds from the seven SHA-pinned sources in the qualified environment; inspect actual target PE, exports/imports, ABI and tool outputs. Distinguish timestamp variation from semantic differences.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "w32a",
+      "kind": "runtime",
+      "requires_all": [
+        "native_session",
+        "two_builds"
+      ],
+      "criterion_or_next_discriminating_observation": "Two independent ordinary FILESYS/W32A sessions. Within each, read font in sequence 64+6599 on one handle; independently verify 6663 bytes and digest, EOF, close, reopen/read again, missing-file failure. Keep ROM private.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "cdfs_original",
+      "kind": "runtime",
+      "requires_all": [
+        "w32a"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe normal optical mount of the owned/authorized original BeNeLux, freshly open original map; reconcile origin, sizes and full reads of 23 expected members against independent reference, preserving same session.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "manager",
+      "kind": "runtime",
+      "requires_all": [
+        "cdfs_original"
+      ],
+      "criterion_or_next_discriminating_observation": "Native Data Manager region registration, proper close/reopen and authentic handoff, tied to medium and single live session.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "original_search",
+      "kind": "runtime",
+      "requires_all": [
+        "manager"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe new non-history fresh address search on the original, not a retained UI result. Ordinary operator observation is not API provenance.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "stock_graphics",
+      "kind": "runtime",
+      "requires_all": [
+        "original_search"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe original FEA opened and updated graphics surface attached to the registered original edition.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "route",
+      "kind": "runtime",
+      "requires_all": [
+        "manager",
+        "original_search"
+      ],
+      "criterion_or_next_discriminating_observation": "Native original covered endpoints, SetDestination, RouteCalculation, finalized result and maneuvers/recalculation on the stationary lab target; repeat. Not an on-road route.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "atlas",
+      "kind": "runtime",
+      "requires_all": [
+        "stock_graphics"
+      ],
+      "criterion_or_next_discriminating_observation": "Observe repeated full native Atlas render including a changed scale and actual refreshed original scene; correlate to same opened FEA.",
+      "scope": "unpassed in this lane"
+    },
+    {
+      "id": "author_set",
+      "kind": "software_and_map_evidence",
+      "requires_all": [],
+      "criterion_or_next_discriminating_observation": "Independently generated true format fields, typed topology/metric for actual source, qualified search dependencies, complete and consistent resources under the existing 31 criteria/17 gates. Other lanes own these checks; neutral geometry and names do not substitute.",
+      "scope": "assessed by other lanes, not promoted here"
+    },
+    {
+      "id": "owner_original_ui",
+      "kind": "owner_optional",
+      "requires_all": [],
+      "criterion_or_next_discriminating_observation": "Only if separately agreed, safely parked and owner has existing original: visibly new search and changed map vs retained state. Optional; no logs, purchase or disassembly. This alone cannot satisfy any internal API test.",
+      "scope": "OPTIONAL; does not enable native_session or promote any resource"
+    },
+    {
+      "id": "authorized_acceptance",
+      "kind": "external_decision",
+      "requires_all": [
+        "author_set",
+        "route",
+        "atlas"
+      ],
+      "criterion_or_next_discriminating_observation": "All existing release prerequisites, owner authorization and a stationary qualified comparison. No issued author media, ISO, or driving claim in this campaign.",
+      "scope": "unpassed in this lane"
+    }
+  ],
+  "semantics": "requires_all + at least one requires_any when supplied. Links describe campaign qualification policy; they do not assert hardware startup causality. Owner-visible observations do not replace internal qualification. Hardware and software-format work can proceed independently.",
+  "first_useful_external_answer": "Part-specific factory head↔display↔software applicability reference and whether a laboratory has a functioning, lawfully observable stock set; an actual source-specific CE platform export remains a different question.",
+  "stop_conditions": [
+    "No board behavior contract or qualified original: do not repeat patch permutations.",
+    "No Export SDK/ABI provenance: do not build with lookalike SDKs.",
+    "No genuine session: do not run/claim W32A, CDFS, Data Manager, original route or Atlas.",
+    "No source-specific generative evidence: hold author output rather than coding plausible values.",
+    "No separate owner authorization and acceptance prerequisites: no author media/device test."
+  ]
+}

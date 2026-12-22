@@ -1,0 +1,69 @@
+{
+  "exact_controls": "Unique shared parcel catalogue bbox in each file; omit identical decoded pages. Require equal S0/S2/S4/S10 bytes AND section counts, equal S5 count and equal known type+shape bits for every physical S5 slot. At compared slot, require both physical point indices and stored metric identical. All positive S10 ranks then agree. Unknown +0 and +2\u20265 compared last, not part of sample selection.",
+  "interpretation": "Any counterexample refutes sufficiency of all fixed ordinary observations for that prefix. Zero counterexamples means no contradiction in the compared set. Neither case establishes field meanings, rules for generating new roads, or native acceptance.",
+  "pairs": [
+    {
+      "counts": {
+        "byte_identical_page_omitted": 706,
+        "changed_pages_same_required_sections_and_domains": 403,
+        "following_four_byte_changes": 0,
+        "fully_controlled_physical_rows": 111610,
+        "pages_with_conditional_prefix_counterexample": 0,
+        "prefix_unchanged": 111610,
+        "unique_shared_bbox": 2415,
+        "unresolved_word_changes": 0
+      },
+      "editions": [
+        "EUZ",
+        "CD_7183"
+      ]
+    },
+    {
+      "counts": {
+        "byte_identical_page_omitted": 658,
+        "changed_pages_same_required_sections_and_domains": 892,
+        "following_four_byte_changes": 0,
+        "fully_controlled_physical_rows": 286561,
+        "pages_with_conditional_prefix_counterexample": 0,
+        "prefix_unchanged": 286561,
+        "unique_shared_bbox": 2730,
+        "unresolved_word_changes": 0
+      },
+      "editions": [
+        "EUZ",
+        "CD_7184"
+      ]
+    },
+    {
+      "counts": {},
+      "editions": [
+        "CD_7185",
+        "CD_7186"
+      ]
+    },
+    {
+      "counts": {},
+      "editions": [
+        "CD_7187",
+        "CD_7188"
+      ]
+    },
+    {
+      "counts": {
+        "byte_identical_page_omitted": 85,
+        "changed_pages_same_required_sections_and_domains": 250,
+        "following_four_byte_changes": 0,
+        "fully_controlled_physical_rows": 61467,
+        "pages_with_conditional_prefix_counterexample": 0,
+        "prefix_unchanged": 61467,
+        "unique_shared_bbox": 1926,
+        "unresolved_word_changes": 0
+      },
+      "editions": [
+        "CD_7178",
+        "CD_7182"
+      ]
+    }
+  ],
+  "selection": "Natural control from the 287 relocated witnesses: hold fixed *entire* ordinary S0/S2/S4/S10 geometry+incidence sections, all shape flags in the page, physical ordinal and both endpoint slots. Does the S5 prefix still change?\nCompare five preselected source pairs with differing coverage grids, not all permutations. Reports physical matched observations, never treating duplicate original geometry as independent trials."
+}

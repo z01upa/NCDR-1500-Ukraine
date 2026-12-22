@@ -1,0 +1,57 @@
+{
+  "aggregate_observations_across_selected_editions": {
+    "counterexamples": 1287,
+    "hold_no_unique_fully_qualified_rd_city": 237,
+    "matches": 1393,
+    "prediction_tested": 2680,
+    "projected_MULTI_CITY_POI_groups": 2917
+  },
+  "design": "384 equidistant catalogue parcels per edition, independent of catalogue selection; separately decoded source PDX -> S5 -> qualified S7/S8/S9 owners -> RD city -> CTY. For multipart cities identical projected record except original city selector and name. Test only if one chosen, exactly one fully qualified street city, and that city occurs among candidate aliases.",
+  "discovery": "7184",
+  "generation": false,
+  "holdout_editions": [
+    "7186",
+    "7187"
+  ],
+  "hypothesis": "When one primary POI identity has several actual city aliases but a single selected secondary alias, the unique city derived from RD(s) physically linked to the exact S5 chooses the secondary city.",
+  "native": false,
+  "outcome": "FALSIFIED",
+  "results": {
+    "7184": {
+      "edition": "7184",
+      "results": {
+        "counterexamples": 706,
+        "hold_no_unique_fully_qualified_rd_city": 106,
+        "matches": 846,
+        "prediction_tested": 1552,
+        "projected_MULTI_CITY_POI_groups": 1658
+      },
+      "sampled_parcels": 384,
+      "sha256": "0f56bef3998e31d51461ad58baf7f259e242fb40dbbf4c17c8616122b21341dd"
+    },
+    "7186": {
+      "edition": "7186",
+      "results": {
+        "counterexamples": 363,
+        "hold_no_unique_fully_qualified_rd_city": 100,
+        "matches": 301,
+        "prediction_tested": 664,
+        "projected_MULTI_CITY_POI_groups": 764
+      },
+      "sampled_parcels": 384,
+      "sha256": "58859ac41d4668cc5bb93cbe007881f3ac2bc1a11177ce8f52648c0ce64a996c"
+    },
+    "7187": {
+      "edition": "7187",
+      "results": {
+        "counterexamples": 218,
+        "hold_no_unique_fully_qualified_rd_city": 31,
+        "matches": 246,
+        "prediction_tested": 464,
+        "projected_MULTI_CITY_POI_groups": 495
+      },
+      "sampled_parcels": 384,
+      "sha256": "9618e4f43a4954a69084075e26429bf5aa999b77c40b3c4ad1a0dd970683e2e7"
+    }
+  }
+}

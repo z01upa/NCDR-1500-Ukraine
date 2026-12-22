@@ -1,0 +1,95 @@
+{
+  "campaign": 31,
+  "baseline": "98c33386086fafbd158c8c2d2dda1a0b578ab7c6",
+  "scope": "OEM evidence only",
+  "status": "BLOCKED_EXTERNAL",
+  "release": "BLOCKER 001 / NO_GO",
+  "checked_date": "2026-12-22",
+  "official_source_review": [
+    {
+      "id": "opel-doc",
+      "publisher": "Opel",
+      "url": "https://fca.servicebox-parts.com/cgv/OV/DOCTECH_ctc_en.pdf#page=3",
+      "verified": "November 2025 pp. 2–5: free manuals concern the current range; professional O-02-E5 legacy TIS2WEB/newEPC lists wiring diagrams, methods, bulletins and parts. The Diagnosis line in this technical documentation table applies only to PSA-based models; not a statement about all possible Opel diagnostics.",
+      "limit": "Does not list an NCDR PCB schematic, factory board contract, specific KK/KJ pairing or CE SDK."
+    },
+    {
+      "id": "opel-ua",
+      "publisher": "Opel Україна",
+      "url": "https://www.opel.ua/tools/contact.html",
+      "verified": "Official service enquiry entry point in Ukraine.",
+      "limit": "Dealer routing, not proof a particular shop owns a legacy development bench."
+    },
+    {
+      "id": "opel-service",
+      "publisher": "Opel Україна",
+      "url": "https://www.opel.ua/tools/opel-locate-dealer.html",
+      "verified": "Published authorized dealer and service network.",
+      "limit": "Does not establish legacy engineering qualifications."
+    },
+    {
+      "id": "vdo",
+      "publisher": "AUMOVIO",
+      "url": "https://www.aumovio.com/en/company/press/press-releases/20251120-vdo-relaunch.html",
+      "verified": "20 Nov 2025: VDO brand transition for specific aftermarket electronics/mechatronics from former Continental Automotive portfolio.",
+      "limit": "Evidence of brand lineage, not of possession or redistribution rights over the NCDR 1500 design."
+    },
+    {
+      "id": "vdo-contact",
+      "publisher": "AUMOVIO",
+      "url": "https://www.aumovio.com/en/general-information/contact.html",
+      "verified": "Corporate route to ask for referral to the correct archive custodian.",
+      "limit": "No request sent. No document obtained."
+    },
+    {
+      "id": "ms-export",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/1999/09/28/microsoft-announces-availability-of-windows-ce-platform-builder-2-12/",
+      "verified": "September 1999 announcement identifies Export SDK feature and separate builder/run-time licenses.",
+      "limit": "Not the Siemens export or an offer to distribute it today."
+    },
+    {
+      "id": "ms-end",
+      "publisher": "Microsoft",
+      "url": "https://download.microsoft.com/download/5/A/E/5AE5C363-E91C-401C-86A7-D817956DF629/WindowsEmbedded_Enterprise_Overview.pdf#page=11",
+      "verified": "Product distribution end date for CE 2.12 listed as 2014-08-31.",
+      "limit": "Not evidence for or against rights of a specific historical licensee."
+    },
+    {
+      "id": "ms-portal",
+      "publisher": "Microsoft",
+      "url": "https://devicepartner.microsoft.com/en-us/support",
+      "verified": "Official Device Partner support distinguishes Embedded Direct OEMs from Embedded/IoT distributors.",
+      "limit": "No evidence that a generic distributor can provide a Siemens-specific platform export or license it."
+    }
+  ],
+  "question_reviewed": "Which documented service channel covers a legacy vehicle part relationship versus a board-development environment? Are free current owner manuals or a current Windows channel evidence of an exact legacy device SDK?",
+  "bounds": "This review establishes scope of official channels only; no original board document or new SDK identified there. Not an exhaustive claim of unavailability. No paid access, support cases, messages or purchases.",
+  "drafts_sent": 0,
+  "candidate_requests": [
+    {
+      "recipient": "Opel Україна / authorized Opel legacy service",
+      "channel": "opel-ua",
+      "draft": "Просимо назву, номер і редакцію заводського документа для відповідності NCDR 1500 GM 9226471, кодів UR6/UV9 та кольорового дисплея KK або KJ конкретному виконанню Astra G. Які сервісні номери та межі застосовності? Чи описує джерело саме внутрішню PCB, чи тільки автомобільний джгут? Просимо тільки бібліографічні дані; нічого не замовляємо.",
+      "sufficient": "Dated part-specific row/diagram applicable to actual configuration; paper trail distinguishing head option, display, original/exchange and PCB."
+    },
+    {
+      "recipient": "AUMOVIO archive referral",
+      "channel": "vdo-contact",
+      "draft": "Please identify the authorized records custodian for the head-unit design Siemens 313203739 / 5WK76630 (GM 9226471). Does a revision-controlled board/BSP interface and boot-peripheral specification exist, and can an authorized lab consult it on premises? A document identifier, revision range and access route suffice; please do not send firmware or licensed SDK binaries.",
+      "sufficient": "Provider can bind board revision to factory reset, peripherals and boot handoff or refer the specific archive; generic chip data not sufficient."
+    },
+    {
+      "recipient": "Licensed legacy CE OEM / Device Partner",
+      "channel": "ms-portal",
+      "draft": "Can a laboratory that already holds entitlements verify the identity of the Windows CE 2.12 SH-4 Export SDK for this Siemens target, provide non-proprietary version/ABI evidence, and perform two clean builds of the read-only client on premises? We do not seek keys, licensed binaries or a generic developer kit.",
+      "sufficient": "Traceable entitled target export/compiler/linker/headers/CRT/import library and normal deployment procedure; actual two builds are separately checked."
+    },
+    {
+      "recipient": "Authorized electronics lab via official network; specific capability unverified",
+      "channel": "opel-service",
+      "draft": "Чи маєте незмінений комплект саме цієї голови, відповідного штатного екрана й оптичного тракту з документованими ревізіями, законний засіб спостереження штатного завантаження та право запускати клієнт лише для читання? Чи можна повторити два незалежні сеанси на оригінальному BeNeLux без змін прошивки й без вивезення ліцензійного ПЗ?",
+      "sufficient": "Traceable equipment and software IDs, observation limits and permitted normal startup; if only consumer UI is accessible, classify as UI only."
+    }
+  ]
+}

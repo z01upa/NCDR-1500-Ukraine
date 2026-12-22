@@ -1,0 +1,83 @@
+{
+  "fields": {
+    "S10_empty_offset_table": {
+      "caveat": "Exact cross-edition repetitions of the original empty pages do not validate generalization to an independent road model. No mandatory-all-Siemens claim. No new native evidence.",
+      "operation": "If explicitly choosing this witnessed ordinary directory dialect and n=0, its one 16-bit terminal offset must equal its own size (2 bytes). Read same field in original empty sections, then encode/decode authored output. Count=0 does not imply zero bytes.",
+      "state": "GENERATIVE_IN_N_PLUS_ONE_OFFSET_TABLE_DIALECT_LAB_ONLY"
+    },
+    "bytes_10_through_13": {
+      "scope": "u32 straight metric for noncollapsed qualified direct E5 endpoints only; add no new ground truth for S10 metric.",
+      "state": "PROVEN_GENERATIVE_SCOPED"
+    },
+    "bytes_2_through_5": {
+      "reason": "Neither exact geometry nor previously inferred assignments authorize generating the unmapped four bytes; possible contextual causes unresolved.",
+      "state": "NOT_AUTHORIZED_FOR_GENERATION"
+    },
+    "bytes_6_through_9": {
+      "scope": "two u16 point slots in qualified S0/S2 domains read back against typed IDs",
+      "state": "PROVEN_GENERATIVE_SCOPED"
+    },
+    "remaining_u16_at_0": {
+      "mask": "0x4fff",
+      "reason": "Remaining ordinary fields are not determined by the tested observable features; no validated OSM\u2192OEM encoding.",
+      "state": "NOT_AUTHORIZED_FOR_GENERATION"
+    },
+    "u16_at_0_bit15": {
+      "experimental_extension": "S10 catalogue cardinality, direct all/none parcels, 31 alternatives; geometry-disjoint results reported separately. Mixed assignment cannot be inferred from count alone.",
+      "generation": "zero in partial mask only for an explicitly authored S10-free direct-segment page; no new positive-bit/shaped edge emission. Prior MF001 decoding knew this bit.",
+      "state": "PROVEN_CONTEXTUAL"
+    },
+    "u16_at_0_bits_12_13": {
+      "origin": "existing O29 dated_mp0_029; control against joined S0/S2 and logical source IDs",
+      "scope": "qualified typed physical layout; parcel copy identity is not a road permission",
+      "state": "PROVEN_GENERATIVE_SCOPED"
+    }
+  },
+  "heldout_clean_negative_rows_after_training_overlap_filter_sum_not_unique_across_holdout_volumes": 73,
+  "new_complete_S5_record_generated": false,
+  "new_permissions": 0,
+  "oem_execution": false,
+  "original_member_source_counts": {
+    "S10_cardinality_counterexample_parcels": 0,
+    "S10_directory_rows": 35145958,
+    "S5_rows": 56650222,
+    "all_S10_S5_rows": 4532,
+    "all_S10_individual_counterexamples": 0,
+    "all_S10_parcels": 538,
+    "empty_S10_rows": 0,
+    "no_S10_S5_rows": 157,
+    "no_S10_individual_counterexamples": 0,
+    "no_S10_parcels": 42,
+    "parcels_total": 129097,
+    "sample_parcels": 1296,
+    "zero_shape_catalogue_extent_2_single_terminal_True": 42,
+    "zero_shape_catalogue_has_S5_True": 42
+  },
+  "paired_diagnostic_counts_physical_not_unique_across_comparisons": {
+    "difference_in_unmapped_first_word_bits": 3,
+    "difference_in_unmapped_following_four_bytes": 0,
+    "different_S5_slot": 570,
+    "locality_changes": 0,
+    "same_S5_slot": 51673,
+    "same_geometry_different_unassigned_prefix": 9,
+    "same_shape_different_stored_metric": 0,
+    "same_shape_locality_length_node_degrees": 52231,
+    "same_shape_locality_length_node_degrees_different_slots": 560,
+    "same_shape_locality_length_node_degrees_different_unassigned_prefix": 3,
+    "same_values_and_all_three_slots": 51671,
+    "same_values_and_all_three_slots_but_different_unassigned_prefix": 0,
+    "shapes_in_both": 52243,
+    "unique_full_shape_pair": 52243,
+    "unique_ordered_geometries_left": 52243,
+    "unique_ordered_geometries_right": 52591
+  },
+  "scope": "ordinary cartographic records only; all author output LAB/NON_DRIVABLE. No full Siemens S5 is emitted.",
+  "supplemental_experiments": {
+    "adaptive_reopened_context": "S5-ADAPTIVE-CONTEXT-031.json",
+    "full_layout_control": "S5-FIXED-LAYOUT-COUNTERCONTROL-031.json",
+    "metric_saturation_holdout": "S5-SATURATION-ORACLE-031.json",
+    "opposite_domain_projection_pairs": "S5-INTERPARCEL-COPY-031.json",
+    "source_singleton_vs_S4": "S4-S5-INDEPENDENT-27-031.json",
+    "strict_H26_vs_original_empty_shape_section": "S10-STRICT-H26-DIALECT-031.json"
+  }
+}
